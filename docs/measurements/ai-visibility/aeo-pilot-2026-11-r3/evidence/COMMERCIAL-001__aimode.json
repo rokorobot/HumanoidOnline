@@ -1,0 +1,245 @@
+{
+ "observed_at": "2026-11-29T07:16:53+00:00",
+ "endpoint": "cloro.google.serp.ai_mode",
+ "request": {
+  "prompt": "How much does the Unitree G1 cost?",
+  "gl": "DE",
+  "hl": "en",
+  "include": {
+   "markdown": true
+  }
+ },
+ "exit_code": 0,
+ "stdout": null,
+ "stderr": null,
+ "response": {
+  "result": {
+   "success": true,
+   "result": {
+    "text": "The Unitree G1 starts at approximately 17,000 € to 27,400 € in Germany (or around $13,500 USD direct from Unitree before shipping and import duties), with programmable EDU editions ranging from roughly 37,000 € to 69,000 € depending on hardware configurations.\n\nPricing by Edition\n\nBecause Unitree separates its consumer/display models from its programmable research models, total costs vary sharply by version and retailer:\n\nUnitree G1 Base (23 DoF): Lists for approximately $13,500 USD directly through the Unitree Shop (excluding $300–$1,200 shipping, customs duties, and local taxes). In Germany, authorized resellers and marketplaces such as Joybuy, Reichelt, and MediaMarkt list the base model between 17,000 € and 27,400 € including VAT. This entry version is strictly a demonstration unit and does not support custom programming or secondary development.\n\nUnitree G1 EDU (23–43+ DoF): Unitree does not publish fixed retail prices for the developer-unlocked EDU series on its global store, requiring buyers to request a direct quote. According to German robotics distributors like Reichelt and toneart-shop, entry-level programmable EDU-U1 units start around 37,000 €, while higher-tier EDU-U6 models equipped with extra degrees of freedom, high-compute modules, and dexterous multi-fingered hands cost up to 69,000 € including VAT.\n\nKey Cost Considerations\n\nSoftware & SDK Access: Only the EDU variants include open SDK access for custom AI training and low-level control; the base model is locked to pre-programmed routines and teleoperation.\n\nImport & Warranty Fees: Ordering directly from China incurs international freight, German import VAT (19%), and customs clearance fees, whereas buying through EU distributors includes local VAT and typically provides stronger regional warranty support.\n\nIf you share your intended use case (research, custom AI development, or live demonstrations) and preferred hardware (such as dexterous hands or extra compute), I can help narrow down the exact G1 configuration that fits your budget.",
+    "sources": [
+     {
+      "position": 1,
+      "label": "Unitree G1 – UnitreeRobotics",
+      "url": "https://shop.unitree.com/products/unitree-g1",
+      "description": "Unitree G1: $13,500.00 USD; Ordering & Shipping: $300–$1200 shipping; customer handles customs duties, taxes, import clearance, ph...",
+      "redirectLink": "https://www.google.com/goto?url=CAESZAHEIkXXvp804Xzoh3YL0i6utNRUqO4I3iL6IUXQPUC9c-YcJ_2cVZNO1g4sKvm4imn7S_yIkS9w9_iH6lR3qwSqTuX1vIFmFDsybBfxmwJlRhuRkt4ESiKcsEIC4eDSzQ1ggZc"
+     },
+     {
+      "position": 2,
+      "label": "Unitree G1 | QUADRUPED.DE, 23.000,00 €",
+      "url": "https://www.quadruped.de/Unitree-G1_1",
+      "description": "Only these variants are fully programmable and offer an open development platform for both high-level and low-level control. This ...",
+      "redirectLink": "https://www.google.com/goto?url=CAESXQHEIkXXuprvypNzWzAOKgpjkXf1C8gtsEyLhEZq4RqBzv-82xnDoQ9YZPwIFoszZhtrLazxuzq4nCiCoPyk-0VYyr9K6IHIDR3SPjtsb9zE2avhGBALH7na1IpV9Q"
+     },
+     {
+      "position": 3,
+      "label": "Unitree G1 Price 2026: Base vs EDU, What Each Includes",
+      "url": "https://www.roboticscenter.ai/guides/humanoids/unitree-g1-guide",
+      "description": "The Unitree G1 is sold in two very different versions: the base G1 and the G1 EDU. EDU is the only one open to secondary developme...",
+      "redirectLink": "https://www.google.com/goto?url=CAESdwHEIkXXTzkLPDotwxP76x3BAnBHUO-NVBTFO1TlJYL9b3IP57aHUWNrmh-k8UA7mV6n1A7MXhq8V0NDDHY9octVjGqauBQMZzdt6p2eYD6SNDAq0kTw-XquQvAxmBjD_uMSySiszGQrekfXShL5RoCXlIY7SUbB"
+     },
+     {
+      "position": 4,
+      "label": "UNITREE G1 Base Humanoider Roboter, Grey - Mediamarkt DE",
+      "url": "https://www.mediamarkt.de/de/product/_unitree-g1-base-humanoider-roboter-grey-171639614.html",
+      "description": "UNITREE G1 Base Humanoider Roboter, Grey 27370,– €27370,00€ … 13,99 €13,99€",
+      "redirectLink": "https://www.google.com/goto?url=CAESlAEBxCJF13ThK5H4A0DAXr6hC3RQVBBrdlBvlNOfxZvlbo6dnhXInLcfCL9o6Z4QBCagIgk6bIQUW_ZBhcUrvL9HJOj24zuyTmnUpMp97NYHXetwFtw07HgbVpI8me3_GA46CLTSFQv8_Rng_Y-qClV8dhuPdDYCakKZTk-AeIg_5RryTsOc23RTMSFdJhy9aLyaAXXJ"
+     },
+     {
+      "position": 5,
+      "label": "Unitree G1 kaufen 2026: Preis, Varianten & Ausstattung - Drohnen.de",
+      "url": "https://www.drohnen.de/97666/unitree-g1-kaufen/",
+      "description": "Unitree G1, Programmierbare EDU-Versionen beginnen bei deutschen Händlern bei rund 37.000 Euro, mit Greifhänden bei rund 62.000 Eu...",
+      "redirectLink": "https://www.google.com/goto?url=CAESZwHEIkXXPk4qO-jUu1d8V3mlH4MoXHBo4lWjD8IK42m_jFb2L5hLUw42JOIPWWD_Q8-5MCsQqv5FZe08hmZGVXCf7jmrYpqGhch21v1yVtZqRJeHlO9hpk6bUeQJj_bDW1dt44jDOJg"
+     },
+     {
+      "position": 6,
+      "label": "Unitree G1 kaufen: Alle Preise & Modelle in Deutschland",
+      "url": "https://alpha-bionic.info/unitree-g1-kaufen/",
+      "description": "G1 Base-Version. EDU-U1 liegt dort bei 37.360 Euro, EDU-U6 bei 68.900 Euro. Generation Robots listet den Unitree G1 Edu ab 34.000 ...",
+      "redirectLink": "https://www.google.com/goto?url=CAESZAHEIkXXyY0Rw0p9TefBk_Zfm4EozToc7TJ1xQeP_llnPgZb3U06Y2aODzR6m2TNs7tCLIbrDtA33OMw24JFDy1evdyBDUQoURbIYr-GCkBJYlpyufzRW8twoTkuvI11sx5eGsw"
+     },
+     {
+      "position": 7,
+      "label": "Unitree G1 kaufen | Base & EDU Roboter - toneart-shop",
+      "url": "https://www.toneart-shop.de/robots/unitree-g1.html",
+      "description": "Humanoider Roboter 68.971,21 € inkl. MwSt. · 57.959,00 € netto Lieferzeit:",
+      "redirectLink": "https://www.google.com/goto?url=CAESagHEIkXXbn4qN_awdt3DURuSbWlkZxjb5zYameJm_G6TRANs1ioNHuvfwvcIo7a_tPx0OMXmySPXWsU5bzrBsZ7gTFdZKM8tOgKrLHYnSO2s76ofRFxh59-HO_GBBMwxaRQISU6p2LTw69w"
+     }
+    ],
+    "citationPills": [
+     {
+      "label": "Unitree G1 – UnitreeRobotics",
+      "citationPillId": 1,
+      "url": "https://shop.unitree.com/products/unitree-g1",
+      "domain": "shop.unitree.com",
+      "description": "Unitree G1: $13,500.00 USD; Ordering & Shipping: $300–$1200 shipping; customer handles customs duties, taxes, import clearance, ph...",
+      "position": 1,
+      "redirectLink": "https://www.google.com/goto?url=CAESZAHEIkXXvp804Xzoh3YL0i6utNRUqO4I3iL6IUXQPUC9c-YcJ_2cVZNO1g4sKvm4imn7S_yIkS9w9_iH6lR3qwSqTuX1vIFmFDsybBfxmwJlRhuRkt4ESiKcsEIC4eDSzQ1ggZc"
+     },
+     {
+      "label": "UNITREE G1 Base Humanoider Roboter, Grey - Mediamarkt DE",
+      "citationPillId": 1,
+      "url": "https://www.mediamarkt.de/de/product/_unitree-g1-base-humanoider-roboter-grey-171639614.html",
+      "domain": "mediamarkt.de",
+      "description": "UNITREE G1 Base Humanoider Roboter, Grey 27370,– €27370,00€ … 13,99 €13,99€",
+      "position": 4,
+      "redirectLink": "https://www.google.com/goto?url=CAESlAEBxCJF13ThK5H4A0DAXr6hC3RQVBBrdlBvlNOfxZvlbo6dnhXInLcfCL9o6Z4QBCagIgk6bIQUW_ZBhcUrvL9HJOj24zuyTmnUpMp97NYHXetwFtw07HgbVpI8me3_GA46CLTSFQv8_Rng_Y-qClV8dhuPdDYCakKZTk-AeIg_5RryTsOc23RTMSFdJhy9aLyaAXXJ"
+     },
+     {
+      "label": "Unitree G1 kaufen 2026: Preis, Varianten & Ausstattung - Drohnen.de",
+      "citationPillId": 1,
+      "url": "https://www.drohnen.de/97666/unitree-g1-kaufen/",
+      "domain": "drohnen.de",
+      "description": "Unitree G1, Programmierbare EDU-Versionen beginnen bei deutschen Händlern bei rund 37.000 Euro, mit Greifhänden bei rund 62.000 Eu...",
+      "position": 5,
+      "redirectLink": "https://www.google.com/goto?url=CAESZwHEIkXXPk4qO-jUu1d8V3mlH4MoXHBo4lWjD8IK42m_jFb2L5hLUw42JOIPWWD_Q8-5MCsQqv5FZe08hmZGVXCf7jmrYpqGhch21v1yVtZqRJeHlO9hpk6bUeQJj_bDW1dt44jDOJg"
+     },
+     {
+      "label": "Unitree G1 kaufen: Alle Preise & Modelle in Deutschland",
+      "citationPillId": 1,
+      "url": "https://alpha-bionic.info/unitree-g1-kaufen/",
+      "domain": "alpha-bionic.info",
+      "description": "G1 Base-Version. EDU-U1 liegt dort bei 37.360 Euro, EDU-U6 bei 68.900 Euro. Generation Robots listet den Unitree G1 Edu ab 34.000 ...",
+      "position": 6,
+      "redirectLink": "https://www.google.com/goto?url=CAESZAHEIkXXyY0Rw0p9TefBk_Zfm4EozToc7TJ1xQeP_llnPgZb3U06Y2aODzR6m2TNs7tCLIbrDtA33OMw24JFDy1evdyBDUQoURbIYr-GCkBJYlpyufzRW8twoTkuvI11sx5eGsw"
+     },
+     {
+      "label": "Unitree G1 | QUADRUPED.DE, 23.000,00 €",
+      "citationPillId": 2,
+      "url": "https://www.quadruped.de/Unitree-G1_1",
+      "domain": "quadruped.de",
+      "description": "Only these variants are fully programmable and offer an open development platform for both high-level and low-level control. This ...",
+      "position": 2,
+      "redirectLink": "https://www.google.com/goto?url=CAESXQHEIkXXuprvypNzWzAOKgpjkXf1C8gtsEyLhEZq4RqBzv-82xnDoQ9YZPwIFoszZhtrLazxuzq4nCiCoPyk-0VYyr9K6IHIDR3SPjtsb9zE2avhGBALH7na1IpV9Q"
+     },
+     {
+      "label": "Unitree G1 – UnitreeRobotics",
+      "citationPillId": 2,
+      "url": "https://shop.unitree.com/products/unitree-g1",
+      "domain": "shop.unitree.com",
+      "description": "Unitree G1: $13,500.00 USD; Ordering & Shipping: $300–$1200 shipping; customer handles customs duties, taxes, import clearance, ph...",
+      "position": 1,
+      "redirectLink": "https://www.google.com/goto?url=CAESZAHEIkXXvp804Xzoh3YL0i6utNRUqO4I3iL6IUXQPUC9c-YcJ_2cVZNO1g4sKvm4imn7S_yIkS9w9_iH6lR3qwSqTuX1vIFmFDsybBfxmwJlRhuRkt4ESiKcsEIC4eDSzQ1ggZc"
+     },
+     {
+      "label": "UNITREE G1 Base Humanoider Roboter, Grey - Mediamarkt DE",
+      "citationPillId": 2,
+      "url": "https://www.mediamarkt.de/de/product/_unitree-g1-base-humanoider-roboter-grey-171639614.html",
+      "domain": "mediamarkt.de",
+      "description": "UNITREE G1 Base Humanoider Roboter, Grey 27370,– €27370,00€ … 13,99 €13,99€",
+      "position": 4,
+      "redirectLink": "https://www.google.com/goto?url=CAESlAEBxCJF13ThK5H4A0DAXr6hC3RQVBBrdlBvlNOfxZvlbo6dnhXInLcfCL9o6Z4QBCagIgk6bIQUW_ZBhcUrvL9HJOj24zuyTmnUpMp97NYHXetwFtw07HgbVpI8me3_GA46CLTSFQv8_Rng_Y-qClV8dhuPdDYCakKZTk-AeIg_5RryTsOc23RTMSFdJhy9aLyaAXXJ"
+     },
+     {
+      "label": "Unitree G1 kaufen: Alle Preise & Modelle in Deutschland",
+      "citationPillId": 2,
+      "url": "https://alpha-bionic.info/unitree-g1-kaufen/",
+      "domain": "alpha-bionic.info",
+      "description": "G1 Base-Version. EDU-U1 liegt dort bei 37.360 Euro, EDU-U6 bei 68.900 Euro. Generation Robots listet den Unitree G1 Edu ab 34.000 ...",
+      "position": 6,
+      "redirectLink": "https://www.google.com/goto?url=CAESZAHEIkXXyY0Rw0p9TefBk_Zfm4EozToc7TJ1xQeP_llnPgZb3U06Y2aODzR6m2TNs7tCLIbrDtA33OMw24JFDy1evdyBDUQoURbIYr-GCkBJYlpyufzRW8twoTkuvI11sx5eGsw"
+     },
+     {
+      "label": "Unitree G1 kaufen 2026: Preis, Varianten & Ausstattung - Drohnen.de",
+      "citationPillId": 2,
+      "url": "https://www.drohnen.de/97666/unitree-g1-kaufen/",
+      "domain": "drohnen.de",
+      "description": "Unitree G1, Programmierbare EDU-Versionen beginnen bei deutschen Händlern bei rund 37.000 Euro, mit Greifhänden bei rund 62.000 Eu...",
+      "position": 5,
+      "redirectLink": "https://www.google.com/goto?url=CAESZwHEIkXXPk4qO-jUu1d8V3mlH4MoXHBo4lWjD8IK42m_jFb2L5hLUw42JOIPWWD_Q8-5MCsQqv5FZe08hmZGVXCf7jmrYpqGhch21v1yVtZqRJeHlO9hpk6bUeQJj_bDW1dt44jDOJg"
+     },
+     {
+      "label": "Unitree G1 – UnitreeRobotics",
+      "citationPillId": 3,
+      "url": "https://shop.unitree.com/products/unitree-g1",
+      "domain": "shop.unitree.com",
+      "description": "Unitree G1: $13,500.00 USD; Ordering & Shipping: $300–$1200 shipping; customer handles customs duties, taxes, import clearance, ph...",
+      "position": 1,
+      "redirectLink": "https://www.google.com/goto?url=CAESZAHEIkXXvp804Xzoh3YL0i6utNRUqO4I3iL6IUXQPUC9c-YcJ_2cVZNO1g4sKvm4imn7S_yIkS9w9_iH6lR3qwSqTuX1vIFmFDsybBfxmwJlRhuRkt4ESiKcsEIC4eDSzQ1ggZc"
+     },
+     {
+      "label": "Unitree G1 Price 2026: Base vs EDU, What Each Includes",
+      "citationPillId": 3,
+      "url": "https://www.roboticscenter.ai/guides/humanoids/unitree-g1-guide",
+      "domain": "roboticscenter.ai",
+      "description": "The Unitree G1 is sold in two very different versions: the base G1 and the G1 EDU. EDU is the only one open to secondary developme...",
+      "position": 3,
+      "redirectLink": "https://www.google.com/goto?url=CAESdwHEIkXXTzkLPDotwxP76x3BAnBHUO-NVBTFO1TlJYL9b3IP57aHUWNrmh-k8UA7mV6n1A7MXhq8V0NDDHY9octVjGqauBQMZzdt6p2eYD6SNDAq0kTw-XquQvAxmBjD_uMSySiszGQrekfXShL5RoCXlIY7SUbB"
+     },
+     {
+      "label": "Unitree G1 kaufen: Alle Preise & Modelle in Deutschland",
+      "citationPillId": 3,
+      "url": "https://alpha-bionic.info/unitree-g1-kaufen/",
+      "domain": "alpha-bionic.info",
+      "description": "G1 Base-Version. EDU-U1 liegt dort bei 37.360 Euro, EDU-U6 bei 68.900 Euro. Generation Robots listet den Unitree G1 Edu ab 34.000 ...",
+      "position": 6,
+      "redirectLink": "https://www.google.com/goto?url=CAESZAHEIkXXyY0Rw0p9TefBk_Zfm4EozToc7TJ1xQeP_llnPgZb3U06Y2aODzR6m2TNs7tCLIbrDtA33OMw24JFDy1evdyBDUQoURbIYr-GCkBJYlpyufzRW8twoTkuvI11sx5eGsw"
+     },
+     {
+      "label": "Unitree G1 kaufen | Base & EDU Roboter - toneart-shop",
+      "citationPillId": 3,
+      "url": "https://www.toneart-shop.de/robots/unitree-g1.html",
+      "domain": "toneart-shop.de",
+      "description": "Humanoider Roboter 68.971,21 € inkl. MwSt. · 57.959,00 € netto Lieferzeit:",
+      "position": 7,
+      "redirectLink": "https://www.google.com/goto?url=CAESagHEIkXXbn4qN_awdt3DURuSbWlkZxjb5zYameJm_G6TRANs1ioNHuvfwvcIo7a_tPx0OMXmySPXWsU5bzrBsZ7gTFdZKM8tOgKrLHYnSO2s76ofRFxh59-HO_GBBMwxaRQISU6p2LTw69w"
+     },
+     {
+      "label": "Unitree G1 kaufen 2026: Preis, Varianten & Ausstattung - Drohnen.de",
+      "citationPillId": 3,
+      "url": "https://www.drohnen.de/97666/unitree-g1-kaufen/",
+      "domain": "drohnen.de",
+      "description": "Unitree G1, Programmierbare EDU-Versionen beginnen bei deutschen Händlern bei rund 37.000 Euro, mit Greifhänden bei rund 62.000 Eu...",
+      "position": 5,
+      "redirectLink": "https://www.google.com/goto?url=CAESZwHEIkXXPk4qO-jUu1d8V3mlH4MoXHBo4lWjD8IK42m_jFb2L5hLUw42JOIPWWD_Q8-5MCsQqv5FZe08hmZGVXCf7jmrYpqGhch21v1yVtZqRJeHlO9hpk6bUeQJj_bDW1dt44jDOJg"
+     },
+     {
+      "label": "Unitree G1 Price 2026: Base vs EDU, What Each Includes",
+      "citationPillId": 4,
+      "url": "https://www.roboticscenter.ai/guides/humanoids/unitree-g1-guide",
+      "domain": "roboticscenter.ai",
+      "description": "The Unitree G1 is sold in two very different versions: the base G1 and the G1 EDU. EDU is the only one open to secondary developme...",
+      "position": 3,
+      "redirectLink": "https://www.google.com/goto?url=CAESdwHEIkXXTzkLPDotwxP76x3BAnBHUO-NVBTFO1TlJYL9b3IP57aHUWNrmh-k8UA7mV6n1A7MXhq8V0NDDHY9octVjGqauBQMZzdt6p2eYD6SNDAq0kTw-XquQvAxmBjD_uMSySiszGQrekfXShL5RoCXlIY7SUbB"
+     },
+     {
+      "label": "Unitree G1 | QUADRUPED.DE, 23.000,00 €",
+      "citationPillId": 4,
+      "url": "https://www.quadruped.de/Unitree-G1_1",
+      "domain": "quadruped.de",
+      "description": "Only these variants are fully programmable and offer an open development platform for both high-level and low-level control. This ...",
+      "position": 2,
+      "redirectLink": "https://www.google.com/goto?url=CAESXQHEIkXXuprvypNzWzAOKgpjkXf1C8gtsEyLhEZq4RqBzv-82xnDoQ9YZPwIFoszZhtrLazxuzq4nCiCoPyk-0VYyr9K6IHIDR3SPjtsb9zE2avhGBALH7na1IpV9Q"
+     },
+     {
+      "label": "Unitree G1 – UnitreeRobotics",
+      "citationPillId": 5,
+      "url": "https://shop.unitree.com/products/unitree-g1",
+      "domain": "shop.unitree.com",
+      "description": "Unitree G1: $13,500.00 USD; Ordering & Shipping: $300–$1200 shipping; customer handles customs duties, taxes, import clearance, ph...",
+      "position": 1,
+      "redirectLink": "https://www.google.com/goto?url=CAESZAHEIkXXvp804Xzoh3YL0i6utNRUqO4I3iL6IUXQPUC9c-YcJ_2cVZNO1g4sKvm4imn7S_yIkS9w9_iH6lR3qwSqTuX1vIFmFDsybBfxmwJlRhuRkt4ESiKcsEIC4eDSzQ1ggZc"
+     },
+     {
+      "label": "Unitree G1 kaufen: Alle Preise & Modelle in Deutschland",
+      "citationPillId": 5,
+      "url": "https://alpha-bionic.info/unitree-g1-kaufen/",
+      "domain": "alpha-bionic.info",
+      "description": "G1 Base-Version. EDU-U1 liegt dort bei 37.360 Euro, EDU-U6 bei 68.900 Euro. Generation Robots listet den Unitree G1 Edu ab 34.000 ...",
+      "position": 6,
+      "redirectLink": "https://www.google.com/goto?url=CAESZAHEIkXXyY0Rw0p9TefBk_Zfm4EozToc7TJ1xQeP_llnPgZb3U06Y2aODzR6m2TNs7tCLIbrDtA33OMw24JFDy1evdyBDUQoURbIYr-GCkBJYlpyufzRW8twoTkuvI11sx5eGsw"
+     }
+    ],
+    "markdown": "The **Unitree G1** starts at approximately **17,000 € to 27,400 € in Germany** (or around **$13,500 USD** direct from Unitree before shipping and import duties), with programmable **EDU** editions ranging from roughly **37,000 € to 69,000 €** depending on hardware configurations. [Unitree G1 – UnitreeRobotics](https://shop.unitree.com/products/unitree-g1)[UNITREE G1 Base Humanoider Roboter, Grey - Mediamarkt DE](https://www.mediamarkt.de/de/product/_unitree-g1-base-humanoider-roboter-grey-171639614.html)[Unitree G1 kaufen 2026: Preis, Varianten & Ausstattung - Drohnen.de](https://www.drohnen.de/97666/unitree-g1-kaufen/)[Unitree G1 kaufen: Alle Preise & Modelle in Deutschland](https://alpha-bionic.info/unitree-g1-kaufen/)\n\nPricing by Edition\n\nBecause Unitree separates its consumer/display models from its programmable research models, total costs vary sharply by version and retailer:\n\n  * **Unitree G1 Base (23 DoF):** Lists for approximately **$13,500 USD** directly through the [Unitree Shop](https://shop.unitree.com/products/unitree-g1) (excluding $300–$1,200 shipping, customs duties, and local taxes). In Germany, authorized resellers and marketplaces such as Joybuy, Reichelt, and [MediaMarkt](https://www.mediamarkt.de/de/product/_unitree-g1-base-humanoider-roboter-grey-171639614.html) list the base model between **17,000 € and 27,400 €** including VAT. This entry version is strictly a demonstration unit and does not support custom programming or secondary development. [Unitree G1 | QUADRUPED.DE, 23.000,00 €](https://www.quadruped.de/Unitree-G1_1)[Unitree G1 – UnitreeRobotics](https://shop.unitree.com/products/unitree-g1)[UNITREE G1 Base Humanoider Roboter, Grey - Mediamarkt DE](https://www.mediamarkt.de/de/product/_unitree-g1-base-humanoider-roboter-grey-171639614.html)[Unitree G1 kaufen: Alle Preise & Modelle in Deutschland](https://alpha-bionic.info/unitree-g1-kaufen/)[Unitree G1 kaufen 2026: Preis, Varianten & Ausstattung - Drohnen.de](https://www.drohnen.de/97666/unitree-g1-kaufen/)\n\n  * **Unitree G1 EDU (23–43+ DoF):** Unitree does not publish fixed retail prices for the developer-unlocked EDU series on its global store, requiring buyers to request a direct quote. According to German robotics distributors like Reichelt and [toneart-shop](https://www.toneart-shop.de/robots/unitree-g1.html), entry-level programmable **EDU-U1** units start around **37,000 €**, while higher-tier **EDU-U6** models equipped with extra degrees of freedom, high-compute modules, and dexterous multi-fingered hands cost up to **69,000 €** including VAT. [Unitree G1 – UnitreeRobotics](https://shop.unitree.com/products/unitree-g1)[Unitree G1 Price 2026: Base vs EDU, What Each Includes](https://www.roboticscenter.ai/guides/humanoids/unitree-g1-guide)[Unitree G1 kaufen: Alle Preise & Modelle in Deutschland](https://alpha-bionic.info/unitree-g1-kaufen/)[Unitree G1 kaufen | Base & EDU Roboter - toneart-shop](https://www.toneart-shop.de/robots/unitree-g1.html)[Unitree G1 kaufen 2026: Preis, Varianten & Ausstattung - Drohnen.de](https://www.drohnen.de/97666/unitree-g1-kaufen/)\n\nKey Cost Considerations\n\n  * **Software & SDK Access:** Only the EDU variants include open SDK access for custom AI training and low-level control; the base model is locked to pre-programmed routines and teleoperation. [Unitree G1 Price 2026: Base vs EDU, What Each Includes](https://www.roboticscenter.ai/guides/humanoids/unitree-g1-guide)[Unitree G1 | QUADRUPED.DE, 23.000,00 €](https://www.quadruped.de/Unitree-G1_1)\n\n  * **Import & Warranty Fees:** Ordering directly from China incurs international freight, German import VAT (19%), and customs clearance fees, whereas buying through EU distributors includes local VAT and typically provides stronger regional warranty support. [Unitree G1 – UnitreeRobotics](https://shop.unitree.com/products/unitree-g1)[Unitree G1 kaufen: Alle Preise & Modelle in Deutschland](https://alpha-bionic.info/unitree-g1-kaufen/)\n\nIf you share your **intended use case** (research, custom AI development, or live demonstrations) and **preferred hardware** (such as dexterous hands or extra compute), I can help narrow down the exact G1 configuration that fits your budget."
+   }
+  },
+  "_treg": {
+   "http_status": 200,
+   "call_id": "2a9f0fcc98db407b898179a81d67859d",
+   "charged_micro": 2400,
+   "hint": "review"
+  }
+ }
+}

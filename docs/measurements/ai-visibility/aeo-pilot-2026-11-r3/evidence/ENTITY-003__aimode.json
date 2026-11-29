@@ -1,0 +1,150 @@
+{
+ "observed_at": "2026-11-29T07:18:00+00:00",
+ "endpoint": "cloro.google.serp.ai_mode",
+ "request": {
+  "prompt": "How tall is the Unitree G1?",
+  "gl": "DE",
+  "hl": "en",
+  "include": {
+   "markdown": true
+  }
+ },
+ "exit_code": 0,
+ "stdout": null,
+ "stderr": null,
+ "response": {
+  "result": {
+   "success": true,
+   "result": {
+    "text": "The Unitree G1 stands 1.32 meters (1,320 mm or about 4 feet 4 inches) tall when fully upright.\n\nAccording to official specifications on the Unitree Robotics product page, its full physical dimensions are:\n\nStanding dimensions. 1,320 × 450 × 200 mm (1.32 m tall).\n\nFolded dimensions. 690 × 450 × 300 mm (0.69 m tall for transport and storage).\n\nWeight. Approximately 35 kg (77 lbs) including the battery.\n\n(Note: While earlier prototype materials listed its height as 127 cm, Unitree's official production specification is 132 cm.)\n\nWould you like to compare the Unitree G1's height and specs against another humanoid robot (such as the Unitree H1 or Tesla Optimus), or learn more about its EDU configurations?",
+    "sources": [
+     {
+      "position": 1,
+      "label": "Unitree G1",
+      "url": "https://www.unitree.com/g1",
+      "description": "Height, Width and Thickness(Stand) 1320x450x200mm 1320x450x200mm. Weight (With Battery) About 35kg About 35kg+ Total Degrees of Fr...",
+      "redirectLink": "https://www.google.com/goto?url=CAESUgHEIkXX1FNhlh1UIBv7lfFxpEtCzYW6wztfPTR9UcqMomCpWvLr75jxsP2RP3jWyAr4oHgw_-YBDB_6Q_QfFH05dkgCN0A7aVaocfL71TUEnMg"
+     },
+     {
+      "position": 2,
+      "label": "Unitree G1 - ROBOTS: Your Guide to the World of Robotics",
+      "url": "https://robotsguide.com/robots/unitree-g1",
+      "description": "Unitree Robotics launched May 13, 2024 cost US $16,000; 130 cm tall (approximately 127 cm in history), 45 cm wide, 20 cm long, 35 ...",
+      "redirectLink": "https://www.google.com/goto?url=CAESYQHEIkXXXN6yn-44tQW0N8zmDaaVojss9lKBystKRUfZbIeq0v4Cd_85_98jI5sb-qdYfqvEUYmBGSx7EgDn2RlydeZv6mrBTKh28RcWg3tXQ1v3NpZalIp3ruOZPn5nPdM"
+     },
+     {
+      "position": 3,
+      "label": "Unitree G1 humanoid robot - Génération Robots",
+      "url": "https://www.generationrobots.com/en/404241-g1-humanoid-robot.html",
+      "description": "Compact format: approx. 1.30 m tall, weighing around 35 kg. Foldable structure: the robot can be folded to make transport easier. ...",
+      "redirectLink": "https://www.google.com/goto?url=CAESeQHEIkXXY77tgp3w-SO-e_yYSL5--UdX_65Jnch4NH730zfRKH3JX1gtaiLUz-XCV-0Put_8Hzdpz48pQPEyYcHjt_RBDygLq-cN6SOZ8G9XKqA3eyKmeJy2rdUtxGfCeLnsc02GsPuNBa4DgyQgUsPbo8xbFNivulQ"
+     },
+     {
+      "position": 4,
+      "label": "Unitree G1 Price 2026: From $13,500, EDU Cost & Full Specs",
+      "url": "https://blog.robozaps.com/b/unitree-g1-review",
+      "description": "1,320 mm (1.32 m) standing, about 35 kg, per Unitree's official spec table. the discrepancy is unclear. an import ban, or a bar on...",
+      "redirectLink": "https://www.google.com/goto?url=CAESZQHEIkXX7DA11aoXMl4oDu-7s9PiapCUrmnajpUpu3jvcRXwvQouickZmzIzsOD3DFsHtanwBMRthLG006VU7hh_VUpQX7KOGZpuOubAzJ4Y0e9Qu-prdGIyA_c_AndSkIq06jto"
+     },
+     {
+      "position": 5,
+      "label": "Unitree's new G1 humanoid robot is set for mass production ...",
+      "url": "https://www.facebook.com/mashable/posts/unitrees-new-g1-humanoid-robot-is-set-for-mass-production-at-16000-standing-over/1082575943736974/",
+      "description": "Standing 4′3′′ tall and weighing 77.2 pounds, the G1",
+      "redirectLink": "https://www.google.com/goto?url=CAESwwEBxCJF1y3FSx2DbB6-ltPmyxfGqvxwOP45wUk48cEyP87eTTXm0KSgtEEEpV-MQ79dxaxQ_A0qhML2DK8RgoBEVYFD0WerZEjx9Jruy9NmliKQEIpi7tZy9h4SJ7WMrToVyUky8ycVNMleGEePeef9F15f-VweX92t5HmVnryMFyEog88MQ1V-4VW4ou8u4oDpHsgrEm-hZUj2a3uYgzHJFm7Fq6cRP2-yzPEDrdCuYTbueaWqZS6s5BY3Lr08cHRZkao"
+     }
+    ],
+    "citationPills": [
+     {
+      "label": "Unitree G1",
+      "citationPillId": 1,
+      "url": "https://www.unitree.com/g1",
+      "domain": "unitree.com",
+      "description": "Height, Width and Thickness(Stand) 1320x450x200mm 1320x450x200mm. Weight (With Battery) About 35kg About 35kg+ Total Degrees of Fr...",
+      "position": 1,
+      "redirectLink": "https://www.google.com/goto?url=CAESUgHEIkXX1FNhlh1UIBv7lfFxpEtCzYW6wztfPTR9UcqMomCpWvLr75jxsP2RP3jWyAr4oHgw_-YBDB_6Q_QfFH05dkgCN0A7aVaocfL71TUEnMg"
+     },
+     {
+      "label": "Unitree G1 Price 2026: From $13,500, EDU Cost & Full Specs",
+      "citationPillId": 1,
+      "url": "https://blog.robozaps.com/b/unitree-g1-review",
+      "domain": "blog.robozaps.com",
+      "description": "1,320 mm (1.32 m) standing, about 35 kg, per Unitree's official spec table. the discrepancy is unclear. an import ban, or a bar on...",
+      "position": 4,
+      "redirectLink": "https://www.google.com/goto?url=CAESZQHEIkXX7DA11aoXMl4oDu-7s9PiapCUrmnajpUpu3jvcRXwvQouickZmzIzsOD3DFsHtanwBMRthLG006VU7hh_VUpQX7KOGZpuOubAzJ4Y0e9Qu-prdGIyA_c_AndSkIq06jto"
+     },
+     {
+      "label": "Unitree G1",
+      "citationPillId": 2,
+      "url": "https://www.unitree.com/g1",
+      "domain": "unitree.com",
+      "description": "Height, Width and Thickness(Stand) 1320x450x200mm 1320x450x200mm. Weight (With Battery) About 35kg About 35kg+ Total Degrees of Fr...",
+      "position": 1,
+      "redirectLink": "https://www.google.com/goto?url=CAESUgHEIkXX1FNhlh1UIBv7lfFxpEtCzYW6wztfPTR9UcqMomCpWvLr75jxsP2RP3jWyAr4oHgw_-YBDB_6Q_QfFH05dkgCN0A7aVaocfL71TUEnMg"
+     },
+     {
+      "label": "Unitree G1 humanoid robot - Génération Robots",
+      "citationPillId": 3,
+      "url": "https://www.generationrobots.com/en/404241-g1-humanoid-robot.html",
+      "domain": "generationrobots.com",
+      "description": "Compact format: approx. 1.30 m tall, weighing around 35 kg. Foldable structure: the robot can be folded to make transport easier. ...",
+      "position": 3,
+      "redirectLink": "https://www.google.com/goto?url=CAESeQHEIkXXY77tgp3w-SO-e_yYSL5--UdX_65Jnch4NH730zfRKH3JX1gtaiLUz-XCV-0Put_8Hzdpz48pQPEyYcHjt_RBDygLq-cN6SOZ8G9XKqA3eyKmeJy2rdUtxGfCeLnsc02GsPuNBa4DgyQgUsPbo8xbFNivulQ"
+     },
+     {
+      "label": "Unitree G1",
+      "citationPillId": 3,
+      "url": "https://www.unitree.com/g1",
+      "domain": "unitree.com",
+      "description": "Height, Width and Thickness(Stand) 1320x450x200mm 1320x450x200mm. Weight (With Battery) About 35kg About 35kg+ Total Degrees of Fr...",
+      "position": 1,
+      "redirectLink": "https://www.google.com/goto?url=CAESUgHEIkXX1FNhlh1UIBv7lfFxpEtCzYW6wztfPTR9UcqMomCpWvLr75jxsP2RP3jWyAr4oHgw_-YBDB_6Q_QfFH05dkgCN0A7aVaocfL71TUEnMg"
+     },
+     {
+      "label": "Unitree G1 Price 2026: From $13,500, EDU Cost & Full Specs",
+      "citationPillId": 3,
+      "url": "https://blog.robozaps.com/b/unitree-g1-review",
+      "domain": "blog.robozaps.com",
+      "description": "1,320 mm (1.32 m) standing, about 35 kg, per Unitree's official spec table. the discrepancy is unclear. an import ban, or a bar on...",
+      "position": 4,
+      "redirectLink": "https://www.google.com/goto?url=CAESZQHEIkXX7DA11aoXMl4oDu-7s9PiapCUrmnajpUpu3jvcRXwvQouickZmzIzsOD3DFsHtanwBMRthLG006VU7hh_VUpQX7KOGZpuOubAzJ4Y0e9Qu-prdGIyA_c_AndSkIq06jto"
+     },
+     {
+      "label": "Unitree's new G1 humanoid robot is set for mass production ...",
+      "citationPillId": 3,
+      "url": "https://www.facebook.com/mashable/posts/unitrees-new-g1-humanoid-robot-is-set-for-mass-production-at-16000-standing-over/1082575943736974/",
+      "domain": "facebook.com",
+      "description": "Standing 4′3′′ tall and weighing 77.2 pounds, the G1",
+      "position": 5,
+      "redirectLink": "https://www.google.com/goto?url=CAESwwEBxCJF1y3FSx2DbB6-ltPmyxfGqvxwOP45wUk48cEyP87eTTXm0KSgtEEEpV-MQ79dxaxQ_A0qhML2DK8RgoBEVYFD0WerZEjx9Jruy9NmliKQEIpi7tZy9h4SJ7WMrToVyUky8ycVNMleGEePeef9F15f-VweX92t5HmVnryMFyEog88MQ1V-4VW4ou8u4oDpHsgrEm-hZUj2a3uYgzHJFm7Fq6cRP2-yzPEDrdCuYTbueaWqZS6s5BY3Lr08cHRZkao"
+     },
+     {
+      "label": "Unitree G1 - ROBOTS: Your Guide to the World of Robotics",
+      "citationPillId": 4,
+      "url": "https://robotsguide.com/robots/unitree-g1",
+      "domain": "robotsguide.com",
+      "description": "Unitree Robotics launched May 13, 2024 cost US $16,000; 130 cm tall (approximately 127 cm in history), 45 cm wide, 20 cm long, 35 ...",
+      "position": 2,
+      "redirectLink": "https://www.google.com/goto?url=CAESYQHEIkXXXN6yn-44tQW0N8zmDaaVojss9lKBystKRUfZbIeq0v4Cd_85_98jI5sb-qdYfqvEUYmBGSx7EgDn2RlydeZv6mrBTKh28RcWg3tXQ1v3NpZalIp3ruOZPn5nPdM"
+     },
+     {
+      "label": "Unitree G1 Price 2026: From $13,500, EDU Cost & Full Specs",
+      "citationPillId": 4,
+      "url": "https://blog.robozaps.com/b/unitree-g1-review",
+      "domain": "blog.robozaps.com",
+      "description": "1,320 mm (1.32 m) standing, about 35 kg, per Unitree's official spec table. the discrepancy is unclear. an import ban, or a bar on...",
+      "position": 4,
+      "redirectLink": "https://www.google.com/goto?url=CAESZQHEIkXX7DA11aoXMl4oDu-7s9PiapCUrmnajpUpu3jvcRXwvQouickZmzIzsOD3DFsHtanwBMRthLG006VU7hh_VUpQX7KOGZpuOubAzJ4Y0e9Qu-prdGIyA_c_AndSkIq06jto"
+     }
+    ],
+    "markdown": "The **Unitree G1** stands **1.32 meters (1,320 mm or about 4 feet 4 inches) tall** when fully upright. [Unitree G1](https://www.unitree.com/g1)[Unitree G1 Price 2026: From $13,500, EDU Cost & Full Specs](https://blog.robozaps.com/b/unitree-g1-review)\n\nAccording to official specifications on the [Unitree Robotics](https://www.unitree.com/g1) product page, its full physical dimensions are: [Unitree G1](https://www.unitree.com/g1)\n\n  * **Standing dimensions.** 1,320 × 450 × 200 mm (1.32 m tall).\n\n  * **Folded dimensions.** 690 × 450 × 300 mm (0.69 m tall for transport and storage).\n\n  * **Weight.** Approximately 35 kg (77 lbs) including the battery. [Unitree G1 humanoid robot - Génération Robots](https://www.generationrobots.com/en/404241-g1-humanoid-robot.html)[Unitree G1](https://www.unitree.com/g1)[Unitree G1 Price 2026: From $13,500, EDU Cost & Full Specs](https://blog.robozaps.com/b/unitree-g1-review)[Unitree's new G1 humanoid robot is set for mass production](https://www.facebook.com/mashable/posts/unitrees-new-g1-humanoid-robot-is-set-for-mass-production-at-16000-standing-over/1082575943736974/)\n\n _(Note: While earlier prototype materials listed its height as 127 cm, Unitree's official production specification is 132 cm.)_ [Unitree G1 - ROBOTS: Your Guide to the World of Robotics](https://robotsguide.com/robots/unitree-g1)[Unitree G1 Price 2026: From $13,500, EDU Cost & Full Specs](https://blog.robozaps.com/b/unitree-g1-review)\n\nWould you like to compare the **Unitree G1's** height and specs against another humanoid robot (such as the **Unitree H1** or **Tesla Optimus**), or learn more about its **EDU configurations**?"
+   }
+  },
+  "_treg": {
+   "http_status": 200,
+   "call_id": "6354db4b3d1e466da37d943294779daa",
+   "charged_micro": 2400,
+   "hint": "review"
+  }
+ }
+}

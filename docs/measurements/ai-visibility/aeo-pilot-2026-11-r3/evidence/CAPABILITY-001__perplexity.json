@@ -1,0 +1,203 @@
+{
+ "observed_at": "2026-11-29T07:17:12+00:00",
+ "endpoint": "perplexity.web.answer.fast",
+ "request": {
+  "preset": "fast",
+  "input": "Which humanoid robots have SDK access?",
+  "max_steps": 1,
+  "max_output_tokens": 512
+ },
+ "exit_code": 0,
+ "stdout": null,
+ "stderr": "treg: this answer is 35 KB; to keep it whole send it to a file (> a.json 2> a.err) and read the parts you need with jq (start with jq 'keys' a.json)\n",
+ "response": {
+  "result": {
+   "background": false,
+   "completed_at": 1795936633,
+   "created_at": 1795936633,
+   "effort": "fast@2026-11-11.0",
+   "error": null,
+   "frequency_penalty": 0,
+   "id": "resp_537f5df1-9068-41f8-bc0a-28f8ad00522f",
+   "incomplete_details": null,
+   "instructions": null,
+   "max_output_tokens": 512,
+   "max_tool_calls": null,
+   "metadata": {},
+   "model": "openai/gpt-6-luna",
+   "object": "response",
+   "output": [
+    {
+     "queries": [
+      "Which humanoid robots have SDK access?"
+     ],
+     "results": [
+      {
+       "id": 1,
+       "last_updated": "2026-11-16",
+       "snippet": "#### Full-Size Humanoid Robots\n- **Unitree H1 / H1-2** — full-size humanoid with open development platform\n- **Unitree G1 / G1 EDU** — full SDK access for motion and voice integration\n- **Unitree R1** — lightweight developer-focused humanoid\n- **AgiBot A2** — full-size interactive service humanoid\n- **AgiBot X2 series** (including X2 Ultra) — open development framework\n- **AgiBot G2 / G2 Air** — SDK-supported interactive humanoid\n- **UBTECH Walker S1 / S2** — industrial humanoid with developer interfaces\n...\n- **Fourier GR-1 / GR-2 / GR-3** — research-grade humanoids with open APIs\n...\n- **Kepler Forerunner series** — industrial humanoid with SDK support\n- **EngineAI PM01 / SE01** — open SDK humanoids\n- **Booster T1 / K1** — developer humanoid platforms\n...\n- **MagicLab MagicBot** — developer-accessible humanoid platform\n- **Galbot G1** — wheeled dual-arm humanoid with developer API\n...\n- **SoftBank NAO** — the most widely used education humanoid, full SDK\n...\nRobots without secondary development access (fully closed systems) are not compatible.\n...\nAny robot that supports secondary development is compatible, including humanoids from Unitree (G1, H1, R1), AgiBot (X2, G2, A2), UBTECH (Walker, U1 series), Fourier (GR series, N1), Booster, EngineAI, Kepler, and Leju, as well as education platforms like SoftBank NAO and Pepper, and SDK-enabled service robots.",
+       "source": "web",
+       "title": "RoboSuite RoboLingua Universal Language Pack for Robots",
+       "url": "https://www.robotsinternational.com/RoboLingua-Robot-Lanuage-Pack.htm"
+      },
+      {
+       "date": "2026-10-13",
+       "id": 2,
+       "last_updated": "2026-11-03",
+       "snippet": "Unitree SDK2 is a public repository with build examples and a BSD-3-Clause license.\n...\nThe live table below is a shortlist of records with public SDK access, not a certification of all hardware or firmware licenses.\n...\nUp to 20 robots with a recorded public SDK, sorted by status then name.\n...\n**Robots with a public SDK**\n|Robot|Status|SDK / documentation|Price|Price kind / evidence|Record updated|\n|--|--|--|--|--|--|\n|AgiBot A3|StatusCommercial|SDK / documentationSDK / documentation link not recorded|PriceUnknown|Price kind / evidenceUnknown|Record updatedOct 17, 2026|\n|AgiBot Lingxi X1|StatusCommercial|SDK / documentation- AGIBOT X1 Development Guide ↗|PriceUnknown|Price kind / evidenceUnknown|Record updatedOct 17, 2026|\n|AI2 Robotics AlphaBot 2|StatusCommercial|SDK / documentation- AlphaBot 2 hardware introduction ↗|PriceUnknown|Price kind / evidenceUnknown|Record updatedOct 15, 2026|\n|Aldebaran NAO 6|StatusCommercial|SDK / documentation- Datasheet ↗|PriceUnknown|Price kind / evidenceUnknown|Record updatedOct 24, 2026|\n|Astribot T1|StatusCommercial|SDK / documentationSDK / documentation link not recorded|Pricefrom $18,000|Price kind / evidence Starting · OfficialPrice source ↗ · Source published Sep 29, 2026 · Price source accessed Oct 15, 2026Original: USD 18,000 (US market)Official US starting price announced in September 2026. The Chinese launch price was reported as CNY 89,900; a third-party catalog lists US$13,500 without establishing a market or date.|Record updatedOct 15, 2026|\n|Atomrobot Tianbing-1|StatusCommercial|SDK / documentation- Datasheet ↗|PriceUnknown|Price kind / evidenceUnknown|Record updatedOct 15, 2026|\n|Booster K1|StatusCommercial|SDK / documentation- Booster SDK overview: native brand and supported K1/T1/T2 models ↗|Pricefrom $5,999|Price kind / evidence Starting · OfficialPrice source ↗ · Source published Oct 30, 2025 · Price source accessed Oct 24, 2026Original: USD 5,999Published Geek Edition launch list price, not a current checkout quote. The maker offered USD 4,999 before 11 November 2025; the current store routes buyers to sales.|Record updatedOct 24, 2026|\n|Booster T1|StatusCommercial|SDK / documentation- Booster T1 product manual: specifications ↗ - Booster SDK overview: native brand and supported K1/T1/T2 models ↗ - T1 Product Manual — Quick Start ↗ - T1 Product Manual — Hi Chat Agent ↗|PriceUnknown|Price kind / evidenceUnknown|Record updatedOct 18, 2026|\n|Booster T2|StatusCommercial|SDK / documentation- Booster T2 documentation overview ↗ - T2 Product Manual — Specifications ↗ - T2 Product Manual — Quick Start ↗|PriceUnknown|Price kind / evidenceUnknown|Record updatedOct 18, 2026|\n|CASBOT 02|StatusCommercial|SDK / documentationSDK / documentation link not recorded|PriceUnknown|Price kind / evidenceUnknown|Record updatedOct 19, 2026|\n|CloudMinds XR-1 (Cloud Ginger 1.0)|StatusCommercial|SDK / documentationSDK / documentation link not recorded|PriceUnknown|Price kind / evidenceUnknown|Record updatedOct 17, 2026|\n|Cyan Robotics Orca|StatusCommercial|SDK / documentationSDK / documentation link not recorded|Pricefrom ≈ $41,450converted from CNY on Jun 18, 2025|Price kind / evidence Starting · ReportedPrice source ↗ · Source published Jun 19, 2025 · Price source accessed Oct 8, 2026Price source ↗ · Source published Jun 18, 2025 · Price source accessed Oct 8, 2026Original: CNY 298,000 (standard); CNY 348,000 (flagship)Standard-version launch price; converted at approximately CNY 7.1894 per USD on 18 June 2025|Record updatedOct 17, 2026|\n|DexForce W1 Pro|StatusCommercial|SDK / documentation- W1 series humanoid robot user manual, version 0.4.5 ↗|PriceUnknown|Price kind / evidenceUnknown|Record updatedOct 17, 2026|\n|Dexmate Vega|StatusCommercial|SDK / documentation- Datasheet ↗|Pricefrom $75,000|Price kind / evidence Starting · OfficialPrice source ↗ · Source publication date unknown · Price source accessed Oct 24, 2026Original: US$75,000 (excludes end effectors)Vega 1 Pro base hardware shop price, observed on 24 October 2026; end effectors are extra and AI capabilities are not included. The page labeled the price 2026 Promotional Pricing on 15 October 2026; that label was not shown on 24 October.|Record updatedOct 24, 2026|\n|Dobot Atom|StatusCommercial|SDK / documentation- Dobot Atom SDK ↗|Pricefrom ≈ $27,530converted from ¥199,000 (CNY); conversion date unknown|Price kind / evidence Starting · ReportedPrice source ↗ · Source published Mar 18, 2025 · Price source accessed Oct 8, 2026Price source ↗ · Source published Mar 19, 2025 · Price source accessed Oct 8, 2026Original: CNY 199,000Pre-sale starting price announced 18 March 2025; USD equivalent as stated by Yicai|Record updatedOct 24, 2026|\n|Enchanted Tools Mirokaï|StatusCommercial|SDK / documentation- pymirokai documentation (Enchanted Tools developer docs) ↗|PriceUnknown|Price kind / evidenceUnknown|Record updatedOct 17, 2026|\n|EngineAI PM01|StatusCommercial|SDK / documentation- PM01 Education edition product manual ↗|Price≈ $28,000converted from ¥188,000 (CNY) on Oct 23, 2026|Price kind / evidence Msrp · OfficialPrice source ↗ · Source publication date unknown · Price source accessed Oct 24, 2026Price source ↗ · Source publication date unknown · Price source accessed Oct 24, 2026Original: CNY 188,000Listed on EngineAI's official English and Chinese purchase pages on 24 October 2026. The page names no edition, but its Buy Now link opens JD's PM01 Education-edition (PM01教育版) listing; tax inclusion is not stated. USD rounded from the 23 October 2026 PBOC central parity rate of 6.718 CNY per USD.|Record updatedOct 24, 2026|\n|EngineAI SA01|StatusCommercial|SDK / documentationSDK / documentation link not recorded|Price≈ $6,200converted from ¥42,000 (CNY) on Oct 8, 2026|Price kind / evidence Msrp · OfficialPrice source ↗ · Source publication date unknown · Price source accessed Oct 24, 2026Price source ↗ · Source published Oct 8, 2026 · Price source accessed Oct 8, 2026Original: CNY 42,000Current price on EngineAI's purchase page; USD rounded from the 2026-10-08 PBOC central parity rate of 6.7367 CNY per USD|Record updatedOct 24, 2026|\n|EngineAI T800|StatusCommercial|SDK / documentation- T800 Developer edition specifications ↗ - T800 series and developer edition overview ↗|Pricefrom ≈ $25,000converted from ¥180,000 (CNY); conversion date unknown|Price kind / evidence Starting · OfficialPrice source ↗ · Source published Dec 8, 2025 · Price source accessed Oct 8, 2026Original: CNY 180,000Basic edition starting price from EngineAI's news page; USD figure as stated by Humanoids Daily (about 7.2 CNY per USD)|Record updatedOct 18, 2026|\n|Engineered Arts Ameca|StatusCommercial|SDK / documentation- Datasheet ↗|PriceUnknown|Price kind / evidenceUnknown|Record updatedOct 18, 2026|\n...\nNo. SDK access concerns development interfaces.\n...\nConfirm developer access for the edition; R1 reserves secondary development for EDU.",
+       "source": "web",
+       "title": "Open-Source Humanoid Robots: SDKs, Hardware and Licenses",
+       "url": "https://humanoidversus.com/guides/open-source-humanoid-robots"
+      },
+      {
+       "date": "2010-09-16",
+       "id": 3,
+       "last_updated": "2026-11-03",
+       "snippet": "Open-Source Humanoid Robots (2026): 108 With Public SDKs\n...\n# Open-source humanoid robots and public SDKs\n108 robots have a public SDK, grouped by status.\n...\n**Robots with a public SDK**\n|Robot|Status|SDK / documentation|Price|Price kind / evidence|Record updated|\n|--|--|--|--|--|--|\n|AgiBot A3|StatusCommercial|SDK / documentationSDK / documentation link not recorded|PriceUnknown|Price kind / evidenceUnknown|Record updatedOct 17, 2026|\n|AgiBot Lingxi X1|St\natusCommercial|SDK / documentation- AGIBOT X1 Development Guide ↗|PriceUnknown|Price kind / evidenceUnknown|Record updatedOct 17, 2026|\n|AI2 Robotics AlphaBot 2|StatusCommercial|SDK / documentation- AlphaBot 2 hardware introduction ↗|PriceUnknown|Price kind / evidenceUnknown|Record updatedOct 15, 2026|\n|Aldebaran NAO 6|StatusCommercial|SDK / documentation- Datasheet ↗|PriceUnknown|Price kind / evidenceUnknown|Record updatedOct 24, 2026|\n...\n|Leju KUAVO 4 Pro|StatusCommercial|SDK / do\ncumentation- Datasheet ↗ - KUAVO 4PRO MaxB product introduction ↗ - Kuavo Humanoid SDK ↗|PriceUnknown|Price kind / evidenceUnknown|Record updatedOct 17, 2026|\n|Leju KUAVO 5|StatusCommercial|SDK / documentation- KUAVO 5 Advanced product introduction ↗ - KUAVO 5 Showroom Compute edition product introduction ↗ - LeTools-Learning ↗|PriceUnknown|Price kind / evidenceUnknown|Record updatedOct 19, 2026|\n|Leju ROBAN|StatusCommercial|SDK / documentationSDK / documentation link not recorded|PriceUnknown|Price kind / \n...\n**Robots with a public SDK**\n|Robot|Status|SDK / documentation|Price|Price kind / evidence|Record updated|\n...\n|Robot|Status|SDK / documentation|Price|Price kind / evidence|Record updated|\n|--|--|--|--|--|--|\n|Flourish 1|StatusPreorder|SDK / documentationSDK / documentation link not recorded|Pricefrom $3,555|Price kind / evidence Starting · OfficialPrice source ↗ · Source publication date unknown · Price source accessed Oct 24, 2026Price source ↗ · Source published Sep 29, 2026 · Price source accessed Oct 15, 2026Original: USD 3,555Pre-order price for the first 50 numbered units; no later list price has been announced|Record updatedOct 24, 2026|\n|Fourier N1 (Nexus-01)|StatusPreorder|SDK / documentation- About Fourier N1 ↗ - Fourier N1 Chinese introduction ↗|PriceUnknown|Price kind / evidenceUnknown|Record updatedOct 15, 2026|\n|Kepler Forerunner K1|StatusPreorder|SDK / documentationSDK / documentation link not recorded|Price$30,000target|Price kind / evidence Target · OfficialPrice source ↗ · Source published Jan 3, 2024 · Price source accessed Oct 15, 2026Price source ↗ · Source published Jan 22, 2024 · Price source accessed Oct 15, 2026Original: About US$30,000Kepler's January 2024 releases gave approximately US$30,000 and an estimated US$20,000–30,000 retail range; final transaction prices are not published|Record updatedOct 17, 2026|\n|NEURA 4NE1|StatusPreorder|SDK / documentationSDK / documentation link not recorded|Price≈ $109,535converted from EUR on Oct 7, 2026|Price kind / evidence Estimated · OfficialPrice source ↗ · Source publication date unknown · Price source accessed Oct 16, 2026Price source ↗ · Source published Oct 7, 2026 · Price source accessed Oct 15, 2026Original: EUR 98,000 (1–19 units); EUR 60,000 (20+ units)Estimated price excl. taxes and shipping; converted at the ECB reference rate of 1.1177 USD per EUR (7 Oct 2026)|Record updatedOct 18, 2026|\n|NEURA 4NE1 Mini|StatusPreorder|SDK / documentation- Datasheet ↗|Price≈ $23,327converted from €19,999 (EUR) on Jan 5, 2026|Price kind / evidence Estimated · OfficialPrice source ↗ · Source publication date unknown · Price source accessed Oct 16, 2026Price source ↗ · Source published Jan 5, 2026 · Price source accessed Oct 8, 2026Original: EUR 19,999 (Standard)NEURA's 'Estimated price' for the Standard, excluding taxes and shipping. Converted at the ECB reference rate of 1.1664 USD per EUR on 5 Jan 2026 (Banca d'Italia).|Record updatedOct 17, 2026|\n|Pollen Microduck|StatusPreorder|SDK / documentation- pollen-robotics/microduck (GitHub repository) ↗|Pricefrom $399|Price kind / evidence Starting · OfficialPrice source ↗ · Source published Aug 27, 2026 · Price source accessed Oct 8, 2026Price source ↗ · Source publication date unknown · Price source accessed Oct 24, 2026Original: $399 before taxes and shippingIntroductory pre-order price before taxes and shipping. The localized store price was EUR 340 when checked.|Record updatedOct 24, 2026|\n|Unitree H2-D|StatusPreorder|SDK / documentationSDK / documentation link not recorded|PriceUnknown|Price kind / evidenceUnknown|Record updatedOct 17, 2026|\n|Unitree R1-D|StatusPreorder|SDK / documentationSDK / documentation link not recorded|Pricefrom $4,290|Price kind / evidence Starting · OfficialPrice source ↗ · Source publication date unknown · Price source accessed Oct 24, 2026Price source ↗ · Source publication date unknown · Price source accessed Oct 24, 2026Original: From $4,290Starting price for the R1-D family on Unitree's product page and shop; per-configuration prices are not published|Record updatedOct 24, 2026|\n|Zeroth M1|StatusPreorder|SDK / documentationSDK / documentation link not recorded|Price$2,499|Price kind / evidence Msrp · OfficialPrice source ↗ · Source publication date unknown · Price source accessed Oct 24, 2026Original: $2,499.00Price of the single M1 EDU Combo offer on Zeroth's store page, with no compare-at price; press reported a $2,999 MSRP and $2,399 pre-order price at the 2026 launch|Record updatedOct 24, 2026|\n...\n|Robot|Status|SDK / documentation|Price|Price kind / evidence|Record updated|\n|--|--|--|--|--|--|\n|Leju ROBAN 2|StatusPilot|SDK / documentation- LejuLab reinforcement-learning training and real-robot deployment for Roban 2 ↗|PriceUnknown|Price kind / evidenceUnknown|Record updatedOct 15, 2026|\n|Lumos NIX|StatusPilot|SDK / documentationSDK / documentation link not recorded|PriceUnknown|Price kind / evidenceUnknown|Record updatedOct 15, 2026|\n|Spirit AI Moz1|StatusPilot|SDK / documentation- Moz1 mechanical and electrical parameters ↗ - MozRobot SDK quick start ↗|PriceUnknown|Price kind / evidenceUnknown|Record updatedOct 17, 2026|\n|X-Humanoid Tiangong 3.0|StatusPilot|SDK / documentationSDK / documentation link not recorded|PriceUnknown|Price kind / evidenceUnknown|Record updatedOct 19, 2026|\n|Zhejiang Humanoid Navigator 2|StatusPilot|SDK / documentation- Zhejiang Humanoid official GitHub organization ↗|PriceUnknown|Price kind / evidenceUnknown|Record updatedOct 17, 2026|\n...\n|Robot|Status|SDK / documentation|Price|Price kind / evidence|Record updated|\n...\n|Robot|Status|SDK / documentation|Price|Price kind / evidence|Record updated|\n|--|--|--|--|--|--|\n|Berkeley Humanoid Lite|StatusPrototype|SDK / documentationSDK / documentation link not recorded|PriceUnknown|Price kind / evidenceUnknown|Record updatedOct 15, 2026|\n|Britannia University Mia-1|StatusPrototype|SDK / documentation- MIA-1 Open Source Humanoid Robot repository ↗|PriceUnknown|Price kind / evidenceUnknown|Record updatedOct 15, 2026|\n|Hugging Face HopeJR|StatusPrototype|SDK / documentation- HOPEJR open-source repository (The Robot Studio) ↗ - HOPEJr arm documentation ↗ - HopeJR - LeRobot documentation ↗|Price$3,000target|Price kind / evidence Target · OfficialPrice source ↗ · Source published May 29, 2025 · Price source accessed Oct 17, 2026Price source ↗ · Source published Jun 3, 2025 · Price source accessed Oct 8, 2026Price source ↗ · Source published May 29, 2025 · Price source accessed Oct 17, 2026Original: About US$3,000 per unit (estimate)Hugging Face's per-unit estimate at launch, reported by TechCrunch and eWeek; not a set retail price|Record updatedOct 17, 2026|\n|igus Humanoid Open Platform (HOP)|StatusPrototype|SDK / documentation- HumanoidOpenPlatform source and hardware repository ↗ - Datasheet ↗|PriceUnknown|Price kind / evidenceUnknown|Record updatedOct 17, 2026|\n|InMoov|StatusPrototype|SDK / documentationSDK / documentation link not recorded|PriceUnknown|Price kind / evidenceUnknown|Record updatedNov 2, 2026|\n|OpenLoong Qinglong|StatusPrototype|SDK / documentation- loongOpen (OpenLoong GitHub organization) ↗ - QingLoong full-size humanoid hardware open-source repository ↗|PriceUnknown|Price kind / evidenceUnknown|Record updatedOct 17, 2026|\n|OpenLoong Qinglong Lite|StatusPrototype|SDK / documentation- OpenLoong full-stack open-source project overview ↗|PriceUnknown|Price kind / evidenceUnknown|Record updatedOct 17, 2026|\n|RoboParty Roboto Origin|StatusPrototype|SDK / documentation- roboto_origin (RoboParty GitHub repository) ↗ - Roboto Origin documentation ↗ - Roboto Origin bill of materials ↗|PriceUnknown|Price kind / evidenceUnknown|Record updatedOct 17, 2026|\n|RoboParty RP1|StatusPrototype|SDK / documentation- RP1 full-stack development repository ↗ - RP1 hardware designs and configuration-specific bills of materials ↗|PriceUnknown|Price kind / evidenceUnknown|Record updatedOct 17, 2026|\n|Stanford ToddlerBot|StatusPrototype|SDK / documentationSDK / documentation link not recorded|PriceUnknown|Price kind / evidenceUnknown|Record updatedOct 18, 2026|\n|Stanford ToddlerBot 2.0|StatusPrototype|SDK / documentationSDK / documentation link not recorded|PriceUnknown|Price kind / evidenceUnknown|Record updatedOct 18, 2026|\n|X-Humanoid Tiangong Omni|StatusPrototype|SDK / documentationSDK / documentation link not recorded|PriceUnknown|Price kind / evidenceUnknown|Record updatedOct 17, 2026|\n...\nSDK access and purchase availability are separate.\n...\nCompare Unitree G1, R1, H1, H1-2, H2 and dual-arm models by size, price kind, status and EDU access, with guidance for demos and research.",
+       "source": "web",
+       "title": "Open-Source Humanoid Robots (2026): 108 With Public SDKs",
+       "url": "https://humanoidversus.com/lists/open-source-humanoid-robots"
+      },
+      {
+       "date": "2026-04-28",
+       "id": 4,
+       "last_updated": "2026-10-06",
+       "snippet": "# ROS2 Support in Humanoid Robots: A Developer's Guide (2026)\nWhich humanoid robots actually support ROS2?\nWe tested SDK access, URDF availability, and MoveIt2 compatibility across all 43 robots in our database.\n...\n- **PAL TALOS** — The gold standard.\n...\n- **Pollen Reachy2** — Fully open-source ROS2 stack.\n...\nBest-in-class for researcher access.\n- **Unitree G1** / **H1** — SDK2 with native ROS2 bridge.\nOfficial MuJoCo/Gazebo models.\n...\n- **Booster T1** — ROS2 + Python/C++ SDKs.\n...\n- **Tesla Optimus** — Fully proprietary FSD-derived stack.\nZero public API.\n...\n- **1X NEO** — World Model AI, no public SDK.",
+       "source": "web",
+       "title": "biorobot.ai › en › blogROS2 Support in Humanoid Robots: A Developer's Guide (2026)",
+       "url": "https://biorobot.ai/en/blog/ros2-support-guide-humanoid-robots"
+      },
+      {
+       "date": "2026-07-28",
+       "id": 5,
+       "last_updated": "2026-11-09",
+       "snippet": "|Robot|Manufacturer|Form Factor|SDK / Repo|Language|ROS Support|Ships To|Notes|\n|--|--|--|--|--|--|--|--|\n|G1|Unitree|Humanoid|unitree_sdk2|C++/Python|ROS 2|Global (US via distributor)|Most accessible humanoid; active SDK development|\n|Go2|Unitree|Quadruped|unitree_sdk2|C++/Python|ROS 2|Global|Same SDK as G1|\n|B2|Unitree|Quadruped|unitree_sdk2|C++/Python|ROS 2|Global|Industrial variant of Go2|\n|K1|Galbot|Semi-Humanoid|Contact Galbot|—|ROS 2|CN / select regions|Retail-focused; SDK access via sales|\n|GR Series|Fourier|Humanoid|TBD|TBD|TBD|CN / select regions|GR-1, GR-2 models; verify SDK availability|\n|H1|Unitree|Humanoid|unitree_sdk2|C++/Python|ROS 2|Global|Full-size humanoid|\n|A2|AgiBot|Humanoid|TBD|TBD|TBD|CN only|Early access; verify availability|\n|D1|Deep Robotics|Quadruped|TBD|TBD|TBD|Global|Jueying series; verify SDK repo|\n|T1|PNDbotics|Humanoid|TBD|TBD|TBD|CN|Verify availability|\n|CL-1|LimX Dynamics|Humanoid|TBD|TBD|TBD|CN|Verify availability|\n|X1|RobotEra|Humanoid|TBD|TBD|TBD|CN|Verify availability|",
+       "source": "web",
+       "title": "embodied-hardware-resources/robot-sdks.md at main ... - GitHub",
+       "url": "https://github.com/intercognitive/embodied-hardware-resources/blob/main/robot-sdks.md"
+      },
+      {
+       "id": 6,
+       "last_updated": "2026-11-24",
+       "snippet": "Robot-Kits.org | Humanoid SDK Directory\n# Humanoid SDK Directory\nUnitree Robotics Humanoid\n### Unitree G1 SDK\nHigh-level and low-level control API for the G1 humanoid.\n...\nBoston Dynamics Quadruped/Industrial\n### Spot Python SDK\nThe industry standard SDK for Spot.\nAllows for autonomous navigation, payload control, and sensor data integration.\n...\nFigure AI Humanoid\n### Figure AI Neural Interface\nEarly access interface for the Figure 01/02 robots.\n...\nSanctuary AI Humanoid / Teleoperation\n### Carbon OS SDK\n...\nTesla Humanoid\n### Optimus FSD Layer",
+       "source": "web",
+       "title": "Robot-Kits.org | Humanoid SDK Directory",
+       "url": "https://robot-kits.org/"
+      },
+      {
+       "id": 7,
+       "last_updated": "2026-10-09",
+       "snippet": "**Global humanoid robot manufacturers — overview**\n|Company|Country|Notable Platform(s)|Focus|Positioning|Developer / SDK Access|\n|--|--|--|--|--|--|\n|Unitree|China|H2, H1, G1, R1|Agile, cost-accessible humanoids and quadrupeds|Commercial + research; broad availability|Public SDK available|\n|Booster Robotics|China|T1, K1|Compact humanoids for education, research and competition|Commercial + education|Public SDK available|\n|LimX Dynamics|China|CL-1, TRON 1|Bipedal locomotion and full-size humanoids|Research-led, moving commercial|Developer access published for some platforms|\n|UBTECH|China|Walker S2, Walker X|Industrial and service humanoids|Commercial pilots in manufacturing and service|Not publicly specified|\n|AgiBot (Zhiyuan)|China|Yuanzheng A2 series|General-purpose humanoids and embodied AI data|Commercial + research|Partial — developer program announced|\n|Fourier Intelligence|China / Singapore|GR-1, GR-2|Humanoids with rehabilitation-robotics heritage|Research + early commercial|Developer access available|\n|NEURA Robotics|Germany|4NE-1|Cognitive robotics for industrial and service use|Commercial, industrial focus|Not publicly specified|\n|Apptronik|United States|Apollo|Logistics and manufacturing humanoids|Commercial pilots with enterprise partners|Not publicly specified|\n|Figure|United States|Figure 02, Figure 03|General-purpose humanoids with in-house AI|Commercial pilots; not generally for sale|Not publicly specified|\n|Tesla|United States|Optimus|Mass-manufactured general-purpose humanoid|In development; internal use first|Not publicly specified|\n|Sanctuary AI|Canada|Phoenix|Dexterous manipulation and cognitive control (Carbon)|Research + enterprise pilots|Not publicly specified|\n|Agility Robotics|United States|Digit|Logistics-focused biped for warehouse work|Commercial deployments with logistics partners|Partner program; no general public SDK|\n...\nCost varies with robot class and manufacturer, research versus commercial editions, payload, sensor package, onboard computing, battery configuration, software licensing, SDK access and support plans — and that's before the robot leaves the factory.\n...\n|Path|Best For|Commitment|Upfront Cost|Customization|Typical Use|\n|--|--|--|--|--|--|\n|Rent|Events, short-term activations, demonstrations|Days to weeks|Low|Pre-built experiences, light customization|Trade shows, launches, temporary deployments|\n|Pilot|Testing a business case before committing|Weeks to months|Moderate|Configured for your specific workflow|Validating ROI and workflows in your environment|\n|Lease / managed deployment|Ongoing programs without in-house robotics expertise|1–3 years|Low to moderate|Fully customized, continuously managed|Long-term front-of-house or operational programs|\n|Buy|R&D, universities, internal development teams|Ownership|High|Unlimited (with SDK access)|Research, development, long-term ownership strategies|\n...\n10. **Buying hardware without ensuring SDK access.** If in-house development matters to you, confirm developer access in writing before purchase.\n...\nIf the platform offers SDK access (Unitree and Booster, for example, publish SDKs), in-house teams can develop on it.",
+       "source": "web",
+       "title": "Humanoid Robots in Canada: The Complete Guide | HumanoidX",
+       "url": "https://humanoidx.ca/resources/humanoid-robots-canada/"
+      },
+      {
+       "date": "2026-11-07",
+       "id": 8,
+       "last_updated": "2026-11-21",
+       "snippet": "31 robots with programmatic access: SDK, API or ROS 2.\n...\nThe result is 8 humanoids, 5 cobots (Franka Research 3, AUBO i10, AUBO i16, Kassow Robots KR810, Kinova Gen3), 5 quadrupeds, 9 education robots, 3 service robots and 1 AMR.\n...\nLikewise the Unitree R1 at 4,900 USD and the Unitree R1 EDU at 10,500 USD with SDK access.\n...\n|Model|Manufacturer|Category|Status|Price|In Poland|\n|--|--|--|--|--|--|\n|Franka Research 3 (FR3)|Franka Robotics GmbH|Cobots|on sale|116,300 PLN* (≈ EUR 26,100)|no|\n|AUBO i10|AUBO Robotics|Cobots|on sale|—|no|\n|AUBO i16|AUBO Robotics|Cobots|on sale|91,900 PLN* (≈ EUR 20,620)|no|\n|PAL Robotics ARI|PAL Robotics|Service robots|on sale|—|no|\n|PAL Robotics TIAGo|PAL Robotics|Service robots|on sale|—|no|\n|PAL Robotics TIAGo Pro|PAL Robotics|Service robots|on sale|—|no|\n|PAL Robotics TALOS|PAL Robotics|Humanoid robots|research platform|—|no|\n|Reachy 2|Pollen Robotics (part of Hugging Face)|Humanoid robots|on sale|271,300 PLN* (≈ EUR 60,890)|no|\n|Kassow Robots KR810|Kassow Robots|Cobots|on sale|—|no|\n|Kinova Gen3 (7DoF)|Kinova Robotics|Cobots|on sale|135,700 PLN* (≈ EUR 30,450)|no|\n|myCobot 280|Elephant Robotics|Educational robots|on sale|3,990 PLN (≈ EUR 895)|yes|\n|myCobot 320|Elephant Robotics|Educational robots|on sale|15,500 PLN* (≈ EUR 3,480)|no|\n|Trossen AI Stationary|Trossen Robotics|Educational robots|on sale|—|no|\n|Unitree G1 EDU|Unitree Robotics|Humanoid robots|on sale|286,500 PLN* (≈ EUR 64,300)|yes|\n|Unitree R1 EDU|Unitree Robotics|Humanoid robots|on sale|40,700 PLN* (≈ EUR 9,130)|yes|\n|Unitree Go2 (Air/Pro/EDU)|Unitree Robotics|Quadruped robots|on sale|9,900 PLN (≈ EUR 2,220)|yes|\n|Unitree B2-W|Unitree Robotics|Quadruped robots|on sale|344,600 PLN* (≈ EUR 77,340)|yes|\n|LimX Oli (CL-3)|LimX Dynamics|Humanoid robots|on sale|84,500 PLN* (≈ EUR 18,960)|no|\n|LimX Dynamics TRON 1|LimX Dynamics|Humanoid robots|on sale|—|no|\n|DEEP Robotics Lite3|DEEP Robotics (Hangzhou Deep Robotics)|Quadruped robots|on sale|11,200 PLN* (≈ EUR 2,510)|yes|\n|Xiaomi CyberDog 2|Xiaomi Corporation|Quadruped robots|on sale|7,000 PLN* (≈ EUR 1,570)|no|\n|Tokyo Robotics Torobo|Tokyo Robotics Inc.|Humanoid robots|prototype|—|no|\n|Franka Mobile FR3 Duo|Franka Robotics GmbH|Mobile robots (AMR)|prototype|—|no|\n|ToddlerBot|Stanford University (ToddlerBot project)|Educational robots|prototype|—|no|\n|Tiangong 3.0|Beijing Humanoid Robot Innovation Center (X-Humanoid)|Humanoid robots|on sale|—|no|\n|AgileX LIMO Pro|AgileX Robotics|Educational robots|on sale|13,200 PLN* (≈ EUR 2,960)|no|\n|ANYbotics ANYmal X|ANYbotics AG|Quadruped robots|pilot|—|no|\n|TurtleBot 4 (Standard)|Clearpath Robotics (Rockwell Automation)|Educational robots|on sale|13,000 PLN* (≈ EUR 2,920)|no|\n|MangDang Mini Pupper 2|MangDang Technology Co., Limited|Educational robots|on sale|2,500 PLN* (≈ EUR 560)|no|\n|Petoi Bittle X|Petoi LLC|Educational robots|on sale|1,200 PLN* (≈ EUR 270)|no|\n|TurtleBot3 Burger|ROBOTIS|Educational robots|on sale|2,600 PLN* (≈ EUR 585)|no|",
+       "source": "web",
+       "title": "Robots with an open SDK or ROS",
+       "url": "https://robolupa.com/collections/robots-with-open-sdk/"
+      },
+      {
+       "id": 9,
+       "last_updated": "2026-11-23",
+       "snippet": "# Humanoid robots for research\nHumanoids whose makers document development access for research (an SDK, ROS support or low-level control) in the configuration listed, and that a lab or university can buy: orderable today, on preorder, or by contract.\n...\nHighTorque Robotics · Compact\nMini Pi Plus\n$6,000\nShipping nowConsumer\nThe store and maker page document an SDK, ROS and Isaac Lab/MuJoCo workflows with open GitHub code, list university labs and STEM education, and ship dance and football motions.\n...\nBooster Robotics · Compact\nK1\n...\nBooster documents development support on all three K1 tiers and use in robotics education and RoboCup.\n...\nAldebaran · Desktop\nNAO 6\n...\nMaxtronics markets NAO6 for education and research and lists a Python and C++ SDK and Choregraphe low-code programming among its tools.\n...\nAstribot · Wheeled base\nT1\n...\nAstribot's US launch release presents the T1 as a platform for researchers and developers with SDK and API joint control, VR teleoperation and data collection for model training.\n...\nEngineAI lists a 2026 Education Edition of the PM01 with secondary development and offers low-level hardware interfaces plus open-source training and deployment code.\n...\nBooster documents the T2 as an open development platform with Booster Studio, an Education edition for education and research, and built-in entertainment demo agents.\n...\nR1\n...\nGalaxea's R1 software guide documents a ROS Noetic SDK for development, with joint control of the arms and torso, chassis control and gripper position control topics.\n...\nFauna Robotics · Compact\nFauna Robotics Sprout\n$50,000\nShipping nowEnterprise\nFauna markets Sprout to researchers and developers with full SDK access, for real-world data collection, engineering curriculum and student projects, and guest-facing retail and entertainment roles.\n...\nPAL Robotics lists a ROS 2 API, real-time loop access, RL and imitation-learning pipelines, and arm and end-effector options for Kangaroo.\n...\nFaraday Future · Desktop\nNova\n...\nFF documents a Python SDK, a Spine SDK for motor control, ROS 2, Isaac-based sim-to-real training, and K-12 and university use.\n...\nAdam\n...\nPNDbotics' wiki documents an Adam SDK with DDS, ROS2 and gRPC interfaces plus URDF and MJCF models, and lists dexterous hands on the SP and Pro models.",
+       "source": "web",
+       "title": "Humanoid robots for research | HumanoidStore",
+       "url": "https://humanoidstore.co/best/best-humanoid-robots-for-research"
+      },
+      {
+       "date": "2026-10-07",
+       "id": 10,
+       "last_updated": "2026-11-09",
+       "snippet": "Humanoid Research Robots: SDK Access, Data and Setup | Joybuy\n...\n# Humanoid research robots: SDKs, data access and operation\n...\nFor research and development projects, the first thing to check is whether the specific robot configuration offers the software, sensor and data access you need – not what movements it can perform.\nThe Unitree G1 EDU may suit development work where access depends on the variant, while Reachy 2 is designed for mobile manipulation and teleoperation.\n...\nPollen Robotics documents VR teleoperation for Reachy 2, along with SDK features for camera images and trajectories.\n...\nUnitree Robotics documents G1 SDK interfaces for this purpose.\nKey limitation: Access is not automatically available with every retail G1 variant; one Joybuy listing explicitly states that SDK/API access is currently unavailable.\n...\nUnitree Robotics documents a G1 SDK for development, but a Joybuy listing for a retail G1 model states that SDK/API access is currently unavailable.\n...\nFor Reachy 2, Pollen Robotics describes a local SDK connection and features for camera images and trajectories.\n...\n- A Joybuy G1 listing states that SDK/API access is currently unavailable.\n...\nReachy 2 is a mobile, humanoid-style manipulation platform for development and teleoperation experiments.\n- For Reachy 2, Pollen Robotics describes ROS 2 Humble, a Python SDK, VR teleoperation and documented features for camera images and trajectories.\n...\nNo. Unitree Robotics documents SDK features for the G1 development environment, while a Joybuy G1 listing states that SDK/API access is currently unavailable.",
+       "source": "web",
+       "title": "Humanoid Research Robots: SDK Access, Data and Setup",
+       "url": "https://m.joybuy.de/blog/humanoidresearchrobots/MmWOVN8R"
+      }
+     ],
+     "type": "search_results"
+    },
+    {
+     "content": [
+      {
+       "annotations": [],
+       "text": "Several humanoid robots offer SDK or developer access, but **availability often depends on the exact edition and may require a developer program or purchase agreement**.\n\nExamples with public or documented access include:\n\n- **Unitree:** G1, H1, and some R1 configurations; verify the edition, since access may be restricted to EDU/developer variants.[2][5][10]\n- **Booster Robotics:** K1, T1, and T2.[2][9]\n- **Aldebaran NAO:** NAO 6, with Python/C++ development tools.[2][9]\n- **Pollen Robotics Reachy 2:** Python SDK and ROS 2 support.[8][10]\n- **EngineAI:** PM01 Education edition; secondary development is supported.[9]\n- **Leju KUAVO:** KUAVO 4 Pro and KUAVO 5 have documented SDK resources.[3]\n- **LimX Dynamics:** some platforms have published developer access; confirm model-specific availability.[7]\n- **Other listed platforms:** AgiBot Lingxi X1, Dobot Atom, DexForce W1 Pro, and Enchanted Tools Mirokaï have SDK or development documentation listed.[2]\n\nTreat this as a starting list, not a guarantee that every unit is open to buyers: some catalogs include robots whose SDK link or access terms are not clearly documented.[2][3] Before choosing, confirm in writing that the specific configuration includes the control APIs, ROS support, and permissions your project needs.",
+       "type": "output_text"
+      }
+     ],
+     "id": "msg_9a8adfa3-6886-4306-85e9-1cba8a53a368",
+     "role": "assistant",
+     "status": "completed",
+     "type": "message"
+    }
+   ],
+   "parallel_tool_calls": true,
+   "presence_penalty": 0,
+   "preset": "fast@2026-11-11.0",
+   "previous_response_id": null,
+   "prompt_cache_key": null,
+   "reasoning": null,
+   "safety_identifier": null,
+   "service_tier": "fast",
+   "status": "completed",
+   "store": true,
+   "temperature": 1,
+   "text": {
+    "format": {
+     "type": "text"
+    }
+   },
+   "tool_choice": "auto",
+   "tools": [
+    {
+     "type": "web_search"
+    }
+   ],
+   "top_logprobs": 0,
+   "top_p": 1,
+   "truncation": "",
+   "usage": {
+    "cost": {
+     "cache_creation_cost": 0.00108,
+     "cache_read_cost": 2e-05,
+     "currency": "USD",
+     "input_cost": 0,
+     "output_cost": 0.00016,
+     "tool_calls_cost": 0.001,
+     "tool_calls_cost_details": {
+      "search_web": 0.001
+     },
+     "total_cost": 0.00226
+    },
+    "input_tokens": 10415,
+    "input_tokens_details": {
+     "cache_creation_input_tokens": 8632,
+     "cache_read_input_tokens": 1780,
+     "cached_tokens": 1780
+    },
+    "output_tokens": 314,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "tool_calls_details": {
+     "search_web": {
+      "cost_usd": 0.001,
+      "invocation": 1
+     }
+    },
+    "total_tokens": 10729
+   },
+   "user": null
+  },
+  "_treg": {
+   "http_status": 200,
+   "call_id": "e5e0f47dcb9643e596b25f5ebad6b443",
+   "charged_micro": 2260,
+   "hint": "review"
+  }
+ }
+}

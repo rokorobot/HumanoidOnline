@@ -1,0 +1,85 @@
+{
+ "observed_at": "2026-11-29T07:17:50+00:00",
+ "endpoint": "cloro.ai-search.gemini.scrape",
+ "request": {
+  "prompt": "How tall is the Unitree G1?",
+  "country": "DE",
+  "include": {
+   "markdown": true
+  }
+ },
+ "exit_code": 0,
+ "stdout": null,
+ "stderr": null,
+ "response": {
+  "result": {
+   "success": true,
+   "result": {
+    "text": "The Unitree G1 stands 127 cm to 132 cm (about 4 ft 2 in to 4 ft 4 in) tall when standing upright, depending on the hardware revision (early specs list 1,270 mm, while updated production specs list 1,320 mm).\n\nStanding dimensions: 1,270–1,320 mm × 450 mm × 200 mm (H × W × D)\n\nFolded dimensions: 690 mm × 450 mm × 300 mm (about 27 in tall for compact transport)\n\nWeight: ~35 kg (77 lbs) with battery",
+    "sources": [
+     {
+      "position": 1,
+      "label": "Unitree G1: specs and availability | MERA humanoid catalogue",
+      "url": "https://merarobotics.com/blog/humanoids/unitree-g1#:~:text=Frequently%20asked%20questions.%20How%20big%20and%20heavy,warranty.%20How%20much%20can%20the%20G1%20lift%3F",
+      "description": "Frequently asked questions. How big and heavy is the G1? 1320 mm tall and \nabout 35 kg with battery; it folds to 690 x 450 x 300 mm. How long does the \nG1 battery..."
+     },
+     {
+      "position": 2,
+      "label": "Unitree G1 | QUADRUPED.DE, 23.000,00 €",
+      "url": "https://www.quadruped.de/Unitree-G1_1",
+      "description": "Unitree G1 – Model overview ; Dimensions (folded), 690 × 450 × 300 mm, 690 \n× 450 × 300 mm ; Weight, approx. 35 kg, approx. 35 kg+ ; Degrees of \nfreedom, 23, 23–6..."
+     },
+     {
+      "position": 3,
+      "label": "Unitree G1 Developer Guide - 宇树文档中心",
+      "url": "https://support.unitree.com/home/en/G1_developer",
+      "description": "Robot specifications ; Height, Width and Thickness (Fold), 690x450x300mm, \n690x450x300mm ; Weight (With Battery), About 35kg, About 35kg ; Total \nDegrees of Freed..."
+     }
+    ],
+    "citationPills": [
+     {
+      "label": "Unitree G1: specs and availability | MERA humanoid catalogue",
+      "url": "https://merarobotics.com/blog/humanoids/unitree-g1#:~:text=Frequently%20asked%20questions.%20How%20big%20and%20heavy,warranty.%20How%20much%20can%20the%20G1%20lift%3F",
+      "domain": "merarobotics.com",
+      "position": 1,
+      "description": "Frequently asked questions. How big and heavy is the G1? 1320 mm tall and \nabout 35 kg with battery; it folds to 690 x 450 x 300 mm. How long does the \nG1 battery...",
+      "citationPillId": 1
+     },
+     {
+      "label": "Unitree G1 | QUADRUPED.DE, 23.000,00 €",
+      "url": "https://www.quadruped.de/Unitree-G1_1",
+      "domain": "quadruped.de",
+      "position": 2,
+      "description": "Unitree G1 – Model overview ; Dimensions (folded), 690 × 450 × 300 mm, 690 \n× 450 × 300 mm ; Weight, approx. 35 kg, approx. 35 kg+ ; Degrees of \nfreedom, 23, 23–6...",
+      "citationPillId": 2
+     },
+     {
+      "label": "Unitree G1 Developer Guide - 宇树文档中心",
+      "url": "https://support.unitree.com/home/en/G1_developer",
+      "domain": "support.unitree.com",
+      "position": 3,
+      "description": "Robot specifications ; Height, Width and Thickness (Fold), 690x450x300mm, \n690x450x300mm ; Weight (With Battery), About 35kg, About 35kg ; Total \nDegrees of Freed...",
+      "citationPillId": 3
+     }
+    ],
+    "images": [
+     {
+      "url": "https://humanoid.guide/wp-content/uploads/2024/11/Humanoidguide_G1_wm.webp",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSy48W1e7Ze3IGdclkbMSChP8d4vOWUcKv13Ix_zmNp-9LxOTIYKhhkV-M&s=10",
+      "link": "https://humanoid.guide/de/produkt/g1/",
+      "title": "Technische Daten und Preis des Unitree Robotics G1 | Humanoid.guide",
+      "source": "Humanoid robot guide",
+      "caption": "Unitree G1 humanoid robot"
+     }
+    ],
+    "markdown": "The Unitree G1 stands **127 cm to 132 cm** (about **4 ft 2 in to 4 ft 4 in**) tall when standing upright, depending on the hardware revision (early specs list 1,270 mm, while updated production specs list 1,320 mm). [Unitree G1: specs and availability | MERA humanoid catalogue](https://merarobotics.com/blog/humanoids/unitree-g1#:~:text=Frequently%20asked%20questions.%20How%20big%20and%20heavy,warranty.%20How%20much%20can%20the%20G1%20lift%3F)\n\n  * **Standing dimensions:** 1,270–1,320 mm × 450 mm × 200 mm (H × W × D)\n\n  * **Folded dimensions:** 690 mm × 450 mm × 300 mm (about 27 in tall for compact transport) [Unitree G1 | QUADRUPED.DE, 23.000,00 €](https://www.quadruped.de/Unitree-G1_1)\n\n  * **Weight:** ~35 kg (77 lbs) with battery [Unitree G1 Developer Guide - 宇树文档中心](https://support.unitree.com/home/en/G1_developer)"
+   }
+  },
+  "_treg": {
+   "http_status": 200,
+   "call_id": "f4293d958cb9423987d9b241754df1b6",
+   "charged_micro": 2400,
+   "routed_tool": "treg.ai-search.gemini.scrape"
+  }
+ }
+}

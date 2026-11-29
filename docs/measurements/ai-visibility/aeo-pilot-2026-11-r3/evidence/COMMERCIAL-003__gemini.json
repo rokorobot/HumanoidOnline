@@ -1,0 +1,90 @@
+{
+ "observed_at": "2026-11-29T07:15:25+00:00",
+ "endpoint": "cloro.ai-search.gemini.scrape",
+ "request": {
+  "prompt": "Which humanoid robots can be purchased in Europe?",
+  "country": "DE",
+  "include": {
+   "markdown": true
+  }
+ },
+ "exit_code": 0,
+ "stdout": null,
+ "stderr": null,
+ "response": {
+  "result": {
+   "success": true,
+   "result": {
+    "text": "Several humanoid robots are available for purchase in Europe through authorized distributors and robotics marketplaces like RBTX (run by igus in Germany), Unchained Robotics, Robotik-Shop, and Robots Europa. Most models are sold primarily to businesses, universities, and research labs, though select entry-level models can also be bought by private individuals.\n\nModel\nManufacturer\nApproximate Price (EUR)\nPrimary Use Case & Key Features\nUnitree R1\nUnitree\n€8,400 – €15,000\nEntry-level compact humanoid for education and basic AI development.\nBooster K1\nBooster Robotics\n€10,500 – €15,000\nCompact bipedal robot aimed at schools, universities, and robotics competitions.\nUnitree G1\nUnitree\n€16,900 – €31,500+\nOne of the most widely available humanoids in Europe; features 23+ degrees of freedom (DoF) and an open SDK for research and demos.\nAGIBOT X2\nAgibot\n€19,700 – €40,600\nMid-sized bipedal platform (25–30 DoF) for AI research and commercial testing.\nUnitree H2\nUnitree\n€42,000 – €61,900\nFull-sized next-gen humanoid with outdoor capabilities (IP65 rating).\niggyRob\nigus\n€51,700 – €57,100\nGerman-engineered wheeled humanoid service robot built with lubrication-free plastics for industrial and service tasks.\nAGIBOT A3\nAgibot\n€66,000 – €79,000\nGeneral-purpose commercial humanoid with 31 to 51 DoF.\nDobot Atom\nDobot Robotics\n€74,500 – €86,000\nAvailable in wheeled and bipedal variants with up to 41 DoF and optional dexterous hands for light industrial automation.\nUnitree H1 / H1-2\nUnitree\n€89,000 – €120,000\nFull-adult-sized, high-torque bipedal robot designed for advanced locomotion and heavy research.\nFourier GR-2 / GR-3\nFourier\n€163,000 – €170,000+\nFull-sized humanoid platforms geared toward healthcare, rehabilitation, and hospitality reception.\n\nAdditional Commercial & Enterprise Platforms\n\nBeyond off-the-shelf listings, several high-end humanoids are available in Europe on a quote or early-access basis for enterprise pilots:\n\nBoston Dynamics Atlas (Electric): Available via European enterprise dealers for industrial pilot programs (price on request).\n\nXPENG Iron: Available for pre-order through select European B2B distributors.\n\nEngineAI T800 & RobotEra L7: Full-sized high-DoF humanoids distributed to European research institutions and industrial buyers.\n\nImportant Buying Considerations in Europe\n\nCE Certification: Ensure the distributor provides documented European CE compliance, especially if the robot will operate in public spaces, schools, or commercial workplaces.\n\nBase vs. EDU Versions: Many manufacturers (such as Unitree and Booster) sell cheaper \"Base\" or \"Air\" models that are locked down for remote-controlled demos, whereas EDU versions cost more but unlock the SDK, ROS2 support, and onboard compute needed to write custom AI code.\n\nVAT & Shipping: Listed marketplace prices frequently exclude local VAT (such as 19% MwSt in Germany) and freight shipping.",
+    "sources": [
+     {
+      "position": 1,
+      "label": "Humanoid Robots | RBTX Marketplace",
+      "url": "https://rbtx.de/en-GB/components/humanoid#:~:text=NEW.%20Fourier%20GR3%20%7C%20Humanoid%20Robot%20%7C,NOETIX%20N2%20%7C%20Humanoid%20RobotNOETIX%20Robotics%E2%82%AC22%2C715.%20NEW.",
+      "description": "NEW. Fourier GR3 | Humanoid Robot | Care-BotFourier€163,419.46. NEW. HITBOT \nDexterous Robotic Hand eHand-6HITBOT€1,512. NEW. Humanoid | \nNimbroigus®€4,527.60. NE..."
+     },
+     {
+      "position": 2,
+      "label": "Humanoid Robots | RBTX Marketplace",
+      "url": "https://rbtx.de/en-GB/components/humanoid#:~:text=Booster%20T2%20Pro%20%7C%20Nvidia%20Thor%20Orin,%7C%20Humanoid%20Robot%20%7C%2053%20DOFFourier%E2%82%AC170%2C235.69.%20NEW.",
+      "description": "Booster T2 Pro | Nvidia Thor Orin | 2000 TOPSBooster Robotics€29,999. NEW. \nDobot ATOM-W | Wheeled Humanoid Robot Dobot Robotics€74,500. NEW. Dobot \nAtom Max | Hu..."
+     },
+     {
+      "position": 3,
+      "label": "Humanoid Robots | RBTX Marketplace",
+      "url": "https://rbtx.de/en-GB/components/humanoid#:~:text=Unitree%20H2%20EDU%20%7C%20Humanoid%20Robot%20%7C,Humanoid%20Robot%20%7C%2034%20DOFAGIBOTOn%20request.%20NEW.",
+      "description": "Unitree H2 EDU | Humanoid Robot | EDU VersionUnitree€61,880. NEW. Unitree \nH2 | Humanoid Robot | Base VersionUnitree€42,000. NEW. Unitree R1 Base | \nHumanoid Robo..."
+     },
+     {
+      "position": 4,
+      "label": "Humanoid and Quad Robots - Online Shop - Unchained Robotics",
+      "url": "https://unchainedrobotics.de/en/category/humanoid-robots-quadrupedal-robots#:~:text=Humanoid%20robots%20%26%20Quadrupedal%20robots%2C%20Unitree%20Robotics.,robots%2C%20AGIBOT.%20AGIBOT%20A3.%20%E2%82%AC66%2C000.00%20excl.%20VAT.",
+      "description": "Humanoid robots & Quadrupedal robots, Unitree Robotics. Unitree H1-2. \nHumanoid robots & Quadrupedal robots, Unitree Robotics. Unitree G1. \nHumanoid robots & Quad..."
+     }
+    ],
+    "citationPills": [
+     {
+      "label": "Humanoid Robots | RBTX Marketplace",
+      "url": "https://rbtx.de/en-GB/components/humanoid#:~:text=NEW.%20Fourier%20GR3%20%7C%20Humanoid%20Robot%20%7C,NOETIX%20N2%20%7C%20Humanoid%20RobotNOETIX%20Robotics%E2%82%AC22%2C715.%20NEW.",
+      "domain": "rbtx.de",
+      "position": 1,
+      "description": "NEW. Fourier GR3 | Humanoid Robot | Care-BotFourier€163,419.46. NEW. HITBOT \nDexterous Robotic Hand eHand-6HITBOT€1,512. NEW. Humanoid | \nNimbroigus®€4,527.60. NE...",
+      "citationPillId": 1
+     },
+     {
+      "label": "Humanoid Robots | RBTX Marketplace",
+      "url": "https://rbtx.de/en-GB/components/humanoid#:~:text=Booster%20T2%20Pro%20%7C%20Nvidia%20Thor%20Orin,%7C%20Humanoid%20Robot%20%7C%2053%20DOFFourier%E2%82%AC170%2C235.69.%20NEW.",
+      "domain": "rbtx.de",
+      "position": 2,
+      "description": "Booster T2 Pro | Nvidia Thor Orin | 2000 TOPSBooster Robotics€29,999. NEW. \nDobot ATOM-W | Wheeled Humanoid Robot Dobot Robotics€74,500. NEW. Dobot \nAtom Max | Hu...",
+      "citationPillId": 2
+     },
+     {
+      "label": "Humanoid Robots | RBTX Marketplace",
+      "url": "https://rbtx.de/en-GB/components/humanoid#:~:text=Unitree%20H2%20EDU%20%7C%20Humanoid%20Robot%20%7C,Humanoid%20Robot%20%7C%2034%20DOFAGIBOTOn%20request.%20NEW.",
+      "domain": "rbtx.de",
+      "position": 3,
+      "description": "Unitree H2 EDU | Humanoid Robot | EDU VersionUnitree€61,880. NEW. Unitree \nH2 | Humanoid Robot | Base VersionUnitree€42,000. NEW. Unitree R1 Base | \nHumanoid Robo...",
+      "citationPillId": 3
+     },
+     {
+      "label": "Humanoid and Quad Robots - Online Shop - Unchained Robotics",
+      "url": "https://unchainedrobotics.de/en/category/humanoid-robots-quadrupedal-robots#:~:text=Humanoid%20robots%20%26%20Quadrupedal%20robots%2C%20Unitree%20Robotics.,robots%2C%20AGIBOT.%20AGIBOT%20A3.%20%E2%82%AC66%2C000.00%20excl.%20VAT.",
+      "domain": "unchainedrobotics.de",
+      "position": 4,
+      "description": "Humanoid robots & Quadrupedal robots, Unitree Robotics. Unitree H1-2. \nHumanoid robots & Quadrupedal robots, Unitree Robotics. Unitree G1. \nHumanoid robots & Quad...",
+      "citationPillId": 4
+     }
+    ],
+    "markdown": "Several humanoid robots are available for purchase in Europe through authorized distributors and robotics marketplaces like **RBTX** (run by igus in Germany), **Unchained Robotics**, **Robotik-Shop**, and **Robots Europa**. Most models are sold primarily to businesses, universities, and research labs, though select entry-level models can also be bought by private individuals. [Humanoid Robots | RBTX Marketplace](https://rbtx.de/en-GB/components/humanoid#:~:text=NEW.%20Fourier%20GR3%20%7C%20Humanoid%20Robot%20%7C,NOETIX%20N2%20%7C%20Humanoid%20RobotNOETIX%20Robotics%E2%82%AC22%2C715.%20NEW.)\n\n| Model | Manufacturer | Approximate Price (EUR) | Primary Use Case & Key Features |\n|-------------------------|-------------------|-------------------------|-------------------------------------------------------------------------------------------------------------------------------------|\n| **Unitree R1** |  Unitree | €8,400 – €15,000 | Entry-level compact humanoid for education and basic AI development. |\n| **Booster K1** |  Booster Robotics | €10,500 – €15,000 | Compact bipedal robot aimed at schools, universities, and robotics competitions. |\n| **Unitree G1** |  Unitree | €16,900 – €31,500+ | One of the most widely available humanoids in Europe; features 23+ degrees of freedom (DoF) and an open SDK for research and demos. |\n| **AGIBOT X2** |  Agibot | €19,700 – €40,600 | Mid-sized bipedal platform (25–30 DoF) for AI research and commercial testing. |\n| **Unitree H2** |  Unitree | €42,000 – €61,900 | Full-sized next-gen humanoid with outdoor capabilities (IP65 rating). |\n| **iggyRob** |  igus | €51,700 – €57,100 | German-engineered wheeled humanoid service robot built with lubrication-free plastics for industrial and service tasks. |\n| **AGIBOT A3** |  Agibot | €66,000 – €79,000 | General-purpose commercial humanoid with 31 to 51 DoF. |\n| **Dobot Atom** |  Dobot Robotics | €74,500 – €86,000 | Available in wheeled and bipedal variants with up to 41 DoF and optional dexterous hands for light industrial automation. |\n| **Unitree H1 / H1-2** |  Unitree | €89,000 – €120,000 | Full-adult-sized, high-torque bipedal robot designed for advanced locomotion and heavy research. |\n| **Fourier GR-2 / GR-3** |  Fourier | €163,000 – €170,000+ | Full-sized humanoid platforms geared toward healthcare, rehabilitation, and hospitality reception. |\n\n### Additional Commercial & Enterprise Platforms\n\nBeyond off-the-shelf listings, several high-end humanoids are available in Europe on a **quote or early-access basis** for enterprise pilots:\n\n  * **Boston Dynamics Atlas (Electric):** Available via European enterprise dealers for industrial pilot programs (price on request).\n\n  * **XPENG Iron:** Available for pre-order through select European B2B distributors.\n\n  * **EngineAI T800 & RobotEra L7:** Full-sized high-DoF humanoids distributed to European research institutions and industrial buyers. [Humanoid Robots | RBTX Marketplace](https://rbtx.de/en-GB/components/humanoid#:~:text=Booster%20T2%20Pro%20%7C%20Nvidia%20Thor%20Orin,%7C%20Humanoid%20Robot%20%7C%2053%20DOFFourier%E2%82%AC170%2C235.69.%20NEW.)\n\n### Important Buying Considerations in Europe\n\n  * **CE Certification:** Ensure the distributor provides documented European CE compliance, especially if the robot will operate in public spaces, schools, or commercial workplaces.\n\n  * **Base vs. EDU Versions:** Many manufacturers (such as Unitree and Booster) sell cheaper \"Base\" or \"Air\" models that are locked down for remote-controlled demos, whereas **EDU** versions cost more but unlock the SDK, ROS2 support, and onboard compute needed to write custom AI code. [Humanoid Robots | RBTX Marketplace](https://rbtx.de/en-GB/components/humanoid#:~:text=Unitree%20H2%20EDU%20%7C%20Humanoid%20Robot%20%7C,Humanoid%20Robot%20%7C%2034%20DOFAGIBOTOn%20request.%20NEW.)\n\n  * **VAT & Shipping:** Listed marketplace prices frequently exclude local VAT (such as 19% MwSt in Germany) and freight shipping. [Humanoid and Quad Robots - Online Shop - Unchained Robotics](https://unchainedrobotics.de/en/category/humanoid-robots-quadrupedal-robots#:~:text=Humanoid%20robots%20%26%20Quadrupedal%20robots%2C%20Unitree%20Robotics.,robots%2C%20AGIBOT.%20AGIBOT%20A3.%20%E2%82%AC66%2C000.00%20excl.%20VAT.)"
+   }
+  },
+  "_treg": {
+   "http_status": 200,
+   "call_id": "91a9b2ca91a14a10ab137f2c8f581e7c",
+   "charged_micro": 2400,
+   "hint": "review",
+   "routed_tool": "treg.ai-search.gemini.scrape"
+  }
+ }
+}

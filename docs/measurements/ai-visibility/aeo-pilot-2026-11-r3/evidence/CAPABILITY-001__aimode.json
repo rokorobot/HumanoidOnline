@@ -1,0 +1,455 @@
+{
+ "observed_at": "2026-11-29T07:17:07+00:00",
+ "endpoint": "cloro.google.serp.ai_mode",
+ "request": {
+  "prompt": "Which humanoid robots have SDK access?",
+  "gl": "DE",
+  "hl": "en",
+  "include": {
+   "markdown": true
+  }
+ },
+ "exit_code": 0,
+ "stdout": null,
+ "stderr": "treg: this answer is 36 KB; to keep it whole send it to a file (> a.json 2> a.err) and read the parts you need with jq (start with jq 'keys' a.json)\n",
+ "response": {
+  "result": {
+   "success": true,
+   "result": {
+    "text": "Several commercial and open-source humanoid robots offer SDK access for developers and researchers, most notably the Unitree G1, Unitree H1, Asimov 1, K-Scale Kbot, Fourier GR-1/GR-2, Booster T1, PAL Robotics TALOS/ARI, and NAO V6.\n\nNote that SDK openness varies significantly by model trim—many manufacturers lock low-level joint control and ROS 2 interfaces behind specific \"EDU\" or developer editions.\n\nCommercial Research & Developer Platforms\n\nUnitree G1\n\nSDK Stack: Supports C++ (unitree_sdk2), Python (unitree_sdk2_python), and native ROS 2 Humble via DDS.\nAccess Caveat: Full secondary development and onboard NVIDIA Jetson Orin compute access require the G1 EDU variant rather than the base model.\nSimulation: Official support for MuJoCo, Gazebo, and NVIDIA Isaac Sim.\n\nUnitree H1\n\nSDK Stack: Uses the same unitree_sdk2 (C++/Python) and unitree_ros2 architecture as the G1 for both high-level locomotion and low-level motor control.\nCapabilities: Exposes joint states, IMU data, LiDAR streams, and posture/gait FSM services.\n\nFourier GR-1 & GR-2\n\nSDK Stack: Provides an open SDK with pre-programmed motion libraries and LLM-driven speech/vision interfaces.\nFocus: Built for high-DoF manipulation (up to 53–54 DoF) and multi-terrain locomotion.\n\nBooster T1\n\nSDK Stack: Includes dedicated manufacturer SDK and ROS 2 packages.\nFocus: Designed specifically for bipedal locomotion and grasping experiments.\n\nPAL Robotics TALOS & ARI\n\nSDK Stack: Deeply integrated into the ROS ecosystem with full documentation and sample code.\nSpecialization: TALOS targets heavy torque-control research (6 kg payload per arm), while ARI focuses on social robotics (skeleton/gaze tracking, offline ASR, and TTS markup).\n\nAldebaran NAO V6\n\nSDK Stack: Supports Python and C++ SDKs alongside the visual Choregraphe suite.\nFocus: Compact, widely used platform for classroom programming and human-robot interaction labs.\n\nOpen-Source & Modular Developer Humanoids\n\nAsimov 1\n\nSDK Stack: Features the open-source Python Menlo SDK (Apache 2.0, pip installable) and Asimov Edge controller arbitration software.\nCapabilities: Offers velocity walking commands, direct joint control, VR teleoperation switching, and camera/audio access.\n\nK-Scale Kbot\n\nSDK Stack: Ships with open-source Python and Rust SDKs, plus full hardware CAD, BOM, and ML locomotion models.\nHardware: Modular aluminum frame with up to 250 TOPS of onboard compute.\n\nClosed or Restricted Enterprise Platforms\n\nSeveral high-profile humanoids do not offer public SDKs for general purchase or independent low-level coding:\n\nBoston Dynamics Atlas: Sold strictly to select enterprise partners (such as Hyundai and GlobalFoundries) and managed via Boston Dynamics'\n\nOrbit fleet software\n\nrather than an open developer SDK.\n\nTesla Optimus & Figure 02/03: Vertically integrated platforms deployed through direct industrial pilot programs without public hardware sales or open third-party SDKs.\n\nIf you share a bit more about your project, I can help you narrow down the right platform:\n\nPrimary goal (reinforcement learning, manipulation, social interaction, or classroom teaching)\nPreferred stack (ROS 2, Python, C++, or sim-to-real in Isaac Sim/MuJoCo)\nApproximate budget",
+    "sources": [
+     {
+      "position": 1,
+      "label": "Humanoid Robot for R&D: SDK Access and Safety Checks",
+      "url": "https://m.joybuy.de/blog/humanoid-robot-rd-guide/xCr6HZfb",
+      "description": "Unitree Robotics describes development access via DDS or ROS 2 for the G1 EDU. Booster Robotics provides SDK and ROS 2 resources. ...",
+      "redirectLink": "https://www.google.com/goto?url=CAEScQHEIkXXI6p8Mem8Eosb3bSxKjE3T-saQlou8PhOeGK6LttozPvVIL4y_o6e2RuQ0EWYPjaVZrfBlzf6pl11ijhfxr49SU_vCCdS-OkX9dvt8O5ewQTKhHhVmFrsTc_lwKy4fW8rixwfBHGzJx-4sNS1"
+     },
+     {
+      "position": 2,
+      "label": "First Software Development Kit for the Social Robot ARI launched! - PAL Robotics",
+      "url": "https://pal-robotics.com/blog/first-sdk-ai-ari-robot/",
+      "description": "PAL Robotics launched the first Software Development Kit (SDK) for the social robot ARI on June 30, 2023, providing ROS-based tool...",
+      "redirectLink": "https://www.google.com/goto?url=CAESbQHEIkXXh0FDlYgi6NTRt9mnB4BUfWP4ZtE42T8FF3dqCQQjq64LwW75MOtHvpV9Zg3LYXqXp51ur1Vf3g_sFm0GH-HRBqFAXHdO7IGQ4Hmdz2KZ2IVWMAEChDjQdUcLogKjpXQM_ElVg5qLUnc"
+     },
+     {
+      "position": 3,
+      "label": "Asimov Releases Python SDK, Announces Open-Source ...",
+      "url": "https://www.humanoidsdaily.com/news/asimov-python-sdk-edge-open-source",
+      "description": "Asimov has released a Python SDK for its Asimov 1 humanoid, supporting walking commands, direct joint control and access to the ro...",
+      "redirectLink": "https://www.google.com/goto?url=CAESfgHEIkXXfSbp7_ob_TN_HyE63eMfOibhpQvOeEmI8wNvIAdH428BjczzVKxtv_L4YHLJbm94CPKXstX05zfRevk5nww955c8ze_ubcZc963eeFL8yUH5sStCN6YE6QOv-F2giqYGfsmj_sA6EURFKMOYwb-V2_8rLzEOLzSiKA"
+     },
+     {
+      "position": 4,
+      "label": "Official Open Source - Unitree Robotics",
+      "url": "https://www.unitree.com/mobile/opensource",
+      "description": "is an SDK package used to develop Go2, B2, and H1 robots in real environments. Motor SDK Unitree encapsulates the motor communicat...",
+      "redirectLink": "https://www.google.com/goto?url=CAESYQHEIkXX7MYDI1tpzcz8LM6aEPhVcFUM9i5SsOGByRi0AgAehUsbRxIr-nHeVr3qPswC7UNaZMWY8HjrXBQEv5EBwPO_jzk9KjsSWMj0F_GHVV6Y7CAEMm1LxAzu0c3N_p4"
+     },
+     {
+      "position": 5,
+      "label": "Your Personal Open-Source Humanoid Robot for $8999",
+      "url": "https://www.youtube.com/watch?v=BS92RdBvI90&t=71",
+      "description": "K-Scale Labs is building open-source humanoid robots, including the Kbot and Zebot, specifically designed for developers. a price ...",
+      "redirectLink": "https://www.google.com/goto?url=CAESaAHEIkXXvm2wLho5TebAgl7kOqnTqxmzwWJ8G3GH5uufIaV-VktPR-ji-NHOSruINEbkjRRe2vFSKjKZLYJPoWvJ7H43b7QzZYTwcpHh1pCwKQkqu48naaerap08qp8gHY53FXwg2h5R"
+     },
+     {
+      "position": 6,
+      "label": "Humanoid Robots — Prices & Use Cases",
+      "url": "https://www.robotlab.com/capabilities/humanoid-robots/",
+      "description": "17 humanoid robots. Commercial | 182 cm | 70 kg. Open platform | $29,900 |. Open dev platform | $16K-$25K … $100K-$150K",
+      "redirectLink": "https://www.google.com/goto?url=CAESbgHEIkXXlXMMG8K-7OGeKNl71oeJDy36axSaR8Y0w1l8x29mOdtkYD-Pp9E-iFxJagQpKuO769AuPUPqb_OsvxjQtQmWe3xD8yE_Jr_cPvsvStBUzCdLMEVTJkvVqoxILWYx3tzGixc2gKuVbQfi"
+     },
+     {
+      "position": 7,
+      "label": "Fourier GR-1 humanoid robot to the Boston Dynamics Atlas",
+      "url": "https://www.youtube.com/watch?v=pm8crCDzn_k",
+      "description": "The GR-1 emphasizes an open platform inviting developers to collaborate through open-sourced code, SDK, and pre-programmed LLM",
+      "redirectLink": "https://www.google.com/goto?url=CAESYwHEIkXXrPGJRQx8wBq8u0HrU5V4VOnVWljsACltIlqqXMOHaAwVzSsx6cyNNbhv7tNR3R1npaWXHmzcg5LEYPDC56WRLWNKKrr_Mcju5fhuvUAkG7_2UUl7FQwliBD9fYxmWw"
+     },
+     {
+      "position": 8,
+      "label": "G1",
+      "url": "https://docs.westonrobot.com/robot/humanoid/g1/",
+      "description": "Robot model for simulation and mechanical design | Unitree developer downloads | | C++ SDK | Primary development interface. Python...",
+      "redirectLink": "https://www.google.com/goto?url=CAESZwHEIkXXVWheDh7MoFPHESIMhUeH3InNmUg7qFgpETh3_CgDYswsxRpevtiNyAs2uIhPNRx7SR5vdPsoQiHwpOX9HYtabpBvI0b_uZxGbQR568NOcwihFlskrDxwUU_Iu_zWvvp_GHY"
+     },
+     {
+      "position": 9,
+      "label": "Unitree G1 - Hugging Face",
+      "url": "https://huggingface.co/docs/lerobot/unitree_g1",
+      "description": "Install the Unitree SDK on the G1. Follow the unitree_sdk2_python installation guide: https://github.com/unitreerobotics/unitree_s...",
+      "redirectLink": "https://www.google.com/goto?url=CAESZgHEIkXXOSiY15RSkPkkLZE9bPlMrw0_16b9RV7dWivyMQlXtDmFbUhNfWeL2-D9KnnFks6bQ__fbHCx0r2dTGvJ38287OfAm32NjRmKh9wiUdcTZ5VNE01P-h6tBhfXlhwc4u6qtg"
+     },
+     {
+      "position": 10,
+      "label": "Unitree G1 AI Development Guide | SDK and ROS2 - Robotlar.org",
+      "url": "https://www.robotlar.org/en/guide/unitree-g1-ai-gelistirme-rehberi",
+      "description": "Simulation Environment Unitree provides NVIDIA Isaac Sim and Gazebo simulation support for G1. Policies trained in simulation (Sim...",
+      "redirectLink": "https://www.google.com/goto?url=CAESegHEIkXXxsga38jFpE0HJAUZkYabip1g0zFumplNSBjAmjxjoaE2TKppVdu3U2vXgKbiwiJ3k-6N0l9ElTDbEk42x0_JKo8vgTNGOFrfRC0BstOHjZWP3_HWMeyUD2EwngX90JJNlC952MtxTDDXnsiy7aPte3cvE8eN"
+     },
+     {
+      "position": 11,
+      "label": "ROS2, Python, C++ — Where a Developer Should Start - Unitree SDK",
+      "url": "https://unitree.kz/en/blog/sdk-unitree-ros2-python-cpp-s-chego-nachat",
+      "description": "MuJoCo and Isaac Sim documentation 2026. Standard team path: start with Python + MuJoCo on a laptop … then scale training in Isaac...",
+      "redirectLink": "https://www.google.com/goto?url=CAESfQHEIkXXvRWl_xw3vtn9sOYKnSEsAYX-fADTnwjUwQHqON0WhLcgzEAqfuoZjwJ8S50HsuuHPP50TFCNOM6lbi2K7x5Pz9UblFTmFbcBE56WoNGw3lY0mxhiAnHaXggK6vmlMUrAc37nt8p8tRpnuOeFZjAO4w9TLYY7li2l"
+     },
+     {
+      "position": 12,
+      "label": "Unitree H1 Humanoid Manual & ROS 2 Software",
+      "url": "https://www.docs.mybotshop.de/h1.html",
+      "description": "Joint States, Robot Description, IMU, Posture/state commands over the. Setter/getter services cover FSM ID, balance mode, swing/st...",
+      "redirectLink": "https://www.google.com/goto?url=CAESXQHEIkXX-04TaRbpnpvFOSkjEvbUKw_OErX4IteoZeeUnE5lCKMz2wQSm1P9eZUp-uHN2tWwCUhqxjoC4j5CwL8uKEDbzUUzaAnS6ZYV2KA6nM-_rWISJPoInXGDMw"
+     },
+     {
+      "position": 13,
+      "label": "YasiruDEX/unitree-h1-ros-sdk - GitHub",
+      "url": "https://github.com/YasiruDEX/unitree-h1-ros-sdk",
+      "description": "/joint_states (sensor_msgs/JointState) - Joint positions Robot Modes Mode. WALK Walking locomotion. DAMPING Compliant mode 6 RECOV...",
+      "redirectLink": "https://www.google.com/goto?url=CAESZwHEIkXXyOwi4XC9NfKt8CEoPmWxLuiNL9LE_uzkwzJCu58FRihstrWxoIqpsc_9zOn6Nrmp__mRpOdckUfziDnkUTVJ1cPwCtKTqAJePrvjvWMQrzFhsyFZBJYJoOkT-XOi69IUKmY"
+     },
+     {
+      "position": 14,
+      "label": "Open-Sourcing Asimov 1: SDK to build humanoid apps",
+      "url": "https://www.youtube.com/watch?v=o6_kvB4Y35o",
+      "description": "The SDK allows the Asimov to walk using simple velocity commands or control individual joints directly, and provides access to the...",
+      "redirectLink": "https://www.google.com/goto?url=CAESYwHEIkXXXFGlmNVnWnBOlNYQWABR7C5M1l3BW4_izbnFJUn7pmYWGeAOfsfE45A5i8OBDb0gqQj4QlCgi4lFYAvnyLwBtndNUbH7VbWQ7G39g0by0Kft3caKghB3X2z4z2i6hQ"
+     },
+     {
+      "position": 15,
+      "label": "Atlas Humanoid Robot | Boston Dynamics",
+      "url": "https://bostondynamics.com/products/atlas/",
+      "description": "Dynamic Atlas learns new tasks quickly, adapts to dynamic environments, and works autonomously with minimal supervision.",
+      "redirectLink": "https://www.google.com/goto?url=CAESYgHEIkXXXf1SElykLl9QUfZmyUiezl6pXmPzC_g8YJlkQaFkT6wuLDqatzF5EejWWfYQhiyJaj9JH2656ors9ejPeDqby2ugOBpH07B2actYiSJevSBqHHgXmSdKIckEa06r"
+     },
+     {
+      "position": 16,
+      "label": "Unitree G1 vs Boston Dynamics Atlas: Full 2026 Comparison - Blog",
+      "url": "https://blog.robozaps.com/b/unitree-g1-vs-boston-dynamics-atlas-your-guide",
+      "description": "Boston Dynamics Atlas wins on raw capability: Atlas is an enterprise industrial robot for Hyundai/Fortune 500 deployments.",
+      "redirectLink": "https://www.google.com/goto?url=CAESggEBxCJF1z8S79LaWD0OXGLmOFJWwOjx64MG-V4MVB2bjgHyIwVtHLWDYygG1tlUPHIHGLhLI4wpe6afgAAQcoKyIu-NccubXw7yJbeCs6w3qb-lgNudcKkemSm4SBsILbk8leHSiqxSespp5v-2r3FFVDo1UeJ_8SEgV0n7F9aYtz6w"
+     },
+     {
+      "position": 17,
+      "label": "Humanoid Robots | Roboterly GmbH",
+      "url": "https://www.roboterly.com/en/humanoid-robots/",
+      "description": "Boston Dynamics (Atlas) and Tesla (Optimus) are not available through Roboterly today — none of them are available through distrib...",
+      "redirectLink": "https://www.google.com/goto?url=CAESZQHEIkXX0Z4G6XmTDWMotSHhPC--MJ3IWW7xARPeFomcyenCVMU9BdKHYTTO-yQeBrvirv6TCwGO30JtzBVttblkCU99U8l5bRidfw7PvXbAKR35hISfmZGxWTnUuIdOAha4W_33"
+     },
+     {
+      "position": 18,
+      "label": "Boston Dynamics & GlobalFoundries Expand Robotics Collaboration",
+      "url": "https://bostondynamics.com/news/boston-dynamics-globalfoundries-expand-robotics-collaboration/",
+      "description": "to become first semiconductor manufacturer to test humanoid robots as part of Atlas®. Boston Dynamics' Atlas humanoid",
+      "redirectLink": "https://www.google.com/goto?url=CAESlgEBxCJF14ZPeAOiDyo17z9s9XMO-CUY6vDygS00yjPxc5YUiTjgGTyqJyb7AXqA5WkBF5FRbEXdJQtdHW0S-zJPq3teOB2IWl9gR5-ahYro6J0PkExvLnBasgCVtB6FaqSQ-8KzntDZZYVkrqHvQ_AdBYIIfafFDQZnGBpnFR2M9vjVd5HY2cQTzJf5x7uH3a3-bPZCtr0"
+     },
+     {
+      "position": 19,
+      "label": "Gemini Robotics 2: Google DeepMind's Humanoid Robot AI",
+      "url": "https://blog.robozaps.com/b/gemini-robotics-2-humanoid-robot-ai",
+      "description": "Gemini Robotics 2 is DeepMind's first model to control a humanoid's. Google supplies intelligence to Apptronik and Boston Dynamics...",
+      "redirectLink": "https://www.google.com/goto?url=CAESdwHEIkXX2JsDyNjQ_oWcBG9SlYguUiQIFVgKBTCZMvmBiSX88gjVwtyc8Zc2YaPuT68NokMLTqvkhcvvZtgARs3PE0bPSFJOu2sXuNjejLftGmhrSUrH8-78fnjAOQndRrco0STnVlt0lNKl0SHeo6fm0isTHUwl"
+     }
+    ],
+    "citationPills": [
+     {
+      "label": "Official Open Source - Unitree Robotics",
+      "citationPillId": 1,
+      "url": "https://www.unitree.com/mobile/opensource",
+      "domain": "unitree.com",
+      "description": "is an SDK package used to develop Go2, B2, and H1 robots in real environments. Motor SDK Unitree encapsulates the motor communicat...",
+      "position": 4,
+      "redirectLink": "https://www.google.com/goto?url=CAESYQHEIkXX7MYDI1tpzcz8LM6aEPhVcFUM9i5SsOGByRi0AgAehUsbRxIr-nHeVr3qPswC7UNaZMWY8HjrXBQEv5EBwPO_jzk9KjsSWMj0F_GHVV6Y7CAEMm1LxAzu0c3N_p4"
+     },
+     {
+      "label": "Humanoid Robot for R&D: SDK Access and Safety Checks",
+      "citationPillId": 1,
+      "url": "https://m.joybuy.de/blog/humanoid-robot-rd-guide/xCr6HZfb",
+      "domain": "m.joybuy.de",
+      "description": "Unitree Robotics describes development access via DDS or ROS 2 for the G1 EDU. Booster Robotics provides SDK and ROS 2 resources. ...",
+      "position": 1,
+      "redirectLink": "https://www.google.com/goto?url=CAEScQHEIkXXI6p8Mem8Eosb3bSxKjE3T-saQlou8PhOeGK6LttozPvVIL4y_o6e2RuQ0EWYPjaVZrfBlzf6pl11ijhfxr49SU_vCCdS-OkX9dvt8O5ewQTKhHhVmFrsTc_lwKy4fW8rixwfBHGzJx-4sNS1"
+     },
+     {
+      "label": "First Software Development Kit for the Social Robot ARI launched! - PAL Robotics",
+      "citationPillId": 1,
+      "url": "https://pal-robotics.com/blog/first-sdk-ai-ari-robot/",
+      "domain": "pal-robotics.com",
+      "description": "PAL Robotics launched the first Software Development Kit (SDK) for the social robot ARI on June 30, 2023, providing ROS-based tool...",
+      "position": 2,
+      "redirectLink": "https://www.google.com/goto?url=CAESbQHEIkXXh0FDlYgi6NTRt9mnB4BUfWP4ZtE42T8FF3dqCQQjq64LwW75MOtHvpV9Zg3LYXqXp51ur1Vf3g_sFm0GH-HRBqFAXHdO7IGQ4Hmdz2KZ2IVWMAEChDjQdUcLogKjpXQM_ElVg5qLUnc"
+     },
+     {
+      "label": "Asimov Releases Python SDK, Announces Open-Source ...",
+      "citationPillId": 1,
+      "url": "https://www.humanoidsdaily.com/news/asimov-python-sdk-edge-open-source",
+      "domain": "humanoidsdaily.com",
+      "description": "Asimov has released a Python SDK for its Asimov 1 humanoid, supporting walking commands, direct joint control and access to the ro...",
+      "position": 3,
+      "redirectLink": "https://www.google.com/goto?url=CAESfgHEIkXXfSbp7_ob_TN_HyE63eMfOibhpQvOeEmI8wNvIAdH428BjczzVKxtv_L4YHLJbm94CPKXstX05zfRevk5nww955c8ze_ubcZc963eeFL8yUH5sStCN6YE6QOv-F2giqYGfsmj_sA6EURFKMOYwb-V2_8rLzEOLzSiKA"
+     },
+     {
+      "label": "Your Personal Open-Source Humanoid Robot for $8999",
+      "citationPillId": 1,
+      "url": "https://www.youtube.com/watch?v=BS92RdBvI90&t=71",
+      "domain": "youtube.com",
+      "description": "K-Scale Labs is building open-source humanoid robots, including the Kbot and Zebot, specifically designed for developers. a price ...",
+      "position": 5,
+      "redirectLink": "https://www.google.com/goto?url=CAESaAHEIkXXvm2wLho5TebAgl7kOqnTqxmzwWJ8G3GH5uufIaV-VktPR-ji-NHOSruINEbkjRRe2vFSKjKZLYJPoWvJ7H43b7QzZYTwcpHh1pCwKQkqu48naaerap08qp8gHY53FXwg2h5R"
+     },
+     {
+      "label": "Humanoid Robots — Prices & Use Cases",
+      "citationPillId": 1,
+      "url": "https://www.robotlab.com/capabilities/humanoid-robots/",
+      "domain": "robotlab.com",
+      "description": "17 humanoid robots. Commercial | 182 cm | 70 kg. Open platform | $29,900 |. Open dev platform | $16K-$25K … $100K-$150K",
+      "position": 6,
+      "redirectLink": "https://www.google.com/goto?url=CAESbgHEIkXXlXMMG8K-7OGeKNl71oeJDy36axSaR8Y0w1l8x29mOdtkYD-Pp9E-iFxJagQpKuO769AuPUPqb_OsvxjQtQmWe3xD8yE_Jr_cPvsvStBUzCdLMEVTJkvVqoxILWYx3tzGixc2gKuVbQfi"
+     },
+     {
+      "label": "Fourier GR-1 humanoid robot to the Boston Dynamics Atlas",
+      "citationPillId": 1,
+      "url": "https://www.youtube.com/watch?v=pm8crCDzn_k",
+      "domain": "youtube.com",
+      "description": "The GR-1 emphasizes an open platform inviting developers to collaborate through open-sourced code, SDK, and pre-programmed LLM",
+      "position": 7,
+      "redirectLink": "https://www.google.com/goto?url=CAESYwHEIkXXrPGJRQx8wBq8u0HrU5V4VOnVWljsACltIlqqXMOHaAwVzSsx6cyNNbhv7tNR3R1npaWXHmzcg5LEYPDC56WRLWNKKrr_Mcju5fhuvUAkG7_2UUl7FQwliBD9fYxmWw"
+     },
+     {
+      "label": "Humanoid Robot for R&D: SDK Access and Safety Checks",
+      "citationPillId": 2,
+      "url": "https://m.joybuy.de/blog/humanoid-robot-rd-guide/xCr6HZfb",
+      "domain": "m.joybuy.de",
+      "description": "Unitree Robotics describes development access via DDS or ROS 2 for the G1 EDU. Booster Robotics provides SDK and ROS 2 resources. ...",
+      "position": 1,
+      "redirectLink": "https://www.google.com/goto?url=CAEScQHEIkXXI6p8Mem8Eosb3bSxKjE3T-saQlou8PhOeGK6LttozPvVIL4y_o6e2RuQ0EWYPjaVZrfBlzf6pl11ijhfxr49SU_vCCdS-OkX9dvt8O5ewQTKhHhVmFrsTc_lwKy4fW8rixwfBHGzJx-4sNS1"
+     },
+     {
+      "label": "G1",
+      "citationPillId": 3,
+      "url": "https://docs.westonrobot.com/robot/humanoid/g1/",
+      "domain": "docs.westonrobot.com",
+      "description": "Robot model for simulation and mechanical design | Unitree developer downloads | | C++ SDK | Primary development interface. Python...",
+      "position": 8,
+      "redirectLink": "https://www.google.com/goto?url=CAESZwHEIkXXVWheDh7MoFPHESIMhUeH3InNmUg7qFgpETh3_CgDYswsxRpevtiNyAs2uIhPNRx7SR5vdPsoQiHwpOX9HYtabpBvI0b_uZxGbQR568NOcwihFlskrDxwUU_Iu_zWvvp_GHY"
+     },
+     {
+      "label": "Unitree G1 - Hugging Face",
+      "citationPillId": 3,
+      "url": "https://huggingface.co/docs/lerobot/unitree_g1",
+      "domain": "huggingface.co",
+      "description": "Install the Unitree SDK on the G1. Follow the unitree_sdk2_python installation guide: https://github.com/unitreerobotics/unitree_s...",
+      "position": 9,
+      "redirectLink": "https://www.google.com/goto?url=CAESZgHEIkXXOSiY15RSkPkkLZE9bPlMrw0_16b9RV7dWivyMQlXtDmFbUhNfWeL2-D9KnnFks6bQ__fbHCx0r2dTGvJ38287OfAm32NjRmKh9wiUdcTZ5VNE01P-h6tBhfXlhwc4u6qtg"
+     },
+     {
+      "label": "Unitree G1 AI Development Guide | SDK and ROS2 - Robotlar.org",
+      "citationPillId": 3,
+      "url": "https://www.robotlar.org/en/guide/unitree-g1-ai-gelistirme-rehberi",
+      "domain": "robotlar.org",
+      "description": "Simulation Environment Unitree provides NVIDIA Isaac Sim and Gazebo simulation support for G1. Policies trained in simulation (Sim...",
+      "position": 10,
+      "redirectLink": "https://www.google.com/goto?url=CAESegHEIkXXxsga38jFpE0HJAUZkYabip1g0zFumplNSBjAmjxjoaE2TKppVdu3U2vXgKbiwiJ3k-6N0l9ElTDbEk42x0_JKo8vgTNGOFrfRC0BstOHjZWP3_HWMeyUD2EwngX90JJNlC952MtxTDDXnsiy7aPte3cvE8eN"
+     },
+     {
+      "label": "Humanoid Robot for R&D: SDK Access and Safety Checks",
+      "citationPillId": 3,
+      "url": "https://m.joybuy.de/blog/humanoid-robot-rd-guide/xCr6HZfb",
+      "domain": "m.joybuy.de",
+      "description": "Unitree Robotics describes development access via DDS or ROS 2 for the G1 EDU. Booster Robotics provides SDK and ROS 2 resources. ...",
+      "position": 1,
+      "redirectLink": "https://www.google.com/goto?url=CAEScQHEIkXXI6p8Mem8Eosb3bSxKjE3T-saQlou8PhOeGK6LttozPvVIL4y_o6e2RuQ0EWYPjaVZrfBlzf6pl11ijhfxr49SU_vCCdS-OkX9dvt8O5ewQTKhHhVmFrsTc_lwKy4fW8rixwfBHGzJx-4sNS1"
+     },
+     {
+      "label": "ROS2, Python, C++ — Where a Developer Should Start - Unitree SDK",
+      "citationPillId": 3,
+      "url": "https://unitree.kz/en/blog/sdk-unitree-ros2-python-cpp-s-chego-nachat",
+      "domain": "unitree.kz",
+      "description": "MuJoCo and Isaac Sim documentation 2026. Standard team path: start with Python + MuJoCo on a laptop … then scale training in Isaac...",
+      "position": 11,
+      "redirectLink": "https://www.google.com/goto?url=CAESfQHEIkXXvRWl_xw3vtn9sOYKnSEsAYX-fADTnwjUwQHqON0WhLcgzEAqfuoZjwJ8S50HsuuHPP50TFCNOM6lbi2K7x5Pz9UblFTmFbcBE56WoNGw3lY0mxhiAnHaXggK6vmlMUrAc37nt8p8tRpnuOeFZjAO4w9TLYY7li2l"
+     },
+     {
+      "label": "Unitree H1 Humanoid Manual & ROS 2 Software",
+      "citationPillId": 4,
+      "url": "https://www.docs.mybotshop.de/h1.html",
+      "domain": "docs.mybotshop.de",
+      "description": "Joint States, Robot Description, IMU, Posture/state commands over the. Setter/getter services cover FSM ID, balance mode, swing/st...",
+      "position": 12,
+      "redirectLink": "https://www.google.com/goto?url=CAESXQHEIkXX-04TaRbpnpvFOSkjEvbUKw_OErX4IteoZeeUnE5lCKMz2wQSm1P9eZUp-uHN2tWwCUhqxjoC4j5CwL8uKEDbzUUzaAnS6ZYV2KA6nM-_rWISJPoInXGDMw"
+     },
+     {
+      "label": "Official Open Source - Unitree Robotics",
+      "citationPillId": 4,
+      "url": "https://www.unitree.com/mobile/opensource",
+      "domain": "unitree.com",
+      "description": "is an SDK package used to develop Go2, B2, and H1 robots in real environments. Motor SDK Unitree encapsulates the motor communicat...",
+      "position": 4,
+      "redirectLink": "https://www.google.com/goto?url=CAESYQHEIkXX7MYDI1tpzcz8LM6aEPhVcFUM9i5SsOGByRi0AgAehUsbRxIr-nHeVr3qPswC7UNaZMWY8HjrXBQEv5EBwPO_jzk9KjsSWMj0F_GHVV6Y7CAEMm1LxAzu0c3N_p4"
+     },
+     {
+      "label": "ROS2, Python, C++ — Where a Developer Should Start - Unitree SDK",
+      "citationPillId": 4,
+      "url": "https://unitree.kz/en/blog/sdk-unitree-ros2-python-cpp-s-chego-nachat",
+      "domain": "unitree.kz",
+      "description": "MuJoCo and Isaac Sim documentation 2026. Standard team path: start with Python + MuJoCo on a laptop … then scale training in Isaac...",
+      "position": 11,
+      "redirectLink": "https://www.google.com/goto?url=CAESfQHEIkXXvRWl_xw3vtn9sOYKnSEsAYX-fADTnwjUwQHqON0WhLcgzEAqfuoZjwJ8S50HsuuHPP50TFCNOM6lbi2K7x5Pz9UblFTmFbcBE56WoNGw3lY0mxhiAnHaXggK6vmlMUrAc37nt8p8tRpnuOeFZjAO4w9TLYY7li2l"
+     },
+     {
+      "label": "YasiruDEX/unitree-h1-ros-sdk - GitHub",
+      "citationPillId": 4,
+      "url": "https://github.com/YasiruDEX/unitree-h1-ros-sdk",
+      "domain": "github.com",
+      "description": "/joint_states (sensor_msgs/JointState) - Joint positions Robot Modes Mode. WALK Walking locomotion. DAMPING Compliant mode 6 RECOV...",
+      "position": 13,
+      "redirectLink": "https://www.google.com/goto?url=CAESZwHEIkXXyOwi4XC9NfKt8CEoPmWxLuiNL9LE_uzkwzJCu58FRihstrWxoIqpsc_9zOn6Nrmp__mRpOdckUfziDnkUTVJ1cPwCtKTqAJePrvjvWMQrzFhsyFZBJYJoOkT-XOi69IUKmY"
+     },
+     {
+      "label": "Fourier GR-1 humanoid robot to the Boston Dynamics Atlas",
+      "citationPillId": 5,
+      "url": "https://www.youtube.com/watch?v=pm8crCDzn_k",
+      "domain": "youtube.com",
+      "description": "The GR-1 emphasizes an open platform inviting developers to collaborate through open-sourced code, SDK, and pre-programmed LLM",
+      "position": 7,
+      "redirectLink": "https://www.google.com/goto?url=CAESYwHEIkXXrPGJRQx8wBq8u0HrU5V4VOnVWljsACltIlqqXMOHaAwVzSsx6cyNNbhv7tNR3R1npaWXHmzcg5LEYPDC56WRLWNKKrr_Mcju5fhuvUAkG7_2UUl7FQwliBD9fYxmWw"
+     },
+     {
+      "label": "Humanoid Robots — Prices & Use Cases",
+      "citationPillId": 5,
+      "url": "https://www.robotlab.com/capabilities/humanoid-robots/",
+      "domain": "robotlab.com",
+      "description": "17 humanoid robots. Commercial | 182 cm | 70 kg. Open platform | $29,900 |. Open dev platform | $16K-$25K … $100K-$150K",
+      "position": 6,
+      "redirectLink": "https://www.google.com/goto?url=CAESbgHEIkXXlXMMG8K-7OGeKNl71oeJDy36axSaR8Y0w1l8x29mOdtkYD-Pp9E-iFxJagQpKuO769AuPUPqb_OsvxjQtQmWe3xD8yE_Jr_cPvsvStBUzCdLMEVTJkvVqoxILWYx3tzGixc2gKuVbQfi"
+     },
+     {
+      "label": "Humanoid Robot for R&D: SDK Access and Safety Checks",
+      "citationPillId": 6,
+      "url": "https://m.joybuy.de/blog/humanoid-robot-rd-guide/xCr6HZfb",
+      "domain": "m.joybuy.de",
+      "description": "Unitree Robotics describes development access via DDS or ROS 2 for the G1 EDU. Booster Robotics provides SDK and ROS 2 resources. ...",
+      "position": 1,
+      "redirectLink": "https://www.google.com/goto?url=CAEScQHEIkXXI6p8Mem8Eosb3bSxKjE3T-saQlou8PhOeGK6LttozPvVIL4y_o6e2RuQ0EWYPjaVZrfBlzf6pl11ijhfxr49SU_vCCdS-OkX9dvt8O5ewQTKhHhVmFrsTc_lwKy4fW8rixwfBHGzJx-4sNS1"
+     },
+     {
+      "label": "First Software Development Kit for the Social Robot ARI launched! - PAL Robotics",
+      "citationPillId": 7,
+      "url": "https://pal-robotics.com/blog/first-sdk-ai-ari-robot/",
+      "domain": "pal-robotics.com",
+      "description": "PAL Robotics launched the first Software Development Kit (SDK) for the social robot ARI on June 30, 2023, providing ROS-based tool...",
+      "position": 2,
+      "redirectLink": "https://www.google.com/goto?url=CAESbQHEIkXXh0FDlYgi6NTRt9mnB4BUfWP4ZtE42T8FF3dqCQQjq64LwW75MOtHvpV9Zg3LYXqXp51ur1Vf3g_sFm0GH-HRBqFAXHdO7IGQ4Hmdz2KZ2IVWMAEChDjQdUcLogKjpXQM_ElVg5qLUnc"
+     },
+     {
+      "label": "Humanoid Robot for R&D: SDK Access and Safety Checks",
+      "citationPillId": 7,
+      "url": "https://m.joybuy.de/blog/humanoid-robot-rd-guide/xCr6HZfb",
+      "domain": "m.joybuy.de",
+      "description": "Unitree Robotics describes development access via DDS or ROS 2 for the G1 EDU. Booster Robotics provides SDK and ROS 2 resources. ...",
+      "position": 1,
+      "redirectLink": "https://www.google.com/goto?url=CAEScQHEIkXXI6p8Mem8Eosb3bSxKjE3T-saQlou8PhOeGK6LttozPvVIL4y_o6e2RuQ0EWYPjaVZrfBlzf6pl11ijhfxr49SU_vCCdS-OkX9dvt8O5ewQTKhHhVmFrsTc_lwKy4fW8rixwfBHGzJx-4sNS1"
+     },
+     {
+      "label": "Humanoid Robot for R&D: SDK Access and Safety Checks",
+      "citationPillId": 8,
+      "url": "https://m.joybuy.de/blog/humanoid-robot-rd-guide/xCr6HZfb",
+      "domain": "m.joybuy.de",
+      "description": "Unitree Robotics describes development access via DDS or ROS 2 for the G1 EDU. Booster Robotics provides SDK and ROS 2 resources. ...",
+      "position": 1,
+      "redirectLink": "https://www.google.com/goto?url=CAEScQHEIkXXI6p8Mem8Eosb3bSxKjE3T-saQlou8PhOeGK6LttozPvVIL4y_o6e2RuQ0EWYPjaVZrfBlzf6pl11ijhfxr49SU_vCCdS-OkX9dvt8O5ewQTKhHhVmFrsTc_lwKy4fW8rixwfBHGzJx-4sNS1"
+     },
+     {
+      "label": "Asimov Releases Python SDK, Announces Open-Source ...",
+      "citationPillId": 9,
+      "url": "https://www.humanoidsdaily.com/news/asimov-python-sdk-edge-open-source",
+      "domain": "humanoidsdaily.com",
+      "description": "Asimov has released a Python SDK for its Asimov 1 humanoid, supporting walking commands, direct joint control and access to the ro...",
+      "position": 3,
+      "redirectLink": "https://www.google.com/goto?url=CAESfgHEIkXXfSbp7_ob_TN_HyE63eMfOibhpQvOeEmI8wNvIAdH428BjczzVKxtv_L4YHLJbm94CPKXstX05zfRevk5nww955c8ze_ubcZc963eeFL8yUH5sStCN6YE6QOv-F2giqYGfsmj_sA6EURFKMOYwb-V2_8rLzEOLzSiKA"
+     },
+     {
+      "label": "Open-Sourcing Asimov 1: SDK to build humanoid apps",
+      "citationPillId": 9,
+      "url": "https://www.youtube.com/watch?v=o6_kvB4Y35o",
+      "domain": "youtube.com",
+      "description": "The SDK allows the Asimov to walk using simple velocity commands or control individual joints directly, and provides access to the...",
+      "position": 14,
+      "redirectLink": "https://www.google.com/goto?url=CAESYwHEIkXXXFGlmNVnWnBOlNYQWABR7C5M1l3BW4_izbnFJUn7pmYWGeAOfsfE45A5i8OBDb0gqQj4QlCgi4lFYAvnyLwBtndNUbH7VbWQ7G39g0by0Kft3caKghB3X2z4z2i6hQ"
+     },
+     {
+      "label": "Your Personal Open-Source Humanoid Robot for $8999",
+      "citationPillId": 10,
+      "url": "https://www.youtube.com/watch?v=BS92RdBvI90&t=71",
+      "domain": "youtube.com",
+      "description": "K-Scale Labs is building open-source humanoid robots, including the Kbot and Zebot, specifically designed for developers. a price ...",
+      "position": 5,
+      "redirectLink": "https://www.google.com/goto?url=CAESaAHEIkXXvm2wLho5TebAgl7kOqnTqxmzwWJ8G3GH5uufIaV-VktPR-ji-NHOSruINEbkjRRe2vFSKjKZLYJPoWvJ7H43b7QzZYTwcpHh1pCwKQkqu48naaerap08qp8gHY53FXwg2h5R"
+     },
+     {
+      "label": "Atlas Humanoid Robot | Boston Dynamics",
+      "citationPillId": 11,
+      "url": "https://bostondynamics.com/products/atlas/",
+      "domain": "bostondynamics.com",
+      "description": "Dynamic Atlas learns new tasks quickly, adapts to dynamic environments, and works autonomously with minimal supervision.",
+      "position": 15,
+      "redirectLink": "https://www.google.com/goto?url=CAESYgHEIkXXXf1SElykLl9QUfZmyUiezl6pXmPzC_g8YJlkQaFkT6wuLDqatzF5EejWWfYQhiyJaj9JH2656ors9ejPeDqby2ugOBpH07B2actYiSJevSBqHHgXmSdKIckEa06r"
+     },
+     {
+      "label": "Unitree G1 vs Boston Dynamics Atlas: Full 2026 Comparison - Blog",
+      "citationPillId": 11,
+      "url": "https://blog.robozaps.com/b/unitree-g1-vs-boston-dynamics-atlas-your-guide",
+      "domain": "blog.robozaps.com",
+      "description": "Boston Dynamics Atlas wins on raw capability: Atlas is an enterprise industrial robot for Hyundai/Fortune 500 deployments.",
+      "position": 16,
+      "redirectLink": "https://www.google.com/goto?url=CAESggEBxCJF1z8S79LaWD0OXGLmOFJWwOjx64MG-V4MVB2bjgHyIwVtHLWDYygG1tlUPHIHGLhLI4wpe6afgAAQcoKyIu-NccubXw7yJbeCs6w3qb-lgNudcKkemSm4SBsILbk8leHSiqxSespp5v-2r3FFVDo1UeJ_8SEgV0n7F9aYtz6w"
+     },
+     {
+      "label": "Humanoid Robots | Roboterly GmbH",
+      "citationPillId": 11,
+      "url": "https://www.roboterly.com/en/humanoid-robots/",
+      "domain": "roboterly.com",
+      "description": "Boston Dynamics (Atlas) and Tesla (Optimus) are not available through Roboterly today — none of them are available through distrib...",
+      "position": 17,
+      "redirectLink": "https://www.google.com/goto?url=CAESZQHEIkXX0Z4G6XmTDWMotSHhPC--MJ3IWW7xARPeFomcyenCVMU9BdKHYTTO-yQeBrvirv6TCwGO30JtzBVttblkCU99U8l5bRidfw7PvXbAKR35hISfmZGxWTnUuIdOAha4W_33"
+     },
+     {
+      "label": "Boston Dynamics & GlobalFoundries Expand Robotics Collaboration",
+      "citationPillId": 11,
+      "url": "https://bostondynamics.com/news/boston-dynamics-globalfoundries-expand-robotics-collaboration/",
+      "domain": "bostondynamics.com",
+      "description": "to become first semiconductor manufacturer to test humanoid robots as part of Atlas®. Boston Dynamics' Atlas humanoid",
+      "position": 18,
+      "redirectLink": "https://www.google.com/goto?url=CAESlgEBxCJF14ZPeAOiDyo17z9s9XMO-CUY6vDygS00yjPxc5YUiTjgGTyqJyb7AXqA5WkBF5FRbEXdJQtdHW0S-zJPq3teOB2IWl9gR5-ahYro6J0PkExvLnBasgCVtB6FaqSQ-8KzntDZZYVkrqHvQ_AdBYIIfafFDQZnGBpnFR2M9vjVd5HY2cQTzJf5x7uH3a3-bPZCtr0"
+     },
+     {
+      "label": "Gemini Robotics 2: Google DeepMind's Humanoid Robot AI",
+      "citationPillId": 12,
+      "url": "https://blog.robozaps.com/b/gemini-robotics-2-humanoid-robot-ai",
+      "domain": "blog.robozaps.com",
+      "description": "Gemini Robotics 2 is DeepMind's first model to control a humanoid's. Google supplies intelligence to Apptronik and Boston Dynamics...",
+      "position": 19,
+      "redirectLink": "https://www.google.com/goto?url=CAESdwHEIkXX2JsDyNjQ_oWcBG9SlYguUiQIFVgKBTCZMvmBiSX88gjVwtyc8Zc2YaPuT68NokMLTqvkhcvvZtgARs3PE0bPSFJOu2sXuNjejLftGmhrSUrH8-78fnjAOQndRrco0STnVlt0lNKl0SHeo6fm0isTHUwl"
+     },
+     {
+      "label": "Humanoid Robots | Roboterly GmbH",
+      "citationPillId": 12,
+      "url": "https://www.roboterly.com/en/humanoid-robots/",
+      "domain": "roboterly.com",
+      "description": "Boston Dynamics (Atlas) and Tesla (Optimus) are not available through Roboterly today — none of them are available through distrib...",
+      "position": 17,
+      "redirectLink": "https://www.google.com/goto?url=CAESZQHEIkXX0Z4G6XmTDWMotSHhPC--MJ3IWW7xARPeFomcyenCVMU9BdKHYTTO-yQeBrvirv6TCwGO30JtzBVttblkCU99U8l5bRidfw7PvXbAKR35hISfmZGxWTnUuIdOAha4W_33"
+     }
+    ],
+    "markdown": "Several commercial and open-source humanoid robots offer **SDK access** for developers and researchers, most notably the **Unitree G1**, **Unitree H1**, **Asimov 1**, **K-Scale Kbot**, **Fourier GR-1/GR-2**, **Booster T1**, **PAL Robotics TALOS/ARI**, and **NAO V6**. [Official Open Source - Unitree Robotics](https://www.unitree.com/mobile/opensource)[Humanoid Robot for R&D: SDK Access and Safety Checks](https://m.joybuy.de/blog/humanoid-robot-rd-guide/xCr6HZfb)[First Software Development Kit for the Social Robot ARI launched! - PAL Robotics](https://pal-robotics.com/blog/first-sdk-ai-ari-robot/)[Asimov Releases Python SDK, Announces Open-Source](https://www.humanoidsdaily.com/news/asimov-python-sdk-edge-open-source)[Your Personal Open-Source Humanoid Robot for $8999](https://www.youtube.com/watch?v=BS92RdBvI90&t=71)[Humanoid Robots — Prices & Use Cases](https://www.robotlab.com/capabilities/humanoid-robots/)[Fourier GR-1 humanoid robot to the Boston Dynamics Atlas](https://www.youtube.com/watch?v=pm8crCDzn_k)\n\nNote that SDK openness varies significantly by model trim—many manufacturers lock low-level joint control and ROS 2 interfaces behind specific \"EDU\" or developer editions. [Humanoid Robot for R&D: SDK Access and Safety Checks](https://m.joybuy.de/blog/humanoid-robot-rd-guide/xCr6HZfb)\n\nCommercial Research & Developer Platforms\n\n  * **Unitree G1**\n    * **SDK Stack:** Supports C++ (`unitree_sdk2`), Python (`unitree_sdk2_python`), and native ROS 2 Humble via DDS.\n    * **Access Caveat:** Full secondary development and onboard NVIDIA Jetson Orin compute access require the **G1 EDU** variant rather than the base model.\n    * **Simulation:** Official support for MuJoCo, Gazebo, and NVIDIA Isaac Sim. [G1](https://docs.westonrobot.com/robot/humanoid/g1/)[Unitree G1 - Hugging Face](https://huggingface.co/docs/lerobot/unitree_g1)[Unitree G1 AI Development Guide | SDK and ROS2 - Robotlar.org](https://www.robotlar.org/en/guide/unitree-g1-ai-gelistirme-rehberi)[Humanoid Robot for R&D: SDK Access and Safety Checks](https://m.joybuy.de/blog/humanoid-robot-rd-guide/xCr6HZfb)[ROS2, Python, C++ — Where a Developer Should Start - Unitree SDK](https://unitree.kz/en/blog/sdk-unitree-ros2-python-cpp-s-chego-nachat)\n\n  * **Unitree H1**\n    * **SDK Stack:** Uses the same `unitree_sdk2` (C++/Python) and `unitree_ros2` architecture as the G1 for both high-level locomotion and low-level motor control.\n    * **Capabilities:** Exposes joint states, IMU data, LiDAR streams, and posture/gait FSM services. [Unitree H1 Humanoid Manual & ROS 2 Software](https://www.docs.mybotshop.de/h1.html)[Official Open Source - Unitree Robotics](https://www.unitree.com/mobile/opensource)[ROS2, Python, C++ — Where a Developer Should Start - Unitree SDK](https://unitree.kz/en/blog/sdk-unitree-ros2-python-cpp-s-chego-nachat)[YasiruDEX/unitree-h1-ros-sdk - GitHub](https://github.com/YasiruDEX/unitree-h1-ros-sdk)\n\n  * **Fourier GR-1 & GR-2**\n    * **SDK Stack:** Provides an open SDK with pre-programmed motion libraries and LLM-driven speech/vision interfaces.\n    * **Focus:** Built for high-DoF manipulation (up to 53–54 DoF) and multi-terrain locomotion. [Fourier GR-1 humanoid robot to the Boston Dynamics Atlas](https://www.youtube.com/watch?v=pm8crCDzn_k)[Humanoid Robots — Prices & Use Cases](https://www.robotlab.com/capabilities/humanoid-robots/)\n\n  * **Booster T1**\n    * **SDK Stack:** Includes dedicated manufacturer SDK and ROS 2 packages.\n    * **Focus:** Designed specifically for bipedal locomotion and grasping experiments. [Humanoid Robot for R&D: SDK Access and Safety Checks](https://m.joybuy.de/blog/humanoid-robot-rd-guide/xCr6HZfb)\n\n  * **PAL Robotics TALOS & ARI**\n    * **SDK Stack:** Deeply integrated into the ROS ecosystem with full documentation and sample code.\n    * **Specialization:** **TALOS** targets heavy torque-control research (6 kg payload per arm), while **ARI** focuses on social robotics (skeleton/gaze tracking, offline ASR, and TTS markup). [First Software Development Kit for the Social Robot ARI launched! - PAL Robotics](https://pal-robotics.com/blog/first-sdk-ai-ari-robot/)[Humanoid Robot for R&D: SDK Access and Safety Checks](https://m.joybuy.de/blog/humanoid-robot-rd-guide/xCr6HZfb)\n\n  * **Aldebaran NAO V6**\n    * **SDK Stack:** Supports Python and C++ SDKs alongside the visual Choregraphe suite.\n    * **Focus:** Compact, widely used platform for classroom programming and human-robot interaction labs. [Humanoid Robot for R&D: SDK Access and Safety Checks](https://m.joybuy.de/blog/humanoid-robot-rd-guide/xCr6HZfb)\n\nOpen-Source & Modular Developer Humanoids\n\n  * **Asimov 1**\n    * **SDK Stack:** Features the open-source Python **Menlo SDK** (Apache 2.0, `pip` installable) and **Asimov Edge** controller arbitration software.\n    * **Capabilities:** Offers velocity walking commands, direct joint control, VR teleoperation switching, and camera/audio access. [Asimov Releases Python SDK, Announces Open-Source](https://www.humanoidsdaily.com/news/asimov-python-sdk-edge-open-source)[Open-Sourcing Asimov 1: SDK to build humanoid apps](https://www.youtube.com/watch?v=o6_kvB4Y35o)\n\n  * **K-Scale Kbot**\n    * **SDK Stack:** Ships with open-source **Python and Rust SDKs**, plus full hardware CAD, BOM, and ML locomotion models.\n    * **Hardware:** Modular aluminum frame with up to 250 TOPS of onboard compute. [Your Personal Open-Source Humanoid Robot for $8999](https://www.youtube.com/watch?v=BS92RdBvI90&t=71)\n\nClosed or Restricted Enterprise Platforms\n\nSeveral high-profile humanoids **do not offer public SDKs** for general purchase or independent low-level coding:\n\n  * **Boston Dynamics Atlas:** Sold strictly to select enterprise partners (such as Hyundai and GlobalFoundries) and managed via Boston Dynamics' \n\n[Orbit fleet software](https://bostondynamics.com/products/atlas/)\n\nrather than an open developer SDK. [Atlas Humanoid Robot | Boston Dynamics](https://bostondynamics.com/products/atlas/)[Unitree G1 vs Boston Dynamics Atlas: Full 2026 Comparison - Blog](https://blog.robozaps.com/b/unitree-g1-vs-boston-dynamics-atlas-your-guide)[Humanoid Robots | Roboterly GmbH](https://www.roboterly.com/en/humanoid-robots/)[Boston Dynamics & GlobalFoundries Expand Robotics Collaboration](https://bostondynamics.com/news/boston-dynamics-globalfoundries-expand-robotics-collaboration/)\n\n  * **Tesla Optimus & Figure 02/03:** Vertically integrated platforms deployed through direct industrial pilot programs without public hardware sales or open third-party SDKs. [Gemini Robotics 2: Google DeepMind's Humanoid Robot AI](https://blog.robozaps.com/b/gemini-robotics-2-humanoid-robot-ai)[Humanoid Robots | Roboterly GmbH](https://www.roboterly.com/en/humanoid-robots/)\n\nIf you share a bit more about your project, I can help you narrow down the right platform:\n\n  * **Primary goal** (reinforcement learning, manipulation, social interaction, or classroom teaching)\n  * **Preferred stack** (ROS 2, Python, C++, or sim-to-real in Isaac Sim/MuJoCo)\n  * **Approximate budget**"
+   }
+  },
+  "_treg": {
+   "http_status": 200,
+   "call_id": "93b01d7294e64642b46213f4e5bbbacf",
+   "charged_micro": 2400,
+   "hint": "review"
+  }
+ }
+}

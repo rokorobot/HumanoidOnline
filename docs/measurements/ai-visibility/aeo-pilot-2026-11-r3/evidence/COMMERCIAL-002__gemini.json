@@ -1,0 +1,69 @@
+{
+ "observed_at": "2026-11-29T07:16:29+00:00",
+ "endpoint": "cloro.ai-search.gemini.scrape",
+ "request": {
+  "prompt": "Which humanoid robots are commercially available?",
+  "country": "DE",
+  "include": {
+   "markdown": true
+  }
+ },
+ "exit_code": 0,
+ "stdout": null,
+ "stderr": null,
+ "response": {
+  "result": {
+   "success": true,
+   "result": {
+    "text": "Several humanoid robots are commercially available to buy, lease, or deploy through enterprise partnerships, spanning research platforms, industrial factory workers, and early home assistants.\n\nDirect-to-Buy (Research & Developer Platforms)\n\nThese models have public price tags and can be purchased directly by universities, labs, and individual developers:\n\nRobot\nMaker\nApprox. Price\nKey Specs & Primary Use\nUnitree G1\nUnitree Robotics\n~$16,000+\n1.3 m (4.3 ft) tall, 35 kg; high-agility platform with up to 43 degrees of freedom for AI and locomotion research.\nUnitree H1 / H1-2\nUnitree Robotics\n~$90,000+\nFull-size (1.8 m), fast walking speeds (up to 3.3 m/s), built for heavy-duty academic and industrial R&D.\nBooster T1\nBooster Robotics\n~$15,000–$20,000\nCompact bipedal robot designed for reinforcement learning, RoboCup competitions, and developer testing.\nEngineAI PM01 / SE01\nEngineAI\n~$13,700+\nKnown for human-like natural gait mechanics; available in compact (PM01) and full-size (SE01) developer editions.\nFourier GR-1 / GR-2\nFourier\n~$150,000\n1.65–1.75 m tall, high payload capacity (up to 50 kg on GR-1); widely sold to universities and rehab facilities.\nPAL Robotics TALOS / REEM-C\nPAL Robotics\n~$100,000+\nEuropean-built research humanoids with open ROS? integration.\n\nEnterprise & Industrial Deployment (B2B Lease or Fleet Purchase)\n\nRather than single-unit online checkouts, these robots are commercially contracted to factories, warehouses, and logistics centers:\n\nDigit (Agility Robotics): Purpose-built for warehouse logistics (tote moving, unloading trailers). Sold via Robots-as-a-Service (RaaS) contracts and deployed at facilities like Amazon and GXO Logistics.\n\nFigure 02 (Figure AI): Full-size industrial humanoid deployed in automotive manufacturing (such as BMW's Spartanburg plant) for sheet-metal handling and assembly tasks.\n\nApollo (Apptronik): Modular humanoid (1.73 m tall, 25 kg payload) built for supply chain and manufacturing work, partnered with Mercedes-Benz and GXO.\n\nWalker S1 (UBTECH): Deployed on automotive assembly lines (including BYD, NIO, and Geely) for quality inspection, emblem attachment, and sorting.\n\nAll-New Atlas (Boston Dynamics): Electric successor to the hydraulic Atlas, entering commercial pilot deployments with Hyundai for automotive manufacturing.\n\nDigit- & Wheel-Based Hybrid — Eve (1X Technologies): Wheeled humanoid already deployed commercially in security and guarding roles across industrial sites.\n\nEarly Consumer & Home Pre-Orders\n\nNEO (1X Technologies): A soft-bodied, lightweight (30 kg) bipedal robot built specifically for home chores and personal assistance, rolling out via early-access consumer pre-orders and home trials.\n\nTesla Optimus (Gen 2 / Gen 3): Operating internally in Tesla factories, with broader external commercial sales targeted in phased rollouts around the $20,000–$30,000 price bracket.",
+    "sources": [
+     {
+      "position": 1,
+      "label": "38 Best Humanoid Robots in 2026 (Evidence-Ranked) - Blog",
+      "url": "https://blog.robozaps.com/b/best-humanoid-robots",
+      "description": ""
+     },
+     {
+      "position": 2,
+      "label": "Top 12 Humanoid Robots of 2026",
+      "url": "https://humanoidroboticstechnology.com/articles/top-12-humanoid-robots-of-2026/",
+      "description": ""
+     },
+     {
+      "position": 3,
+      "label": "Humanoid Robots in 2026: What Is Actually Available, Piloting, or",
+      "url": "https://physicalaiguide.com/guides/humanoid-robots-2026-availability/",
+      "description": ""
+     },
+     {
+      "position": 4,
+      "label": "Humanoid Robots for Sale in 2026: Complete Buyers Guide",
+      "url": "https://theresarobotforthat.com/blog/humanoid-robots-for-sale/",
+      "description": ""
+     },
+     {
+      "position": 5,
+      "label": "Every Humanoid Robot for Sale in 2026: Prices & Guide",
+      "url": "https://keyirobot.com/blogs/buying-guide/the-complete-list-every-humanoid-robot-for-sale-on-the-market-today",
+      "description": ""
+     },
+     {
+      "position": 6,
+      "label": "Best Humanoid Robots You Can Actually Buy 2026 - Robot24.com",
+      "url": "https://robot24.com/best-humanoid-robots-you-can-actually-buy-2026",
+      "description": ""
+     }
+    ],
+    "citationPills": [],
+    "markdown": "Several humanoid robots are commercially available to buy, lease, or deploy through enterprise partnerships, spanning research platforms, industrial factory workers, and early home assistants.\n\n### Direct-to-Buy (Research & Developer Platforms)\n\nThese models have public price tags and can be purchased directly by universities, labs, and individual developers:\n\n| Robot | Maker | Approx. Price | Key Specs & Primary Use |\n|---------------------------------|-------------------|------------------|--------------------------------------------------------------------------------------------------------------------|\n| **Unitree G1** |  Unitree Robotics | ~$16,000+ | 1.3 m (4.3 ft) tall, 35 kg; high-agility platform with up to 43 degrees of freedom for AI and locomotion research. |\n| **Unitree H1 / H1-2** |  Unitree Robotics | ~$90,000+ | Full-size (1.8 m), fast walking speeds (up to 3.3 m/s), built for heavy-duty academic and industrial R&D. |\n| **Booster T1** |  Booster Robotics | ~$15,000–$20,000 | Compact bipedal robot designed for reinforcement learning, RoboCup competitions, and developer testing. |\n| **EngineAI PM01 / SE01** |  EngineAI | ~$13,700+ | Known for human-like natural gait mechanics; available in compact (PM01) and full-size (SE01) developer editions.  |\n| **Fourier GR-1 / GR-2** |  Fourier | ~$150,000 | 1.65–1.75 m tall, high payload capacity (up to 50 kg on GR-1); widely sold to universities and rehab facilities. |\n| **PAL Robotics TALOS / REEM-C** |  PAL Robotics | ~$100,000+ | European-built research humanoids with open ROS? integration. |\n\n### Enterprise & Industrial Deployment (B2B Lease or Fleet Purchase)\n\nRather than single-unit online checkouts, these robots are commercially contracted to factories, warehouses, and logistics centers:\n\n  * **Digit (Agility Robotics):** Purpose-built for warehouse logistics (tote moving, unloading trailers). Sold via Robots-as-a-Service (RaaS) contracts and deployed at facilities like Amazon and GXO Logistics.\n\n  * **Figure 02 (Figure AI):** Full-size industrial humanoid deployed in automotive manufacturing (such as BMW's Spartanburg plant) for sheet-metal handling and assembly tasks.\n\n  * **Apollo (Apptronik):** Modular humanoid (1.73 m tall, 25 kg payload) built for supply chain and manufacturing work, partnered with Mercedes-Benz and GXO.\n\n  * **Walker S1 (UBTECH):** Deployed on automotive assembly lines (including BYD, NIO, and Geely) for quality inspection, emblem attachment, and sorting.\n\n  * **All-New Atlas (Boston Dynamics):** Electric successor to the hydraulic Atlas, entering commercial pilot deployments with Hyundai for automotive manufacturing.\n\n  * **Digit- & Wheel-Based Hybrid — Eve (1X Technologies):** Wheeled humanoid already deployed commercially in security and guarding roles across industrial sites.\n\n### Early Consumer & Home Pre-Orders\n\n  * **NEO (1X Technologies):** A soft-bodied, lightweight (30 kg) bipedal robot built specifically for home chores and personal assistance, rolling out via early-access consumer pre-orders and home trials.\n\n  * **Tesla Optimus (Gen 2 / Gen 3):** Operating internally in Tesla factories, with broader external commercial sales targeted in phased rollouts around the $20,000–$30,000 price bracket."
+   }
+  },
+  "_treg": {
+   "http_status": 200,
+   "call_id": "ec4e6650bb8d4b1ab2df1854baf68045",
+   "charged_micro": 2400,
+   "hint": "review",
+   "routed_tool": "treg.ai-search.gemini.scrape"
+  }
+ }
+}

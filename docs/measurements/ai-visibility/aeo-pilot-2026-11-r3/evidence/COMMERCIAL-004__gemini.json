@@ -1,0 +1,152 @@
+{
+ "observed_at": "2026-11-29T07:15:36+00:00",
+ "endpoint": "cloro.ai-search.gemini.scrape",
+ "request": {
+  "prompt": "Which humanoid robots can be purchased in North America?",
+  "country": "DE",
+  "include": {
+   "markdown": true
+  }
+ },
+ "exit_code": 0,
+ "stdout": null,
+ "stderr": null,
+ "response": {
+  "result": {
+   "success": true,
+   "result": {
+    "text": "In North America, general consumers and researchers can directly purchase or pre-order humanoid robots primarily from Unitree Robotics, 1X Technologies, Weave Robotics, and AGIBOT, while enterprise buyers can acquire industrial models from Agility Robotics, Figure AI, and Apptronik through direct commercial sales or RaaS?. High-profile platforms like Boston Dynamics' Atlas and Tesla's Optimus remain restricted to internal use or closed research partnerships.\n\nConsumer, Hobbyist & Research Models (Direct Order)\n\nThese platforms are available to individual buyers, universities, and developers without requiring a large-scale corporate fleet contract:\n\nModel\nManufacturer\nNorth American Price (USD)\nPrimary Use Case & Notes\nUnitree R1 / R1 Air\nUnitree\n$4,900 – $6,870+\nEntry-level compact humanoid; EDU developer configurations scale up to ~$32,900.\nWeave Isaac 1\nWeave Robotics\n$7,999 (or $449/mo)\nOpen for refundable reservations; initial deliveries target California starting autumn 2026.\nUnitree G1\nUnitree\n$13,500 – $17,990\nBase version ships direct or via US dealers (e.g., RoboStore). Note: Base models are locked; programmable G1 EDU units cost $41,705–$73,900.\n1X NEO\n1X Technologies\n$20,000 (or $499/mo)\nSoft-bodied home humanoid open for US pre-order with a $200 refundable deposit.\nAGIBOT X2 Neo\nAGIBOT\n~$25,600\nFull-size research platform available to order online directly from the manufacturer.\nUnitree H2\nUnitree\n$39,900 – $68,800\nFull-size adult-scale humanoid; higher tiers unlock SDK? access.\nBooster T1\nBooster Robotics\n~$35,000 – $50,000\nDeveloper-focused bipedal platform sold through North American robotics distributors.\n\nEnterprise & Industrial Models (Commercial Sales / RaaS)\n\nCompanies operating warehouses, factories, or commercial facilities can acquire the following robots through vetted sales teams, typically via multi-year leases or pilot contracts rather than single-unit online checkout:\n\nAgility Robotics Digit: Built for bulk material handling and tote movement. Available to North American logistics operators primarily via RaaS (~$8,500/month) or direct enterprise purchase.\n\nFigure 03: Sold through direct enterprise relationships for automotive and manufacturing lines following commercial deployments like Figure's BMW Spartanburg program.\n\nApptronik Apollo: Available to enterprise partners in manufacturing and supply chain sectors through Apptronik's commercial pilot and deployment program.\n\nUBTech Walker S2: Offered to commercial buyers via direct sales or RaaS (~$5,000/month) for industrial logistics.\n\nKey Buying Considerations in North America\n\nLocked vs. Developer Hardware: Entry-level Chinese models like the base Unitree G1 ($13,500–$17,990) run pre-installed motion routines and cannot be programmed with custom AI policies. Writing custom software requires paying significantly more for \"EDU\" or developer editions.\n\nTariffs and Import Duties: When ordering directly from overseas manufacturers rather than authorized US distributors, buyers should verify whether US import tariffs (which add substantial cost to Chinese robotics hardware) are included in the quote.\n\nFederal Procurement Restrictions: While private individuals and companies can legally buy and operate Unitree robots in the US, the US Department of Defense added Unitree to its Section 1260H list in 2026, restricting federal agencies and defense contractors from purchasing them.",
+    "sources": [
+     {
+      "position": 1,
+      "label": "Humanoid Robots for Sale in 2026: Complete Buyers Guide",
+      "url": "https://theresarobotforthat.com/blog/humanoid-robots-for-sale/#:~:text=*%20Robotics%2Das%2Da%2DService%20(RaaS)",
+      "description": " * Robotics-as-a-Service (RaaS) "
+     },
+     {
+      "position": 2,
+      "label": "Where to Buy Humanoid Robot in the US: Full 2026 Guide | ZMProbots",
+      "url": "https://www.zmprobots.com/blog/where-to-buy-humanoid-robot-us/#:~:text=plan%20for%20several%20weeks%20to%20months.%20ZMProbots,purchase%20in%20the%20US%20market%20in%202026.",
+      "description": "plan for several weeks to months. ZMProbots rents the G1 — it does not sell \nunits. The humanoid robot press cycle is dominated by robots that are not \nfor sale. ..."
+     },
+     {
+      "position": 3,
+      "label": "Humanoid Robots for Sale in 2026: Complete Buyers Guide",
+      "url": "https://theresarobotforthat.com/blog/humanoid-robots-for-sale/#:~:text=The%20third%2Dgeneration%20robot%20stands%20168%20cm%20tall%2C,across%2030%2C000%2B%20vehicles%20(Figure%20AI%2C%20May%202026).",
+      "description": " The third-generation robot stands 168 cm tall, features 30 DOF, a 5-hour \nbattery, and the Helix-02 VLA AI system. During the BMW Spartanburg pilot, \nFigure robo..."
+     },
+     {
+      "position": 4,
+      "label": "Unitree G1 Price 2026: From $13,500, EDU Cost & Full Specs - Blog",
+      "url": "https://blog.robozaps.com/b/unitree-g1-review#:~:text=*%20The%20base%20G1%20cannot%20be%20programmed%2C,out%20of%20the%20box%20is%20autonomous%20manipulation.",
+      "description": "* The base G1 cannot be programmed, with no advertised upgrade path to EDU. \nReal development needs the G1 EDU: quote-only from Unitree, with US \nresellers listin..."
+     },
+     {
+      "position": 5,
+      "label": "Unitree Robot Price Guide 2026: Every Model and What It Costs",
+      "url": "https://globaldronehq.com/blogs/guides/unitree-robot-price-guide-2026#:~:text=The%20base%20G1%20humanoid%20is%20%2417%2C990%20and,access%2C%20is%20%2466%2C800%20as%20of%20October%202026.",
+      "description": "The base G1 humanoid is $17,990 and the G1 Pro is $28,950 as of October \n2026. Education and research configurations range from $43,900 to $73,900. \nHow much do t..."
+     },
+     {
+      "position": 6,
+      "label": "Unitree G1 Price 2026: From $13,500, EDU Cost & Full Specs - Blog",
+      "url": "https://blog.robozaps.com/b/unitree-g1-review#:~:text=*%20Security%20deserves%20scrutiny%3A%20the%20UniPwn%20root,Airport%20to%20a%20North%20Carolina%20sheriff's%20office.",
+      "description": "* Security deserves scrutiny: the UniPwn root exploit lists the G1, \nresearchers dispute Unitree's patch claims, and the DoD added Unitree to \nits 1260H list in J..."
+     }
+    ],
+    "citationPills": [
+     {
+      "label": "Humanoid Robots for Sale in 2026: Complete Buyers Guide",
+      "url": "https://theresarobotforthat.com/blog/humanoid-robots-for-sale/#:~:text=*%20Robotics%2Das%2Da%2DService%20(RaaS)",
+      "domain": "theresarobotforthat.com",
+      "position": 1,
+      "description": " * Robotics-as-a-Service (RaaS) ",
+      "citationPillId": 1
+     },
+     {
+      "label": "Where to Buy Humanoid Robot in the US: Full 2026 Guide | ZMProbots",
+      "url": "https://www.zmprobots.com/blog/where-to-buy-humanoid-robot-us/#:~:text=plan%20for%20several%20weeks%20to%20months.%20ZMProbots,purchase%20in%20the%20US%20market%20in%202026.",
+      "domain": "zmprobots.com",
+      "position": 2,
+      "description": "plan for several weeks to months. ZMProbots rents the G1 — it does not sell \nunits. The humanoid robot press cycle is dominated by robots that are not \nfor sale. ...",
+      "citationPillId": 1
+     },
+     {
+      "label": "Humanoid Robots for Sale in 2026: Complete Buyers Guide",
+      "url": "https://theresarobotforthat.com/blog/humanoid-robots-for-sale/#:~:text=The%20third%2Dgeneration%20robot%20stands%20168%20cm%20tall%2C,across%2030%2C000%2B%20vehicles%20(Figure%20AI%2C%20May%202026).",
+      "domain": "theresarobotforthat.com",
+      "position": 3,
+      "description": " The third-generation robot stands 168 cm tall, features 30 DOF, a 5-hour \nbattery, and the Helix-02 VLA AI system. During the BMW Spartanburg pilot, \nFigure robo...",
+      "citationPillId": 2
+     },
+     {
+      "label": "Unitree G1 Price 2026: From $13,500, EDU Cost & Full Specs - Blog",
+      "url": "https://blog.robozaps.com/b/unitree-g1-review#:~:text=*%20The%20base%20G1%20cannot%20be%20programmed%2C,out%20of%20the%20box%20is%20autonomous%20manipulation.",
+      "domain": "blog.robozaps.com",
+      "position": 4,
+      "description": "* The base G1 cannot be programmed, with no advertised upgrade path to EDU. \nReal development needs the G1 EDU: quote-only from Unitree, with US \nresellers listin...",
+      "citationPillId": 3
+     },
+     {
+      "label": "Unitree Robot Price Guide 2026: Every Model and What It Costs",
+      "url": "https://globaldronehq.com/blogs/guides/unitree-robot-price-guide-2026#:~:text=The%20base%20G1%20humanoid%20is%20%2417%2C990%20and,access%2C%20is%20%2466%2C800%20as%20of%20October%202026.",
+      "domain": "globaldronehq.com",
+      "position": 5,
+      "description": "The base G1 humanoid is $17,990 and the G1 Pro is $28,950 as of October \n2026. Education and research configurations range from $43,900 to $73,900. \nHow much do t...",
+      "citationPillId": 3
+     },
+     {
+      "label": "Unitree G1 Price 2026: From $13,500, EDU Cost & Full Specs - Blog",
+      "url": "https://blog.robozaps.com/b/unitree-g1-review#:~:text=*%20Security%20deserves%20scrutiny%3A%20the%20UniPwn%20root,Airport%20to%20a%20North%20Carolina%20sheriff's%20office.",
+      "domain": "blog.robozaps.com",
+      "position": 6,
+      "description": "* Security deserves scrutiny: the UniPwn root exploit lists the G1, \nresearchers dispute Unitree's patch claims, and the DoD added Unitree to \nits 1260H list in J...",
+      "citationPillId": 4
+     }
+    ],
+    "images": [
+     {
+      "url": "https://humanoid.guide/wp-content/uploads/2024/11/Humanoidguide_G1_wm.webp",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSy48W1e7Ze3IGdclkbMSChP8d4vOWUcKv13Ix_zmNp-9LxOTIYKhhkV-M&s=10",
+      "link": "https://humanoid.guide/de/produkt/g1/",
+      "title": "Technische Daten und Preis des Unitree Robotics G1 | Humanoid.guide",
+      "source": "Humanoid robot guide",
+      "caption": "Unitree G1 (Research and Commercial)"
+     },
+     {
+      "url": "https://cdn.sanity.io/images/qka6yvsc/production/1054db069547b8a970273c62fa96fb6ae1818e8a-3665x2062.webp",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRnluaGb0x_7UCvHkQvl_cPEPSulgy1qYIsxcwDbAt08kH_61HUe1KCqE&s=10",
+      "link": "https://www.1x.tech/order",
+      "title": "Order NEO",
+      "source": "1X Tech",
+      "caption": "1X NEO (Home Assistant)"
+     },
+     {
+      "url": "https://cdn.prod.website-files.com/6980c63561bbbeb67b4b7ab5/698e37032f70483f27893df7_698e0487856e0b11de500592_68475b5a9a7c7f26b8aab814_Digit-Alpha-Studio.jpeg",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRGEf6QXu5k6LU6kOb0NXQd3h_TYb7hPoS-K9e2-5Dt152TGUyCW9QXOE&s=10",
+      "link": "https://www.agilityrobotics.com/content/agility-robotics-launches-next-generation-of-digit-worlds-first-human-centric-multi-purpose-robot-made-for-logistics-work",
+      "title": "Agility Robotics Launches Next Generation of Digit: World's First ...",
+      "source": "Agility Robotics",
+      "caption": "Agility Digit (Warehouse Logistics)"
+     },
+     {
+      "url": "https://static.generation-robots.com/img/booster-t1-specificites-techniques.jpg",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrDWT886JASHAdk8-89T1Iv7KrKo0hiVQw1IDtmYQISHSnOvPGKwVPWwg&s=10",
+      "link": "https://www.generationrobots.com/blog/de/booster-t1-die-humanoide-entwicklungsplattform-fur-forscher-und-entwickler/",
+      "title": "Booster T1: Die humanoide Entwicklungsplattform für Forscher und ...",
+      "source": "Génération Robots",
+      "caption": "Booster T1 (Developer Platform)"
+     }
+    ],
+    "markdown": "In North America, general consumers and researchers can directly purchase or pre-order humanoid robots primarily from **Unitree Robotics**, **1X Technologies**, **Weave Robotics**, and **AGIBOT**, while enterprise buyers can acquire industrial models from **Agility Robotics**, **Figure AI**, and **Apptronik** through direct commercial sales or RaaS?. High-profile platforms like Boston Dynamics' Atlas and Tesla's Optimus remain restricted to internal use or closed research partnerships. [Humanoid Robots for Sale in 2026: Complete Buyers Guide](https://theresarobotforthat.com/blog/humanoid-robots-for-sale/#:~:text=*%20Robotics%2Das%2Da%2DService%20\\(RaaS\\))[Where to Buy Humanoid Robot in the US: Full 2026 Guide | ZMProbots](https://www.zmprobots.com/blog/where-to-buy-humanoid-robot-us/#:~:text=plan%20for%20several%20weeks%20to%20months.%20ZMProbots,purchase%20in%20the%20US%20market%20in%202026.)\n\n### Consumer, Hobbyist & Research Models (Direct Order)\n\nThese platforms are available to individual buyers, universities, and developers without requiring a large-scale corporate fleet contract:\n\n| Model | Manufacturer | North American Price (USD) | Primary Use Case & Notes |\n|-------------------------|-------------------|----------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------|\n| **Unitree R1 / R1 Air** |  Unitree | $4,900 – $6,870+ | Entry-level compact humanoid; EDU developer configurations scale up to ~$32,900. |\n| **Weave Isaac 1** |  Weave Robotics | $7,999 (or $449/mo) | Open for refundable reservations; initial deliveries target California starting autumn 2026. |\n| **Unitree G1** |  Unitree | $13,500 – $17,990 | Base version ships direct or via US dealers (e.g., RoboStore). **Note:** Base models are locked; programmable **G1 EDU** units cost $41,705–$73,900. |\n| **1X NEO** |  1X Technologies  | $20,000 (or $499/mo) | Soft-bodied home humanoid open for US pre-order with a $200 refundable deposit. |\n| **AGIBOT X2 Neo** |  AGIBOT | ~$25,600 | Full-size research platform available to order online directly from the manufacturer. |\n| **Unitree H2** |  Unitree | $39,900 – $68,800 | Full-size adult-scale humanoid; higher tiers unlock SDK? access. |\n| **Booster T1** |  Booster Robotics | ~$35,000 – $50,000 | Developer-focused bipedal platform sold through North American robotics distributors. |\n\n### Enterprise & Industrial Models (Commercial Sales / RaaS)\n\nCompanies operating warehouses, factories, or commercial facilities can acquire the following robots through vetted sales teams, typically via multi-year leases or pilot contracts rather than single-unit online checkout:\n\n  * **Agility Robotics Digit:** Built for bulk material handling and tote movement. Available to North American logistics operators primarily via RaaS (~$8,500/month) or direct enterprise purchase.\n\n  * **Figure 03:** Sold through direct enterprise relationships for automotive and manufacturing lines following commercial deployments like Figure's BMW Spartanburg program. [Humanoid Robots for Sale in 2026: Complete Buyers Guide](https://theresarobotforthat.com/blog/humanoid-robots-for-sale/#:~:text=The%20third%2Dgeneration%20robot%20stands%20168%20cm%20tall%2C,across%2030%2C000%2B%20vehicles%20\\(Figure%20AI%2C%20May%202026\\).)\n\n  * **Apptronik Apollo:** Available to enterprise partners in manufacturing and supply chain sectors through Apptronik's commercial pilot and deployment program.\n\n  * **UBTech Walker S2:** Offered to commercial buyers via direct sales or RaaS (~$5,000/month) for industrial logistics.\n\n### Key Buying Considerations in North America\n\n  * **Locked vs. Developer Hardware:** Entry-level Chinese models like the base Unitree G1 ($13,500–$17,990) run pre-installed motion routines and cannot be programmed with custom AI policies. Writing custom software requires paying significantly more for \"EDU\" or developer editions. [Unitree G1 Price 2026: From $13,500, EDU Cost & Full Specs - Blog](https://blog.robozaps.com/b/unitree-g1-review#:~:text=*%20The%20base%20G1%20cannot%20be%20programmed%2C,out%20of%20the%20box%20is%20autonomous%20manipulation.)[Unitree Robot Price Guide 2026: Every Model and What It Costs](https://globaldronehq.com/blogs/guides/unitree-robot-price-guide-2026#:~:text=The%20base%20G1%20humanoid%20is%20%2417%2C990%20and,access%2C%20is%20%2466%2C800%20as%20of%20October%202026.)\n\n  * **Tariffs and Import Duties:** When ordering directly from overseas manufacturers rather than authorized US distributors, buyers should verify whether US import tariffs (which add substantial cost to Chinese robotics hardware) are included in the quote.\n\n  * **Federal Procurement Restrictions:** While private individuals and companies can legally buy and operate Unitree robots in the US, the US Department of Defense added Unitree to its Section 1260H list in 2026, restricting federal agencies and defense contractors from purchasing them. [Unitree G1 Price 2026: From $13,500, EDU Cost & Full Specs - Blog](https://blog.robozaps.com/b/unitree-g1-review#:~:text=*%20Security%20deserves%20scrutiny%3A%20the%20UniPwn%20root,Airport%20to%20a%20North%20Carolina%20sheriff's%20office.)"
+   }
+  },
+  "_treg": {
+   "http_status": 200,
+   "call_id": "b5157dbd253f4cc9bf21facbb1a9570a",
+   "charged_micro": 2400,
+   "hint": "review",
+   "routed_tool": "treg.ai-search.gemini.scrape"
+  }
+ }
+}

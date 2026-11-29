@@ -1,0 +1,202 @@
+{
+ "observed_at": "2026-11-29T07:18:01+00:00",
+ "endpoint": "perplexity.web.answer.fast",
+ "request": {
+  "preset": "fast",
+  "input": "How tall is the Unitree G1?",
+  "max_steps": 1,
+  "max_output_tokens": 512
+ },
+ "exit_code": 0,
+ "stdout": null,
+ "stderr": null,
+ "response": {
+  "result": {
+   "background": false,
+   "completed_at": 1795936681,
+   "created_at": 1795936681,
+   "effort": "fast@2026-11-11.0",
+   "error": null,
+   "frequency_penalty": 0,
+   "id": "resp_5444807d-923f-4074-982e-36c9aa35813c",
+   "incomplete_details": null,
+   "instructions": null,
+   "max_output_tokens": 512,
+   "max_tool_calls": null,
+   "metadata": {},
+   "model": "openai/gpt-6-luna",
+   "object": "response",
+   "output": [
+    {
+     "queries": [
+      "How tall is the Unitree G1?"
+     ],
+     "results": [
+      {
+       "date": "2026-10-14",
+       "id": 1,
+       "last_updated": "2026-11-09",
+       "snippet": "# Unitree G1\n132cm4′4″Source\n...\n- **Degrees of freedom**\n...\n- **Top speed**\n...\n## How big is Unitree G1?\nUnitree G1 stands **132 cm (4 ft 4 in)** and weighs **35 kg (77 lb)**, 43 cm shorter than a 175 cm adult.\n...\n## Unitree G1 specs\n|Height|132 cm (4 ft 4 in)source|\n|--|--|\n|Weight|35 kg (77 lb)source|\n|Payload|2 kg (4 lb)source|\n|Runtime|2 hsource|\n|Degrees of freedom|23 DoFsource|\n|Hand DoF|7 DoFsource|\n|Top speed|2 m/s (7.2 km/h)source|\n|Hands|Base G1 listing has no dexterous hand; EDU options include Dex3-1, a 7-DoF three-finger hand, with optional tactile arrays.|\n|Sensors|depth camera, 3D LiDAR, four-microphone array, speaker, Wi-Fi 6, Bluetooth 5.2|\n|Compute|Official page lists secondary development and NVIDIA Jetson Orin for EDU configurations; base model does not include secondary development according to the product table.|\n...\n## Unitree G1 FAQ\n### How tall is the Unitree G1?\nThe Unitree G1 is 132 cm (4 ft 4 in) tall according to Unitree Robotics's published specs.",
+       "source": "web",
+       "title": "Unitree G1: Price, Specs and Height",
+       "url": "https://humanoidarena.ai/robots/unitree-g1"
+      },
+      {
+       "date": "2026-11-27",
+       "id": 2,
+       "last_updated": "2026-11-27",
+       "snippet": "G1 humanoid robot | Unitree Robotics\n...\n# Unitree G1 humanoid robot\n## A compact humanoid platform for research, manipulation and robotics experimentation\n### Key points\n- **Compact format**: approx. **1.30 m** tall, weighing around **35 kg**.\n...\n## Technical specifications of the Unitree G1 Edu humanoid robot\n|**Model**|Unitree G1 Edu|\n|--|--|\n|**Standing dimensions**|1270 × 450 × 200 mm|\n|**Folded dimensions**|690 × 450 × 300 mm|\n|**Weight with battery**|Approx. 35 kg+|\n|**Travel speed**|Up to 2 m/s|\n|**Total number of degrees of freedom**|23 to 43 depending on the version|\n|**Degrees of freedom per leg**|6|\n|**Waist degrees of freedom**|1 + optional 2 additional degrees of freedom|\n|**Degrees of freedom per arm**|5|\n|**Max. arm payload**|Approx. 3 kg|\n|**Max. knee joint torque**|120 N·m|\n|**Joint output bearings**|Industrial-grade crossed roller bearings|\n|**Joint motors**|High-speed, low-inertia internal rotor PMSM|\n|**Joint encoders**|Dual encoder|\n|**Cooling**|Local air cooling|\n|**Sensors**|Depth camera + 3D LiDAR|\n|**Microphone array**|4 microphones|\n|**Speaker**|5 W|\n|**Base computing power**|High-performance 8-core CPU|\n|**High-performance computing module**|NVIDIA Jetson Orin|\n|**Power supply**|13S lithium battery|\n|**Smart battery**|9000 mAh, quick release|\n|**Charger**|54 V / 5 A|\n|**Battery life**|Approx. 2 h|\n|**Connectivity**|Wi-Fi 6 / Bluetooth 5.2|\n|**Manual controller**|Yes|\n|**OTA updates**|Yes|\n|**Secondary development**|Yes|",
+       "source": "web",
+       "title": "G1 humanoid robot | Unitree Robotics",
+       "url": "https://static.generation-robots.com/en/404241-g1-humanoid-robot.html"
+      },
+      {
+       "date": "2026-07-14",
+       "id": 3,
+       "last_updated": "2026-11-28",
+       "snippet": "- Official specs: 1.32 m tall, about 35 kg, 23 degrees of freedom (up to 43 in the EDU version), 2 kg arm payload, and roughly 2 hours of runtime per charge.\n...\n|Spec|Value|Source, Checked|\n|--|--|--|\n|Standing height|1,320 mm (4 ft 4 in)|Unitree official, Jul 14 2026|\n|Folded size|690 x 450 x 300 mm|Unitree official, Jul 14 2026|\n|Weight|About 35 kg (77 lb)|Unitree official, Jul 14 2026|\n|Degrees of freedom|23 (base), 23 to 43 (EDU)|Unitree official, Jul 14 2026|\n|Arm payload|About 2 kg (base), about 3 kg (EDU)|Unitree official, Jul 14 2026|\n|Battery, runtime|9,000 mAh, about 2 h|Unitree official, Jul 14 2026|\n|Walking speed|About 4.5 mph (2 m/s), reported|MotorTrend, Jun 26 2026|\n|Price, Unitree store|US $13,500 (G1 Pro: US $21,500)|Unitree store, Nov 28 2026|\n...\n### How tall is the Unitree G1 and how much does it weigh?\nIt stands 1.32 m (about 4 ft 4 in) and weighs about 35 kg (77 lb).",
+       "source": "web",
+       "title": "Unitree G1 Price and Specs: The Complete 2026 Profile",
+       "url": "https://theresarobotforthat.com/blog/unitree-g1-price/"
+      },
+      {
+       "date": "2026-10-12",
+       "id": 4,
+       "last_updated": "2026-10-15",
+       "snippet": "# Unitree G1: full technical specifications, real capabilities and limits\nThe Unitree G1 is a bipedal humanoid robot standing about 1.32 m tall and weighing 35 kg.\n...\n## Unitree G1: the main technical specifications\n|Specification|Unitree G1|\n|--|--|\n|Standing height|About 1,320 mm|\n|Width|About 450 mm|\n|Depth|About 200 mm|\n|Weight with battery|About 35 kg|\n|Degrees of freedom|23 on the G1; up to 43 depending on EDU configuration|\n|Degrees of freedom per leg|6|\n|Degrees of freedom per arm|5|\n|Maximum knee torque|Up to 90 N·m on the G1; up to 120 N·m depending on EDU configuration|\n|Battery|9,000 mAh lithium, removable|\n|Manufacturer's battery life|About 2 hours|\n|Perception|3D LiDAR and depth camera|\n|Onboard computing|High-performance 8-core CPU|\n|Connectivity|Wi-Fi 6 and Bluetooth 5.2|\n|Audio|4 microphones and a 5 W speaker|\n...\n## Frequently asked questions\nHow tall is the Unitree G1?\nThe Unitree G1 is about 1.32 metres tall, about 45 cm wide and 20 cm deep when standing.",
+       "source": "web",
+       "title": "Unitree G1: technical specs, capabilities and limits - Libella Robotics",
+       "url": "https://robotics.libella.io/en/blog/unitree-g1-technical-specifications"
+      },
+      {
+       "id": 5,
+       "last_updated": "2026-11-11",
+       "snippet": "# Unitree G1\n> Summary: The Unitree G1 is a compact, general-purpose humanoid robot developed by Unitree Robotics, a Chinese robotics company headquartered in Hangzhou, Zhejiang.\n...\nIt stands about 1.3 m tall (Unitree's launch announcement gave about 127 cm; its specification sheet lists 1,320 mm), weighs roughly 35 kg (77 lb), walks at up to 2 m/s, and ships with 23 to 43 [degrees of freedom](https://aiwiki.ai/wiki/degrees_of_freedom) depending on configuration.\n...\n## Technical specifications\n### Physical dimensions\nThe G1 stands 1,320 mm tall, 450 mm wide, and 200 mm deep in its upright posture.\n...\n| Specification | Value |\n|---|---|\n| Height (standing) | 1,320 mm (132 cm / 4 ft 4 in) |\n...\n## Locomotion and dynamic capabilities\n### Combat sports and athletic events\nFour G1 robots, each about 130 cm tall and 35 kg, fitted with padded headgear and standard kickboxing gloves, fought one-on-one over three two-minute rounds.\n...\n## Product variants\n### Comparison of G1 variants with Unitree H1\n| Feature | Unitree G1 (Base) | Unitree G1 EDU Ultimate | Unitree H1 | Unitree H1-2 |\n...\n| Height | 132 cm | 132 cm | 180 cm | 178 cm |\n...\n## Competitive landscape\n### How does the Unitree G1 compare to other humanoid robots?\n| Feature | Unitree G1 | [Tesla Optimus](https://aiwiki.ai/wiki/tesla_optimus) | [Boston Dynamics Atlas](https://aiwiki.ai/wiki/atlas_robot) (Electric) | [Figure 02](https://aiwiki.ai/wiki/figure_ai) | [Agility Digit](https://aiwiki.ai/wiki/agility_robotics) |\n|---|---|---|---|---|---|\n| Height | 132 cm | 173 cm | 150 cm | 170 cm | 175 cm |\n...\n## Limitations\nDespite its strengths, the G1 has several notable limitations:\n- **Limited reach and workspace:** At 132 cm tall, the G1 cannot interact with environments designed for adult humans, such as standard kitchen counters, workbenches, and shelving.",
+       "source": "web",
+       "title": "Unitree G1",
+       "url": "https://aiwiki.ai/wiki/unitree_g1/raw"
+      },
+      {
+       "id": 6,
+       "last_updated": "2026-11-14",
+       "snippet": "Height\n1.32 m standing\n...\n## What is the Unitree G1 and what does it do out of the box?\nThe G1 is a compact bipedal humanoid: 1.32 m tall standing, folding down to about 0.69 m, weighing roughly 35 kg with battery.\n...\n## How the Unitree G1 stacks up\n| |This robot Unitree Robotics Unitree G1|Unitree Robotics Unitree R1|Unitree Robotics Unitree H1|Booster Robotics Booster T1|\n|--|--|--|--|--|\n|Price (US)|$13,500 – $73,900|$4,900 – $5,900|~$90,000|$29,800 – $50,925|\n|Availability|On the market|On the market|On the market|On the market|\n|Height|1.32 m standing|1.23 m|~1.80 m|1.18 m|\n|Payload|Arm ~2 kg|Unknown|Not rated for H1|~0.5 kg per arm|\n|DoF|23|20|~19|23|\n|Buyer|Individuals|Individuals|Enterprise|Individuals|\n|Made in|China|China|China|China|\n...\n## Every spec, grouped & sourced\n1.32 m standing (0.69 m folded)\n...\n## Unitree G1 — your questions, answered in full\nHow tall is the Unitree G1 and how much does it weigh?+\nThe G1 stands 1.32 m (about 4 ft 4 in) and weighs about 35 kg (77 lb) with its battery, per Unitree's specification.\nIt folds down to about 0.69 m for transport.",
+       "source": "web",
+       "title": "Unitree G1 Robot: Price, Specs & Review 2026 - Humanoza",
+       "url": "https://humanoza.com/robots/unitree-g1"
+      },
+      {
+       "id": 7,
+       "last_updated": "2026-11-04",
+       "snippet": "# Unitree G1\nOfficial 3D model Official manufacturer 3D model, at real scale.The person is 1.75 m tall.Drag to rotate, scroll to zoom.\n...\n## Description\n### Unitree G1 Specifications\n|Specification|G1|G1 EDU|\n|--|--|--|\n|Dimensions (standing)|1320x450x200 mm|1320x450x200 mm|\n|Dimensions (folded)|690x450x300 mm|690x450x300 mm|\n|Weight (with battery)|approx. 35 kg|approx. 35+ kg|\n|Joint degrees of freedom|23|23~43|\n|Degrees of freedom leg|6|6|\n|Waist degrees of freedom|1|1+ (optionally 2 more)|\n|Arm degrees of freedom|5|5|\n|Hand degrees of freedom|-|7 (Dex3-1 hand, 3 fingers) + 2 wrist (optional)|\n|Knee joint torque|90 N·m|120 N·m|\n|Max Arm Load|approx. 2 kg|approx. 3 kg|\n|Calf + thigh length|0.6 m|0.6 m|\n|Arm span|approx. 0.45 m|approx. 0.45 m|\n|Extended joint space|Waist: ±155°, Knee: 0~165°, Hip: P:154°, R:-30°~170°, Y:158°|Waist: ±155°, X:±45°, Y:±30°, Knee: 0~165°, Hip: P:154°, R:-30°~170°, Y:158°, Wrist: P:±92.5°, Y:±92.5°|\n|Internal wiring joints|Yes|Yes|\n|Sensors|Depth Camera + 3D LIDAR|Depth Camera + 3D LIDAR|\n|Processor|8-core high-performance CPU|CPU 8 high-performance cores + NVIDIA Jetson Orin|\n|Microphones|4 microphones with noise cancellation|4 microphones with noise cancellation|\n|Speaker|5W, stereo|5W, stereo|\n|Wi-Fi + Bluetooth|Yes|Yes|\n|Smart Battery|9000 mAh|9000 mAh|\n|Charger|54V 5A|54V 5A|\n|Battery life|approx. 2h|approx. 2h|\n|Smart OTA|Yes|Yes|\n|Secondary development|-|Yes|\n|Manufacturer's warranty|12 months for the robot, 6 months for the battery|12 months for the robot, 6 months for the battery|\n...\n## Frequently asked questions\nHow tall and how heavy is the Unitree G1?\nThe Unitree G1 is 132 cm tall and weighs about 35 kg.",
+       "source": "web",
+       "title": "Unitree G1, humanoid robot for research",
+       "url": "https://irisrobotics.eu/en/p/unitree-g1"
+      },
+      {
+       "id": 8,
+       "last_updated": "2026-09-22",
+       "snippet": "# Unitree Robotics Biorobots at World Robotics Congress 2024\n...\n### G1 humanoid Biorobot that can incorporate AI to continuously refine skills\nSince its release in May this year, the Unitree G1 humanoid robot has gained a lot of attention for its excellent performance and flexible posture.\nG1 is about 127cm tall and weighs about 35kg, with a trotting speed of over 2m/s.\n...\n### H1 Universal Humanoid Robot, the world's first in-place backflip\nAnother Unitree Robotics heavyweight, the H1 Universal Humanoid Robot has rapidly reached volume production and led global shipments since its initial launch at World Robotics 2023.H1 has broken the full-size humanoid record for walking speed with its lightweight design (weighing approximately 47kg and standing approximately 180cm tall), 19 degrees of freedom, and moving speed of 3.3 metres per second.H1 is the world's first electrically driven humanoid robot capable of performing in-situ backflips.",
+       "source": "web",
+       "title": "Unitree Robotics Biorobots at World Robotics Congress 2024 WRC",
+       "url": "https://www.unitree.com/news1/"
+      },
+      {
+       "id": 9,
+       "last_updated": "2026-11-20",
+       "snippet": "Unitree G1 Humanoid Robot for Sale | From $17,990 – Global Drone HQ\n...\n# Unitree G1 Humanoid Robot\n...\n23-DoF humanoid, 1.32 m (4 ft 4 in) tall, with 3D LiDAR and depth camera standard.\n...\nStanding 1.32 m (4 ft 4 in) tall with a foldable, compact design, the G1 walks with a smooth, human-like gait, recovers from disturbances, and ships with a full perception stack: 3D LiDAR and a depth camera are standard, not upgrades.\n...\n## 1.32 m (4 ft 4 in) tall, about 35 kg (77 lb).\n...\n## LiDAR and a depth camera at the base price.\n23 Degrees of Freedom • 1.32 m (4 ft 4 in) Tall • 3D LiDAR and Depth Camera • FCC Verified • Quotes & POs Welcome",
+       "source": "web",
+       "title": "Unitree G1 Humanoid Robot",
+       "url": "https://globaldronehq.com/products/unitree-g1-humanoid-robot"
+      },
+      {
+       "date": "2026-04-11",
+       "id": 10,
+       "last_updated": "2026-11-27",
+       "snippet": "# Unitree G1\nThe **Unitree G1** is a compact, general-purpose humanoid robot developed by Unitree Robotics, a Chinese robotics company headquartered in Hangzhou, Zhejiang.\n...\nIt stands about 1.3 m tall (Unitree's launch announcement gave about 127 cm; its specification sheet lists 1,320 mm), weighs roughly 35 kg (77 lb), walks at up to 2 m/s, and ships with 23 to 43 degrees of freedom depending on configuration.\n...\n## Technical specifications\n### Physical dimensions\nThe G1 stands 1,320 mm tall, 450 mm wide, and 200 mm deep in its upright posture.\n...\n|Specification|Value|\n|--|--|\n|Height (standing)|1,320 mm (132 cm / 4 ft 4 in)|\n|Width|450 mm|\n|Depth|200 mm|\n|Height (folded)|690 mm|\n|Folded dimensions|690 x 450 x 300 mm|\n|Weight (with battery)|~35 kg (77 lb)|\n|Leg length|~600 mm|\n|Arm span|~450 mm|\n...\n## Locomotion and dynamic capabilities\n### Combat sports and athletic events\nFour G1 robots, each about 130 cm tall and 35 kg, fitted with padded headgear and standard kickboxing gloves, fought one-on-one over three two-minute rounds.\n...\n## Expanded article table\n### Comparison of G1 variants with Unitree H1\n|Feature|Unitree G1 (Base)|Unitree G1 EDU Ultimate|Unitree H1|Unitree H1-2|\n|--|--|--|--|--|\n|Height|132 cm|132 cm|180 cm|178 cm|\n|Weight|35 kg|35 kg|47 kg|70 kg|\n|Total DOF|23|43|19|27|\n|Max speed|~2 m/s|~2 m/s|3.3 m/s|<2 m/s|\n|Max knee torque|90 N.m|120 N.m|360 N.m|360 N.m|\n|Dexterous hands|No|Yes (Dex3-1 or Inspire five-finger)|No|Optional|\n|Jetson Orin|No|Yes (100 TOPS)|Optional|Optional|\n|Price|~$16,000|~$65,900-$73,900|~$90,000|~$128,900|\n|Primary audience|Demos, education|Research, development|Industrial research|Advanced research|\n...\n## Competitive landscape\n### How does the Unitree G1 compare to other humanoid robots?\n|Feature|Unitree G1|Tesla Optimus|Boston Dynamics Atlas (Electric)|Figure 02|Agility Digit|\n|--|--|--|--|--|--|\n|Height|132 cm|173 cm|150 cm|170 cm|175 cm|\n|Weight|35 kg|72 kg|89 kg|~60 kg|65 kg|\n|DOF (max config)|43|28+|28+|24+|16+|\n|Max speed|~2 m/s|~1.8 m/s|~2.5 m/s|N/A|1.5 m/s|\n|Price|From $13,500 (2026; $16,000 at launch)|Not yet sold|Not for sale|Enterprise only|Lease only (~$250,000)|\n|Publicly available|Yes|No (internal use)|No|No|Limited|\n|SDK / ROS support|Yes|No public SDK|Limited|No|Limited|\n|Backflip / acrobatics|Side flip|No|Yes (hydraulic version)|No|No|\n...\n## Limitations\n- **Limited reach and workspace:** At 132 cm tall, the G1 cannot interact with environments designed for adult humans, such as standard kitchen counters, workbenches, and shelving.",
+       "source": "web",
+       "title": "Unitree G1 - AI Wiki",
+       "url": "https://aiwiki.ai/wiki/unitree_g1"
+      }
+     ],
+     "type": "search_results"
+    },
+    {
+     "content": [
+      {
+       "annotations": [],
+       "text": "The Unitree G1 is about **132 cm (4 ft 4 in)** tall when standing.[1]",
+       "type": "output_text"
+      }
+     ],
+     "id": "msg_2d1a2009-d363-46f9-a817-d65849d2b29e",
+     "role": "assistant",
+     "status": "completed",
+     "type": "message"
+    }
+   ],
+   "parallel_tool_calls": true,
+   "presence_penalty": 0,
+   "preset": "fast@2026-11-11.0",
+   "previous_response_id": null,
+   "prompt_cache_key": null,
+   "reasoning": null,
+   "safety_identifier": null,
+   "service_tier": "fast",
+   "status": "completed",
+   "store": true,
+   "temperature": 1,
+   "text": {
+    "format": {
+     "type": "text"
+    }
+   },
+   "tool_choice": "auto",
+   "tools": [
+    {
+     "type": "web_search"
+    }
+   ],
+   "top_logprobs": 0,
+   "top_p": 1,
+   "truncation": "",
+   "usage": {
+    "cost": {
+     "cache_creation_cost": 0.00057,
+     "cache_read_cost": 2e-05,
+     "currency": "USD",
+     "input_cost": 0,
+     "output_cost": 1e-05,
+     "tool_calls_cost": 0.001,
+     "tool_calls_cost_details": {
+      "search_web": 0.001
+     },
+     "total_cost": 0.0016
+    },
+    "input_tokens": 6318,
+    "input_tokens_details": {
+     "cache_creation_input_tokens": 4535,
+     "cache_read_input_tokens": 1780,
+     "cached_tokens": 1780
+    },
+    "output_tokens": 27,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "tool_calls_details": {
+     "search_web": {
+      "cost_usd": 0.001,
+      "invocation": 1
+     }
+    },
+    "total_tokens": 6345
+   },
+   "user": null
+  },
+  "_treg": {
+   "http_status": 200,
+   "call_id": "fac34680f88b46b68967a7993dfd875b",
+   "charged_micro": 1600,
+   "hint": "review"
+  }
+ }
+}

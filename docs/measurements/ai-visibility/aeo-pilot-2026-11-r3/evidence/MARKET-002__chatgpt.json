@@ -1,0 +1,198 @@
+{
+ "observed_at": "2026-11-29T07:18:02+00:00",
+ "endpoint": "cloro.ai-search.chatgpt.scrape",
+ "request": {
+  "prompt": "How many commercial humanoid robots exist?",
+  "country": "DE",
+  "include": {
+   "markdown": true
+  }
+ },
+ "exit_code": 0,
+ "stdout": null,
+ "stderr": null,
+ "response": {
+  "result": {
+   "success": true,
+   "result": {
+    "model": null,
+    "text": "As of November 2026, there are likely tens of thousands of humanoid robots worldwide, but the number depends on what counts as a commercial robot.\n\nHere are the best available estimates:\n\n1. Number of physical robots\n\n22,000+\n\nHumanoid robots shipped in H1 2026\n\nCounterpoint Research, August 2026\n\n50,000+\n\nProjected shipments for full-year 2026\n\nCounterpoint Research forecast\n\n7,000\n\nSold in 2025 for industrial and professional applications\n\nInternational Federation of Robotics, reported by Reuters\n\nSources:\n\nThe numbers differ because some estimates include research, entertainment and data-collection robots, while others count only professional commercial sales.\n\n2. How many commercial models exist?\n\nThere are approximately:\n\n84 models in one broad commercial product catalogue.\n\n19 models listed as currently commercially obtainable in a more restrictive November 2026 market tracker.\n\nAround 150 commercial humanoid launches recorded by January 2026, according to Bank of America.\n\n3. Leading manufacturers\n\nMajor companies in the market\n\nUnitree Robotics — China\n\nG1 and H1 humanoids.\n\nAGIBOT — China\n\nA2, G2 and X2 humanoids.\n\nTesla — USA\n\nOptimus.\n\nFigure AI — USA\n\nFigure humanoid robots.\n\nUBTECH Robotics — China\n\nWalker industrial humanoids.\n\nBottom line\n\nMy estimate is that approximately 35,000–50,000 humanoid robots have been shipped worldwide cumulatively by late 2026, although not all are commercially productive or actively deployed.\n\nThe market is still extremely young.\n\nOne important distinction: owning a humanoid robot, having it installed in a factory, and having it autonomously perform economically useful work are three very different things.",
+    "sources": [
+     {
+      "position": 1,
+      "label": "Humanoid robot sales tally hit 7,000 globally last year",
+      "url": "https://www.reuters.com/technology/humanoid-robot-sales-tally-hit-7000-globally-last-year-2026-09-21/",
+      "footnote": false
+     },
+     {
+      "position": 2,
+      "label": "Global Humanoid Robot Shipments Soar Nearly 300% YoY in H1 2026, Driven by Commercial Deployments",
+      "url": "https://counterpointresearch.com/de/insights/global-humanoid-robot-shipments-soar-nearly-300-percent-yoy-in-h1-2026",
+      "footnote": false
+     },
+     {
+      "position": 3,
+      "label": "Physical AI, part 2: Humanoid robots",
+      "url": "https://institute.bankofamerica.com/content/dam/transformation/physical-ai-part-2.pdf",
+      "footnote": false
+     },
+     {
+      "position": 4,
+      "label": "Humanoid Robots: The Complete Commercial Catalog (2026)",
+      "url": "https://humanoza.com/humanoid-robots",
+      "footnote": false
+     },
+     {
+      "position": 5,
+      "label": "HumanoidOnline",
+      "url": "https://humanoidonline.com/",
+      "footnote": false
+     },
+     {
+      "position": 6,
+      "label": "Entdecken Sie den Unitree G1: Der G1 für Ihr Event – Ihre interaktive Eventlösung Event Roboter Miet Roboter mieten",
+      "url": "https://www.rental-robot.de/unitree-g-1",
+      "footnote": true
+     },
+     {
+      "position": 7,
+      "label": "AGIBOT A2 Ultra Full-Size Humanoid Robot with 40 DOF, 169cm Height and Dexterous Hand for Advanced AI Applications",
+      "url": "https://www.gongboshi-robot.com/sale-54461591-agibot-a2-ultra-full-size-humanoid-robot-with-40-dof-169cm-height-and-dexterous-hand-for-advanced-ai.html",
+      "footnote": true
+     },
+     {
+      "position": 8,
+      "label": "Humanoid Robots - ROBOTS: Your Guide to the World of Robotics",
+      "url": "https://robotsguide.com/robots/category/humanoids",
+      "footnote": true
+     },
+     {
+      "position": 9,
+      "label": "Figure AI 02 Humanoid Robot | Specs, Reviews & Information | HouseBots",
+      "url": "https://housebots.com/robot/figure-02",
+      "footnote": true
+     },
+     {
+      "position": 10,
+      "label": "UBTECH Walker S Industrial Humanoid Robot",
+      "url": "https://sonnyrobotics.com/products/ubtech-robotics-walker-s",
+      "footnote": true
+     }
+    ],
+    "entities": [
+     {
+      "type": "company",
+      "name": "Unitree Robotics"
+     },
+     {
+      "type": "company",
+      "name": "AGIBOT"
+     },
+     {
+      "type": "company",
+      "name": "Tesla"
+     },
+     {
+      "type": "company",
+      "name": "Figure AI"
+     },
+     {
+      "type": "company",
+      "name": "UBTECH Robotics"
+     }
+    ],
+    "map": [],
+    "followUpForm": null,
+    "markdown": "As of November 2026, there are likely tens of thousands of humanoid robots worldwide, but the number depends on what counts as a commercial robot.\n\nHere are the best available estimates:\n\n## 1. Number of physical robots\n\n# 22,000+\n\nHumanoid robots shipped in H1 2026\n\nCounterpoint Research, August 2026\n\n# 50,000+\n\nProjected shipments for full-year 2026\n\nCounterpoint Research forecast\n\n# 7,000\n\nSold in 2025 for industrial and professional applications\n\nInternational Federation of Robotics, reported by Reuters\n\nSources: [Global Humanoid Robot Shipments Soar Nearly 300% YoY in H1 2026, Driven by Commercial Deployments](https://counterpointresearch.com/de/insights/global-humanoid-robot-shipments-soar-nearly-300-percent-yoy-in-h1-2026)[Humanoid robot sales tally hit 7,000 globally last year](https://www.reuters.com/technology/humanoid-robot-sales-tally-hit-7000-globally-last-year-2026-09-21/)\n\nThe numbers differ because some estimates include research, entertainment and data-collection robots, while others count only professional commercial sales.\n\n## 2. How many commercial models exist?\n\nThere are approximately:\n\n- 84 models in one broad commercial product catalogue.\n- 19 models listed as currently commercially obtainable in a more restrictive November 2026 market tracker.\n- Around 150 commercial humanoid launches recorded by January 2026, according to Bank of America. [Humanoid Robots: The Complete Commercial Catalog (2026)](https://humanoza.com/humanoid-robots)[HumanoidOnline](https://humanoidonline.com/)[Physical AI, part 2: Humanoid robots](https://institute.bankofamerica.com/content/dam/transformation/physical-ai-part-2.pdf)\n\n## 3. Leading manufacturers\n\nMajor companies in the market\n\nUnitree Robotics — China\n\nG1 and H1 humanoids.\n\nAGIBOT — China\n\nA2, G2 and X2 humanoids.\n\nTesla — USA\n\nOptimus.\n\nFigure AI — USA\n\nFigure humanoid robots.\n\nUBTECH Robotics — China\n\nWalker industrial humanoids.\n\n## Bottom line\n\nMy estimate is that approximately 35,000–50,000 humanoid robots have been shipped worldwide cumulatively by late 2026, although not all are commercially productive or actively deployed.\n\nThe market is still extremely young.\n\nOne important distinction: owning a humanoid robot, having it installed in a factory, and having it autonomously perform economically useful work are three very different things.",
+    "citationPills": [
+     {
+      "url": "https://counterpointresearch.com/de/insights/global-humanoid-robot-shipments-soar-nearly-300-percent-yoy-in-h1-2026",
+      "label": "Global Humanoid Robot Shipments Soar Nearly 300% YoY in H1 2026, Driven by Commercial Deployments",
+      "domain": "counterpointresearch.com",
+      "type": "groupedWebpage",
+      "citationPillId": 0,
+      "position": 2
+     },
+     {
+      "url": "https://www.reuters.com/technology/humanoid-robot-sales-tally-hit-7000-globally-last-year-2026-09-21/",
+      "label": "Humanoid robot sales tally hit 7,000 globally last year",
+      "domain": "reuters.com",
+      "type": "groupedWebpage",
+      "citationPillId": 0,
+      "position": 1
+     },
+     {
+      "url": "https://humanoza.com/humanoid-robots",
+      "label": "Humanoid Robots: The Complete Commercial Catalog (2026)",
+      "domain": "humanoza.com",
+      "type": "groupedWebpage",
+      "citationPillId": 1,
+      "position": 4
+     },
+     {
+      "url": "https://humanoidonline.com/",
+      "label": "HumanoidOnline",
+      "domain": "humanoidonline.com",
+      "type": "groupedWebpage",
+      "citationPillId": 1,
+      "position": 5
+     },
+     {
+      "url": "https://institute.bankofamerica.com/content/dam/transformation/physical-ai-part-2.pdf",
+      "label": "Physical AI, part 2: Humanoid robots",
+      "domain": "institute.bankofamerica.com",
+      "type": "groupedWebpage",
+      "citationPillId": 1,
+      "position": 3
+     },
+     {
+      "url": "https://www.rental-robot.de/unitree-g-1",
+      "label": "Entdecken Sie den Unitree G1: Der G1 für Ihr Event – Ihre interaktive Eventlösung Event Roboter Miet Roboter mieten",
+      "domain": "rental-robot.de",
+      "type": "groupedWebpage",
+      "citationPillId": 2,
+      "position": 6
+     },
+     {
+      "url": "https://www.gongboshi-robot.com/sale-54461591-agibot-a2-ultra-full-size-humanoid-robot-with-40-dof-169cm-height-and-dexterous-hand-for-advanced-ai.html",
+      "label": "AGIBOT A2 Ultra Full-Size Humanoid Robot with 40 DOF, 169cm Height and Dexterous Hand for Advanced AI Applications",
+      "domain": "gongboshi-robot.com",
+      "type": "groupedWebpage",
+      "citationPillId": 3,
+      "position": 7
+     },
+     {
+      "url": "https://robotsguide.com/robots/category/humanoids",
+      "label": "Humanoid Robots - ROBOTS: Your Guide to the World of Robotics",
+      "domain": "robotsguide.com",
+      "type": "groupedWebpage",
+      "citationPillId": 4,
+      "position": 8
+     },
+     {
+      "url": "https://housebots.com/robot/figure-02",
+      "label": "Figure AI 02 Humanoid Robot | Specs, Reviews & Information | HouseBots",
+      "domain": "housebots.com",
+      "type": "groupedWebpage",
+      "citationPillId": 5,
+      "position": 9
+     },
+     {
+      "url": "https://sonnyrobotics.com/products/ubtech-robotics-walker-s",
+      "label": "UBTECH Walker S Industrial Humanoid Robot",
+      "domain": "sonnyrobotics.com",
+      "type": "groupedWebpage",
+      "citationPillId": 6,
+      "position": 10
+     }
+    ]
+   }
+  },
+  "_treg": {
+   "http_status": 200,
+   "call_id": "19947124061e45c6801d32e443c8f503",
+   "charged_micro": 2800,
+   "routed_tool": "treg.ai-search.chatgpt.scrape"
+  }
+ }
+}

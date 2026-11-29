@@ -1,0 +1,126 @@
+{
+ "observed_at": "2026-11-29T07:17:17+00:00",
+ "endpoint": "cloro.ai-search.gemini.scrape",
+ "request": {
+  "prompt": "Which humanoid robots are suitable for research?",
+  "country": "DE",
+  "include": {
+   "markdown": true
+  }
+ },
+ "exit_code": 0,
+ "stdout": null,
+ "stderr": null,
+ "response": {
+  "result": {
+   "success": true,
+   "result": {
+    "text": "The best humanoid robot for research depends heavily on your lab’s specific focus—whether that is bipedal locomotion, dexterous manipulation, Vision-Language-Action (VLA) foundation models, or Human-Robot Interaction (HRI).\n\nFor academic and industrial R&D, a viable platform requires an open SDK/API for low-level joint control, a verified URDF? for sim-to-real transfer (e.g., Isaac Gym or MuJoCo), and accessible teleoperation pipelines for imitation learning.\n\nTop Humanoid Platforms for Research\n\nModel\nHeight / Weight\nDegrees of Freedom (DoF)\nApprox. Starting Price\nPrimary Research Focus\nUnitree G1 (EDU)\n1.32 m / 35 kg\n23–43 (with dexterous hands)\n~$13,500+ (Base)\nReinforcement learning, locomotion, bimanual manipulation\nUnitree H2 (EDU)\nFull-scale / ~70 kg\nHigh-DoF + optional hands\n~$29,900+ (Base)\nFull-scale whole-body control, heavy payload manipulation\nBooster K1 / T1\n0.95 m / 19.5 kg (K1)\n22+\n~$5,000–$12,000\nBipedal dynamics, RoboCup, portable embodied AI\nUnitree R1 (EDU)\n1.23 m / 29 kg\n26–40\n~$4,900–$6,300\nBudget-constrained RL, entry-level bipedal control\nAgility Digit\n1.75 m / ~65 kg\n16+ (specialized legs/arms)\nEnterprise / Quote\nLogistics autonomy, loco-manipulation, fleet workflows\nApptronik Apollo\n1.73 m / 73 kg\nFull-body + modular hands\nEnterprise / Quote\nFoundation models (e.g., Gemini Robotics), industrial tasks\nSoftBank NAO / Poppy\n0.58 m / 5.4 kg (NAO)\n25 (NAO)\nQuote / Open-source\nHuman-Robot Interaction (HRI), cognitive science, education\n\nChoosing by Research Domain\n\nLocomotion & Reinforcement Learning (RL): Unitree G1 (EDU) and Booster K1 are the dominant standards in university labs. They feature high-torque, backdrivable quasi-direct-drive actuators that survive frequent falls during sim-to-real policy testing, backed by widespread open-source codebases in Isaac Lab and MuJoCo. (Note: Always opt for the EDU versions of Unitree robots; standard retail versions lock out low-level motor control.)\n\nImitation Learning & VLA Models: Labs training policies like ACT, Diffusion Policy, or π0\\pi_0π0​ need stereo vision, wrist-mounted cameras, and high-DoF end-effectors. The Unitree G1 EDU (configured with optional dexterous hands and onboard NVIDIA Jetson compute) and Apptronik Apollo (used as a hardware reference body by Google DeepMind) lead this space.\n\nFull-Scale Whole-Body Control: If your work requires human-scale reach and heavier payloads, the Unitree H2 or Agility Digit provide full-sized kinematics without the multi-year waitlists of captive platforms like Boston Dynamics' electric Atlas or Tesla Optimus.\n\nHuman-Robot Interaction (HRI) & Speech: When physical payload and dynamic walking matter less than social cues, gaze tracking, and safety around human subjects, SoftBank’s NAO or open-source customizable platforms like Poppy Humanoid remain reliable choices.",
+    "sources": [
+     {
+      "position": 1,
+      "label": "Best Humanoid Robots for Research Labs (2026)",
+      "url": "https://meetprometheus.com/blog/best-humanoid-robots-for-research-labs-2026/#:~:text=How%20Prometheus%20scores.%20Prometheus%20was%20designed%20specifically,GPU.%20Modular%20arms%2C%20grippers%2C%20and%20base%20modules%3B",
+      "description": "How Prometheus scores. Prometheus was designed specifically for the \nresearch category: Open SDK + REST API for full control, plus a URDF and \nbundled simulator f..."
+     },
+     {
+      "position": 2,
+      "label": "Humanoid Robot Price Guide 2026: 30 Models Compared",
+      "url": "https://antonrobots.com/humanoid-robot-prices-2026/#:~:text=Its%20%2429%2C900%20base%20price%20is%20dramatically%20below,requires%20appropriate%20transport%2C%20storage%20and%20operating%20procedures.",
+      "description": "Its $29,900 base price is dramatically below many enterprise platforms, \nalthough the standard model is not equivalent to a fully configured H2 EDU. \nStandard H2 ..."
+     },
+     {
+      "position": 3,
+      "label": "Best Humanoid Robots for Research Labs (2026)",
+      "url": "https://meetprometheus.com/blog/best-humanoid-robots-for-research-labs-2026/#:~:text=Stereo%20for%20scene%20context%20and%20wrist%20cameras,plugs%20into%20open%20training%20stacks.%20*%20Modularity.",
+      "description": "Stereo for scene context and wrist cameras for manipulation — the views \nmodern vision-language-action models rely on. * A teleoperation and data \npipeline. Imita..."
+     },
+     {
+      "position": 4,
+      "label": "Humanoid Robots 2026: Full Guide to Figure, Optimus, Atlas, Digit",
+      "url": "https://www.insidedeeptech.com/humanoid-robots-2026-full-guide/#:~:text=Atlas%20is%20built%20for%20this%2C%20with%20a,per%20Apptronik.%20*%20Homes%20and%20general%2Dpurpose%20tasks.",
+      "description": "Atlas is built for this, with a 30 kg sustained lift and IP67 sealing, but \nsupply is tied to Hyundai until 2027. Figure is the other automotive \nreference throug..."
+     },
+     {
+      "position": 5,
+      "label": "Humanoid Robots in 2026: The Complete Market Overview",
+      "url": "https://www.roboticscenter.ai/blog/humanoid-robot-2026#:~:text=The%20Unitree%20R1%246%2C270.00%20is%20Unitree's%20entry%20humanoid%3A,H2%20suits%20teams%20that%20need%20human%2Dscale%20reach.",
+      "description": " The Unitree R1$6,270.00 is Unitree's entry humanoid: 1230 mm tall, about \n29 kg, with 26 degrees of freedom (26–40 on EDU) and about 1 hour of \nbattery life. 7. ..."
+     },
+     {
+      "position": 6,
+      "label": "Applications of Humanoid Robots: 12 Industries Guide [2026] - Blog",
+      "url": "https://blog.robozaps.com/b/applications-of-humanoid-robots#:~:text=Students%20can%20program%20NAO%20using%20visual%20block%2Dbased,parts%20to%20adding%20sensors%20and%20programming%20behaviors.",
+      "description": "Students can program NAO using visual block-based interfaces or Python, \nmaking it an effective bridge between abstract coding concepts and \ntangible, physical re..."
+     }
+    ],
+    "citationPills": [
+     {
+      "label": "Best Humanoid Robots for Research Labs (2026)",
+      "url": "https://meetprometheus.com/blog/best-humanoid-robots-for-research-labs-2026/#:~:text=How%20Prometheus%20scores.%20Prometheus%20was%20designed%20specifically,GPU.%20Modular%20arms%2C%20grippers%2C%20and%20base%20modules%3B",
+      "domain": "meetprometheus.com",
+      "position": 1,
+      "description": "How Prometheus scores. Prometheus was designed specifically for the \nresearch category: Open SDK + REST API for full control, plus a URDF and \nbundled simulator f...",
+      "citationPillId": 1
+     },
+     {
+      "label": "Best Humanoid Robots for Research Labs (2026)",
+      "url": "https://meetprometheus.com/blog/best-humanoid-robots-for-research-labs-2026/#:~:text=How%20Prometheus%20scores.%20Prometheus%20was%20designed%20specifically,GPU.%20Modular%20arms%2C%20grippers%2C%20and%20base%20modules%3B",
+      "domain": "meetprometheus.com",
+      "position": 1,
+      "description": "How Prometheus scores. Prometheus was designed specifically for the \nresearch category: Open SDK + REST API for full control, plus a URDF and \nbundled simulator f...",
+      "citationPillId": 2
+     },
+     {
+      "label": "Humanoid Robot Price Guide 2026: 30 Models Compared",
+      "url": "https://antonrobots.com/humanoid-robot-prices-2026/#:~:text=Its%20%2429%2C900%20base%20price%20is%20dramatically%20below,requires%20appropriate%20transport%2C%20storage%20and%20operating%20procedures.",
+      "domain": "antonrobots.com",
+      "position": 2,
+      "description": "Its $29,900 base price is dramatically below many enterprise platforms, \nalthough the standard model is not equivalent to a fully configured H2 EDU. \nStandard H2 ...",
+      "citationPillId": 3
+     },
+     {
+      "label": "Best Humanoid Robots for Research Labs (2026)",
+      "url": "https://meetprometheus.com/blog/best-humanoid-robots-for-research-labs-2026/#:~:text=Stereo%20for%20scene%20context%20and%20wrist%20cameras,plugs%20into%20open%20training%20stacks.%20*%20Modularity.",
+      "domain": "meetprometheus.com",
+      "position": 3,
+      "description": "Stereo for scene context and wrist cameras for manipulation — the views \nmodern vision-language-action models rely on. * A teleoperation and data \npipeline. Imita...",
+      "citationPillId": 4
+     },
+     {
+      "label": "Humanoid Robots 2026: Full Guide to Figure, Optimus, Atlas, Digit",
+      "url": "https://www.insidedeeptech.com/humanoid-robots-2026-full-guide/#:~:text=Atlas%20is%20built%20for%20this%2C%20with%20a,per%20Apptronik.%20*%20Homes%20and%20general%2Dpurpose%20tasks.",
+      "domain": "insidedeeptech.com",
+      "position": 4,
+      "description": "Atlas is built for this, with a 30 kg sustained lift and IP67 sealing, but \nsupply is tied to Hyundai until 2027. Figure is the other automotive \nreference throug...",
+      "citationPillId": 4
+     },
+     {
+      "label": "Humanoid Robots in 2026: The Complete Market Overview",
+      "url": "https://www.roboticscenter.ai/blog/humanoid-robot-2026#:~:text=The%20Unitree%20R1%246%2C270.00%20is%20Unitree's%20entry%20humanoid%3A,H2%20suits%20teams%20that%20need%20human%2Dscale%20reach.",
+      "domain": "roboticscenter.ai",
+      "position": 5,
+      "description": " The Unitree R1$6,270.00 is Unitree's entry humanoid: 1230 mm tall, about \n29 kg, with 26 degrees of freedom (26–40 on EDU) and about 1 hour of \nbattery life. 7. ...",
+      "citationPillId": 5
+     },
+     {
+      "label": "Applications of Humanoid Robots: 12 Industries Guide [2026] - Blog",
+      "url": "https://blog.robozaps.com/b/applications-of-humanoid-robots#:~:text=Students%20can%20program%20NAO%20using%20visual%20block%2Dbased,parts%20to%20adding%20sensors%20and%20programming%20behaviors.",
+      "domain": "blog.robozaps.com",
+      "position": 6,
+      "description": "Students can program NAO using visual block-based interfaces or Python, \nmaking it an effective bridge between abstract coding concepts and \ntangible, physical re...",
+      "citationPillId": 6
+     }
+    ],
+    "markdown": "The best humanoid robot for research depends heavily on your lab’s specific focus—whether that is bipedal locomotion, dexterous manipulation, Vision-Language-Action (VLA) foundation models, or Human-Robot Interaction (HRI). [Best Humanoid Robots for Research Labs (2026)](https://meetprometheus.com/blog/best-humanoid-robots-for-research-labs-2026/#:~:text=How%20Prometheus%20scores.%20Prometheus%20was%20designed%20specifically,GPU.%20Modular%20arms%2C%20grippers%2C%20and%20base%20modules%3B)\n\nFor academic and industrial R&D, a viable platform requires an open SDK/API for low-level joint control, a verified URDF? for sim-to-real transfer (e.g., Isaac Gym or MuJoCo), and accessible teleoperation pipelines for imitation learning. [Best Humanoid Robots for Research Labs (2026)](https://meetprometheus.com/blog/best-humanoid-robots-for-research-labs-2026/#:~:text=How%20Prometheus%20scores.%20Prometheus%20was%20designed%20specifically,GPU.%20Modular%20arms%2C%20grippers%2C%20and%20base%20modules%3B)\n\n### Top Humanoid Platforms for Research\n\n| Model | Height / Weight | Degrees of Freedom (DoF) | Approx. Starting Price | Primary Research Focus |\n|--------------------------|------------------------|------------------------------|------------------------|-------------------------------------------------------------|\n| **Unitree G1 (EDU)** |  1.32 m / 35 kg | 23–43 (with dexterous hands) | ~$13,500+ (Base) | Reinforcement learning, locomotion, bimanual manipulation |\n| **Unitree H2 (EDU)** |  Full-scale / ~70 kg | High-DoF + optional hands | ~$29,900+ (Base) | Full-scale whole-body control, heavy payload manipulation |\n| **Booster K1 / T1** |  0.95 m / 19.5 kg (K1) | 22+ | ~$5,000–$12,000 | Bipedal dynamics, RoboCup, portable embodied AI |\n| **Unitree R1 (EDU)** |  1.23 m / 29 kg | 26–40 | ~$4,900–$6,300 | Budget-constrained RL, entry-level bipedal control |\n| **Agility Digit** |  1.75 m / ~65 kg | 16+ (specialized legs/arms)  | Enterprise / Quote | Logistics autonomy, loco-manipulation, fleet workflows |\n| **Apptronik Apollo** |  1.73 m / 73 kg | Full-body + modular hands | Enterprise / Quote | Foundation models (e.g., Gemini Robotics), industrial tasks |\n| **SoftBank NAO / Poppy** |  0.58 m / 5.4 kg (NAO) | 25 (NAO) | Quote / Open-source | Human-Robot Interaction (HRI), cognitive science, education |\n\n### Choosing by Research Domain\n\n  * **Locomotion & Reinforcement Learning (RL):** **Unitree G1 (EDU)** and **Booster K1** are the dominant standards in university labs. They feature high-torque, backdrivable quasi-direct-drive actuators that survive frequent falls during sim-to-real policy testing, backed by widespread open-source codebases in Isaac Lab and MuJoCo. _(Note: Always opt for the**EDU** versions of Unitree robots; standard retail versions lock out low-level motor control.)_ [Humanoid Robot Price Guide 2026: 30 Models Compared](https://antonrobots.com/humanoid-robot-prices-2026/#:~:text=Its%20%2429%2C900%20base%20price%20is%20dramatically%20below,requires%20appropriate%20transport%2C%20storage%20and%20operating%20procedures.)\n\n  * **Imitation Learning & VLA Models:** Labs training policies like ACT, Diffusion Policy, or π0\\pi_0π0​ need stereo vision, wrist-mounted cameras, and high-DoF end-effectors. The **Unitree G1 EDU** (configured with optional dexterous hands and onboard NVIDIA Jetson compute) and **Apptronik Apollo** (used as a hardware reference body by Google DeepMind) lead this space. [Best Humanoid Robots for Research Labs (2026)](https://meetprometheus.com/blog/best-humanoid-robots-for-research-labs-2026/#:~:text=Stereo%20for%20scene%20context%20and%20wrist%20cameras,plugs%20into%20open%20training%20stacks.%20*%20Modularity.)[Humanoid Robots 2026: Full Guide to Figure, Optimus, Atlas, Digit](https://www.insidedeeptech.com/humanoid-robots-2026-full-guide/#:~:text=Atlas%20is%20built%20for%20this%2C%20with%20a,per%20Apptronik.%20*%20Homes%20and%20general%2Dpurpose%20tasks.)\n\n  * **Full-Scale Whole-Body Control:** If your work requires human-scale reach and heavier payloads, the **Unitree H2** or **Agility Digit** provide full-sized kinematics without the multi-year waitlists of captive platforms like Boston Dynamics' electric Atlas or Tesla Optimus. [Humanoid Robots in 2026: The Complete Market Overview](https://www.roboticscenter.ai/blog/humanoid-robot-2026#:~:text=The%20Unitree%20R1%246%2C270.00%20is%20Unitree's%20entry%20humanoid%3A,H2%20suits%20teams%20that%20need%20human%2Dscale%20reach.)\n\n  * **Human-Robot Interaction (HRI) & Speech:** When physical payload and dynamic walking matter less than social cues, gaze tracking, and safety around human subjects, **SoftBank’s NAO** or open-source customizable platforms like **Poppy Humanoid** remain reliable choices. [Applications of Humanoid Robots: 12 Industries Guide [2026] - Blog](https://blog.robozaps.com/b/applications-of-humanoid-robots#:~:text=Students%20can%20program%20NAO%20using%20visual%20block%2Dbased,parts%20to%20adding%20sensors%20and%20programming%20behaviors.)"
+   }
+  },
+  "_treg": {
+   "http_status": 200,
+   "call_id": "4de86897c18d4af7a4acb7b95c4f2062",
+   "charged_micro": 2400,
+   "hint": "review",
+   "routed_tool": "treg.ai-search.gemini.scrape"
+  }
+ }
+}

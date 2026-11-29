@@ -1,0 +1,399 @@
+{
+ "observed_at": "2026-11-29T07:16:31+00:00",
+ "endpoint": "cloro.google.serp.ai_mode",
+ "request": {
+  "prompt": "Which humanoid robots are commercially available?",
+  "gl": "DE",
+  "hl": "en",
+  "include": {
+   "markdown": true
+  }
+ },
+ "exit_code": 0,
+ "stdout": null,
+ "stderr": "treg: this answer is 32 KB; to keep it whole send it to a file (> a.json 2> a.err) and read the parts you need with jq (start with jq 'keys' a.json)\n",
+ "response": {
+  "result": {
+   "success": true,
+   "result": {
+    "text": "Several humanoid robots are commercially available to buy, order, or lease across industrial, research, event, and educational sectors. While high-profile models like Tesla Optimus remain in pre-production without public release dates, companies in China, the US, and Europe actively ship commercial units.\n\nResearch, Education, & General Purpose\n\nThese models are directly purchasable through manufacturer stores or robotics distributors like RobotShop and Generation Robots.\n\nUnitree G1. Standing about 4'4\" tall, this bipedal robot is widely purchased by universities and research labs for dynamic movement, reinforcement learning, and AI development. It starts at approximately $13,500.\n\nUnitree R1. A smaller, 4-foot entry-level platform built for locomotion experiments, starting around $4,000 to $10,000 depending on the configuration.\n\nNoetics Boommy. A 3-foot walking humanoid priced around $1,400, designed primarily as an educational coding tool for children.\n\nBooster T1. Distributed for R&D and technology demonstrations, focusing on bipedal perception and locomotion.\n\nNAO (Maxtronics). A compact, established educational platform used for human-robot interaction (HRI) and classroom programming.\n\nIndustrial & Enterprise Deployment\n\nFull-sized industrial humanoids are sold or leased primarily through B2B contracts for factory logistics, sorting, and assembly lines.\n\nBoston Dynamics Atlas (All-Electric). Deployed in Hyundai manufacturing facilities for heavy-duty part sorting with a 50 kg lift capacity. Commercial units cost roughly $150,000 to $420,000 including software support, though 2026 allocations are heavily booked.\n\nAgility Robotics Digit. Actively deployed in commercial warehouse operations (such as GXO Logistics) to handle totes and repetitive material movement.\n\nFigure 02. Deployed in automotive manufacturing (including BMW's Spartanburg plant) for production line support.\n\nUBTECH Walker S2. Designed for factory automation with autonomous battery-swapping capabilities, sold via large-scale enterprise and government contracts.\n\nEngine AI T800. A 5'8\" full-sized humanoid with 43 joints available for commercial pre-order around $25,000, already seeing early deployment in retail environments.\n\nEvents, Hospitality, & Social Interaction\n\nThese platforms prioritize facial expressiveness, conversational AI, and customer engagement over heavy physical labor.\n\nEngineered Arts Ameca. A stationary, hyper-expressive humanoid integrated with large language models (such as GPT-4 and Claude) for museums, events, and HRI research, priced roughly between $100,000 and $500,000.\n\nAgiBot X2. Available for commercial purchase starting around $28,000 (or $43,000 for the Ultra version) as well as daily event rentals at roughly $1,000 per day.\n\nHanson Robotics Sophia. Available in commercial and R&D versions for brand ambassadorship, education, and public speaking events.\n\nNotable Models Still in Pre-Release\n\nTesla Optimus. Production has begun at Tesla's Fremont facility, though public commercial sales are not projected until at least late 2027.\n\n1X NEO. Unveiled as a consumer-oriented home humanoid, undergoing beta home testing rather than broad retail availability.\n\nIf you are looking to acquire or research a specific model, tell me:\n\nYour primary use case (academic research, industrial logistics, events, or home use)\nYour approximate budget\nYour region or shipping location\n\nI can narrow down the exact platforms and European distributors available to you.",
+    "sources": [
+     {
+      "position": 1,
+      "label": "Humanoid Robots for Sale - Buy for Commercial & General Purpose Use | Robots International",
+      "url": "https://www.robotsinternational.com/Humanoid-Robots.htm",
+      "description": "Humanoid robots: Models span $9,990.00 (Unitree R1 Basic) to $168,550.00 … uses: Reinforcement learning motion control, force-cont...",
+      "redirectLink": "https://www.google.com/goto?url=CAESbwHEIkXXG5lfiRhFu-_ZfQQnWYzz3F7_fnqz7EqCnURs2nkvKORzTOJb_YEGeAw3_FoqdIZu3_N3pA-DReka0y_LX2LfTUzPtCKA36NqpW9SfYEApfkiWd8b4S-BIbpcnm7kaN94MHvF93fMKY4kjw"
+     },
+     {
+      "position": 2,
+      "label": "Professional Humanoid Robots - RobotShop",
+      "url": "https://www.robotshop.com/collections/professional-humanoid-robots",
+      "description": "Brands & Models: Unitree Robotics (44; G1, G1-D, H2, R1); Booster Robotics. Casbot (6); DOBOT (5); Limx Dynamics (4); Deep Robotic...",
+      "redirectLink": "https://www.google.com/goto?url=CAESegHEIkXXxD3IhQTJB5qJw2Gjz1lK2LSaZXHu51jRJMlYtCjTAwSTcxpFCrRLQkvKE4wRT3NNRwkl_17-6R3Vl7EBuh4pgGmL5ki91z7DUI1VaPog-wsyrcszaYYEhMqi8kG_J1ekZMDUrWu9mK8T3REbWG4kfoLej0Ew"
+     },
+     {
+      "position": 3,
+      "label": "5 INSANE Humanoid Robots You Can Actually Buy in 2026",
+      "url": "https://www.youtube.com/watch?v=wetRWg4xWA4",
+      "description": "The Atlas robot by Boston Dynamics is designed for industrial applications and heavy-duty work in factories. prices ranging from $",
+      "redirectLink": "https://www.google.com/goto?url=CAESYwHEIkXXJosK09tmK19AnHEdNBOO1a1FXVWd6EMf252Ct7sL61LzRSTWx7m5YwjyduxOQMgGTRKrhrtFghnIkHNuha42Ha00Q7w6lAR7YuGoi-IxuFw-OAADbK7KEvlUb2jn0A"
+     },
+     {
+      "position": 4,
+      "label": "China's 9 INSANE Humanoids You Can Actually Buy in 2026",
+      "url": "https://www.youtube.com/watch?v=CuRjemqNsrQ",
+      "description": "Nine Chinese humanoid robots are available for purchase, order, or rent, with prices significantly lower than the average $46,000 ...",
+      "redirectLink": "https://www.google.com/goto?url=CAESYwHEIkXX7otHD71lxRqbIp9sIWlQf4B1qsvpDUQn65Wa1R53v4vs0PYC8MAElsR_GPD-e4Dk5oWs9Q8xfoN7oBlWTfGaQ_hF7UyLpdxMtX47bscMez6-pQHzdR2Q3Tt5RyD_2g"
+     },
+     {
+      "position": 5,
+      "label": "Tesla Robot Price 2026: Optimus Cost and Release Date",
+      "url": "https://www.roboticscenter.ai/blog/tesla-optimus-price-availability",
+      "description": "Tesla Optimus? Not yet. Musk said in January 2026 that he expects Tesla to sell humanoid robots to the public by the end of 2027. ...",
+      "redirectLink": "https://www.google.com/goto?url=CAESewHEIkXXwxuWZc1bfSCyZVIS_dXZvcLD8BNNqeFEXtmf7llip4E9fm2i7GXoFTwxvfT1TIgycJHDEZenVei1TlpYjXbwAPPAOaPaKiaXNKhBAqmy-TaCMWtbwv-xFC92t7nXCozGtXtM0W9MNVkiM5Lo3sL6Ogd39Uf6NQ"
+     },
+     {
+      "position": 6,
+      "label": "Humanoid Robot Manufacturers",
+      "url": "https://humanoid.guide/manufacturers/",
+      "description": "Explore the world of humanoid robotics in one place. Here you'll find all the key robot and hand manufacturers. AgiBot. Nationalit...",
+      "redirectLink": "https://www.google.com/goto?url=CAESXQHEIkXXtDHBP0qgcqPDqdcQ64kG8waU0ZYQcQT1OD5Mxz4ZlnwMgpzFNg_FSJKl_HVfLLFPLEm2jZ2fZthDW2vB3y_dlx2cfcCM9JUxPYmi2Qec_W1BCI8rGGQNPA"
+     },
+     {
+      "position": 7,
+      "label": "Humanoid robots for research, AI and education",
+      "url": "https://www.generationrobots.com/en/545-humanoid-robots",
+      "description": "Humanoid robots: Unitree Robotics. AI); Booster Robotics",
+      "redirectLink": "https://www.google.com/goto?url=CAESbwHEIkXXkMTDatUwoeZCmd8Bh9XUttfNCHMBjbIjTIL772flzzDxMdUM8Um6bslcQu8HI9nGrmxr4CBXFPR_WStU-8CO4jPeGcJPYB1yE4n4rBJNmM9EvBEJ1h2Jwaa49v1gIltopD8Cq8aQzEmBHg"
+     },
+     {
+      "position": 8,
+      "label": "China's 9 Humanoid Robots You Can Actually Buy now",
+      "url": "https://www.youtube.com/watch?v=LGYjbWkykVg",
+      "description": "The G1 is a commercially available product, starting at about $13,500 on Unitree's store and also sold on AliExpress for over a ye...",
+      "redirectLink": "https://www.google.com/goto?url=CAESYwHEIkXXoWjMHys3ZdNRMyLIWl27YFUiOXmv1bozBaF4s4Hi5YFNvhOLlwpdFLiArkk1ZjJQDYzwmGq_7Ft-wHDfUKRYRct4i6xdwxk61qPjItxb6HFMA7lFJr5BSldxeVJE0Q"
+     },
+     {
+      "position": 9,
+      "label": "Humanoid robot",
+      "url": "https://en.wikipedia.org/wiki/Humanoid_robot",
+      "description": "factory of its customer GXO Logistics. humanoid robots entered mass industrial deployment for the first time. than 5,500 units glo...",
+      "redirectLink": "https://www.google.com/goto?url=CAESZAHEIkXXG2pgBfoS7JyWsnZJtH7r-yQi9aAjzzdWhZnJNrZhOts0JkZaQWPU_xS7otWtvjAZvGJTt5vlpknFs5M_mHqBWp0kp--AvcYKRvsnuePkpbPgnLKD0tl_-901nypmHH4"
+     },
+     {
+      "position": 10,
+      "label": "7 Humanoid Robots That Are Ready To Buy Today!",
+      "url": "https://www.youtube.com/watch?v=Jpnxig4ma3k",
+      "description": "This robot features fully rotational joints, a lift capacity of roughly 50 kg, and a design suited for repetitive industrial seque...",
+      "redirectLink": "https://www.google.com/goto?url=CAESYwHEIkXXpPP9t2LAe_o1-yt5FqMjT7SdaiejBSt8YErbSKp0eoSiMbK5d4A-fwzK9YiaJV8WdZZmQgqRnB5BarFZpbsUW77gi-v6OKgAFkyncBKFI12a6ow7zUgICIq8IzbrBA"
+     },
+     {
+      "position": 11,
+      "label": "Humanoid Robots — Prices & Use Cases",
+      "url": "https://www.robotlab.com/capabilities/humanoid-robots/",
+      "description": "The humanoid robots you need to know. AI: Internal R&D platform. Price: $100K-$500K. Customer interaction, events, entertainment, ...",
+      "redirectLink": "https://www.google.com/goto?url=CAESbgHEIkXXk7M0W4uA678j0tuRPsBdGptOhi-SdHDDSbcw47P6q_wkitXLHHj6CMESSZZ2f1hkaF-HGOIZnkkk0vpBnpctv5u3f89eSN9YDNdtOpYTP_ebZQNlzT2Pn8nl2jAN6n5pxAwpCwwsM2eD"
+     },
+     {
+      "position": 12,
+      "label": "Humanoid Robots: Here Are The 16 Leading Manufacturers",
+      "url": "https://www.forbes.com/sites/johnkoetsier/2025/01/25/humanoid-robots-here-are-the-16-leading-manufacturers/",
+      "description": "1X Technologies NEO, Beta home testing by 2026; up to 10 billion globally by 2040; ~$30,000 cost within ~10 years ($300/month leas...",
+      "redirectLink": "https://www.google.com/goto?url=CAESowEBxCJF19-QWYpCiTGKtjBse8HN199E1_kq9fhgqO94bqMhquItGrz2bVsLwAxIrTOjtztWqyZJJNZhDoDBkXZclTwTo5pWnrESNYQAzFttaOoi_ks8yS_zpahU5D4BOFzrn0IIRw_6G8ha8_MuKVN5l5y5jU3oSltQRJMsXyUKfGOcAkOW9tZsl1Juf-xNNwxpdACj0LArk3XlSO9rSIBAOvw0"
+     }
+    ],
+    "citationPills": [
+     {
+      "label": "Professional Humanoid Robots - RobotShop",
+      "citationPillId": 1,
+      "url": "https://www.robotshop.com/collections/professional-humanoid-robots",
+      "domain": "robotshop.com",
+      "description": "Brands & Models: Unitree Robotics (44; G1, G1-D, H2, R1); Booster Robotics. Casbot (6); DOBOT (5); Limx Dynamics (4); Deep Robotic...",
+      "position": 2,
+      "redirectLink": "https://www.google.com/goto?url=CAESegHEIkXXxD3IhQTJB5qJw2Gjz1lK2LSaZXHu51jRJMlYtCjTAwSTcxpFCrRLQkvKE4wRT3NNRwkl_17-6R3Vl7EBuh4pgGmL5ki91z7DUI1VaPog-wsyrcszaYYEhMqi8kG_J1ekZMDUrWu9mK8T3REbWG4kfoLej0Ew"
+     },
+     {
+      "label": "China's 9 INSANE Humanoids You Can Actually Buy in 2026",
+      "citationPillId": 1,
+      "url": "https://www.youtube.com/watch?v=CuRjemqNsrQ",
+      "domain": "youtube.com",
+      "description": "Nine Chinese humanoid robots are available for purchase, order, or rent, with prices significantly lower than the average $46,000 ...",
+      "position": 4,
+      "redirectLink": "https://www.google.com/goto?url=CAESYwHEIkXX7otHD71lxRqbIp9sIWlQf4B1qsvpDUQn65Wa1R53v4vs0PYC8MAElsR_GPD-e4Dk5oWs9Q8xfoN7oBlWTfGaQ_hF7UyLpdxMtX47bscMez6-pQHzdR2Q3Tt5RyD_2g"
+     },
+     {
+      "label": "Tesla Robot Price 2026: Optimus Cost and Release Date",
+      "citationPillId": 1,
+      "url": "https://www.roboticscenter.ai/blog/tesla-optimus-price-availability",
+      "domain": "roboticscenter.ai",
+      "description": "Tesla Optimus? Not yet. Musk said in January 2026 that he expects Tesla to sell humanoid robots to the public by the end of 2027. ...",
+      "position": 5,
+      "redirectLink": "https://www.google.com/goto?url=CAESewHEIkXXwxuWZc1bfSCyZVIS_dXZvcLD8BNNqeFEXtmf7llip4E9fm2i7GXoFTwxvfT1TIgycJHDEZenVei1TlpYjXbwAPPAOaPaKiaXNKhBAqmy-TaCMWtbwv-xFC92t7nXCozGtXtM0W9MNVkiM5Lo3sL6Ogd39Uf6NQ"
+     },
+     {
+      "label": "Humanoid Robot Manufacturers",
+      "citationPillId": 1,
+      "url": "https://humanoid.guide/manufacturers/",
+      "domain": "humanoid.guide",
+      "description": "Explore the world of humanoid robotics in one place. Here you'll find all the key robot and hand manufacturers. AgiBot. Nationalit...",
+      "position": 6,
+      "redirectLink": "https://www.google.com/goto?url=CAESXQHEIkXXtDHBP0qgcqPDqdcQ64kG8waU0ZYQcQT1OD5Mxz4ZlnwMgpzFNg_FSJKl_HVfLLFPLEm2jZ2fZthDW2vB3y_dlx2cfcCM9JUxPYmi2Qec_W1BCI8rGGQNPA"
+     },
+     {
+      "label": "5 INSANE Humanoid Robots You Can Actually Buy in 2026",
+      "citationPillId": 1,
+      "url": "https://www.youtube.com/watch?v=wetRWg4xWA4",
+      "domain": "youtube.com",
+      "description": "The Atlas robot by Boston Dynamics is designed for industrial applications and heavy-duty work in factories. prices ranging from $",
+      "position": 3,
+      "redirectLink": "https://www.google.com/goto?url=CAESYwHEIkXXJosK09tmK19AnHEdNBOO1a1FXVWd6EMf252Ct7sL61LzRSTWx7m5YwjyduxOQMgGTRKrhrtFghnIkHNuha42Ha00Q7w6lAR7YuGoi-IxuFw-OAADbK7KEvlUb2jn0A"
+     },
+     {
+      "label": "Professional Humanoid Robots - RobotShop",
+      "citationPillId": 2,
+      "url": "https://www.robotshop.com/collections/professional-humanoid-robots",
+      "domain": "robotshop.com",
+      "description": "Brands & Models: Unitree Robotics (44; G1, G1-D, H2, R1); Booster Robotics. Casbot (6); DOBOT (5); Limx Dynamics (4); Deep Robotic...",
+      "position": 2,
+      "redirectLink": "https://www.google.com/goto?url=CAESegHEIkXXxD3IhQTJB5qJw2Gjz1lK2LSaZXHu51jRJMlYtCjTAwSTcxpFCrRLQkvKE4wRT3NNRwkl_17-6R3Vl7EBuh4pgGmL5ki91z7DUI1VaPog-wsyrcszaYYEhMqi8kG_J1ekZMDUrWu9mK8T3REbWG4kfoLej0Ew"
+     },
+     {
+      "label": "Humanoid robots for research, AI and education",
+      "citationPillId": 2,
+      "url": "https://www.generationrobots.com/en/545-humanoid-robots",
+      "domain": "generationrobots.com",
+      "description": "Humanoid robots: Unitree Robotics. AI); Booster Robotics",
+      "position": 7,
+      "redirectLink": "https://www.google.com/goto?url=CAESbwHEIkXXkMTDatUwoeZCmd8Bh9XUttfNCHMBjbIjTIL772flzzDxMdUM8Um6bslcQu8HI9nGrmxr4CBXFPR_WStU-8CO4jPeGcJPYB1yE4n4rBJNmM9EvBEJ1h2Jwaa49v1gIltopD8Cq8aQzEmBHg"
+     },
+     {
+      "label": "China's 9 Humanoid Robots You Can Actually Buy now",
+      "citationPillId": 2,
+      "url": "https://www.youtube.com/watch?v=LGYjbWkykVg",
+      "domain": "youtube.com",
+      "description": "The G1 is a commercially available product, starting at about $13,500 on Unitree's store and also sold on AliExpress for over a ye...",
+      "position": 8,
+      "redirectLink": "https://www.google.com/goto?url=CAESYwHEIkXXoWjMHys3ZdNRMyLIWl27YFUiOXmv1bozBaF4s4Hi5YFNvhOLlwpdFLiArkk1ZjJQDYzwmGq_7Ft-wHDfUKRYRct4i6xdwxk61qPjItxb6HFMA7lFJr5BSldxeVJE0Q"
+     },
+     {
+      "label": "China's 9 Humanoid Robots You Can Actually Buy now",
+      "citationPillId": 3,
+      "url": "https://www.youtube.com/watch?v=LGYjbWkykVg",
+      "domain": "youtube.com",
+      "description": "The G1 is a commercially available product, starting at about $13,500 on Unitree's store and also sold on AliExpress for over a ye...",
+      "position": 8,
+      "redirectLink": "https://www.google.com/goto?url=CAESYwHEIkXXoWjMHys3ZdNRMyLIWl27YFUiOXmv1bozBaF4s4Hi5YFNvhOLlwpdFLiArkk1ZjJQDYzwmGq_7Ft-wHDfUKRYRct4i6xdwxk61qPjItxb6HFMA7lFJr5BSldxeVJE0Q"
+     },
+     {
+      "label": "Humanoid robots for research, AI and education",
+      "citationPillId": 3,
+      "url": "https://www.generationrobots.com/en/545-humanoid-robots",
+      "domain": "generationrobots.com",
+      "description": "Humanoid robots: Unitree Robotics. AI); Booster Robotics",
+      "position": 7,
+      "redirectLink": "https://www.google.com/goto?url=CAESbwHEIkXXkMTDatUwoeZCmd8Bh9XUttfNCHMBjbIjTIL772flzzDxMdUM8Um6bslcQu8HI9nGrmxr4CBXFPR_WStU-8CO4jPeGcJPYB1yE4n4rBJNmM9EvBEJ1h2Jwaa49v1gIltopD8Cq8aQzEmBHg"
+     },
+     {
+      "label": "China's 9 INSANE Humanoids You Can Actually Buy in 2026",
+      "citationPillId": 3,
+      "url": "https://www.youtube.com/watch?v=CuRjemqNsrQ",
+      "domain": "youtube.com",
+      "description": "Nine Chinese humanoid robots are available for purchase, order, or rent, with prices significantly lower than the average $46,000 ...",
+      "position": 4,
+      "redirectLink": "https://www.google.com/goto?url=CAESYwHEIkXX7otHD71lxRqbIp9sIWlQf4B1qsvpDUQn65Wa1R53v4vs0PYC8MAElsR_GPD-e4Dk5oWs9Q8xfoN7oBlWTfGaQ_hF7UyLpdxMtX47bscMez6-pQHzdR2Q3Tt5RyD_2g"
+     },
+     {
+      "label": "Humanoid Robots for Sale - Buy for Commercial & General Purpose Use | Robots International",
+      "citationPillId": 4,
+      "url": "https://www.robotsinternational.com/Humanoid-Robots.htm",
+      "domain": "robotsinternational.com",
+      "description": "Humanoid robots: Models span $9,990.00 (Unitree R1 Basic) to $168,550.00 … uses: Reinforcement learning motion control, force-cont...",
+      "position": 1,
+      "redirectLink": "https://www.google.com/goto?url=CAESbwHEIkXXG5lfiRhFu-_ZfQQnWYzz3F7_fnqz7EqCnURs2nkvKORzTOJb_YEGeAw3_FoqdIZu3_N3pA-DReka0y_LX2LfTUzPtCKA36NqpW9SfYEApfkiWd8b4S-BIbpcnm7kaN94MHvF93fMKY4kjw"
+     },
+     {
+      "label": "China's 9 INSANE Humanoids You Can Actually Buy in 2026",
+      "citationPillId": 4,
+      "url": "https://www.youtube.com/watch?v=CuRjemqNsrQ",
+      "domain": "youtube.com",
+      "description": "Nine Chinese humanoid robots are available for purchase, order, or rent, with prices significantly lower than the average $46,000 ...",
+      "position": 4,
+      "redirectLink": "https://www.google.com/goto?url=CAESYwHEIkXX7otHD71lxRqbIp9sIWlQf4B1qsvpDUQn65Wa1R53v4vs0PYC8MAElsR_GPD-e4Dk5oWs9Q8xfoN7oBlWTfGaQ_hF7UyLpdxMtX47bscMez6-pQHzdR2Q3Tt5RyD_2g"
+     },
+     {
+      "label": "China's 9 INSANE Humanoids You Can Actually Buy in 2026",
+      "citationPillId": 5,
+      "url": "https://www.youtube.com/watch?v=CuRjemqNsrQ",
+      "domain": "youtube.com",
+      "description": "Nine Chinese humanoid robots are available for purchase, order, or rent, with prices significantly lower than the average $46,000 ...",
+      "position": 4,
+      "redirectLink": "https://www.google.com/goto?url=CAESYwHEIkXX7otHD71lxRqbIp9sIWlQf4B1qsvpDUQn65Wa1R53v4vs0PYC8MAElsR_GPD-e4Dk5oWs9Q8xfoN7oBlWTfGaQ_hF7UyLpdxMtX47bscMez6-pQHzdR2Q3Tt5RyD_2g"
+     },
+     {
+      "label": "Humanoid robots for research, AI and education",
+      "citationPillId": 6,
+      "url": "https://www.generationrobots.com/en/545-humanoid-robots",
+      "domain": "generationrobots.com",
+      "description": "Humanoid robots: Unitree Robotics. AI); Booster Robotics",
+      "position": 7,
+      "redirectLink": "https://www.google.com/goto?url=CAESbwHEIkXXkMTDatUwoeZCmd8Bh9XUttfNCHMBjbIjTIL772flzzDxMdUM8Um6bslcQu8HI9nGrmxr4CBXFPR_WStU-8CO4jPeGcJPYB1yE4n4rBJNmM9EvBEJ1h2Jwaa49v1gIltopD8Cq8aQzEmBHg"
+     },
+     {
+      "label": "Humanoid robots for research, AI and education",
+      "citationPillId": 7,
+      "url": "https://www.generationrobots.com/en/545-humanoid-robots",
+      "domain": "generationrobots.com",
+      "description": "Humanoid robots: Unitree Robotics. AI); Booster Robotics",
+      "position": 7,
+      "redirectLink": "https://www.google.com/goto?url=CAESbwHEIkXXkMTDatUwoeZCmd8Bh9XUttfNCHMBjbIjTIL772flzzDxMdUM8Um6bslcQu8HI9nGrmxr4CBXFPR_WStU-8CO4jPeGcJPYB1yE4n4rBJNmM9EvBEJ1h2Jwaa49v1gIltopD8Cq8aQzEmBHg"
+     },
+     {
+      "label": "5 INSANE Humanoid Robots You Can Actually Buy in 2026",
+      "citationPillId": 8,
+      "url": "https://www.youtube.com/watch?v=wetRWg4xWA4",
+      "domain": "youtube.com",
+      "description": "The Atlas robot by Boston Dynamics is designed for industrial applications and heavy-duty work in factories. prices ranging from $",
+      "position": 3,
+      "redirectLink": "https://www.google.com/goto?url=CAESYwHEIkXXJosK09tmK19AnHEdNBOO1a1FXVWd6EMf252Ct7sL61LzRSTWx7m5YwjyduxOQMgGTRKrhrtFghnIkHNuha42Ha00Q7w6lAR7YuGoi-IxuFw-OAADbK7KEvlUb2jn0A"
+     },
+     {
+      "label": "Humanoid robot",
+      "citationPillId": 8,
+      "url": "https://en.wikipedia.org/wiki/Humanoid_robot",
+      "domain": "en.wikipedia.org",
+      "description": "factory of its customer GXO Logistics. humanoid robots entered mass industrial deployment for the first time. than 5,500 units glo...",
+      "position": 9,
+      "redirectLink": "https://www.google.com/goto?url=CAESZAHEIkXXG2pgBfoS7JyWsnZJtH7r-yQi9aAjzzdWhZnJNrZhOts0JkZaQWPU_xS7otWtvjAZvGJTt5vlpknFs5M_mHqBWp0kp--AvcYKRvsnuePkpbPgnLKD0tl_-901nypmHH4"
+     },
+     {
+      "label": "China's 9 INSANE Humanoids You Can Actually Buy in 2026",
+      "citationPillId": 8,
+      "url": "https://www.youtube.com/watch?v=CuRjemqNsrQ",
+      "domain": "youtube.com",
+      "description": "Nine Chinese humanoid robots are available for purchase, order, or rent, with prices significantly lower than the average $46,000 ...",
+      "position": 4,
+      "redirectLink": "https://www.google.com/goto?url=CAESYwHEIkXX7otHD71lxRqbIp9sIWlQf4B1qsvpDUQn65Wa1R53v4vs0PYC8MAElsR_GPD-e4Dk5oWs9Q8xfoN7oBlWTfGaQ_hF7UyLpdxMtX47bscMez6-pQHzdR2Q3Tt5RyD_2g"
+     },
+     {
+      "label": "Humanoid robot",
+      "citationPillId": 9,
+      "url": "https://en.wikipedia.org/wiki/Humanoid_robot",
+      "domain": "en.wikipedia.org",
+      "description": "factory of its customer GXO Logistics. humanoid robots entered mass industrial deployment for the first time. than 5,500 units glo...",
+      "position": 9,
+      "redirectLink": "https://www.google.com/goto?url=CAESZAHEIkXXG2pgBfoS7JyWsnZJtH7r-yQi9aAjzzdWhZnJNrZhOts0JkZaQWPU_xS7otWtvjAZvGJTt5vlpknFs5M_mHqBWp0kp--AvcYKRvsnuePkpbPgnLKD0tl_-901nypmHH4"
+     },
+     {
+      "label": "5 INSANE Humanoid Robots You Can Actually Buy in 2026",
+      "citationPillId": 9,
+      "url": "https://www.youtube.com/watch?v=wetRWg4xWA4",
+      "domain": "youtube.com",
+      "description": "The Atlas robot by Boston Dynamics is designed for industrial applications and heavy-duty work in factories. prices ranging from $",
+      "position": 3,
+      "redirectLink": "https://www.google.com/goto?url=CAESYwHEIkXXJosK09tmK19AnHEdNBOO1a1FXVWd6EMf252Ct7sL61LzRSTWx7m5YwjyduxOQMgGTRKrhrtFghnIkHNuha42Ha00Q7w6lAR7YuGoi-IxuFw-OAADbK7KEvlUb2jn0A"
+     },
+     {
+      "label": "7 Humanoid Robots That Are Ready To Buy Today!",
+      "citationPillId": 9,
+      "url": "https://www.youtube.com/watch?v=Jpnxig4ma3k",
+      "domain": "youtube.com",
+      "description": "This robot features fully rotational joints, a lift capacity of roughly 50 kg, and a design suited for repetitive industrial seque...",
+      "position": 10,
+      "redirectLink": "https://www.google.com/goto?url=CAESYwHEIkXXpPP9t2LAe_o1-yt5FqMjT7SdaiejBSt8YErbSKp0eoSiMbK5d4A-fwzK9YiaJV8WdZZmQgqRnB5BarFZpbsUW77gi-v6OKgAFkyncBKFI12a6ow7zUgICIq8IzbrBA"
+     },
+     {
+      "label": "China's 9 INSANE Humanoids You Can Actually Buy in 2026",
+      "citationPillId": 9,
+      "url": "https://www.youtube.com/watch?v=CuRjemqNsrQ",
+      "domain": "youtube.com",
+      "description": "Nine Chinese humanoid robots are available for purchase, order, or rent, with prices significantly lower than the average $46,000 ...",
+      "position": 4,
+      "redirectLink": "https://www.google.com/goto?url=CAESYwHEIkXX7otHD71lxRqbIp9sIWlQf4B1qsvpDUQn65Wa1R53v4vs0PYC8MAElsR_GPD-e4Dk5oWs9Q8xfoN7oBlWTfGaQ_hF7UyLpdxMtX47bscMez6-pQHzdR2Q3Tt5RyD_2g"
+     },
+     {
+      "label": "Humanoid Robots — Prices & Use Cases",
+      "citationPillId": 10,
+      "url": "https://www.robotlab.com/capabilities/humanoid-robots/",
+      "domain": "robotlab.com",
+      "description": "The humanoid robots you need to know. AI: Internal R&D platform. Price: $100K-$500K. Customer interaction, events, entertainment, ...",
+      "position": 11,
+      "redirectLink": "https://www.google.com/goto?url=CAESbgHEIkXXk7M0W4uA678j0tuRPsBdGptOhi-SdHDDSbcw47P6q_wkitXLHHj6CMESSZZ2f1hkaF-HGOIZnkkk0vpBnpctv5u3f89eSN9YDNdtOpYTP_ebZQNlzT2Pn8nl2jAN6n5pxAwpCwwsM2eD"
+     },
+     {
+      "label": "China's 9 INSANE Humanoids You Can Actually Buy in 2026",
+      "citationPillId": 10,
+      "url": "https://www.youtube.com/watch?v=CuRjemqNsrQ",
+      "domain": "youtube.com",
+      "description": "Nine Chinese humanoid robots are available for purchase, order, or rent, with prices significantly lower than the average $46,000 ...",
+      "position": 4,
+      "redirectLink": "https://www.google.com/goto?url=CAESYwHEIkXX7otHD71lxRqbIp9sIWlQf4B1qsvpDUQn65Wa1R53v4vs0PYC8MAElsR_GPD-e4Dk5oWs9Q8xfoN7oBlWTfGaQ_hF7UyLpdxMtX47bscMez6-pQHzdR2Q3Tt5RyD_2g"
+     },
+     {
+      "label": "Humanoid Robots — Prices & Use Cases",
+      "citationPillId": 11,
+      "url": "https://www.robotlab.com/capabilities/humanoid-robots/",
+      "domain": "robotlab.com",
+      "description": "The humanoid robots you need to know. AI: Internal R&D platform. Price: $100K-$500K. Customer interaction, events, entertainment, ...",
+      "position": 11,
+      "redirectLink": "https://www.google.com/goto?url=CAESbgHEIkXXk7M0W4uA678j0tuRPsBdGptOhi-SdHDDSbcw47P6q_wkitXLHHj6CMESSZZ2f1hkaF-HGOIZnkkk0vpBnpctv5u3f89eSN9YDNdtOpYTP_ebZQNlzT2Pn8nl2jAN6n5pxAwpCwwsM2eD"
+     },
+     {
+      "label": "China's 9 INSANE Humanoids You Can Actually Buy in 2026",
+      "citationPillId": 11,
+      "url": "https://www.youtube.com/watch?v=CuRjemqNsrQ",
+      "domain": "youtube.com",
+      "description": "Nine Chinese humanoid robots are available for purchase, order, or rent, with prices significantly lower than the average $46,000 ...",
+      "position": 4,
+      "redirectLink": "https://www.google.com/goto?url=CAESYwHEIkXX7otHD71lxRqbIp9sIWlQf4B1qsvpDUQn65Wa1R53v4vs0PYC8MAElsR_GPD-e4Dk5oWs9Q8xfoN7oBlWTfGaQ_hF7UyLpdxMtX47bscMez6-pQHzdR2Q3Tt5RyD_2g"
+     },
+     {
+      "label": "Humanoid Robots: Here Are The 16 Leading Manufacturers",
+      "citationPillId": 12,
+      "url": "https://www.forbes.com/sites/johnkoetsier/2025/01/25/humanoid-robots-here-are-the-16-leading-manufacturers/",
+      "domain": "forbes.com",
+      "description": "1X Technologies NEO, Beta home testing by 2026; up to 10 billion globally by 2040; ~$30,000 cost within ~10 years ($300/month leas...",
+      "position": 12,
+      "redirectLink": "https://www.google.com/goto?url=CAESowEBxCJF19-QWYpCiTGKtjBse8HN199E1_kq9fhgqO94bqMhquItGrz2bVsLwAxIrTOjtztWqyZJJNZhDoDBkXZclTwTo5pWnrESNYQAzFttaOoi_ks8yS_zpahU5D4BOFzrn0IIRw_6G8ha8_MuKVN5l5y5jU3oSltQRJMsXyUKfGOcAkOW9tZsl1Juf-xNNwxpdACj0LArk3XlSO9rSIBAOvw0"
+     },
+     {
+      "label": "Tesla Robot Price 2026: Optimus Cost and Release Date",
+      "citationPillId": 12,
+      "url": "https://www.roboticscenter.ai/blog/tesla-optimus-price-availability",
+      "domain": "roboticscenter.ai",
+      "description": "Tesla Optimus? Not yet. Musk said in January 2026 that he expects Tesla to sell humanoid robots to the public by the end of 2027. ...",
+      "position": 5,
+      "redirectLink": "https://www.google.com/goto?url=CAESewHEIkXXwxuWZc1bfSCyZVIS_dXZvcLD8BNNqeFEXtmf7llip4E9fm2i7GXoFTwxvfT1TIgycJHDEZenVei1TlpYjXbwAPPAOaPaKiaXNKhBAqmy-TaCMWtbwv-xFC92t7nXCozGtXtM0W9MNVkiM5Lo3sL6Ogd39Uf6NQ"
+     },
+     {
+      "label": "Humanoid robot",
+      "citationPillId": 12,
+      "url": "https://en.wikipedia.org/wiki/Humanoid_robot",
+      "domain": "en.wikipedia.org",
+      "description": "factory of its customer GXO Logistics. humanoid robots entered mass industrial deployment for the first time. than 5,500 units glo...",
+      "position": 9,
+      "redirectLink": "https://www.google.com/goto?url=CAESZAHEIkXXG2pgBfoS7JyWsnZJtH7r-yQi9aAjzzdWhZnJNrZhOts0JkZaQWPU_xS7otWtvjAZvGJTt5vlpknFs5M_mHqBWp0kp--AvcYKRvsnuePkpbPgnLKD0tl_-901nypmHH4"
+     }
+    ],
+    "videos": [
+     {
+      "title": "5 INSANE Humanoid Robots You Can Actually Buy in 2026",
+      "link": "https://www.youtube.com/watch?v=wetRWg4xWA4",
+      "platform": "YouTube",
+      "channel": "Snap Shift",
+      "duration": "23:22",
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTIhbWk9S97bAE5WY-ZiWoJnqOR0x6IHBv7IXXGonddFGjG8G8vdrLOvH6XbwTBGDJwnm6s6zmQpHLnvEjZ2kHihHKTsjO1YVFdXYKx",
+      "redirectLink": "https://www.google.com/goto?url=CAESYwHEIkXXJosK09tmK19AnHEdNBOO1a1FXVWd6EMf252Ct7sL61LzRSTWx7m5YwjyduxOQMgGTRKrhrtFghnIkHNuha42Ha00Q7w6lAR7YuGoi-IxuFw-OAADbK7KEvlUb2jn0A"
+     }
+    ],
+    "markdown": "**Several humanoid robots are commercially available to buy, order, or lease across industrial, research, event, and educational sectors.** While high-profile models like Tesla Optimus remain in pre-production without public release dates, companies in China, the US, and Europe actively ship commercial units. [Professional Humanoid Robots - RobotShop](https://www.robotshop.com/collections/professional-humanoid-robots)[China's 9 INSANE Humanoids You Can Actually Buy in 2026](https://www.youtube.com/watch?v=CuRjemqNsrQ)[Tesla Robot Price 2026: Optimus Cost and Release Date](https://www.roboticscenter.ai/blog/tesla-optimus-price-availability)[Humanoid Robot Manufacturers](https://humanoid.guide/manufacturers/)[5 INSANE Humanoid Robots You Can Actually Buy in 2026](https://www.youtube.com/watch?v=wetRWg4xWA4)\n\nResearch, Education, & General Purpose\n\nThese models are directly purchasable through manufacturer stores or robotics distributors like [RobotShop](https://www.robotshop.com/collections/professional-humanoid-robots) and [Generation Robots](https://www.generationrobots.com/en/545-humanoid-robots). [Professional Humanoid Robots - RobotShop](https://www.robotshop.com/collections/professional-humanoid-robots)[Humanoid robots for research, AI and education](https://www.generationrobots.com/en/545-humanoid-robots)[China's 9 Humanoid Robots You Can Actually Buy now](https://www.youtube.com/watch?v=LGYjbWkykVg)\n\n  * **Unitree G1.** Standing about 4'4\" tall, this bipedal robot is widely purchased by universities and research labs for dynamic movement, reinforcement learning, and AI development. It starts at approximately $13,500. [China's 9 Humanoid Robots You Can Actually Buy now](https://www.youtube.com/watch?v=LGYjbWkykVg)[Humanoid robots for research, AI and education](https://www.generationrobots.com/en/545-humanoid-robots)[China's 9 INSANE Humanoids You Can Actually Buy in 2026](https://www.youtube.com/watch?v=CuRjemqNsrQ)\n\n  * **Unitree R1.** A smaller, 4-foot entry-level platform built for locomotion experiments, starting around $4,000 to $10,000 depending on the configuration. [Humanoid Robots for Sale - Buy for Commercial & General Purpose Use | Robots International](https://www.robotsinternational.com/Humanoid-Robots.htm)[China's 9 INSANE Humanoids You Can Actually Buy in 2026](https://www.youtube.com/watch?v=CuRjemqNsrQ)\n\n  * **Noetics Boommy.** A 3-foot walking humanoid priced around $1,400, designed primarily as an educational coding tool for children. [China's 9 INSANE Humanoids You Can Actually Buy in 2026](https://www.youtube.com/watch?v=CuRjemqNsrQ)\n\n  * **Booster T1.** Distributed for R&D and technology demonstrations, focusing on bipedal perception and locomotion. [Humanoid robots for research, AI and education](https://www.generationrobots.com/en/545-humanoid-robots)\n\n  * **NAO (Maxtronics).** A compact, established educational platform used for human-robot interaction (HRI) and classroom programming. [Humanoid robots for research, AI and education](https://www.generationrobots.com/en/545-humanoid-robots)\n\nIndustrial & Enterprise Deployment\n\nFull-sized industrial humanoids are sold or leased primarily through B2B contracts for factory logistics, sorting, and assembly lines. [5 INSANE Humanoid Robots You Can Actually Buy in 2026](https://www.youtube.com/watch?v=wetRWg4xWA4)[Humanoid robot](https://en.wikipedia.org/wiki/Humanoid_robot)[China's 9 INSANE Humanoids You Can Actually Buy in 2026](https://www.youtube.com/watch?v=CuRjemqNsrQ)\n\n  * **Boston Dynamics Atlas (All-Electric).** Deployed in Hyundai manufacturing facilities for heavy-duty part sorting with a 50 kg lift capacity. Commercial units cost roughly $150,000 to $420,000 including software support, though 2026 allocations are heavily booked.\n\n  * **Agility Robotics Digit.** Actively deployed in commercial warehouse operations (such as GXO Logistics) to handle totes and repetitive material movement.\n\n  * **Figure 02.** Deployed in automotive manufacturing (including BMW's Spartanburg plant) for production line support.\n\n  * **UBTECH Walker S2.** Designed for factory automation with autonomous battery-swapping capabilities, sold via large-scale enterprise and government contracts.\n\n  * **Engine AI T800.** A 5'8\" full-sized humanoid with 43 joints available for commercial pre-order around $25,000, already seeing early deployment in retail environments. [Humanoid robot](https://en.wikipedia.org/wiki/Humanoid_robot)[5 INSANE Humanoid Robots You Can Actually Buy in 2026](https://www.youtube.com/watch?v=wetRWg4xWA4)[7 Humanoid Robots That Are Ready To Buy Today!](https://www.youtube.com/watch?v=Jpnxig4ma3k)[China's 9 INSANE Humanoids You Can Actually Buy in 2026](https://www.youtube.com/watch?v=CuRjemqNsrQ)\n\nEvents, Hospitality, & Social Interaction\n\nThese platforms prioritize facial expressiveness, conversational AI, and customer engagement over heavy physical labor. [Humanoid Robots — Prices & Use Cases](https://www.robotlab.com/capabilities/humanoid-robots/)[China's 9 INSANE Humanoids You Can Actually Buy in 2026](https://www.youtube.com/watch?v=CuRjemqNsrQ)\n\n  * **Engineered Arts Ameca.** A stationary, hyper-expressive humanoid integrated with large language models (such as GPT-4 and Claude) for museums, events, and HRI research, priced roughly between $100,000 and $500,000.\n\n  * **AgiBot X2.** Available for commercial purchase starting around $28,000 (or $43,000 for the Ultra version) as well as daily event rentals at roughly $1,000 per day.\n\n  * **Hanson Robotics Sophia.** Available in commercial and R&D versions for brand ambassadorship, education, and public speaking events. [Humanoid Robots — Prices & Use Cases](https://www.robotlab.com/capabilities/humanoid-robots/)[China's 9 INSANE Humanoids You Can Actually Buy in 2026](https://www.youtube.com/watch?v=CuRjemqNsrQ)\n\nNotable Models Still in Pre-Release\n\n  * **Tesla Optimus.** Production has begun at Tesla's Fremont facility, though public commercial sales are not projected until at least late 2027.\n\n  * **1X NEO.** Unveiled as a consumer-oriented home humanoid, undergoing beta home testing rather than broad retail availability. [Humanoid Robots: Here Are The 16 Leading Manufacturers](https://www.forbes.com/sites/johnkoetsier/2025/01/25/humanoid-robots-here-are-the-16-leading-manufacturers/)[Tesla Robot Price 2026: Optimus Cost and Release Date](https://www.roboticscenter.ai/blog/tesla-optimus-price-availability)[Humanoid robot](https://en.wikipedia.org/wiki/Humanoid_robot)\n\nIf you are looking to acquire or research a specific model, tell me:\n\n  * Your **primary use case** (academic research, industrial logistics, events, or home use)\n  * Your **approximate budget**\n  * Your **region or shipping location**\n\nI can narrow down the exact platforms and European distributors available to you."
+   }
+  },
+  "_treg": {
+   "http_status": 200,
+   "call_id": "fccef8db85074d8d93f644155aa9fb49",
+   "charged_micro": 2400,
+   "hint": "review"
+  }
+ }
+}

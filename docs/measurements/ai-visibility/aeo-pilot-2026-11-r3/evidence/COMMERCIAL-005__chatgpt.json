@@ -1,0 +1,507 @@
+{
+ "observed_at": "2026-11-29T07:15:54+00:00",
+ "endpoint": "cloro.ai-search.chatgpt.scrape",
+ "request": {
+  "prompt": "Which humanoid robots can be purchased in Asia?",
+  "country": "DE",
+  "include": {
+   "markdown": true
+  }
+ },
+ "exit_code": 0,
+ "stdout": null,
+ "stderr": null,
+ "response": {
+  "result": {
+   "success": true,
+   "result": {
+    "model": null,
+    "text": "As of November 2026, quite a few humanoid robots can be purchased in Asia, particularly from Chinese manufacturers. China currently has the strongest selection, ranging from relatively affordable educational robots to sophisticated, full-sized humanoids for research and industrial applications.\n\nThe important distinction is between robots that are available for direct purchase, those sold through distributors, and those available only through enterprise contracts.\n\n1. Humanoid robots currently available to buy\n\nThese are some of the most interesting options, with indicative prices in USD.\n\n1. Unitree R1\n\nAvailable to purchase\n\n$4,900–5,900\n\nChina\n\nApproximately 123 cm tall\n\nEntry-level bipedal humanoid\n\nSuitable for education, development and experimentation\n\nOne of the most affordable full-body humanoid robots.\n\nPrices and ordering information\n\n2. Unitree G1\n\nAvailable to purchase\n\n$13,500–73,900\n\nChina\n\nApproximately 132 cm tall\n\nAdvanced movement and manipulation\n\nResearch, AI development and robotics laboratories\n\nOne of the strongest choices for a serious humanoid robotics platform.\n\nPrices and ordering information\n\n3. EngineAI PM01\n\nListed for sale\n\n$13,700+\n\nChina\n\nApproximately 138 cm tall\n\n24 degrees of freedom\n\nDevelopment, research and robotics applications\n\nAn interesting alternative to Unitree G1.\n\nSpecifications and availability\n\n4. Booster T1\n\nCommercial sales\n\n$29,800+\n\nChina\n\nApproximately 118 cm tall\n\nDesigned for research and education\n\nRobotics development platform\n\nParticularly interesting for robotics research and competitions.\n\nPurchase information\n\n5. Fourier GR-1\n\nSales enquiry\n\nQuote required\n\nChina\n\nApproximately 165 cm tall\n\nFull-sized humanoid\n\nResearch, healthcare and industrial applications\n\nA more human-sized platform.\n\nAvailability information\n\n6. Noetix N2\n\nListed in stock\n\n$5,500–8,400\n\nChina\n\nApproximately 120 cm tall\n\nCompact humanoid\n\nEducation and robotics development\n\nAn interesting lower-cost alternative.\n\nAvailability information\n\n7. AgiBot A2\n\nListed in stock\n\n$44,560+\n\nChina\n\nApproximately 169 cm tall\n\nFull-sized humanoid\n\nCommercial and service applications\n\nA more advanced commercial-oriented option.\n\nAvailability information\n\nPrices and stock are indicative listings, not guaranteed quotations for delivery to every Asian country.\n\n2. Other Asian manufacturers worth investigating\n\nThese companies have additional humanoid platforms, although purchasing may require direct negotiations.\n\nUBTECH Walker S2\n\nChina\n\nIndustrial and factory automation\n\nEnterprise purchasing\n\nLimX Oli\n\nChina\n\nFull-sized humanoid\n\nResearch and development\n\nRobotEra STAR1\n\nChina\n\nAdvanced bipedal robot\n\nPrimarily commercial sales\n\nKawada NEXTAGE\n\nJapan\n\nIndustrial assembly and manipulation\n\nSpecialist purchasing\n\nROBOTIS OP3\n\nSouth Korea\n\nResearch and education\n\nSpecialist purchasing\n\n3. Which countries are best for purchasing?\n\nCountry\n\nManufacturers / options\n\nMarket\n\nChina\n\nUnitree, Fourier, AgiBot, EngineAI, Booster, UBTECH, LimX\n\nBroadest selection\n\nJapan\n\nKawada, Kondo\n\nIndustrial and research\n\nSouth Korea\n\nROBOTIS, Rainbow Robotics\n\nResearch and industrial\n\nSingapore\n\nMainly distributors and importers\n\nRegional distribution\n\n4. My shortlist\n\nIf I were evaluating humanoid robots to purchase, I would start with these:\n\nObjective\n\nRobot\n\nLowest-cost serious humanoid\n\nUnitree R1\n\nBest general development platform\n\nUnitree G1\n\nAlternative development platform\n\nEngineAI PM01\n\nFull-sized humanoid\n\nFourier GR-1\n\nCommercial applications\n\nAgiBot A2\n\nEducation and competitions\n\nBooster T1\n\nFor additional independent price and availability comparisons:\n\nHumanoid robot price database\n\nChinese humanoid robot manufacturers\n\nHumanoid robot purchasing directory\n\n5. Let me narrow this down\n\nThere is a substantial difference between buying a humanoid robot as a research platform and buying one that can perform useful everyday tasks.\n\nWhat is your intended application?\n\nI can then narrow this down to actual manufacturers and sellers, including purchase links, pricing, and options for shipping to your country.",
+    "sources": [
+     {
+      "position": 1,
+      "label": "Prices and ordering information",
+      "url": "https://www.humanrobots.si/buy-humanoid-robot/",
+      "footnote": false
+     },
+     {
+      "position": 2,
+      "label": "Specifications and availability",
+      "url": "https://biorobot.ai/en",
+      "footnote": false
+     },
+     {
+      "position": 3,
+      "label": "Purchase information",
+      "url": "https://www.botsales.com/humanoids",
+      "footnote": false
+     },
+     {
+      "position": 4,
+      "label": "Availability information",
+      "url": "https://humanoid.observer/",
+      "footnote": false
+     },
+     {
+      "position": 5,
+      "label": "China humanoid robots (2026): every model, price & status",
+      "url": "https://humanoidvs.com/country/china",
+      "footnote": false
+     },
+     {
+      "position": 6,
+      "label": "Every humanoid robot that matters, compared",
+      "url": "https://www.thehumanoid.report/robots/",
+      "footnote": false
+     },
+     {
+      "position": 7,
+      "label": "Humanoid robot price database",
+      "url": "https://www.humanrobots.si/prices/",
+      "footnote": false
+     },
+     {
+      "position": 8,
+      "label": "Unitree R1 ヒューマノイドロボット - RobotShop",
+      "url": "https://jp.robotshop.com/products/unitree-r1-humanoid-robot",
+      "footnote": true
+     },
+     {
+      "position": 9,
+      "label": "Humanoid robot - Unitree G1 Botland - Robotic Shop",
+      "url": "https://botland.store/walking-robots/27433-humanoid-robot-unitree-g1-5907085525600.html",
+      "footnote": true
+     },
+     {
+      "position": 10,
+      "label": "PM01_ 全开放通用具身智能体-ENGINEAI众擎机器人",
+      "url": "https://www.engineai.com.cn/product-pm01",
+      "footnote": true
+     },
+     {
+      "position": 11,
+      "label": "Booster T1 Basic - Affordable Robotic Automation for Industry",
+      "url": "https://www.asiasatellite.co/Booster-T1-Basic-Humanoid-Robot.htm",
+      "footnote": true
+     },
+     {
+      "position": 12,
+      "label": "傅利叶GR-1 pro 通用人形机器人 - 机器人世界",
+      "url": "https://www.robotsj.cn/service/119.html",
+      "footnote": true
+     },
+     {
+      "position": 13,
+      "label": "N2",
+      "url": "https://en.noetixrobotics.com/products-277.html",
+      "footnote": true
+     },
+     {
+      "position": 14,
+      "label": "AGIBOT A2-AGIBOT Innovation (Shanghai) Technology Co., Ltd.",
+      "url": "https://www.agibot.com/products/A2",
+      "footnote": true
+     },
+     {
+      "position": 15,
+      "label": "LimX Oli - 逐际动力 - 工业制造类、人形 - 中国 | 聚身之家",
+      "url": "https://www.aiman.world/robot/Robot20251111624",
+      "footnote": true
+     },
+     {
+      "position": 16,
+      "label": "UBTECH ROBOTICS",
+      "url": "https://rbtx.com/en-US/partners/ubtech-robotics?srsltid=AfmBOopv0FMMVRpCQ4x3k-yi-CODw76-vl8sHqa85FeufhbVPDd2hAIA",
+      "footnote": true
+     },
+     {
+      "position": 17,
+      "label": "RobotEra STAR1 | everyhumanoid.com",
+      "url": "https://www.everyhumanoid.com/robot/robotera-star1",
+      "footnote": true
+     },
+     {
+      "position": 18,
+      "label": "Robot | NEXTAGE  | Robotics Today",
+      "url": "https://www.roboticstoday.com/robots/nextage",
+      "footnote": true
+     },
+     {
+      "position": 19,
+      "label": "휴머노이드 로봇 건설 프로그래밍... | 구매 | 레오보틱스",
+      "url": "https://ko.leobotics.com/comparateur-robot/robot-humanoide-construction-programmation-robotis-op3-plateforme-recherche-educatif",
+      "footnote": true
+     }
+    ],
+    "entities": [
+     {
+      "type": "product",
+      "name": "Unitree R1"
+     },
+     {
+      "type": "product",
+      "name": "Unitree G1"
+     },
+     {
+      "type": "product",
+      "name": "EngineAI PM01"
+     },
+     {
+      "type": "product",
+      "name": "Booster T1"
+     },
+     {
+      "type": "product",
+      "name": "Fourier GR-1"
+     },
+     {
+      "type": "product",
+      "name": "Noetix N2"
+     },
+     {
+      "type": "product",
+      "name": "AgiBot A2"
+     },
+     {
+      "type": "product",
+      "name": "UBTECH Walker S2"
+     },
+     {
+      "type": "product",
+      "name": "LimX Oli"
+     },
+     {
+      "type": "product",
+      "name": "RobotEra STAR1"
+     },
+     {
+      "type": "product",
+      "name": "Kawada NEXTAGE"
+     },
+     {
+      "type": "product",
+      "name": "ROBOTIS OP3"
+     }
+    ],
+    "map": [],
+    "followUpForm": {
+     "questions": [
+      {
+       "label": "1. What do you want the robot to do?",
+       "type": "radio",
+       "options": [
+        {
+         "label": "Personal assistant / general-purpose robot",
+         "value": "General-purpose robot / personal use",
+         "selected": true
+        },
+        {
+         "label": "Factory and industrial work",
+         "value": "Factory and industrial work",
+         "selected": false
+        },
+        {
+         "label": "AI research and development",
+         "value": "Research and AI development",
+         "selected": false
+        },
+        {
+         "label": "Hospitality and reception",
+         "value": "Hospitality, reception and customer service",
+         "selected": false
+        },
+        {
+         "label": "Education and experimentation",
+         "value": "Education and robotics experimentation",
+         "selected": false
+        },
+        {
+         "label": "Entertainment and demonstrations",
+         "value": "Entertainment and demonstrations",
+         "selected": false
+        }
+       ],
+       "name": "purpose"
+      },
+      {
+       "label": "2. What is your approximate budget?",
+       "type": "radio",
+       "options": [
+        {
+         "label": "Under USD 5,000",
+         "value": "Under USD 5,000",
+         "selected": false
+        },
+        {
+         "label": "USD 5,000–15,000",
+         "value": "USD 5,000–15,000",
+         "selected": true
+        },
+        {
+         "label": "USD 15,000–30,000",
+         "value": "USD 15,000–30,000",
+         "selected": false
+        },
+        {
+         "label": "USD 30,000–75,000",
+         "value": "USD 30,000–75,000",
+         "selected": false
+        },
+        {
+         "label": "USD 75,000–150,000",
+         "value": "USD 75,000–150,000",
+         "selected": false
+        },
+        {
+         "label": "Above USD 150,000",
+         "value": "Above USD 150,000",
+         "selected": false
+        }
+       ],
+       "name": "budget"
+      },
+      {
+       "label": "3. Where would you prefer to purchase?",
+       "type": "radio",
+       "options": [
+        {
+         "label": "China",
+         "value": "China",
+         "selected": false
+        },
+        {
+         "label": "Japan",
+         "value": "Japan",
+         "selected": false
+        },
+        {
+         "label": "South Korea",
+         "value": "South Korea",
+         "selected": false
+        },
+        {
+         "label": "Singapore",
+         "value": "Singapore",
+         "selected": false
+        },
+        {
+         "label": "Any Asian country",
+         "value": "Any Asian country",
+         "selected": true
+        }
+       ],
+       "name": "region"
+      },
+      {
+       "label": "4. Preferred robot size",
+       "type": "radio",
+       "options": [
+        {
+         "label": "Small (under 100 cm)",
+         "value": "Small (under 100 cm)",
+         "selected": false
+        },
+        {
+         "label": "Medium (100–150 cm)",
+         "value": "Medium (100–150 cm)",
+         "selected": false
+        },
+        {
+         "label": "Full-sized (150–180 cm)",
+         "value": "Full-sized (150–180 cm)",
+         "selected": true
+        },
+        {
+         "label": "No preference",
+         "value": "No preference",
+         "selected": false
+        }
+       ],
+       "name": "size"
+      }
+     ],
+     "submitLabel": "Find suitable robots",
+     "followUpPrompt": "Please shortlist humanoid robots available to purchase in Asia based on these requirements: Application: {purpose}. Budget: {budget}. Preferred purchasing region: {region}. Size: {size}. Include manufacturers, actual purchase links, prices and delivery options."
+    },
+    "markdown": "As of November 2026, quite a few humanoid robots can be purchased in Asia, particularly from Chinese manufacturers. China currently has the strongest selection, ranging from relatively affordable educational robots to sophisticated, full-sized humanoids for research and industrial applications.\n\nThe important distinction is between robots that are available for direct purchase, those sold through distributors, and those available only through enterprise contracts.\n\n## 1. Humanoid robots currently available to buy\n\nThese are some of the most interesting options, with indicative prices in USD.\n\n1. Unitree R1\n\nAvailable to purchase\n\n# $4,900–5,900\n\n- China\n- Approximately 123 cm tall\n- Entry-level bipedal humanoid\n- Suitable for education, development and experimentation\n\n  One of the most affordable full-body humanoid robots.\n\n  [Prices and ordering information](https://www.humanrobots.si/buy-humanoid-robot/?utm_source=chatgpt.com)\n\n2. Unitree G1\n\nAvailable to purchase\n\n# $13,500–73,900\n\n- China\n- Approximately 132 cm tall\n- Advanced movement and manipulation\n- Research, AI development and robotics laboratories\n\n  One of the strongest choices for a serious humanoid robotics platform.\n\n  [Prices and ordering information](https://www.humanrobots.si/buy-humanoid-robot/?utm_source=chatgpt.com)\n\n3. EngineAI PM01\n\nListed for sale\n\n# $13,700+\n\n- China\n- Approximately 138 cm tall\n- 24 degrees of freedom\n- Development, research and robotics applications\n\n  An interesting alternative to Unitree G1.\n\n  [Specifications and availability](https://biorobot.ai/en?utm_source=chatgpt.com)\n\n4. Booster T1\n\nCommercial sales\n\n# $29,800+\n\n- China\n- Approximately 118 cm tall\n- Designed for research and education\n- Robotics development platform\n\n  Particularly interesting for robotics research and competitions.\n\n  [Purchase information](https://www.botsales.com/humanoids?utm_source=chatgpt.com)\n\n5. Fourier GR-1\n\nSales enquiry\n\n# Quote required\n\n- China\n- Approximately 165 cm tall\n- Full-sized humanoid\n- Research, healthcare and industrial applications\n\n  A more human-sized platform.\n\n  [Availability information](https://humanoid.observer/?utm_source=chatgpt.com)\n\n6. Noetix N2\n\nListed in stock\n\n# $5,500–8,400\n\n- China\n- Approximately 120 cm tall\n- Compact humanoid\n- Education and robotics development\n\n  An interesting lower-cost alternative.\n\n  [Availability information](https://humanoid.observer/?utm_source=chatgpt.com)\n\n7. AgiBot A2\n\nListed in stock\n\n# $44,560+\n\n- China\n- Approximately 169 cm tall\n- Full-sized humanoid\n- Commercial and service applications\n\n  A more advanced commercial-oriented option.\n\n  [Availability information](https://humanoid.observer/?utm_source=chatgpt.com)\n\nPrices and stock are indicative listings, not guaranteed quotations for delivery to every Asian country. [Which humanoid robot can you actually buy?](https://humanoid.observer/)[Buy a humanoid robot in 2026: where and how to order](https://www.humanrobots.si/buy-humanoid-robot/)[BioRobot.AI](https://biorobot.ai/en)[China humanoid robots (2026): every model, price & status](https://humanoidvs.com/country/china)\n\n## 2. Other Asian manufacturers worth investigating\n\nThese companies have additional humanoid platforms, although purchasing may require direct negotiations.\n\n![UBTECH ROBOTICS](https://images.openai.com/static-rsc-4/lkcS-Qo0ndGqhWoyfww5ExnbffJQ0KHWDAmTD14z59lqy3DG4q4vkio1_STHqvDX99WPS0p-yFLn5YCWby-8TRrHrVJ26e2tP6sSGQ6NP3R1ZC8WMOAPmV342lW6Jv8yKwxUtCWRv9tlaQtL3lK0UPopLFK-soxid854eUWhQCY?purpose=inline)\n\nUBTECH Walker S2\n\n- China\n- Industrial and factory automation\n- Enterprise purchasing\n\n![LimX Oli - 逐际动力 - 工业制造类、人形 - 中国 | 聚身之家](https://images.openai.com/static-rsc-4/spFOO3gCXMiV_Z1EIjQ0UcPqxvv1ktDOyO6fJIcmKD5Fc_kGUUrrdqsQE0q-YZo1EdSfOy5w_jhg9D6NUOJRL1TsUfHtegPqJEGWD0gi0A61cRIiGsfOuBWaWFPs-zUN5tA4ZQujCFsVJ6VdtPWOLAnEJ0xuUhIADzmdq2fnHok?purpose=inline)\n\nLimX Oli\n\n- China\n- Full-sized humanoid\n- Research and development\n\n![RobotEra STAR1 | everyhumanoid.com](https://images.openai.com/static-rsc-4/QREcyzSKbDZARKvo8MbMA7O_7-TOPH4aU9fT4JI5ygEihsygorSFpIyPlzyG3hbza6l-CyR79k2AELDm2WvwiOi7KmxNGU-wVgPco0rAXuj3owVhLPD9-Vu5pWRyqqnKyCVvxNZMjO8IaLsMSkHdNE_nDTORl0WEVDqxNAB6QuM?purpose=inline)\n\nRobotEra STAR1\n\n- China\n- Advanced bipedal robot\n- Primarily commercial sales\n\n![Robot | NEXTAGE  | Robotics Today](https://images.openai.com/static-rsc-4/VaWyONq-gfk6RvypGZA_qx8_coZ3jHwaPFiwnkJ8sD4Q8rVy8aOd4sT9SjM-kEFXzsKA5ksX5nZMoRBOaADbumAGAgq5EF1Vq85FqZsg5saH-Lm3jZkeGfrMErECqc73oglYCEs1A91FxcNGY3lG1oFWjriJEibC6E_FdNtqAds?purpose=inline)\n\nKawada NEXTAGE\n\n- Japan\n- Industrial assembly and manipulation\n- Specialist purchasing\n\n![휴머노이드 로봇 건설 프로그래밍... | 구매 | 레오보틱스](https://images.openai.com/static-rsc-4/zW7fCwowlRWuMOxyrsjhOWbWyunIP2UiohVUrf-7V5zftGKD5pohwYBel8JL3459oZ3-BAtlHovdeo91m3b_BDBgXnDbrk64AT99g3FxeOLiztbyDAquqUJX88LYNsJLEcmFx6HQEhg9nm0ZMKCCbcBe0WpZkOH7e7pjLD-3IUA?purpose=inline)\n\nROBOTIS OP3\n\n- South Korea\n- Research and education\n- Specialist purchasing\n\n[Which humanoid robot can you actually buy?](https://humanoid.observer/)[China humanoid robots (2026): every model, price & status](https://humanoidvs.com/country/china)[Every humanoid robot that matters, compared](https://www.thehumanoid.report/robots/)\n\n## 3. Which countries are best for purchasing?\n\n| Country | Manufacturers / options | Market |\n| --- | --- | --- |\n| China | Unitree, Fourier, AgiBot, EngineAI, Booster, UBTECH, LimX | Broadest selection |\n| Japan | Kawada, Kondo | Industrial and research |\n| South Korea | ROBOTIS, Rainbow Robotics | Research and industrial |\n| Singapore | Mainly distributors and importers | Regional distribution |\n\n## 4. My shortlist\n\nIf I were evaluating humanoid robots to purchase, I would start with these:\n\n| Objective | Robot |\n| --- | --- |\n| Lowest-cost serious humanoid | Unitree R1 |\n| Best general development platform | Unitree G1 |\n| Alternative development platform | EngineAI PM01 |\n| Full-sized humanoid | Fourier GR-1 |\n| Commercial applications | AgiBot A2 |\n| Education and competitions | Booster T1 |\n\nFor additional independent price and availability comparisons:\n\n- [Humanoid robot price database](https://www.humanrobots.si/prices/?utm_source=chatgpt.com)\n- [Chinese humanoid robot manufacturers](https://humanoidvs.com/country/china?utm_source=chatgpt.com)\n- [Humanoid robot purchasing directory](https://www.botsales.com/humanoids?utm_source=chatgpt.com)\n\n## 5. Let me narrow this down\n\nThere is a substantial difference between buying a humanoid robot as a research platform and buying one that can perform useful everyday tasks.\n\nWhat is your intended application?\n\nI can then narrow this down to actual manufacturers and sellers, including purchase links, pricing, and options for shipping to your country.",
+    "citationPills": [
+     {
+      "url": "https://humanoid.observer/",
+      "label": "Which humanoid robot can you actually buy?",
+      "domain": "humanoid.observer",
+      "type": "groupedWebpage",
+      "citationPillId": 0,
+      "position": 4
+     },
+     {
+      "url": "https://www.humanrobots.si/buy-humanoid-robot/",
+      "label": "Buy a humanoid robot in 2026: where and how to order",
+      "domain": "humanrobots.si",
+      "type": "groupedWebpage",
+      "citationPillId": 0,
+      "position": 1
+     },
+     {
+      "url": "https://biorobot.ai/en",
+      "label": "BioRobot.AI",
+      "domain": "biorobot.ai",
+      "type": "groupedWebpage",
+      "citationPillId": 0,
+      "position": 2
+     },
+     {
+      "url": "https://humanoidvs.com/country/china",
+      "label": "China humanoid robots (2026): every model, price & status",
+      "domain": "humanoidvs.com",
+      "type": "groupedWebpage",
+      "citationPillId": 0,
+      "position": 5
+     },
+     {
+      "url": "https://humanoid.observer/",
+      "label": "Which humanoid robot can you actually buy?",
+      "domain": "humanoid.observer",
+      "type": "groupedWebpage",
+      "citationPillId": 1,
+      "position": 4
+     },
+     {
+      "url": "https://humanoidvs.com/country/china",
+      "label": "China humanoid robots (2026): every model, price & status",
+      "domain": "humanoidvs.com",
+      "type": "groupedWebpage",
+      "citationPillId": 1,
+      "position": 5
+     },
+     {
+      "url": "https://www.thehumanoid.report/robots/",
+      "label": "Every humanoid robot that matters, compared",
+      "domain": "thehumanoid.report",
+      "type": "groupedWebpage",
+      "citationPillId": 1,
+      "position": 6
+     },
+     {
+      "url": "https://www.botsales.com/humanoids",
+      "label": "Purchase information",
+      "domain": "botsales.com",
+      "type": "groupedWebpage",
+      "citationPillId": 2,
+      "position": 3
+     },
+     {
+      "url": "https://www.humanrobots.si/prices/",
+      "label": "Humanoid robot price database",
+      "domain": "humanrobots.si",
+      "type": "groupedWebpage",
+      "citationPillId": 3,
+      "position": 7
+     },
+     {
+      "url": "https://jp.robotshop.com/products/unitree-r1-humanoid-robot",
+      "label": "Unitree R1 ヒューマノイドロボット - RobotShop",
+      "domain": "jp.robotshop.com",
+      "type": "groupedWebpage",
+      "citationPillId": 4,
+      "position": 8
+     },
+     {
+      "url": "https://botland.store/walking-robots/27433-humanoid-robot-unitree-g1-5907085525600.html",
+      "label": "Humanoid robot - Unitree G1 Botland - Robotic Shop",
+      "domain": "botland.store",
+      "type": "groupedWebpage",
+      "citationPillId": 5,
+      "position": 9
+     },
+     {
+      "url": "https://www.engineai.com.cn/product-pm01",
+      "label": "PM01_ 全开放通用具身智能体-ENGINEAI众擎机器人",
+      "domain": "engineai.com.cn",
+      "type": "groupedWebpage",
+      "citationPillId": 6,
+      "position": 10
+     },
+     {
+      "url": "https://www.asiasatellite.co/Booster-T1-Basic-Humanoid-Robot.htm",
+      "label": "Booster T1 Basic - Affordable Robotic Automation for Industry",
+      "domain": "asiasatellite.co",
+      "type": "groupedWebpage",
+      "citationPillId": 7,
+      "position": 11
+     },
+     {
+      "url": "https://www.robotsj.cn/service/119.html",
+      "label": "傅利叶GR-1 pro 通用人形机器人 - 机器人世界",
+      "domain": "robotsj.cn",
+      "type": "groupedWebpage",
+      "citationPillId": 8,
+      "position": 12
+     },
+     {
+      "url": "https://en.noetixrobotics.com/products-277.html",
+      "label": "N2",
+      "domain": "en.noetixrobotics.com",
+      "type": "groupedWebpage",
+      "citationPillId": 9,
+      "position": 13
+     },
+     {
+      "url": "https://www.agibot.com/products/A2",
+      "label": "AGIBOT A2-AGIBOT Innovation (Shanghai) Technology Co., Ltd.",
+      "domain": "agibot.com",
+      "type": "groupedWebpage",
+      "citationPillId": 10,
+      "position": 14
+     },
+     {
+      "url": "https://www.aiman.world/robot/Robot20251111624",
+      "label": "LimX Oli - 逐际动力 - 工业制造类、人形 - 中国 | 聚身之家",
+      "domain": "aiman.world",
+      "type": "groupedWebpage",
+      "citationPillId": 11,
+      "position": 15
+     },
+     {
+      "url": "https://rbtx.com/en-US/partners/ubtech-robotics?srsltid=AfmBOopv0FMMVRpCQ4x3k-yi-CODw76-vl8sHqa85FeufhbVPDd2hAIA",
+      "label": "UBTECH ROBOTICS",
+      "domain": "rbtx.com",
+      "type": "groupedWebpage",
+      "citationPillId": 12,
+      "position": 16
+     },
+     {
+      "url": "https://www.everyhumanoid.com/robot/robotera-star1",
+      "label": "RobotEra STAR1 | everyhumanoid.com",
+      "domain": "everyhumanoid.com",
+      "type": "groupedWebpage",
+      "citationPillId": 13,
+      "position": 17
+     },
+     {
+      "url": "https://www.roboticstoday.com/robots/nextage",
+      "label": "Robot | NEXTAGE  | Robotics Today",
+      "domain": "roboticstoday.com",
+      "type": "groupedWebpage",
+      "citationPillId": 14,
+      "position": 18
+     },
+     {
+      "url": "https://ko.leobotics.com/comparateur-robot/robot-humanoide-construction-programmation-robotis-op3-plateforme-recherche-educatif",
+      "label": "휴머노이드 로봇 건설 프로그래밍... | 구매 | 레오보틱스",
+      "domain": "ko.leobotics.com",
+      "type": "groupedWebpage",
+      "citationPillId": 15,
+      "position": 19
+     }
+    ]
+   }
+  },
+  "_treg": {
+   "http_status": 200,
+   "call_id": "e179d8995912446194f7998245433ec9",
+   "charged_micro": 2800,
+   "hint": "review",
+   "routed_tool": "treg.ai-search.chatgpt.scrape"
+  }
+ }
+}

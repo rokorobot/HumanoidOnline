@@ -1,0 +1,205 @@
+{
+ "observed_at": "2026-11-29T07:18:21+00:00",
+ "endpoint": "perplexity.web.answer.fast",
+ "request": {
+  "preset": "fast",
+  "input": "How many commercial humanoid robots exist?",
+  "max_steps": 1,
+  "max_output_tokens": 512
+ },
+ "exit_code": 0,
+ "stdout": null,
+ "stderr": "treg: this answer is 32 KB; to keep it whole send it to a file (> a.json 2> a.err) and read the parts you need with jq (start with jq 'keys' a.json)\n",
+ "response": {
+  "result": {
+   "background": false,
+   "completed_at": 1795936702,
+   "created_at": 1795936702,
+   "effort": "fast@2026-11-11.0",
+   "error": null,
+   "frequency_penalty": 0,
+   "id": "resp_85ba6d45-f5e9-48c6-98f0-baa743031f3a",
+   "incomplete_details": null,
+   "instructions": null,
+   "max_output_tokens": 512,
+   "max_tool_calls": null,
+   "metadata": {},
+   "model": "openai/gpt-6-luna",
+   "object": "response",
+   "output": [
+    {
+     "queries": [
+      "How many commercial humanoid robots exist?"
+     ],
+     "results": [
+      {
+       "date": "2026-11-23",
+       "id": 1,
+       "last_updated": "2026-11-25",
+       "snippet": "## In short\n- Depending on what is counted, between about 7,000 and 20,000 humanoids were sold, shipped, installed or produced in 2025; forecasts for 2035 range from about 0.7 million to 10 million a year.\n...\nThe numbers that exist today say something specific.\n...\n## How many humanoids exist: four numbers for one year\nFor 2025 the counts run from about 7,000 to more than 20,000, and all of them are right on their own definitions:\n|Counter|2025 figure|What it counts|\n|--|--|--|\n|International Federation of Robotics|about 7,000|full-size humanoids above 140 cm, sold for commercial and professional applications “beyond R&D and entertainment” (IFR)|\n|Counterpoint Research|about 16,000|installations (Counterpoint)|\n|IDC|more than 18,000|shipments (IDC)|\n|Interact Analysis|more than 20,000|production (Interact Analysis)|\n...\nUnitree produced 5,716 humanoids in 2025, shipped 5,511 and sold 5,215\n(Unitree prospectus, p. 146).\n...\nCommercial use is “currently concentrated in quadruped inspection, quadruped and humanoid scientific research, and consumer entertainment”, and its discussion of the industry’s challenges says that “in many industrial scenarios, human labour, industrial robots and automation equipment are more cost-effective” (Unitree prospectus, our translation).",
+       "source": "web",
+       "title": "The humanoid bet in numbers · Robotics Rankings",
+       "url": "https://roboticsrankings.com/articles/humanoid-bet-in-numbers/"
+      },
+      {
+       "date": "2026-11-04",
+       "id": 2,
+       "last_updated": "2026-11-29",
+       "snippet": "# Humanoid Robot Statistics 2026–2027: How Many Exist, Who Ships Them, What They Cost\n...\nSomewhere between 34,700 and 40,600 humanoid robots had been shipped worldwide by June 30, 2026, according to the Axis Intelligence Research Global Humanoid Shipped Base (GHSB).\n...\nOnly a handful are documented doing production work for a paying operator.\n...\nThe International Federation of Robotics (IFR) counted nearly **7,000 full-size humanoid robots sold in 2025**; Omdia counted **13,318 humanoids shipped** across all form factors.\nIn the first half of 2026, trackers put global shipments between **19,100 and nearly 25,000 units**.\nAxis Intelligence Research’s GHSB puts the cumulative 2024–H1 2026 total at **37,618 units (central reading)**.\n...\n## Key Findings\n1. According to Axis Intelligence Research, between 34,718 and 40,618 humanoid robots were shipped worldwide from January 2024 to June 30, 2026 — the GHSB baseline reading, central value 37,618.\n...\n## How Many Humanoid Robots Are There in the World?\nNo one publishes an installed base for humanoid robots.\nAxis Intelligence Research built the closest defensible substitute: a cumulative count of units shipped, assembled only from published annual and half-year tracker figures.\n**What is the GHSB?** The Global Humanoid Shipped Base (GHSB) is the running total of humanoid robots shipped worldwide since January 1, 2024, read as a floor, central value and upper bound because the three half-year trackers disagree.\nIt counts units that left a factory, not units still in service.\n...\n> **Liam Michael:** Thirty-seven thousand shipped is a manufacturing number.\nThe deployment number is a different animal.\nOur Humanoid Robot Deployment Tracker documents eight named operator deployments worldwide.\nSomewhere between those two figures sit tens of thousands of robots in university labs, data-collection rooms and showroom lobbies.\n...\n*Humanoid robot statistics 2026–2027: How many exist, who ships them, what they cost.* Axis Intelligence.\n...\nOn filed commercial evidence, US firms lead: Agility discloses 65,000 operating hours and $300 million-plus in Digit v5 orders in an SEC filing.",
+       "source": "web",
+       "title": "Humanoid Robot Statistics 2027: Shipments, Prices, Leaders",
+       "url": "https://axis-intelligence.com/humanoid-robot-statistics/"
+      },
+      {
+       "date": "2026-09-21",
+       "id": 3,
+       "last_updated": "2026-09-30",
+       "snippet": "Humanoid robot sales tally hit 7,000 globally last year | Reuters\n# Humanoid robot sales tally hit 7,000 globally last year\n...\nAMSTERDAM, Sept 21 (Reuters) - Around 7,000 humanoid robots were sold worldwide last year for industrial and professional service use, figures compiled by the International ​Federation of Robotics showed.\n...\nBieller said that among humanoids sold in 2025, many were not doing productive work but were bought by research institutions or companies using them to generate data ​for improving AI ​models.\n...\nThe IFR's tally ​is based on supplier and national industry association data, and excludes consumer and military humanoid robots, ​while medical robots are classified separately.",
+       "source": "web",
+       "title": "Humanoid robot sales tally hit 7000 globally last year",
+       "url": "https://www.reuters.com/technology/humanoid-robot-sales-tally-hit-7000-globally-last-year-2026-09-21/"
+      },
+      {
+       "date": "2026-11-24",
+       "id": 4,
+       "last_updated": "2026-11-26",
+       "snippet": "The HumanRobots.si database tracks 42 humanoid robots from 25 makers as of November 24, 2026: 29 are shipping, 4 run in pilot deployments, 3 are on pre-order, 4 remain prototypes and 2 are discontinued.\n...\n## How many humanoid robots were sold, and why the counts disagree\nGlobal humanoid unit totals for 2025 range from roughly 7,000 to 13,000 depending on the source because analysts and manufacturers count different robot sizes and different stages of the supply chain.\n...\nAccording to the International Federation of Robotics (IFR) on September 30, 2026, “About 7,000 full-size humanoids were sold worldwide in 2025 for commercial and professional use” (Source: International Federation of Robotics).\n...\nBy contrast, research firm Omdia estimates that about 13,000 humanoid robots were shipped globally in 2025, crediting AgiBot with 5,168 units (39% market share), as cited in AgiBot’s newsroom on January 8, 2026.\n...\n|Source|What it counts|Number (units)|Period|\n|--|--|--|--|\n|International Federation of Robotics (IFR)|Full-size humanoids taller than 140 cm (4 ft 7 in) sold worldwide for commercial and professional use|About 7,000 units|Full year 2025|\n|Omdia (analyst estimate cited by AgiBot)|Total humanoid robots shipped globally (gives AgiBot 5,168 units, or 39%)|About 13,000 units|Full year 2025|\n|Unitree (STAR Market prospectus)|Humanoid robots shipped by Unitree (company claim)|More than 5,500 units|Full year 2025|\n|AgiBot (company press release)|Cumulative humanoid robots rolled off the production line|10,000th unit reached|Cumulative to 2026-03-30|\n|UBTech (company figures)|Full-size humanoids sold across all UBTech full-size models|1,079 units in 2025; 921 units in H1 2026|2025 and H1 2026|\n...\nThe International Federation of Robotics reports that about 7,000 full-size humanoids taller than 140 cm (4 ft 7 in) were sold worldwide in 2025 for commercial and professional use.",
+       "source": "web",
+       "title": "who ships, who pilots, who demos - Humanoid robots 2026",
+       "url": "https://www.humanrobots.si/humanoid-robots-2026-industry/"
+      },
+      {
+       "id": 5,
+       "last_updated": "2026-10-18",
+       "snippet": "How Many Humanoid Robots?\nShipments, Estimates & Forecasts\nHome›Insights›How many humanoid robots\n...\n# How many humanoid robots are there?\n## Short answer\n- **2025:** ~7,000 (International Federation of Robotics, Sales) to ~18,000 (IDC, Shipments) — different metrics and definitions\n- **H1 2026:** ~19,100 (Smart Analytics Global, Shipments) to nearly 25,000 (IDC, Shipments) — different publisher definitions\nRanges of published global figures, not a verified fleet count or statistical confidence interval.\nCompany-only counts, regional totals, capacity and forecasts stay separate.\n...\n- International Federation of Robotics · Sales**~7,000 units**\n...\n- Smart Analytics Global · Shipments**~19,100 units**\n...\n- IDC · Shipments**nearly 25,000 units**\nThere is no single verified fleet count in this ledger.\nPublished figures measure different things: shipments, sales, production and installations.\n...\n|Publisher|Metric / kind|Scope / period|Value|Published|Evidence|\n|--|--|--|--|--|--|\n|Counterpoint Research|DeploymentsEstimate|global2025|16,000 units|Jan 14, 2026|Sources & caveats Counterpoint Research [s1] ↗**Definition:** not stated in the coverage we openedPublisher-reported annual installations, mapped to deployments because the schema has no installations metric. Only the public headline was accessible; counting methodology and sustained workplace use were not verified.Original release opened: Yes · Record updated Oct 13, 2026|\n|IDC|ShipmentsEstimate|global2025|~18,000 units|Sep 17, 2026|Sources & caveats IDC [s1] ↗IDC [s2] ↗**Definition:** not stated in the coverage we openedRoughly 18,000 in IDC's September article; its April article says more than 18,000. Product inclusion rules are not supplied in these public articles.Original release opened: Yes · Record updated Oct 13, 2026|\n|International Federation of Robotics|SalesEstimate|global2025|~7,000 units|Sep 30, 2026|Sources & caveats International Federation of Robotics [s1] ↗Reuters via Devdiscourse [s2] ↗**Definition:** Full-size humanoids taller than 140 cm, resembling humans and operating in human environments, intended for commercial and professional applications beyond research and entertainment.Approximately 7,000. The official release adds a height threshold absent from Reuters' earlier coverage, which describes autonomous robots, permits wheeled designs and says many buyers used them for research or AI training. The descriptions are not fully reconciled.Original release opened: Yes · Record updated Oct 13, 2026|\n|Omdia|ShipmentsEstimate|global general-purpose embodied intelligent robots2025|~13,000 units|Not stated|Sources & caveats AgiBot via PR Newswire [s1] ↗Omdia (public copy hosted by AgiBot) [s2] ↗**Definition:** Robots combining physical automation with cognitive AI, with an upright human-like torso and two arms, bipedal or wheeled mobility, AI-based learning and adaptation, and multimodal human interaction.Approximately 13,000 in AgiBot's January 8 attribution; checked against the publicly hosted Omdia report. Exact original publication date is unstated. Detailed vendor tables are not reproduced.Original release opened: Yes · Record updated Oct 13, 2026|\n...\n|Publisher|Metric / kind|Scope / period|Value|Published|Evidence|\n|--|--|--|--|--|--|\n|Counterpoint Research|ShipmentsEstimate|globalH1 2026|>22,000 units|Aug 20, 2026Secondary only|Sources & caveats (secondary only) Counterpoint Research [s1] ↗RoboMorrow [s2] ↗DIGITIMES [s3] ↗**Definition:** not stated in the coverage we openedMore than 22,000: value records the reported threshold. The original page exposed its title and publication date, but not the numeric article body. The count was checked in RoboMorrow's attributed coverage and DIGITIMES' public headline.Original release opened: No · Record updated Oct 13, 2026|\n|IDC|ShipmentsEstimate|globalH1 2026|nearly 25,000 units|Sep 29, 2026|Sources & caveats IDC [s1] ↗**Definition:** not stated in the coverage we openedNearly 25,000, not an exact count. The original Chinese release refers readers to IDC's Worldwide Annual Humanoid Robotics Tracker Taxonomy, 2026 for definitions; that taxonomy was not accessed.Original release opened: Yes · Record updated Oct 13, 2026|\n|Smart Analytics Global|ShipmentsEstimate|globalH1 2026|~19,100 units|Aug 10, 2026|Sources & caveats Smart Analytics Global [s1] ↗**Definition:** Functional embodied humanoid robots across full-size bipeds, half-size bipeds, wheeled designs and ultra-bionic designs. Leju KUAVO is included; Aelos and Roban are excluded.Approximately 19,100. Scope and exclusions are stated in the public release; its subscriber spreadsheet was not accessed.Original release opened: Yes · Record updated Oct 13, 2026|\n...\n## Company-reported figures\nCompany sales and cumulative production figures are kept with their own periods and scope; they are not added to industry estimates.\n...\n**Company-reported figures**\n|Publisher|Metric / kind|Scope / period|Value|Published|Evidence|\n|--|--|--|--|--|--|\n|Unitree Robotics|SalesCompany Reported|Unitree Robotics2024|412 units|Not stated|Sources & caveats Unitree Robotics via Shanghai Stock Exchange [s1] ↗**Definition:** not stated in the coverage we openedAnnual sales volume in the humanoid product category (registration draft, pp. 138-139). No formal inclusion criteria are supplied with the table; publication date unverified.Original release opened: Yes · Record updated Oct 13, 2026Disclosed breakdown- Unitree Robotics: 412 units|\n|UBTech Robotics|SalesCompany Reported|UBTech Robotics2025|1,079 units|Mar 31, 2026|Sources & caveats UBTech Robotics [s1] ↗**Definition:** not stated in the coverage we openedAnnual sales volume for the announcement's full-size embodied intelligent humanoid products and services category (p. 10). No formal inclusion rules, height threshold or model allocation are stated there.Original release opened: Yes · Record updated Oct 13, 2026Disclosed breakdown- UBTech Robotics: 1,079 units|\n|Unitree Robotics|SalesCompany Reported|Unitree Robotics2025|5,215 units|Not stated|Sources & caveats Unitree Robotics via Shanghai Stock Exchange [s1] ↗**Definition:** Company humanoid units counted as sales after the applicable revenue-recognition procedures.Registration draft, p. 138. Separately reports 5,511 shipments; some shipped units awaited receipt or acceptance at year end. Publication date unverified.Original release opened: Yes · Record updated Oct 13, 2026Disclosed breakdown- Unitree Robotics: 5,215 units|\n|Unitree Robotics|ShipmentsCompany Reported|Unitree Robotics2025|5,511 units|Not stated|Sources & caveats Unitree Robotics via Shanghai Stock Exchange [s1] ↗**Definition:** Company humanoid shipments, excluding wheeled dual-arm robots; includes units dispatched but awaiting receipt or acceptance.Registration draft, pp. 26 and 138. Sales were 5,215. Exact publication date unverified.Original release opened: Yes · Record updated Oct 13, 2026Disclosed breakdown- Unitree Robotics: 5,511 units|\n|AgiBot|ProductionCompany Reported|AgiBot's Shanghai facilitythrough 2024-12|1,000 units|Feb 4, 2025|Sources & caveats AgiBot via PR Newswire [s1] ↗AgiBot [s2] ↗**Definition:** not stated in the coverage we openedCumulative production as of December 2024 in the dated release, not annual shipments. The undated Japanese company history instead places the 1,000th embodied robot in January 2025. Model scope is not specified.Original release opened: Yes · Record updated Oct 13, 2026Disclosed breakdown- AgiBot: 1,000 units|\n|AgiBot|ProductionCompany Reported|AgiBotthrough 2025-12-08|5,000 units|Dec 8, 2025|Sources & caveats AgiBot via PR Newswire [s1] ↗**Definition:** Cumulative factory output across the A-, X- and G-series; the release includes full-size and half-size robots and task-oriented G-series robots.Production milestone reached on December 8; this is neither a full-year shipment figure nor a count of customer-accepted units.Original release opened: Yes · Record updated Oct 13, 2026Disclosed breakdown- AgiBot: 5,000 units|\n|Figure AI|ProductionCompany Reported|Figure 03 at BotQthrough 2026-04-29|>350 units|Apr 29, 2026|Sources & caveats Figure AI [s1] ↗**Definition:** Figure 03 robots output by BotQ, allocated to internal R&D, data collection, housework and commercial-use development.More than 350: value records the threshold as of the announcement. This is cumulative BotQ output reported as delivered robots, including internal allocations; customer deliveries and annual production are not separately counted.Original release opened: Yes · Record updated Oct 13, 2026Disclosed breakdown- Figure AI: 350 units|\n...\n|Publisher|Metric / kind|Scope / period|Value|Published|Evidence|\n|--|--|--|--|--|--|\n|TrendForce|ShipmentsForecast|global2026|>50,000 units|Jan 28, 2026|Sources & caveats TrendForce [s1] ↗**Definition:** not stated in the coverage we openedMore than 50,000: value records the threshold. The release says by 2026 and cites year-on-year growth; it does not state detailed product inclusion rules.Original release opened: Yes · Record updated Oct 13, 2026|\n|IDC|ShipmentsForecast|global2030|>510,000 units|Apr 23, 2026|Sources & caveats IDC [s1] ↗**Definition:** not stated in the coverage we openedMore than 510,000 annual shipments; value records the threshold. Historical forecast vintage, subsequently raised in September 2026.Original release opened: Yes · Record updated Oct 13, 2026|\n|IDC|ShipmentsForecast|global2030|>~750,000 units|Sep 29, 2026|Sources & caveats IDC [s1] ↗**Definition:** not stated in the coverage we openedMore than approximately 750,000 annual shipments; value records the stated threshold. IDC explicitly raises its earlier forecast. Public release refers definitions to a separate taxonomy not accessed.Original release opened: Yes · Record updated Oct 13, 2026|\n|BofA Global Research|ShipmentsForecast|global2035|10,000,000 units|Mar 12, 2026|Sources & caveats Bank of America Institute [s1] ↗**Definition:** The Institute describes humanoids as service robots that use AI to move, sense and interact in human-like ways in complex, unstructured environments.Annual shipments forecast attributed to BofA Global Research in the Institute's March 12 report. Its introductory definition does not specify the forecast's detailed product inclusion rules.Original release opened: Yes · Record updated Oct 13, 2026|\n|Goldman Sachs Research|Market SizeForecast|global2035|38,000,000,000 usd|Jan 8, 2024|Sources & caveats Goldman Sachs Research [s1] ↗**Definition:** not stated in the coverage we openedTotal addressable market forecast from the original January report, not current revenue. The public redacted report provides the headline; no detailed forecast table was copied.Original release opened: Yes · Record updated Oct 13, 2026|\n|Omdia|ShipmentsForecast|global general-purpose embodied intelligent robots2035|2,600,000 units|Not stated|Sources & caveats AgiBot via PR Newswire [s1] ↗Omdia (public copy hosted by AgiBot) [s2] ↗**Definition:** Robots combining physical automation with cognitive AI, with an upright human-like torso and two arms, bipedal or wheeled mobility, AI-based learning and adaptation, and multimodal human interaction.Annual shipments forecast stated on report p. 4. Exact original publication date is unstated; January 8 dates AgiBot's attribution release.Original release opened: Yes · Record updated Oct 13, 2026|\n|Citi GPS|Installed BaseForecast|global2050|648,000,000 units|Dec 2024|Sources & caveats Citi GPS [s1] ↗**Definition:** Robots resembling humans in body shape; the publisher models seven use cases spanning work and home.Forecast stock across seven modeled humanoid use cases, stated in the report's p. 37 narrative; not annual shipments. Exact publication day is unstated. The broader AI-robot forecast includes other robot types.Original release opened: Yes · Record updated Oct 13, 2026|\n|Morgan Stanley Research|Installed BaseForecast|global2050|1,000,000,000 units|May 14, 2025|Sources & caveats Morgan Stanley [s1] ↗**Definition:** Human-shaped robots with arms, legs and hands controlled by AI, as described in the public article.Body and key takeaways say more than one billion humanoids in use by 2050; the standfirst says nearly one billion. Value records the one-billion threshold, not annual shipments.Original release opened: Yes · Record updated Oct 13, 2026|",
+       "source": "web",
+       "title": "How Many Humanoid Robots? Shipments, Estimates & Forecasts",
+       "url": "https://humanoidversus.com/reports/how-many-humanoid-robots"
+      },
+      {
+       "date": "2025-11-20",
+       "id": 6,
+       "last_updated": "2026-11-28",
+       "snippet": "How many humanoid robots are there?\n...\n# Between 8,200 and 52,000 humanoid robots exist.\nMakers report shipments, deliveries, production or orders, each in their own way.\nNobody counts every humanoid in the world, so the count is a range across those figures.\n...\n- ## Humanoid robots in existence\n~40,939About 41,000 units, the central estimate of a range from about 8,200 to 52,000.\n...\n|Figure|Shipped|Period|Source|\n|--|--|--|--|\n|Humanoids shipped worldwide, H1 2026 (SAG estimate)|about 19,400|1 Jan 2026 – 30 Jun 2026|Smart Analytics Globalpublished 10 Aug 2026definition: humanoids shipped, analyst estimatetier 30cd98937|\n|Humanoids shipped worldwide, H1 2025 (SAG estimate)|about 4,400|1 Jan 2025 – 30 Jun 2025|Smart Analytics Globalpublished 10 Aug 2026definition: humanoids shipped, analyst estimatetier 30cd98937|\n...\nWhere the sources disagree- ### How many humanoid robots exist\n2026open\n|Figure|Value|Definition|Source|\n  |--|--|--|--|\n  |humanoidindex.org, entities tracked|961 entities|entities tracked|document, 28 Feb 2026, tier 4|\n  |Humanoid Reality Index, dated sourced events|490 events|events recorded|document, 18 Aug 2026, tier 4|\n  |Humanoids shipped worldwide, H1 2026 (SAG estimate)|about 19,400 units|humanoid shipped estimate|document, 10 Aug 2026, tier 3|\n...\n- No robot is subtracted for retirement: no maker publishes how many it retires.",
+       "source": "web",
+       "title": "How many humanoid robots are there?",
+       "url": "https://robotscount.com/humanoid"
+      },
+      {
+       "date": "2026-11-09",
+       "id": 7,
+       "last_updated": "2026-11-28",
+       "snippet": "The International Federation of Robotics estimates that about 7,000 full-size humanoid robots were sold for commercial use worldwide in 2025.\n...\n- Figure 03 and Tesla Optimus have no public consumer price, and the only verified deployments are commercial.\n...\n|Metric|2025 value|Change|Source|\n|--|--|--|--|\n|Industrial robots installed worldwide|603,307|+11%|IFR World Robotics 2026|\n|Industrial robots in operation|5,079,078|+9%|IFR World Robotics 2026|\n|China installations|~354,200 (~59% of global)|n/a|IFR China release|\n|United States installations|~38,400|+12%|IFR USA release|\n|Japan installations|~36,200|−19%|IFR USA release|\n|Professional service robots sold|Almost 250,000|+24%|IFR WR 2026 Service Robots|\n|Transport and logistics service robots|~117,000 (47%)|n/a|IFR WR 2026 Service Robots|\n|Medical robots|n/a|+19%|IFR via Australian Manufacturing|\n|Consumer service robots|n/a|+37%|IFR via Australian Manufacturing|\n|Full-size humanoids (>140 cm) sold commercially|~7,000|First count|IFR WR 2026 Service Robots|\n...\nIFR’s first humanoid estimate, about 7,000 units, comes with two caveats from the federation itself.\n...\nUnitree Robotics, based in Hangzhou and better known to many people for its robot dogs, sells the humanoids most people can actually order.\n...\nDo AI robot companions or “girlfriend” robots exist?",
+       "source": "web",
+       "title": "AI Robot Guide 2026: What's Real, Prices From $5,900",
+       "url": "https://robotwebtools.org/humanoids/ai-robot/"
+      },
+      {
+       "date": "2026-11-08",
+       "id": 8,
+       "last_updated": "2026-11-28",
+       "snippet": "Humanoid Robots in 2026: Who Builds Them and What They Do\n...\n**7,000** full-size humanoids sold worldwide in 2025 (IFR) **5M** industrial robots operating in factories **+24%** growth in professional service robots, 2025\n...\nIn 2025 about 7,000 full-size humanoids were sold worldwide for commercial and professional use, and in 2026 automakers, logistics companies and even home buyers began putting them to work, mostly in pilots.\n...\nThe IFR’s World Robotics 2026 report, released in late September 2026, counts about 7,000 full-size humanoids, those taller than 140 centimeters, sold globally in 2025 for commercial and professional uses beyond research and entertainment.\nBy comparison, almost 250,000 professional service robots shipped the same year, up 24%, and factories installed more than 600,000 industrial robots.\n...\n**~7,000** Full-size humanoids\n...\nNVIDIA does not sell humanoids to businesses, but it supplies much of the computing and software many makers use.\n...\nHow many humanoid robots are sold each year?\nThe International Federation of Robotics counts about 7,000 full-size humanoids, taller than 140 centimeters, sold worldwide in 2025 for commercial and professional use.\n...\n- Agility Robotics: Agility Robotics Highlights Commercial Momentum and Growing Enterprise Demand for Digit (Oct. 26, 2026)",
+       "source": "web",
+       "title": "Humanoid Robots in 2026: Who Builds Them and What They Do",
+       "url": "https://inksight.us/humanoid-robots/"
+      },
+      {
+       "date": "2026-02-24",
+       "id": 9,
+       "last_updated": "2026-11-25",
+       "snippet": "57 Humanoid Robot Companies Compared (2026 Directory) | RoboZaps BlogBlog/Insights/57 Humanoid Robot Companies Compared: The 2026 Directory\n...\n# 57 Humanoid Robot Companies Compared: The 2026 Directory\n...\nRoboZaps tracks 148 robot brands; 57 currently qualify as humanoid robot companies across nine countries, and ten flagships have source-backed commercial availability today.\n...\n- As of 25 November 2026, 57 of 148 tracked brands qualify through at least one published humanoid robot.\n...\nAs of 25 November 2026, RoboZaps tracks 148 brands in total.\nThe 57 humanoid robot companies in this directory qualify because they have at least one published humanoid robot record.\nThose companies span nine headquarters countries, and ten listed flagships have source-backed commercial availability.\n...\n148\n- **Humanoid companies**\n57\n...\n- **Commercial flagships**\n10\n...\nThe company count and the commercial count tell different stories.\nAll 57 companies clear the database inclusion rule, while only ten current flagships have evidence strong enough for the commercially available label.\n...\nTen flagships now carry the commercially available label, including AGIBOT A3, Booster K1, Dexmate Vega, MagicBot Gen1, Robosen K1 Pro, UBTECH Walker S2 and Unitree H2.\n...\n- **How many humanoid robot companies are there?**\nAs of 25 November 2026, RoboZaps lists 57 humanoid robot companies from a broader database of 148 robot brands.\nA company counts only when it has at least one published robot tagged as a humanoid, so the live total can change when canonical records are added, corrected or reclassified.\n...\nTen flagships have source-backed commercial availability, including AGIBOT A3, Booster K1, Dexmate Vega, MagicBot Gen1, Robosen K1 Pro, UBTECH Walker S2 and Unitree H2.\n...\n- **How many US humanoid robot companies are there?**",
+       "source": "web",
+       "title": "53 Humanoid Robot Companies Compared (2026 Directory) - Blog - RoboZaps",
+       "url": "https://blog.robozaps.com/b/humanoid-robot-companies"
+      },
+      {
+       "date": "2026-11-04",
+       "id": 10,
+       "last_updated": "2026-11-19",
+       "snippet": "~25,000\nHumanoid robots shipped worldwide in the first half of 2026, up 432% year on year\n...\nFull-size humanoids (over 140 cm) sold worldwide in all of 2025 by IFR's narrower count\n...\nIDC counted about 25,000 shipped in the first half of 2026, while the International Federation of Robotics counted only about 7,000 full-size humanoids sold in all of 2025, because the two use different definitions.\n...\nAbout 25,000 humanoid robots shipped worldwide in the first half of 2026, according to IDC, and most of them were not doing commercial work.\n...\nThe surprising part is that nobody agrees how many exist.\nThe International Federation of Robotics counted about 7,000 full-size humanoids sold in all of 2025.\nIDC counted about 18,000 shipped in the same year, because it includes smaller robots like Unitree's 132-centimeter G1.\nNeither number says how many are useful at work.\n...\n|Type|Size|Examples|Who buys it|Status in late 2026|\n|--|--|--|--|--|\n|Small research and education|About 1.3 m|Unitree G1, Unitree R1|Universities, labs, developers, exhibitions|On sale: G1 from $13,500, R1 launched at $5,900|\n|Full-size industrial|Over 1.4 m|Agility Digit, Figure 03, Boston Dynamics Atlas, Tesla Optimus|Carmakers, logistics operators|Pilots and early production, mostly no public price|\n|Home|1.68 m|1X NEO|Households|Preorders at $20,000 or $499 a month|\n...\n## How Many Humanoid Robots Are Sold: Three Counts That Disagree\nSomewhere between 7,000 and 25,000, depending on who is counting.\nThe three most cited numbers measure different things, so do not add them or average them.\n...\n|Source|Period|Count|What it counts|\n|--|--|--|--|\n|IFR, World Robotics 2026|Full-year 2025|About 7,000|Full-size humanoids over 140 cm sold, from a survey sample|\n|IDC, January 2026|Full-year 2025|About 18,000 units, about $440 million revenue|All humanoid robots shipped, including smaller models|\n|IDC, October 2026|First half 2026|Nearly 25,000 units, over $740 million revenue|Same IDC definition, six months only|\n...\nIt also identified 174 humanoid manufacturers worldwide, which is roughly 40 full-size sales per maker if you divide one by the other, and noted that most applications still need human teleoperation.\n...\n|Company|Robot|Status late 2026|What is verified|\n|--|--|--|--|\n|Unitree (China)|G1, R1, H2|On sale|G1 starts at $13,500, excluding tax and shipping. About 5,000 units shipped in H1 2026 (IDC)|\n|AgiBot (China)|Several models|On sale|About 5,200 units in 2025 and about 8,600 in H1 2026 (IDC)|\n|UBTech (China)|Walker S2|Industrial orders|About 900 units in H1 2026 (IDC estimate)|\n|Tesla|Optimus|Early production|Early production began on the Fremont high-volume line (Oct 21, 2026 call). Outside deliveries expected around the end of 2027|\n|Figure AI|Figure 03|Customer deployment|Logistics work at BMW Spartanburg, announced June 2026|\n|Agility Robotics|Digit|Commercial deployments|Merger with Churchill Capital Corp XI at a $2.5 billion valuation, announced June 24, 2026. Industry trackers name GXO, Schaeffler and Toyota Motor Manufacturing Canada as customers|\n|Boston Dynamics (Hyundai)|Atlas|Production started|2026 output reportedly committed to Hyundai and Google DeepMind. First Hyundai Metaplant use planned from 2028|\n|1X|NEO|Preorder|$200 deposit, then $20,000 or $499 a month|\n...\nWhether the factories exist to absorb that many robots is not.\n...\nHow many humanoid robots have been sold?\nIt depends on the counter.\nThe IFR found about 7,000 full-size units sold in 2025.\nIDC, which also counts small robots, found about 18,000 shipped in 2025 and nearly 25,000 in the first half of 2026.",
+       "source": "web",
+       "title": "Humanoid Robots in 2026: Real Prices, Shipments, Limits",
+       "url": "https://www.aitooldiscovery.com/ai-infra/humanoid-robots-explained"
+      }
+     ],
+     "type": "search_results"
+    },
+    {
+     "content": [
+      {
+       "annotations": [],
+       "text": "There’s no verified count of how many commercial humanoid robots are currently in use. The best clear benchmark is **about 7,000 full-size humanoids sold worldwide for commercial and professional purposes in 2025**, though that includes robots bought for research or AI training—not just productive workplace deployments[3].\n\nBroader counts are higher because they include smaller robots and measure shipments or production rather than sales: estimates for 2025 range from roughly 7,000 to over 20,000[1][5].",
+       "type": "output_text"
+      }
+     ],
+     "id": "msg_a85d0e2e-f4a1-4e46-9e6d-b47a8ffe7f23",
+     "role": "assistant",
+     "status": "completed",
+     "type": "message"
+    }
+   ],
+   "parallel_tool_calls": true,
+   "presence_penalty": 0,
+   "preset": "fast@2026-11-11.0",
+   "previous_response_id": null,
+   "prompt_cache_key": null,
+   "reasoning": null,
+   "safety_identifier": null,
+   "service_tier": "fast",
+   "status": "completed",
+   "store": true,
+   "temperature": 1,
+   "text": {
+    "format": {
+     "type": "text"
+    }
+   },
+   "tool_choice": "auto",
+   "tools": [
+    {
+     "type": "web_search"
+    }
+   ],
+   "top_logprobs": 0,
+   "top_p": 1,
+   "truncation": "",
+   "usage": {
+    "cost": {
+     "cache_creation_cost": 0.00095,
+     "cache_read_cost": 2e-05,
+     "currency": "USD",
+     "input_cost": 0,
+     "output_cost": 5e-05,
+     "tool_calls_cost": 0.001,
+     "tool_calls_cost_details": {
+      "search_web": 0.001
+     },
+     "total_cost": 0.00202
+    },
+    "input_tokens": 9364,
+    "input_tokens_details": {
+     "cache_creation_input_tokens": 7581,
+     "cache_read_input_tokens": 1780,
+     "cached_tokens": 1780
+    },
+    "output_tokens": 108,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "tool_calls_details": {
+     "search_web": {
+      "cost_usd": 0.001,
+      "invocation": 1
+     }
+    },
+    "total_tokens": 9472
+   },
+   "user": null
+  },
+  "_treg": {
+   "http_status": 200,
+   "call_id": "e894313cf343460ab95ca77f09d5eeea",
+   "charged_micro": 2020
+  }
+ }
+}

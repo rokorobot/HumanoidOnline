@@ -1,0 +1,383 @@
+{
+ "observed_at": "2026-11-29T07:17:30+00:00",
+ "endpoint": "cloro.google.serp.ai_mode",
+ "request": {
+  "prompt": "Which humanoid robots are suitable for research?",
+  "gl": "DE",
+  "hl": "en",
+  "include": {
+   "markdown": true
+  }
+ },
+ "exit_code": 0,
+ "stdout": null,
+ "stderr": "treg: this answer is 33 KB; to keep it whole send it to a file (> a.json 2> a.err) and read the parts you need with jq (start with jq 'keys' a.json)\n",
+ "response": {
+  "result": {
+   "success": true,
+   "result": {
+    "text": "For academic and R&D labs, the Unitree G1 EDU, PAL Robotics TALOS, and Booster T1 are top research platforms, offering open SDKs, ROS 2 support, and reinforcement learning compatibility. Because many commercial humanoids run on closed software stacks, choosing a research robot depends heavily on whether your lab needs open low-level motor control, dexterous manipulation, or open-source hardware.\n\nCommercial Research & Embodied AI Platforms\n\nThese turn-key platforms offer high-torque actuators, simulation environments, and open APIs for reinforcement learning (RL) and whole-body control.\n\nUnitree G1 EDU\n\nPrimary use case. Reinforcement learning, locomotion, and sim-to-real AI research.\nKey specs. Compact build with high joint flexibility and 3D LiDAR/depth sensing.\nImportant caveat.\n\nOnly the G1 EDU variant allows secondary development; the base G1 is closed.\n\nUnitree H1 / H2 EDU\n\nPrimary use case. Full-scale bipedal locomotion, heavy payload testing, and navigation.\nKey specs. Adult height (approx. 180 cm) with high-torque motors and optional 7-DoF arms.\nTrade-offs.\n\nRequires a safety gantry, ample lab space, and multiple operators.\n\nBooster Robotics T1\n\nPrimary use case. Dynamic locomotion, RoboCup soccer, and RL control.\nStandout features. Open SDK, ROS 2 compatibility, and public RL training code on GitHub.\nConfiguration note. Base model has 4-DoF arms; manipulation requires the gripper or dexterous-hand option.\n\nPAL Robotics TALOS\n\nPrimary use case. Whole-body torque control, industrial ergonomics, and multi-contact balance.\nStandout features. Fully torque-controlled joints with native ROS integration, widely used in European research labs.\n\nFourier GR-1 / GR-2\n\nPrimary use case. Embodied AI, human-robot interaction, and rehabilitation research.\nKey specs. Full-sized frame featuring up to 44 degrees of freedom.\n\nHuman-Robot Interaction (HRI) & Upper-Body Platforms\n\nIf your research focuses on cognitive AI, vision-language-action (VLA) models, or social interaction rather than bipedal walking, wheeled or compact platforms reduce hardware maintenance and safety risks.\n\nPollen Robotics Reachy 2\n\nPrimary use case. Dexterous manipulation, teleoperation, and open-source AI integration.\nStandout features. Fully open-source software stack on a stable mobile base, removing bipedal fall risks.\n\nSoftBank Robotics NAO\n\nPrimary use case. Human-robot interaction (HRI), autism therapy, and classroom education.\nKey specs. 58 cm tall with 25 DoF, dual cameras, microphones, and support for 20 languages.\n\nOpen-Source & DIY Hardware Platforms\n\nFor labs with mechanical engineering capabilities looking to modify actuators, publish hardware blueprints, or minimize procurement costs, several universities maintain fully open-source designs.\n\nBerkeley Humanoid Lite. A 3D-printed, modular bipedal platform from UC Berkeley with open CAD files and bill of materials (BOM) designed for low-cost RL locomotion.\n\nFourier N1. An open-source compact humanoid (1.3 m tall, 23 DoF) offering public hardware blueprints, CAD files, and software code on GitHub.\n\nNimbRo-OP2X. Developed by the University of Bonn, this 3D-printed, ROS-based adult-size humanoid is built specifically for RoboCup and academic locomotion research.\n\nRobotis OP3. A compact, modular open-source humanoid supporting ROS, widely used for vision, AI, and university competitions.\n\nQuick Comparison by Research Focus\n\nResearch Area\nRecommended Models\nWhy It Fits\nRL & Bipedal Locomotion\nUnitree G1 EDU, Booster T1, Berkeley Humanoid Lite\nHigh-frequency low-level motor access, lightweight frames, and existing sim-to-real codebases.\nWhole-Body Control & Torque\nPAL TALOS, Unitree H1-2 / H2 EDU\nFull-size kinematics, high payload capacity, and torque/force feedback.\nManipulation & Embodied AI\nPollen Reachy 2, Fourier GR-1\nMulti-DoF arms/hands and stable operation without bipedal balance overhead.\nSocial Robotics & HRI\nSoftBank NAO\nSafe tabletop size, multimodal audio/visual sensors, and mature speech/interaction APIs.\n\nTo narrow down the best platform for your lab, could you share:\n\nYour primary research focus (bipedal locomotion, dexterous manipulation, embodied AI/VLAs, or human-robot interaction)\nYour approximate budget range\nWhether you prefer a turn-key commercial system or an open-source build-it-yourself platform\n\nI can compare exact actuator specs, SDK capabilities, and regional distributors for your top matches.",
+    "sources": [
+     {
+      "position": 1,
+      "label": "Humanoid robots for research labs: what should you look for?",
+      "url": "https://www.joybuy.de/blog/humanoid-robots-research-labs/EkRZ4omy",
+      "description": "Generation Robots describes API access, ROS2 compatibility, simulation and different manipulation options for the T1.",
+      "redirectLink": "https://www.google.com/goto?url=CAESeQHEIkXX5d4LbbMnuWN__5n3luuwuna638aOd1vqto1Qx-gX0GMKadgJNvuScZFVdZ07JUXFCefW_lBZ5TC7I5K2BHcFOsUNINvFZRNOzh5zr2ZlMwy10LeJP5kinshC5_1YFMKwAXm-DQGahN41fOy-DL2-1pXE8BM"
+     },
+     {
+      "position": 2,
+      "label": "Robot for Research | Advanced Humanoid & Mobile Solutions",
+      "url": "https://pal-robotics.com/areas/research/",
+      "description": "TALOS, the advanced humanoid robot designed to boost your research. Leap into the future of dynamic bipedal robotics with unparall...",
+      "redirectLink": "https://www.google.com/goto?url=CAESYAHEIkXXB6zp4DAwNiXX_6moWVMBYjGQHFiK4Wu3BrGh3xJ5FOffGPdIc4LhSRAkYG5WgjDWCGazJ4h-FUqmeTdnnVQi-XNJg4G4XHiBpxmOT5wu1Csn1IG3HWA-mm3THw"
+     },
+     {
+      "position": 3,
+      "label": "BioRobotics Lab Research - Humanoid Robots",
+      "url": "https://hcr.iar.kit.edu/147.php",
+      "description": "In the area of humanoid robots, our main interest is in full-size whole-body humanoid robots, but we also consider upper-body huma...",
+      "redirectLink": "https://www.google.com/goto?url=CAESVwHEIkXX9lHBLEPVKWMbx1U5Kty0FPjFzqnvjADR9TlaH_8B9jBu_HGVwbsmwIi6AyJi8BOB98ryjXaDSb5wi8FkxKAt63OC1XgBlSlRyBn-d2iEmgd6CA"
+     },
+     {
+      "position": 4,
+      "label": "38 Best Humanoid Robots in 2026 (Evidence-Ranked) - Blog",
+      "url": "https://blog.robozaps.com/b/best-humanoid-robots",
+      "description": "Unitree G1 is the best-value entry hardware, G1 EDU. We rank 38 robots by deployment proof, commercial readiness, autonomy, hardwa...",
+      "redirectLink": "https://www.google.com/goto?url=CAESaAHEIkXXqigBJjFeW0zM9pwsv1QKigwsYsyzOxa2kXAHIH-xhzDHN0Qe3pKHLEwPPbZCkVp_qJ4DKya4-jlDEbn6i5xh-ashgt8FR0J7mOo3x3Z6Ziy3FVPd5Z4b50b227f0Xclezkad"
+     },
+     {
+      "position": 5,
+      "label": "Humanoid Robot Buyer's Guide 2026: Compare Models, Costs ...",
+      "url": "https://www.roboticscenter.ai/guides/humanoid-robot-buyers-guide-2025",
+      "description": "The H1 ($99,800.00) is the fastest and lightest of the three and carries a 3D LiDAR and depth camera. newest full-size body, with ...",
+      "redirectLink": "https://www.google.com/goto?url=CAESfQHEIkXXEVEkVwAbLJ8wjLR2bMP0o1EwT0KkC1qN9Rx5TgcJv4s7tAjyeVGz73_0XRmR3IQtA0gio0AmHaO7NL7vJNz_ugDTIFLO5FY6AlmohvntfiyDqz9pb_TkGlKE2oVytBgWAhYdvG3Ao7DvpDu-kmXi3zQSU_EdR3rp"
+     },
+     {
+      "position": 6,
+      "label": "Open-Source Humanoid Robots in 2025: A Practical Guide",
+      "url": "https://www.roboticscenter.ai/blog/open-source-humanoid-robots-2025",
+      "description": "The design is optimized for RL locomotion research — lighter and faster than G1, with a focus on whole-body control research rathe...",
+      "redirectLink": "https://www.google.com/goto?url=CAESewHEIkXX0YV8Pz-FWrx51F_eCNwnAxUE9ergBNgie7t5Upp9cfpo6_XszkUDlRb-dqWiyPcoa_rfasDV7rGtwj9IqlB_heYurF6nEvn0Sn7d-UOhNTwPOpxwYczR8HqUNtXiqFyqN5KTbqmEeShKS_hpTgsn6ijeqkZ9qg"
+     },
+     {
+      "position": 7,
+      "label": "AGILOped: Agile Open-Source Humanoid Robot for Research - arXiv",
+      "url": "https://arxiv.org/html/2509.09364v1",
+      "description": "AGILOped — an open-source humanoid robot that closes the gap between high performance and accessibility. walking, jumping, impact ...",
+      "redirectLink": "https://www.google.com/goto?url=CAESWwHEIkXXqJ6clVP86Km9mTRkg3WevTDwvbxm7vH1c3hJXwEC5q4uJiC2XZB9rtSc4qwvB1B2h9C8jo14a8EL_Iv4NstM47KelLc0ZkDlaRARE2CMDIubkldP1LQ"
+     },
+     {
+      "position": 8,
+      "label": "Humanoid Robots in Universities & Research | Ednex",
+      "url": "https://www.ednexautomation.ai/blog/humanoid-robots-in-universities-transforming-academic-research-and-education/",
+      "description": "The Unitree H1 delivers a full-sized, high-power platform for advanced research. equipped with high-torque motors for strength and...",
+      "redirectLink": "https://www.google.com/goto?url=CAESqQEBxCJF1_GN2k6cLgEJrpZVGArbMsi5I-8lD8X9tJyky72DTlYmpNBA55yRGXy8IjeplyqHc1FcENQuRyE2HVkeLr3qDy-NG6wpqVb86LxtGbkzIRHIDWd5SmoQokW5ztwoPEYuxQqthHvweX970-VB5HEBLQciEG1eomayDgCTZSKJGvfW4TlYHLSMQqILrvOcarl2BE7u634J_W9AsZH05U_bUIpYh2qP"
+     },
+     {
+      "position": 9,
+      "label": "Top Examples of Humanoid Robots in Use Right Now | Built In",
+      "url": "https://builtin.com/robotics/humanoid-robots",
+      "description": "obstacle detection and navigation. human-robot interaction applications ranging from autism therapy to educational robotics instru...",
+      "redirectLink": "https://www.google.com/goto?url=CAESZAHEIkXXCHBElbHm-veRfA3ls3e_6wyNluqZDxDCvc7k5jzZz5wO8YzKrIxcwXAelve2e2AXLicskPsppFNDQNNYnR2P3p9vzaP8ooU5DwQ1pAT_YBRz3BHOzypGwUvqteEHM90"
+     },
+     {
+      "position": 10,
+      "label": "Best Humanoid Robots in 2026: Our Top 7 Picks, Ranked by Real Use",
+      "url": "https://www.originofbots.com/articles/best-humanoid-robots-in-our-top-7-picks-ranked-by-real-use",
+      "description": "Atlas Is the Best Humanoid Robot in 2026. The best humanoid robot in 2026 is the electric Atlas from Boston Dynamics.",
+      "redirectLink": "https://www.google.com/goto?url=CAESmAEBxCJF17pHh84Vv_E3AVmSh-l-FlVMyI8j3ej7G-cQMGfqzQ4efR2DdPa7Bx2TgSfru1g9nMjSAnqzTXV-3tnnDzG71Ytwfim_HSpEu7h4tYpkCvE1KW_8l9oUN6n_YD4TywnPfyUAZObuR2uzjAgkIETNSize801qHqpP_lvVf0Zr2B2qo27bIlAgWE-aPzth5r6kkqHbrA"
+     },
+     {
+      "position": 11,
+      "label": "loongOpen/awesome-humanoid-robots - GitHub",
+      "url": "https://github.com/loongOpen/awesome-humanoid-robots",
+      "description": "A high-performance humanoid robot developed designed for commercial applications and advanced robotics research. It integrates AI-",
+      "redirectLink": "https://www.google.com/goto?url=CAESbAHEIkXXhfrtEjxIuQUF7Ydj3yBuGplwgy4rbi4Q_tZG1ef37Dv-Pd1MCel-YnlbXPgt9bz6-DQvCPe8Djp_kWPBvYwfTeDb25pjRC-m3o0ssAtNnpTByBjaE-GexiDNde3eYyJdLXjgzlOiyQ"
+     },
+     {
+      "position": 12,
+      "label": "Berkeley Humanoid Lite",
+      "url": "https://lite.berkeley-humanoid.org/",
+      "description": "Berkeley Humanoid Lite, an open-source humanoid robot designed to be accessible, customizable, and beneficial for the entire commu...",
+      "redirectLink": "https://www.google.com/goto?url=CAESWwHEIkXX_N2nsayFizhH0NaeIp7RuO_PNJYH6JvEjZ7Kvcr6W3k9qo3QRTy7fzVQH7EKCqY6r6AwT28bZurhKL_2ogxP8yDkHrlFeVFRWW2e6W7bxYWIb3H8ECg"
+     },
+     {
+      "position": 13,
+      "label": "Top 20 Advanced Humanoid Robots of 2026: The Future is Here!",
+      "url": "https://www.youtube.com/watch?v=CXef4LeGZuE&t=499",
+      "description": "N1 is the world's first fully open-source humanoid robot. It provides complete hardware blueprints, BOM, CAD files, assembly guide...",
+      "redirectLink": "https://www.google.com/goto?url=CAESaQHEIkXXIsJvoEWw0CWPbePjWX1Nfuw4Vyq2XDV0meYQ8vdRLufq4tVHooHOrPtyPd9h6pUPGVHCNxp9YgdTC9w1-_LWk92XzHSeyBZWnaoTO-sFQtwNcIeLxz6mpY4-C5Y0rVVX_FjkCw"
+     },
+     {
+      "position": 14,
+      "label": "igus® Humanoid Open Platform",
+      "url": "https://www.nimbro.net/OP/",
+      "description": "The NimbRo-OP2X is an affordable, 3D-printed, open-source humanoid robot for research. It's compatible with the following RoboCup ...",
+      "redirectLink": "https://www.google.com/goto?url=CAESUgHEIkXXTAvXx4O02wxUDUljWeEdjQJzAnyL7FerWVo-uZrp5VKlzNFv9A0Oyjda3aebO-sBdFu7nkHP7o0iMhThC892wDLb-ZNdrZeJB7brgXo"
+     },
+     {
+      "position": 15,
+      "label": "A Comprehensive Review of Humanoid Robots",
+      "url": "https://www.researchgate.net/publication/390162042_A_Comprehensive_Review_of_Humanoid_Robots",
+      "description": "# Discover the world's research robot, gaining international attention. It was featured by outlets such as the Associated Press, R...",
+      "redirectLink": "https://www.google.com/goto?url=CAESlAEBxCJF13AFCTMSWjFkkrUQMbs63LQQinXopscMt-4jwRimwe3AonZtoGD_fM9VcoNS9GGuLHMQ5EifVL9003F4Pib7I2KJ1gbOXstE8m-Jwkd31txUqy4m8Z4q-UT95ewTOgKrQi3yFP8tAHTZ3a8ArHHRoOSe1BhBTxHpceX53leuoQoL6Bl4hMjHJomQszni_6YH"
+     }
+    ],
+    "citationPills": [
+     {
+      "label": "38 Best Humanoid Robots in 2026 (Evidence-Ranked) - Blog",
+      "citationPillId": 1,
+      "url": "https://blog.robozaps.com/b/best-humanoid-robots",
+      "domain": "blog.robozaps.com",
+      "description": "Unitree G1 is the best-value entry hardware, G1 EDU. We rank 38 robots by deployment proof, commercial readiness, autonomy, hardwa...",
+      "position": 4,
+      "redirectLink": "https://www.google.com/goto?url=CAESaAHEIkXXqigBJjFeW0zM9pwsv1QKigwsYsyzOxa2kXAHIH-xhzDHN0Qe3pKHLEwPPbZCkVp_qJ4DKya4-jlDEbn6i5xh-ashgt8FR0J7mOo3x3Z6Ziy3FVPd5Z4b50b227f0Xclezkad"
+     },
+     {
+      "label": "Robot for Research | Advanced Humanoid & Mobile Solutions",
+      "citationPillId": 1,
+      "url": "https://pal-robotics.com/areas/research/",
+      "domain": "pal-robotics.com",
+      "description": "TALOS, the advanced humanoid robot designed to boost your research. Leap into the future of dynamic bipedal robotics with unparall...",
+      "position": 2,
+      "redirectLink": "https://www.google.com/goto?url=CAESYAHEIkXXB6zp4DAwNiXX_6moWVMBYjGQHFiK4Wu3BrGh3xJ5FOffGPdIc4LhSRAkYG5WgjDWCGazJ4h-FUqmeTdnnVQi-XNJg4G4XHiBpxmOT5wu1Csn1IG3HWA-mm3THw"
+     },
+     {
+      "label": "Humanoid robots for research labs: what should you look for?",
+      "citationPillId": 1,
+      "url": "https://www.joybuy.de/blog/humanoid-robots-research-labs/EkRZ4omy",
+      "domain": "joybuy.de",
+      "description": "Generation Robots describes API access, ROS2 compatibility, simulation and different manipulation options for the T1.",
+      "position": 1,
+      "redirectLink": "https://www.google.com/goto?url=CAESeQHEIkXX5d4LbbMnuWN__5n3luuwuna638aOd1vqto1Qx-gX0GMKadgJNvuScZFVdZ07JUXFCefW_lBZ5TC7I5K2BHcFOsUNINvFZRNOzh5zr2ZlMwy10LeJP5kinshC5_1YFMKwAXm-DQGahN41fOy-DL2-1pXE8BM"
+     },
+     {
+      "label": "Humanoid Robot Buyer's Guide 2026: Compare Models, Costs ...",
+      "citationPillId": 1,
+      "url": "https://www.roboticscenter.ai/guides/humanoid-robot-buyers-guide-2025",
+      "domain": "roboticscenter.ai",
+      "description": "The H1 ($99,800.00) is the fastest and lightest of the three and carries a 3D LiDAR and depth camera. newest full-size body, with ...",
+      "position": 5,
+      "redirectLink": "https://www.google.com/goto?url=CAESfQHEIkXXEVEkVwAbLJ8wjLR2bMP0o1EwT0KkC1qN9Rx5TgcJv4s7tAjyeVGz73_0XRmR3IQtA0gio0AmHaO7NL7vJNz_ugDTIFLO5FY6AlmohvntfiyDqz9pb_TkGlKE2oVytBgWAhYdvG3Ao7DvpDu-kmXi3zQSU_EdR3rp"
+     },
+     {
+      "label": "Open-Source Humanoid Robots in 2025: A Practical Guide",
+      "citationPillId": 1,
+      "url": "https://www.roboticscenter.ai/blog/open-source-humanoid-robots-2025",
+      "domain": "roboticscenter.ai",
+      "description": "The design is optimized for RL locomotion research — lighter and faster than G1, with a focus on whole-body control research rathe...",
+      "position": 6,
+      "redirectLink": "https://www.google.com/goto?url=CAESewHEIkXX0YV8Pz-FWrx51F_eCNwnAxUE9ergBNgie7t5Upp9cfpo6_XszkUDlRb-dqWiyPcoa_rfasDV7rGtwj9IqlB_heYurF6nEvn0Sn7d-UOhNTwPOpxwYczR8HqUNtXiqFyqN5KTbqmEeShKS_hpTgsn6ijeqkZ9qg"
+     },
+     {
+      "label": "AGILOped: Agile Open-Source Humanoid Robot for Research - arXiv",
+      "citationPillId": 1,
+      "url": "https://arxiv.org/html/2509.09364v1",
+      "domain": "arxiv.org",
+      "description": "AGILOped — an open-source humanoid robot that closes the gap between high performance and accessibility. walking, jumping, impact ...",
+      "position": 7,
+      "redirectLink": "https://www.google.com/goto?url=CAESWwHEIkXXqJ6clVP86Km9mTRkg3WevTDwvbxm7vH1c3hJXwEC5q4uJiC2XZB9rtSc4qwvB1B2h9C8jo14a8EL_Iv4NstM47KelLc0ZkDlaRARE2CMDIubkldP1LQ"
+     },
+     {
+      "label": "Humanoid Robot Buyer's Guide 2026: Compare Models, Costs ...",
+      "citationPillId": 2,
+      "url": "https://www.roboticscenter.ai/guides/humanoid-robot-buyers-guide-2025",
+      "domain": "roboticscenter.ai",
+      "description": "The H1 ($99,800.00) is the fastest and lightest of the three and carries a 3D LiDAR and depth camera. newest full-size body, with ...",
+      "position": 5,
+      "redirectLink": "https://www.google.com/goto?url=CAESfQHEIkXXEVEkVwAbLJ8wjLR2bMP0o1EwT0KkC1qN9Rx5TgcJv4s7tAjyeVGz73_0XRmR3IQtA0gio0AmHaO7NL7vJNz_ugDTIFLO5FY6AlmohvntfiyDqz9pb_TkGlKE2oVytBgWAhYdvG3Ao7DvpDu-kmXi3zQSU_EdR3rp"
+     },
+     {
+      "label": "Humanoid Robots in Universities & Research | Ednex",
+      "citationPillId": 2,
+      "url": "https://www.ednexautomation.ai/blog/humanoid-robots-in-universities-transforming-academic-research-and-education/",
+      "domain": "ednexautomation.ai",
+      "description": "The Unitree H1 delivers a full-sized, high-power platform for advanced research. equipped with high-torque motors for strength and...",
+      "position": 8,
+      "redirectLink": "https://www.google.com/goto?url=CAESqQEBxCJF1_GN2k6cLgEJrpZVGArbMsi5I-8lD8X9tJyky72DTlYmpNBA55yRGXy8IjeplyqHc1FcENQuRyE2HVkeLr3qDy-NG6wpqVb86LxtGbkzIRHIDWd5SmoQokW5ztwoPEYuxQqthHvweX970-VB5HEBLQciEG1eomayDgCTZSKJGvfW4TlYHLSMQqILrvOcarl2BE7u634J_W9AsZH05U_bUIpYh2qP"
+     },
+     {
+      "label": "Humanoid robots for research labs: what should you look for?",
+      "citationPillId": 2,
+      "url": "https://www.joybuy.de/blog/humanoid-robots-research-labs/EkRZ4omy",
+      "domain": "joybuy.de",
+      "description": "Generation Robots describes API access, ROS2 compatibility, simulation and different manipulation options for the T1.",
+      "position": 1,
+      "redirectLink": "https://www.google.com/goto?url=CAESeQHEIkXX5d4LbbMnuWN__5n3luuwuna638aOd1vqto1Qx-gX0GMKadgJNvuScZFVdZ07JUXFCefW_lBZ5TC7I5K2BHcFOsUNINvFZRNOzh5zr2ZlMwy10LeJP5kinshC5_1YFMKwAXm-DQGahN41fOy-DL2-1pXE8BM"
+     },
+     {
+      "label": "BioRobotics Lab Research - Humanoid Robots",
+      "citationPillId": 3,
+      "url": "https://hcr.iar.kit.edu/147.php",
+      "domain": "hcr.iar.kit.edu",
+      "description": "In the area of humanoid robots, our main interest is in full-size whole-body humanoid robots, but we also consider upper-body huma...",
+      "position": 3,
+      "redirectLink": "https://www.google.com/goto?url=CAESVwHEIkXX9lHBLEPVKWMbx1U5Kty0FPjFzqnvjADR9TlaH_8B9jBu_HGVwbsmwIi6AyJi8BOB98ryjXaDSb5wi8FkxKAt63OC1XgBlSlRyBn-d2iEmgd6CA"
+     },
+     {
+      "label": "Top Examples of Humanoid Robots in Use Right Now | Built In",
+      "citationPillId": 3,
+      "url": "https://builtin.com/robotics/humanoid-robots",
+      "domain": "builtin.com",
+      "description": "obstacle detection and navigation. human-robot interaction applications ranging from autism therapy to educational robotics instru...",
+      "position": 9,
+      "redirectLink": "https://www.google.com/goto?url=CAESZAHEIkXXCHBElbHm-veRfA3ls3e_6wyNluqZDxDCvc7k5jzZz5wO8YzKrIxcwXAelve2e2AXLicskPsppFNDQNNYnR2P3p9vzaP8ooU5DwQ1pAT_YBRz3BHOzypGwUvqteEHM90"
+     },
+     {
+      "label": "Best Humanoid Robots in 2026: Our Top 7 Picks, Ranked by Real Use",
+      "citationPillId": 4,
+      "url": "https://www.originofbots.com/articles/best-humanoid-robots-in-our-top-7-picks-ranked-by-real-use",
+      "domain": "originofbots.com",
+      "description": "Atlas Is the Best Humanoid Robot in 2026. The best humanoid robot in 2026 is the electric Atlas from Boston Dynamics.",
+      "position": 10,
+      "redirectLink": "https://www.google.com/goto?url=CAESmAEBxCJF17pHh84Vv_E3AVmSh-l-FlVMyI8j3ej7G-cQMGfqzQ4efR2DdPa7Bx2TgSfru1g9nMjSAnqzTXV-3tnnDzG71Ytwfim_HSpEu7h4tYpkCvE1KW_8l9oUN6n_YD4TywnPfyUAZObuR2uzjAgkIETNSize801qHqpP_lvVf0Zr2B2qo27bIlAgWE-aPzth5r6kkqHbrA"
+     },
+     {
+      "label": "Top Examples of Humanoid Robots in Use Right Now | Built In",
+      "citationPillId": 5,
+      "url": "https://builtin.com/robotics/humanoid-robots",
+      "domain": "builtin.com",
+      "description": "obstacle detection and navigation. human-robot interaction applications ranging from autism therapy to educational robotics instru...",
+      "position": 9,
+      "redirectLink": "https://www.google.com/goto?url=CAESZAHEIkXXCHBElbHm-veRfA3ls3e_6wyNluqZDxDCvc7k5jzZz5wO8YzKrIxcwXAelve2e2AXLicskPsppFNDQNNYnR2P3p9vzaP8ooU5DwQ1pAT_YBRz3BHOzypGwUvqteEHM90"
+     },
+     {
+      "label": "loongOpen/awesome-humanoid-robots - GitHub",
+      "citationPillId": 6,
+      "url": "https://github.com/loongOpen/awesome-humanoid-robots",
+      "domain": "github.com",
+      "description": "A high-performance humanoid robot developed designed for commercial applications and advanced robotics research. It integrates AI-",
+      "position": 11,
+      "redirectLink": "https://www.google.com/goto?url=CAESbAHEIkXXhfrtEjxIuQUF7Ydj3yBuGplwgy4rbi4Q_tZG1ef37Dv-Pd1MCel-YnlbXPgt9bz6-DQvCPe8Djp_kWPBvYwfTeDb25pjRC-m3o0ssAtNnpTByBjaE-GexiDNde3eYyJdLXjgzlOiyQ"
+     },
+     {
+      "label": "Open-Source Humanoid Robots in 2025: A Practical Guide",
+      "citationPillId": 6,
+      "url": "https://www.roboticscenter.ai/blog/open-source-humanoid-robots-2025",
+      "domain": "roboticscenter.ai",
+      "description": "The design is optimized for RL locomotion research — lighter and faster than G1, with a focus on whole-body control research rathe...",
+      "position": 6,
+      "redirectLink": "https://www.google.com/goto?url=CAESewHEIkXX0YV8Pz-FWrx51F_eCNwnAxUE9ergBNgie7t5Upp9cfpo6_XszkUDlRb-dqWiyPcoa_rfasDV7rGtwj9IqlB_heYurF6nEvn0Sn7d-UOhNTwPOpxwYczR8HqUNtXiqFyqN5KTbqmEeShKS_hpTgsn6ijeqkZ9qg"
+     },
+     {
+      "label": "Berkeley Humanoid Lite",
+      "citationPillId": 6,
+      "url": "https://lite.berkeley-humanoid.org/",
+      "domain": "lite.berkeley-humanoid.org",
+      "description": "Berkeley Humanoid Lite, an open-source humanoid robot designed to be accessible, customizable, and beneficial for the entire commu...",
+      "position": 12,
+      "redirectLink": "https://www.google.com/goto?url=CAESWwHEIkXX_N2nsayFizhH0NaeIp7RuO_PNJYH6JvEjZ7Kvcr6W3k9qo3QRTy7fzVQH7EKCqY6r6AwT28bZurhKL_2ogxP8yDkHrlFeVFRWW2e6W7bxYWIb3H8ECg"
+     },
+     {
+      "label": "Open-Source Humanoid Robots in 2025: A Practical Guide",
+      "citationPillId": 7,
+      "url": "https://www.roboticscenter.ai/blog/open-source-humanoid-robots-2025",
+      "domain": "roboticscenter.ai",
+      "description": "The design is optimized for RL locomotion research — lighter and faster than G1, with a focus on whole-body control research rathe...",
+      "position": 6,
+      "redirectLink": "https://www.google.com/goto?url=CAESewHEIkXX0YV8Pz-FWrx51F_eCNwnAxUE9ergBNgie7t5Upp9cfpo6_XszkUDlRb-dqWiyPcoa_rfasDV7rGtwj9IqlB_heYurF6nEvn0Sn7d-UOhNTwPOpxwYczR8HqUNtXiqFyqN5KTbqmEeShKS_hpTgsn6ijeqkZ9qg"
+     },
+     {
+      "label": "Berkeley Humanoid Lite",
+      "citationPillId": 7,
+      "url": "https://lite.berkeley-humanoid.org/",
+      "domain": "lite.berkeley-humanoid.org",
+      "description": "Berkeley Humanoid Lite, an open-source humanoid robot designed to be accessible, customizable, and beneficial for the entire commu...",
+      "position": 12,
+      "redirectLink": "https://www.google.com/goto?url=CAESWwHEIkXX_N2nsayFizhH0NaeIp7RuO_PNJYH6JvEjZ7Kvcr6W3k9qo3QRTy7fzVQH7EKCqY6r6AwT28bZurhKL_2ogxP8yDkHrlFeVFRWW2e6W7bxYWIb3H8ECg"
+     },
+     {
+      "label": "Top 20 Advanced Humanoid Robots of 2026: The Future is Here!",
+      "citationPillId": 8,
+      "url": "https://www.youtube.com/watch?v=CXef4LeGZuE&t=499",
+      "domain": "youtube.com",
+      "description": "N1 is the world's first fully open-source humanoid robot. It provides complete hardware blueprints, BOM, CAD files, assembly guide...",
+      "position": 13,
+      "redirectLink": "https://www.google.com/goto?url=CAESaQHEIkXXIsJvoEWw0CWPbePjWX1Nfuw4Vyq2XDV0meYQ8vdRLufq4tVHooHOrPtyPd9h6pUPGVHCNxp9YgdTC9w1-_LWk92XzHSeyBZWnaoTO-sFQtwNcIeLxz6mpY4-C5Y0rVVX_FjkCw"
+     },
+     {
+      "label": "igus® Humanoid Open Platform",
+      "citationPillId": 9,
+      "url": "https://www.nimbro.net/OP/",
+      "domain": "nimbro.net",
+      "description": "The NimbRo-OP2X is an affordable, 3D-printed, open-source humanoid robot for research. It's compatible with the following RoboCup ...",
+      "position": 14,
+      "redirectLink": "https://www.google.com/goto?url=CAESUgHEIkXXTAvXx4O02wxUDUljWeEdjQJzAnyL7FerWVo-uZrp5VKlzNFv9A0Oyjda3aebO-sBdFu7nkHP7o0iMhThC892wDLb-ZNdrZeJB7brgXo"
+     },
+     {
+      "label": "loongOpen/awesome-humanoid-robots - GitHub",
+      "citationPillId": 9,
+      "url": "https://github.com/loongOpen/awesome-humanoid-robots",
+      "domain": "github.com",
+      "description": "A high-performance humanoid robot developed designed for commercial applications and advanced robotics research. It integrates AI-",
+      "position": 11,
+      "redirectLink": "https://www.google.com/goto?url=CAESbAHEIkXXhfrtEjxIuQUF7Ydj3yBuGplwgy4rbi4Q_tZG1ef37Dv-Pd1MCel-YnlbXPgt9bz6-DQvCPe8Djp_kWPBvYwfTeDb25pjRC-m3o0ssAtNnpTByBjaE-GexiDNde3eYyJdLXjgzlOiyQ"
+     },
+     {
+      "label": "loongOpen/awesome-humanoid-robots - GitHub",
+      "citationPillId": 10,
+      "url": "https://github.com/loongOpen/awesome-humanoid-robots",
+      "domain": "github.com",
+      "description": "A high-performance humanoid robot developed designed for commercial applications and advanced robotics research. It integrates AI-",
+      "position": 11,
+      "redirectLink": "https://www.google.com/goto?url=CAESbAHEIkXXhfrtEjxIuQUF7Ydj3yBuGplwgy4rbi4Q_tZG1ef37Dv-Pd1MCel-YnlbXPgt9bz6-DQvCPe8Djp_kWPBvYwfTeDb25pjRC-m3o0ssAtNnpTByBjaE-GexiDNde3eYyJdLXjgzlOiyQ"
+     }
+    ],
+    "shoppingCards": [
+     {
+      "title": "Unitree G1 EDU",
+      "position": 1,
+      "price": {
+       "value": 31500,
+       "currency": "€",
+       "raw": "€31,500.00 & more"
+      },
+      "store": "Google",
+      "thumbnailUrl": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcSNvkcrOWTe0ZxOslKo4HucOp1k-mxoeq9WwnI8khjZe9uMO3zni_llS0u7wsNsy9ygtYKb-xEQ&usqp=CAE"
+     },
+     {
+      "title": "Unitree H1 / H2 EDU",
+      "position": 2,
+      "price": {
+       "value": 73637.2,
+       "currency": "€",
+       "raw": "€73,637.20 & more"
+      },
+      "store": "Google",
+      "thumbnailUrl": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcTEVkpGIvIoTTl9TLnXC21QUN-gQccAhHwAKskucSRAEadX5wWDicQG7-wEvQ&usqp=CAE"
+     },
+     {
+      "title": "Booster Robotics T1",
+      "position": 3,
+      "price": {
+       "value": 34545,
+       "currency": "€",
+       "raw": "€34,545.00 & more"
+      },
+      "store": "Google",
+      "thumbnailUrl": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcSt_69uR2wCarJVWfpGyC8fpGeqKQ9hgi4iu9aBYAXxar71jZh1CwG13V4yb8CjJHAJW6Sc8H01&usqp=CAE"
+     },
+     {
+      "title": "Fourier GR-1 / GR-2",
+      "position": 4,
+      "productLink": "https://rbtx.de/de-DE/components/humanoid/fourier-gr2-humanoid-robot-53-dof?utm_source=google&utm_medium=organic&utm_campaign=MA00017188&utm_content=product_code",
+      "price": {
+       "raw": "Visit site for price"
+      },
+      "store": "rbtx.de",
+      "thumbnailUrl": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcSp8GyYG97_VfIKiSyGhDabRmvHhL83zj8Eha5gNhDGcfmTdNhXsT2x3A5RO410NSQpia24_jgO&usqp=CAE",
+      "redirectLink": "https://www.google.com/goto?url=CAES2gEBxCJF18PDXKbYQEcWEiW-eohHhXolV7g8VREXE_5Uph4k1KadilPqpvWFoPg1kN3Mqbv_kf5PRudr5a-WxxNcHU18HkZ8GLclrdB2WATWFNtWa4SvOchEuYcfUInwE-qjENRkvkjDlTk_pMzQ-xvXE5Y8lsAKbCSLFVG8mosipvU59TOZMI9eutyfXdvi41evheKKzkqtGxICoE6-4UKf2T-e5ou9I0DGskZf3oFc60hihptb6RsA198wDeHc4aA5xCMkC-v2sWC7szC56hXJCuH50c6zZ-m1YQ"
+     }
+    ],
+    "markdown": "For academic and R&D labs, the **Unitree G1 EDU**, **PAL Robotics TALOS**, and **Booster T1** are top research platforms, offering open SDKs, ROS 2 support, and reinforcement learning compatibility. Because many commercial humanoids run on closed software stacks, choosing a research robot depends heavily on whether your lab needs open low-level motor control, dexterous manipulation, or open-source hardware. [38 Best Humanoid Robots in 2026 (Evidence-Ranked) - Blog](https://blog.robozaps.com/b/best-humanoid-robots)[Robot for Research | Advanced Humanoid & Mobile Solutions](https://pal-robotics.com/areas/research/)[Humanoid robots for research labs: what should you look for?](https://www.joybuy.de/blog/humanoid-robots-research-labs/EkRZ4omy)[Humanoid Robot Buyer's Guide 2026: Compare Models, Costs](https://www.roboticscenter.ai/guides/humanoid-robot-buyers-guide-2025)[Open-Source Humanoid Robots in 2025: A Practical Guide](https://www.roboticscenter.ai/blog/open-source-humanoid-robots-2025)[AGILOped: Agile Open-Source Humanoid Robot for Research - arXiv](https://arxiv.org/html/2509.09364v1)\n\nCommercial Research & Embodied AI Platforms\n\nThese turn-key platforms offer high-torque actuators, simulation environments, and open APIs for reinforcement learning (RL) and whole-body control. [Humanoid Robot Buyer's Guide 2026: Compare Models, Costs](https://www.roboticscenter.ai/guides/humanoid-robot-buyers-guide-2025)[Humanoid Robots in Universities & Research | Ednex](https://www.ednexautomation.ai/blog/humanoid-robots-in-universities-transforming-academic-research-and-education/)[Humanoid robots for research labs: what should you look for?](https://www.joybuy.de/blog/humanoid-robots-research-labs/EkRZ4omy)\n\n* * *\n\nUnitree G1 EDU\n\n  * **Primary use case.** Reinforcement learning, locomotion, and sim-to-real AI research.\n  * **Key specs.** Compact build with high joint flexibility and 3D LiDAR/depth sensing.\n  * **Important caveat.** Only the **G1 EDU** variant allows secondary development; the base G1 is closed.\n\n* * *\n\nUnitree H1 / H2 EDU\n\n  * **Primary use case.** Full-scale bipedal locomotion, heavy payload testing, and navigation.\n  * **Key specs.** Adult height (approx. 180 cm) with high-torque motors and optional 7-DoF arms.\n  * **Trade-offs.** Requires a safety gantry, ample lab space, and multiple operators.\n\n* * *\n\nBooster Robotics T1\n\n  * **Primary use case.** Dynamic locomotion, RoboCup soccer, and RL control.\n  * **Standout features.** Open SDK, ROS 2 compatibility, and public RL training code on GitHub.\n  * **Configuration note.** Base model has 4-DoF arms; manipulation requires the gripper or dexterous-hand option.\n\n* * *\n\n**PAL Robotics TALOS**\n\n  * **Primary use case.** Whole-body torque control, industrial ergonomics, and multi-contact balance.\n  * **Standout features.** Fully torque-controlled joints with native ROS integration, widely used in European research labs.\n\n* * *\n\nFourier GR-1 / GR-2\n\n  * **Primary use case.** Embodied AI, human-robot interaction, and rehabilitation research.\n  * **Key specs.** Full-sized frame featuring up to 44 degrees of freedom.\n\nHuman-Robot Interaction (HRI) & Upper-Body Platforms\n\nIf your research focuses on cognitive AI, vision-language-action (VLA) models, or social interaction rather than bipedal walking, wheeled or compact platforms reduce hardware maintenance and safety risks. [BioRobotics Lab Research - Humanoid Robots](https://hcr.iar.kit.edu/147.php)[Top Examples of Humanoid Robots in Use Right Now | Built In](https://builtin.com/robotics/humanoid-robots)\n\n  * **Pollen Robotics Reachy 2**\n    * **Primary use case.** Dexterous manipulation, teleoperation, and open-source AI integration.\n    * **Standout features.** Fully open-source software stack on a stable mobile base, removing bipedal fall risks. [Best Humanoid Robots in 2026: Our Top 7 Picks, Ranked by Real Use](https://www.originofbots.com/articles/best-humanoid-robots-in-our-top-7-picks-ranked-by-real-use)\n\n  * **SoftBank Robotics NAO**\n    * **Primary use case.** Human-robot interaction (HRI), autism therapy, and classroom education.\n    * **Key specs.** 58 cm tall with 25 DoF, dual cameras, microphones, and support for 20 languages. [Top Examples of Humanoid Robots in Use Right Now | Built In](https://builtin.com/robotics/humanoid-robots)\n\nOpen-Source & DIY Hardware Platforms\n\nFor labs with mechanical engineering capabilities looking to modify actuators, publish hardware blueprints, or minimize procurement costs, several universities maintain fully open-source designs. [loongOpen/awesome-humanoid-robots - GitHub](https://github.com/loongOpen/awesome-humanoid-robots)[Open-Source Humanoid Robots in 2025: A Practical Guide](https://www.roboticscenter.ai/blog/open-source-humanoid-robots-2025)[Berkeley Humanoid Lite](https://lite.berkeley-humanoid.org/)\n\n  * **Berkeley Humanoid Lite.** A 3D-printed, modular bipedal platform from UC Berkeley with open CAD files and bill of materials (BOM) designed for low-cost RL locomotion. [Open-Source Humanoid Robots in 2025: A Practical Guide](https://www.roboticscenter.ai/blog/open-source-humanoid-robots-2025)[Berkeley Humanoid Lite](https://lite.berkeley-humanoid.org/)\n\n  * **Fourier N1.** An open-source compact humanoid (1.3 m tall, 23 DoF) offering public hardware blueprints, CAD files, and software code on GitHub. [Top 20 Advanced Humanoid Robots of 2026: The Future is Here!](https://www.youtube.com/watch?v=CXef4LeGZuE&t=499)\n\n  * **NimbRo-OP2X.** Developed by the University of Bonn, this 3D-printed, ROS-based adult-size humanoid is built specifically for RoboCup and academic locomotion research. [igus® Humanoid Open Platform](https://www.nimbro.net/OP/)[loongOpen/awesome-humanoid-robots - GitHub](https://github.com/loongOpen/awesome-humanoid-robots)\n\n  * **Robotis OP3.** A compact, modular open-source humanoid supporting ROS, widely used for vision, AI, and university competitions. [loongOpen/awesome-humanoid-robots - GitHub](https://github.com/loongOpen/awesome-humanoid-robots)\n\nQuick Comparison by Research Focus\n\n| Research Area                   | Recommended Models                                 | Why It Fits                                                                                    |\n|---------------------------------|----------------------------------------------------|------------------------------------------------------------------------------------------------|\n| **RL & Bipedal Locomotion**     | Unitree G1 EDU, Booster T1, Berkeley Humanoid Lite | High-frequency low-level motor access, lightweight frames, and existing sim-to-real codebases. |\n| **Whole-Body Control & Torque** | PAL TALOS, Unitree H1-2 / H2 EDU                   | Full-size kinematics, high payload capacity, and torque/force feedback.                        |\n| **Manipulation & Embodied AI**  | Pollen Reachy 2, Fourier GR-1                      | Multi-DoF arms/hands and stable operation without bipedal balance overhead.                    |\n| **Social Robotics & HRI**       | SoftBank NAO                                       | Safe tabletop size, multimodal audio/visual sensors, and mature speech/interaction APIs.       |\n\nTo narrow down the best platform for your lab, could you share:\n\n  * Your **primary research focus** (bipedal locomotion, dexterous manipulation, embodied AI/VLAs, or human-robot interaction)\n  * Your **approximate budget range**\n  * Whether you prefer a **turn-key commercial system** or an **open-source build-it-yourself** platform\n\nI can compare exact actuator specs, SDK capabilities, and regional distributors for your top matches."
+   }
+  },
+  "_treg": {
+   "http_status": 200,
+   "call_id": "4365c51cfec849d9a53eadc943d5138f",
+   "charged_micro": 2400,
+   "hint": "review"
+  }
+ }
+}

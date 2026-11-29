@@ -1,0 +1,76 @@
+{
+ "observed_at": "2026-11-29T07:17:05+00:00",
+ "endpoint": "cloro.ai-search.gemini.scrape",
+ "request": {
+  "prompt": "Which humanoid robots have SDK access?",
+  "country": "DE",
+  "include": {
+   "markdown": true
+  }
+ },
+ "exit_code": 0,
+ "stdout": null,
+ "stderr": null,
+ "response": {
+  "result": {
+   "success": true,
+   "result": {
+    "text": "Several commercially available humanoid robots offer developer SDK access, though manufacturers often gate low-level motor and sensor control behind specific \"EDU\" (Education) or \"Developer\" editions rather than base consumer models.\n\nManufacturer & Model\nForm Factor\nSupported SDKs & Frameworks\nKey Developer Notes\nUnitree (G1 EDU, H1, H2, R1 EDU)\nFull-size & compact bipedal\nUnitree SDK2, Python, C++, ROS 2, MuJoCo\nCrucial distinction: Base/Air versions usually restrict secondary development; you must purchase the EDU variant for full low-level motor and sensor access.\nBooster Robotics (K1, T1)\nCompact bipedal\nBooster SDK, Python, C++, ROS 2\nBuilt specifically as open development platforms. The K1 is available in Geek and EDU trims (varying in onboard AI compute).\nPAL Robotics (ARI, TALOS, REEM-C)\nSocial wheeled & full-size bipedal\nROS 2 (Humble), Python, C++, Docker\nHeavily geared toward academic R&D and HRI?; includes full simulation stacks.\nPollen Robotics (Reachy 2)\nUpper-body torso on mobile base\nPython, ROS 2 (Humble)\nOpen-source hardware and software focused on manipulation and teleoperation? rather than bipedal walking.\nROBOTIS (OP3)\nMiniature bipedal\nROS 2, C++, Python\nOpen-source hardware and software; widely used in university labs and RoboCup competitions.\nAldebaran / United Robotics (NAO V6, Pepper)\nMiniature bipedal & wheeled social\nPython, C++, Choregraphe\nMature SDKs focused on speech, vision, and social interaction rather than custom locomotion.\nAgiBot (A2, X2) & MagicLab (MagicBot)\nFull-size bipedal\nProprietary SDKs, ROS 2\nDeveloper APIs are available, though typically geared toward enterprise and institutional integrators.\n\nWhat to Check Before Choosing\n\nHigh-level vs. Low-level access: Some base models only allow high-level API calls (e.g., triggering pre-set walks or speech). Training custom reinforcement learning policies or balance algorithms requires low-level joint torque/position control.\n\nSimulation support: Platforms like Unitree, PAL, and Booster provide official MuJoCo, Isaac Gym/Sim, or Gazebo models so you can test code before deploying to physical hardware.\n\nPurchasing restrictions: Several manufacturers restrict EDU/developer variants to registered businesses, universities, or research labs rather than individual consumers.",
+    "sources": [
+     {
+      "position": 1,
+      "label": "Humanoid Robot Programming and Deployment - Botversity",
+      "url": "https://botversity.ai/robot-programming#:~:text=If%20you%20don't%20have%20a%20robot%20yet%2C,robot%20use%20data%20from%20my%20system%3F%20Yes.",
+      "description": "If you don't have a robot yet, we help you choose a model and you can buy \nit from us together with the modules. Do custom movements need the EDU \nversion? Yes. C..."
+     },
+     {
+      "position": 2,
+      "label": "Choosing a humanoid robot for R&D: SDKs and safety - Joybuy",
+      "url": "https://www.joybuy.de/blog/humanoid-robot-rd-guide/xCr6HZfb#:~:text=*%20Confirm%20development%20access%2C%20safety%20documentation%2C%20support,the%20gripper%20or%20hand%20version%20you%20choose.",
+      "description": "* Confirm development access, safety documentation, support and delivery \ndate for the specific configuration. Booster Robotics * For the platforms \nit offers, Ge..."
+     },
+     {
+      "position": 3,
+      "label": "Humanoid robots for development: SDK and setup requirements",
+      "url": "https://m.joybuy.de/blog/humanoidrobotdevelopment/Mpsh06L9#:~:text=RobotShop%20describes%20the%20G1%20EDU%20Standard%20U1,suit%20your%20own%20prototyping%20and%20development%20work.",
+      "description": "RobotShop describes the G1 EDU Standard U1 as suitable for secondary \ndevelopment. This information doesn't confirm that the same features are \navailable on the G..."
+     }
+    ],
+    "citationPills": [
+     {
+      "label": "Humanoid Robot Programming and Deployment - Botversity",
+      "url": "https://botversity.ai/robot-programming#:~:text=If%20you%20don't%20have%20a%20robot%20yet%2C,robot%20use%20data%20from%20my%20system%3F%20Yes.",
+      "domain": "botversity.ai",
+      "position": 1,
+      "description": "If you don't have a robot yet, we help you choose a model and you can buy \nit from us together with the modules. Do custom movements need the EDU \nversion? Yes. C...",
+      "citationPillId": 1
+     },
+     {
+      "label": "Choosing a humanoid robot for R&D: SDKs and safety - Joybuy",
+      "url": "https://www.joybuy.de/blog/humanoid-robot-rd-guide/xCr6HZfb#:~:text=*%20Confirm%20development%20access%2C%20safety%20documentation%2C%20support,the%20gripper%20or%20hand%20version%20you%20choose.",
+      "domain": "joybuy.de",
+      "position": 2,
+      "description": "* Confirm development access, safety documentation, support and delivery \ndate for the specific configuration. Booster Robotics * For the platforms \nit offers, Ge...",
+      "citationPillId": 2
+     },
+     {
+      "label": "Humanoid robots for development: SDK and setup requirements",
+      "url": "https://m.joybuy.de/blog/humanoidrobotdevelopment/Mpsh06L9#:~:text=RobotShop%20describes%20the%20G1%20EDU%20Standard%20U1,suit%20your%20own%20prototyping%20and%20development%20work.",
+      "domain": "m.joybuy.de",
+      "position": 3,
+      "description": "RobotShop describes the G1 EDU Standard U1 as suitable for secondary \ndevelopment. This information doesn't confirm that the same features are \navailable on the G...",
+      "citationPillId": 3
+     }
+    ],
+    "markdown": "Several commercially available humanoid robots offer developer SDK access, though manufacturers often gate low-level motor and sensor control behind specific **\"EDU\" (Education) or \"Developer\" editions** rather than base consumer models. [Humanoid Robot Programming and Deployment - Botversity](https://botversity.ai/robot-programming#:~:text=If%20you%20don't%20have%20a%20robot%20yet%2C,robot%20use%20data%20from%20my%20system%3F%20Yes.)\n\n| Manufacturer & Model | Form Factor | Supported SDKs & Frameworks | Key Developer Notes |\n|--------------------------------------------------|------------------------------------|------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------|\n| **Unitree** (G1 EDU, H1, H2, R1 EDU) | Full-size & compact bipedal | Unitree SDK2, Python, C++, ROS 2, MuJoCo | **Crucial distinction:** Base/Air versions usually restrict secondary development; you must purchase the **EDU** variant for full low-level motor and sensor access. |\n| **Booster Robotics** (K1, T1) | Compact bipedal | Booster SDK, Python, C++, ROS 2 | Built specifically as open development platforms. The **K1** is available in _Geek_ and _EDU_ trims (varying in onboard AI compute). |\n| **PAL Robotics** (ARI, TALOS, REEM-C) | Social wheeled & full-size bipedal | ROS 2 (Humble), Python, C++, Docker | Heavily geared toward academic R&D and HRI?; includes full simulation stacks. |\n| **Pollen Robotics** (Reachy 2) | Upper-body torso on mobile base | Python, ROS 2 (Humble) | Open-source hardware and software focused on manipulation and teleoperation? rather than bipedal walking. |\n| **ROBOTIS** (OP3) | Miniature bipedal | ROS 2, C++, Python | Open-source hardware and software; widely used in university labs and RoboCup competitions. |\n| **Aldebaran / United Robotics** (NAO V6, Pepper) | Miniature bipedal & wheeled social | Python, C++, Choregraphe | Mature SDKs focused on speech, vision, and social interaction rather than custom locomotion. |\n| **AgiBot** (A2, X2) & **MagicLab** (MagicBot) | Full-size bipedal | Proprietary SDKs, ROS 2 | Developer APIs are available, though typically geared toward enterprise and institutional integrators. |\n\n### What to Check Before Choosing\n\n  * **High-level vs. Low-level access:** Some base models only allow high-level API calls (e.g., triggering pre-set walks or speech). Training custom reinforcement learning policies or balance algorithms requires low-level joint torque/position control.\n\n  * **Simulation support:** Platforms like Unitree, PAL, and Booster provide official **MuJoCo**, **Isaac Gym/Sim**, or **Gazebo** models so you can test code before deploying to physical hardware. [Choosing a humanoid robot for R&D: SDKs and safety - Joybuy](https://www.joybuy.de/blog/humanoid-robot-rd-guide/xCr6HZfb#:~:text=*%20Confirm%20development%20access%2C%20safety%20documentation%2C%20support,the%20gripper%20or%20hand%20version%20you%20choose.)\n\n  * **Purchasing restrictions:** Several manufacturers restrict EDU/developer variants to registered businesses, universities, or research labs rather than individual consumers. [Humanoid robots for development: SDK and setup requirements](https://m.joybuy.de/blog/humanoidrobotdevelopment/Mpsh06L9#:~:text=RobotShop%20describes%20the%20G1%20EDU%20Standard%20U1,suit%20your%20own%20prototyping%20and%20development%20work.)"
+   }
+  },
+  "_treg": {
+   "http_status": 200,
+   "call_id": "8c7b9b59d1624907aa88a7e8e3c4e3df",
+   "charged_micro": 2400,
+   "hint": "review",
+   "routed_tool": "treg.ai-search.gemini.scrape"
+  }
+ }
+}

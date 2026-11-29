@@ -1,0 +1,202 @@
+{
+ "observed_at": "2026-11-29T07:16:32+00:00",
+ "endpoint": "perplexity.web.answer.fast",
+ "request": {
+  "preset": "fast",
+  "input": "Which humanoid robots are commercially available?",
+  "max_steps": 1,
+  "max_output_tokens": 512
+ },
+ "exit_code": 0,
+ "stdout": null,
+ "stderr": "treg: this answer is 38 KB; to keep it whole send it to a file (> a.json 2> a.err) and read the parts you need with jq (start with jq 'keys' a.json)\n",
+ "response": {
+  "result": {
+   "background": false,
+   "completed_at": 1795936592,
+   "created_at": 1795936592,
+   "effort": "fast@2026-11-11.0",
+   "error": null,
+   "frequency_penalty": 0,
+   "id": "resp_66357307-a371-4e2b-8b6a-8450d419cce1",
+   "incomplete_details": null,
+   "instructions": null,
+   "max_output_tokens": 512,
+   "max_tool_calls": null,
+   "metadata": {},
+   "model": "openai/gpt-6-luna",
+   "object": "response",
+   "output": [
+    {
+     "queries": [
+      "Which humanoid robots are commercially available?"
+     ],
+     "results": [
+      {
+       "id": 1,
+       "last_updated": "2026-11-28",
+       "snippet": "Commercially Available Humanoid Robots — Catalog 2026 | HumanoidHub\n# Commercially available humanoid robots\nMany humanoid robots are announced, demonstrated, or in pilot — far fewer are buyable today.\nThis page filters the catalog to platforms with active commercial procurement channels.\n17 robots match\n## Matching robots\n...\n### Apollo\nApollo is a bipedal humanoid robot from Apptronik aimed at automating tasks in industrial and commercial environments.\n...\n## Frequently asked\n### Which humanoid robots can I buy today?\nThe shortest list: Unitree platforms (G1, H1) for research/education; Fourier GR-1 for research; some Chinese platforms via direct order.\nMost flagship US platforms (Atlas, Figure 03, Apollo) are deployment-partner-only as of mid-2026.\n...\nHumanoid robots with dexterous handsOpen-source humanoid robotsBipedal humanoid robotsWheeled humanoid robotsHumanoid robots under $20,000",
+       "source": "web",
+       "title": "Commercially Available Humanoid Robots — Catalog 2026",
+       "url": "https://www.humanoidhub.ai/humanoid-robots/commercially-available"
+      },
+      {
+       "date": "2026-11-27",
+       "id": 2,
+       "last_updated": "2026-11-28",
+       "snippet": "Which Humanoid Robots Can You Actually Buy?\n...\n# Which humanoid robots can you actually buy?\nOf the 15 humanoid robots in this database, 7 have a real purchase path today, 1 takes preorder deposits, 6 are deployed only under commercial contract, and 1 has been revealed with no way to buy them.\n...\n6 Deployed commercially under contract, not sold to individuals.\n...\n**Buy now humanoid robots**\n...\nDeployed commercially under contract, not sold to individuals.\n**Enterprise only humanoid robots**\n...\n|Model|Price|Purchase path|What the maker states|\n|--|--|--|--|\n|Agility Robotics Digit|—|Deployed with enterprise customers under commercial agreements; not sold to individuals. Manufacturer page|Agility Robotics does not publish a price.|\n|Booster Robotics T1|—|Sold to research and education buyers through Booster's sales team; not available for online checkout. Manufacturer page|Booster Robotics does not publish a T1 price on its product page.|\n|Boston Dynamics Atlas|—|Boston Dynamics states it is engaging a select number of early-adopter customers. There is no purchase path for individuals. Manufacturer page|Boston Dynamics does not publish a price.|\n|Figure 03|—|Figure deploys under commercial agreements and does not publish a purchase path for individuals. Manufacturer page|Figure does not publish a price.|\n|Unitree H1|—|Sold by quote through Unitree's sales team; not available for online checkout. Manufacturer page|Unitree does not publish an H1 price.|\n|Unitree H1-2|—|Sold by quote through Unitree's sales team; not available for online checkout. Manufacturer page|Unitree does not publish an H1-2 price.|",
+       "source": "web",
+       "title": "Which Humanoid Robots Can You Actually Buy?",
+       "url": "https://robotmatchup.com/humanoid-robot-availability"
+      },
+      {
+       "id": 3,
+       "last_updated": "2026-10-27",
+       "snippet": "Humanoid robots you can buy - RoboBoomLists / Available to buy\n# Humanoid robots you can buy\n88 humanoid robots are listed as commercially available or in mass production, from 60 makers in 14 countries.",
+       "source": "web",
+       "title": "Humanoid robots you can buy - RoboBoom",
+       "url": "https://roboboom.com/robots/available-to-buy"
+      },
+      {
+       "date": "2026-02-24",
+       "id": 4,
+       "last_updated": "2026-11-25",
+       "snippet": "|Company|Status|Country|Funding / stage|Commercial availability|Flagship robot|\n|--|--|--|--|--|--|\n|1X Technologies2 humanoid models|ActivePrivateCompany source ↗|United StatesUS|Series B$100M disclosedSource ↗|Pre-orderSource ↗|NEOCompany flagship|\n|Agibot6 humanoid models|ActivePrivateCompany source ↗|ChinaCN|UndisclosedAmount undisclosed|Commercially availableSource ↗|AGIBOT A3Company flagship|\n|Agility Robotics1 humanoid model|ActivePrivateCompany source ↗|United StatesUS|Series B$150M disclosedSource ↗|Unknown|DigitCompany flagship|\n|Aldebaran2 humanoid models|UnknownUnknown|UnknownCode unknown|UndisclosedAmount undisclosed|Unknown|NaoDatabase-selected flagship|\n|Apptronik1 humanoid model|ActivePrivateCompany source ↗|United StatesUS|Series A≥$935M disclosedSource ↗|Unknown|Apptronik ApolloCompany flagship|\n|Astribot1 humanoid model|ActivePrivateCompany source ↗|ChinaCN|UndisclosedAmount undisclosed|Unknown|Astribot S1Company flagship|\n|Booster Robotics3 humanoid models|ActivePrivateCompany source ↗|ChinaCN|UndisclosedAmount undisclosed|Commercially availableSource ↗|Booster K1Database-selected flagship|\n|Borg Robotics1 humanoid model|UnknownUnknown|UnknownCode unknown|UndisclosedAmount undisclosed|Unknown|Borg 01Database-selected flagship|\n|Boston Dynamics2 humanoid models|ActiveSubsidiaryCompany source ↗|United StatesUS|UndisclosedAmount undisclosed|Unknown|AtlasCompany flagship|\n|Clone Robotics1 humanoid model|UnknownUnknown|UnknownCode unknown|UndisclosedAmount undisclosed|Pre-orderSource ↗|Clone AlphaDatabase-selected flagship|\n|Deep Robotics1 humanoid model|UnknownUnknown|UnknownCode unknown|UndisclosedAmount undisclosed|Unknown|DR01Database-selected flagship|\n|Dexmate1 humanoid model|ActivePrivateCompany source ↗|United StatesUS|UndisclosedAmount undisclosed|Commercially availableSource ↗|VegaCompany flagship|\n|Dobot1 humanoid model|ActivePublic · HKEX:2432Company source ↗|ChinaCN|UndisclosedAmount undisclosed|Unknown|DOBOT AtomCompany flagship|\n|EngineAI3 humanoid models|ActivePrivateCompany source ↗|ChinaCN|UndisclosedAmount undisclosed|Commercially availableSource ↗|PM01Company flagship|\n|Engineered Arts1 humanoid model|UnknownUnknown|UnknownCode unknown|UndisclosedAmount undisclosed|Unknown|AmecaDatabase-selected flagship|\n|Faraday Future2 humanoid models|ActivePublic · NASDAQ:FFAICompany source ↗|United StatesUS|UndisclosedAmount undisclosed|Unknown|Ff MasterCompany flagship|\n|Figure AI3 humanoid models|ActivePrivateCompany source ↗|United StatesUS|Series C≥$1B disclosedSource ↗|Unknown|Figure 03Company flagship|\n|Foundation Future Industries1 humanoid model|UnknownUnknownCompany source ↗|UnknownCode unknown|UndisclosedAmount undisclosed|Unknown|Phantom MK-1Database-selected flagship|\n|Fourier Intelligence3 humanoid models|ActivePrivateCompany source ↗|ChinaCN|UndisclosedAmount undisclosed|Unknown|Fourier GR-3Company flagship|\n|Galbot1 humanoid model|UnknownUnknown|UnknownCode unknown|UndisclosedAmount undisclosed|Commercially availableSource ↗|Galbot G1Database-selected flagship|\n|Generative Bionics1 humanoid model|ActivePrivateCompany source ↗|ItalyIT|UndisclosedAmount undisclosed|Unknown|GENE.01Company flagship|\n|Hanson Robotics1 humanoid model|UnknownUnknown|UnknownCode unknown|UndisclosedAmount undisclosed|Unknown|SophiaDatabase-selected flagship|\n|Honda1 humanoid model|UnknownUnknown|UnknownCode unknown|UndisclosedAmount undisclosed|Unknown|ASIMODatabase-selected flagship|\n|Humanoid (SKL Robotics)1 humanoid model|ActivePrivateCompany source ↗|United KingdomGB|UndisclosedAmount undisclosed|Unknown|HMND 01 Alpha BipedalCompany flagship|\n|iHub Robotics1 humanoid model|UnknownUnknown|UnknownCode unknown|UndisclosedAmount undisclosed|Unknown|Tara Gen1Database-selected flagship|\n|Kepler Robotics1 humanoid model|ActivePrivateCompany source ↗|ChinaCN|UndisclosedAmount undisclosed|Unknown|Kepler K2Database-selected flagship|\n|Kinisi Robotics1 humanoid model|AcquiredSubsidiaryCompany source ↗|United KingdomGB|UndisclosedAmount undisclosed|Unknown|KR1Company flagship|\n|Leju Robotics1 humanoid model|UnknownUnknown|UnknownCode unknown|UndisclosedAmount undisclosed|Unknown|Kuavo MyDatabase-selected flagship|\n|LimX Dynamics3 humanoid models|ActivePrivateCompany source ↗|ChinaCN|UndisclosedAmount undisclosed|Unknown|LimX OliCompany flagship|\n|MagicLab2 humanoid models|ActivePrivateCompany source ↗|ChinaCN|UndisclosedAmount undisclosed|Commercially availableSource ↗|MagicBot Gen1Company flagship|\n|Matrix Hyperintelligence2 humanoid models|ActivePrivateCompany source ↗|ChinaCN|UndisclosedAmount undisclosed|Unknown|MATRIX-3Company flagship|\n|Mentee Robotics1 humanoid model|ActiveSubsidiaryCompany source ↗|IsraelIL|UndisclosedAmount undisclosed|Unknown|MenteebotCompany flagship|\n|Mirsee Robotics1 humanoid model|ActivePrivateCompany source ↗|CanadaCA|UndisclosedAmount undisclosed|Unknown|Mh 3Database-selected flagship|\n|Muks Robotics2 humanoid models|UnknownUnknown|UnknownCode unknown|UndisclosedAmount undisclosed|Unknown|Spaceo PRODatabase-selected flagship|\n|NAVIAI1 humanoid model|UnknownUnknown|UnknownCode unknown|UndisclosedAmount undisclosed|Unknown|Navigator 2Database-selected flagship|\n|NEURA Robotics1 humanoid model|UnknownUnknown|UnknownCode unknown|UndisclosedAmount undisclosed|Unknown|4NE1 Gen 3.5Database-selected flagship|\n|Noetix Robotics3 humanoid models|ActivePrivateCompany source ↗|ChinaCN|UndisclosedAmount undisclosed|Commercially availableSource ↗|N2Company flagship|\n|PaXini1 humanoid model|UnknownUnknown|UnknownCode unknown|UndisclosedAmount undisclosed|Unknown|TORA ONEDatabase-selected flagship|\n|PNDbotics2 humanoid models|ActivePrivateCompany source ↗|ChinaCN|UndisclosedAmount undisclosed|Unknown|Adam SpCompany flagship|\n|Pollen Robotics1 humanoid model|UnknownUnknown|UnknownCode unknown|UndisclosedAmount undisclosed|Unknown|Reachy 2Database-selected flagship|\n|Pudu Robotics1 humanoid model|ActivePrivateCompany source ↗|ChinaCN|UndisclosedAmount undisclosedSource ↗|AnnouncedSource ↗|Pudu D9Company flagship|\n|Rainbow Robotics1 humanoid model|ActiveSubsidiary · KOSDAQ:277810Company source ↗|South KoreaKR|UndisclosedAmount undisclosed|Unknown|Rb Y1Company flagship|\n|Robosen2 humanoid models|ActivePrivateCompany source ↗|ChinaCN|UndisclosedAmount undisclosed|Commercially availableSource ↗|Robosen Interstellar Scout K1 ProCompany flagship|\n|RobotEra2 humanoid models|ActivePrivateCompany source ↗|ChinaCN|UndisclosedAmount undisclosed|Unknown|ROBOTERA L7Company flagship|\n|ROBOTIS1 humanoid model|UnknownUnknown|UnknownCode unknown|UndisclosedAmount undisclosed|Unknown|Ai WorkerDatabase-selected flagship|\n|Sanctuary AI1 humanoid model|ActivePrivateCompany source ↗|CanadaCA|Series A$59M disclosedSource ↗|Unknown|PhoenixCompany flagship|\n|SoftBank Robotics1 humanoid model|UnknownUnknown|UnknownCode unknown|UndisclosedAmount undisclosed|Unknown|PepperDatabase-selected flagship|\n|Sulu.be1 humanoid model|ActiveProjectCompany source ↗|BelgiumBE|UndisclosedAmount undisclosed|Unknown|SteveCompany flagship|\n|TeknTrash1 humanoid model|ActivePrivateCompany source ↗|United KingdomGB|UndisclosedAmount undisclosed|Unknown|TeknTrash ALPHACompany flagship|\n|Tesla3 humanoid models|ActivePublic · NASDAQ:TSLACompany source ↗|United StatesUS|UndisclosedAmount undisclosed|Unknown|Tesla OptimusDatabase-selected flagship|\n|Tokyo Robotics1 humanoid model|ActiveSubsidiaryCompany source ↗|JapanJP|UndisclosedAmount undisclosed|Unknown|ToroboCompany flagship|\n|UBTECH Robotics3 humanoid models|ActivePublic · HKEX:9880Company source ↗|ChinaCN|UndisclosedAmount undisclosed|Commercially availableSource ↗|Walker S2Company flagship|\n|Unitree Robotics4 humanoid models|ActivePrivateCompany source ↗|ChinaCN|UndisclosedAmount undisclosed|Commercially availableSource ↗|Unitree H2Company flagship|\n|Westwood Robotics2 humanoid models|UnknownUnknown|UnknownCode unknown|UndisclosedAmount undisclosed|Unknown|Themis V2Database-selected flagship|\n|WIRobotics1 humanoid model|UnknownUnknown|UnknownCode unknown|UndisclosedAmount undisclosed|Unknown|ALLEXDatabase-selected flagship|\n|Xiaomi1 humanoid model|ActivePublic · HKEX:1810Company source ↗|ChinaCN|UndisclosedAmount undisclosed|Unknown|Xiaomi CyberoneCompany flagship|\n|XPeng Robotics2 humanoid models|ActiveSubsidiaryCompany source ↗|ChinaCN|UndisclosedAmount undisclosed|Unknown|Xpeng IronCompany flagship|\n...\nAll 57 companies clear the database inclusion rule, while only ten current flagships have evidence strong enough for the commercially available label.\n...\nTen flagships now carry the commercially available label, including AGIBOT A3, Booster K1, Dexmate Vega, MagicBot Gen1, Robosen K1 Pro, UBTECH Walker S2 and Unitree H2.\n...\nAgainst that, only Dexmate's Vega carries the commercially available label and 1X's NEO is pre-order, while availability for Digit, Apollo, Atlas, Figure 03 and Optimus is recorded as unknown rather than assumed.\n...\n- **Which companies make humanoid robots?**\n...\n- **Which humanoid robots are commercially available?**\nTen flagships have source-backed commercial availability, including AGIBOT A3, Booster K1, Dexmate Vega, MagicBot Gen1, Robosen K1 Pro, UBTECH Walker S2 and Unitree H2.",
+       "source": "web",
+       "title": "53 Humanoid Robot Companies Compared (2026 Directory) - Blog - RoboZaps",
+       "url": "https://blog.robozaps.com/b/humanoid-robot-companies"
+      },
+      {
+       "date": "2026-07-11",
+       "id": 5,
+       "last_updated": "2026-10-02",
+       "snippet": "Humanoid Robots in 2026: What Is Actually Available, Piloting, or Deployed?\n...\n3. Humanoid Robots in 2026: What Is Actually Available, Piloting, or Deployed?\n...\n# Humanoid Robots in 2026: What Is Actually Available, Piloting, or Deployed?\nAn evidence-based comparison of leading humanoid robots, including Digit, Figure, XPENG IRON, AGIBOT G2, Atlas, Apollo, NEO, Phoenix, and Unitree, with manufacturing separated from sales and deployment.\n...\n**Only a small subset of humanoid robots has crossed from compelling demonstration to documented, recurring work.** Based on evidence reviewed through September 16, 2026, Agility Robotics’ Digit has the clearest ongoing commercial logistics deployment in this comparison: Agility says Digit entered a multi-year commercial operation at GXO in June 2024 and later passed 100,000 totes moved at the facility (Agility Robotics).\n...\nAgility unveiled **Digit 5** on September 15, but the generation is not yet commercially available.\n...\n|Label|What it means in this guide|What it does **not** prove|\n|--|--|--|\n|**Announced**|The developer has publicly introduced the robot or generation.|A working system, customer access, or repeatability.|\n|**Demonstrated**|The robot has been shown performing a task in public or company-published evidence.|Unedited operation, low intervention, or commercial readiness.|\n|**Piloting**|A customer or partner is evaluating the robot in a real operating environment.|Routine production use or open availability.|\n|**Commercially available**|A buyer can order, buy, lease, or contract for the robot, even if access is limited.|Immediate delivery, broad availability, or production performance.|\n|**Production deployed**|The robot performs a regular operational workflow, supported by concrete deployment evidence.|General autonomy across tasks or environments.|\n...\n3. **“Available” has several meanings.** G1 has a public starting price; NEO can be ordered for future delivery; Digit is contracted through enterprise deployments; other platforms are accessed through selected partnerships.\n...\n|Robot|Developer|First announced|Latest evidenced status|Commercial availability|Strongest evidence class|\n|--|--|--|--|--|--|\n|**Digit 4 / Digit 5**|Agility Robotics|Digit announced February 19, 2019 (source); Digit 5 unveiled September 15, 2026 (source)|Digit 4 has a commercial GXO operation and 65,000+ reported customer-environment hours. Digit 5 has launch specifications and a 2027 access schedule, but no generation-specific customer operating result (Digit 4, Digit 5)|Digit 4 enterprise contracts / RaaS; Digit 5 early access expected in first-half 2027 and general availability expected by end-2027|**Digit 4 production deployed; Digit 5 announced**|\n|**G2**|AGIBOT|Current generation documented in 2026 deployment sources (source)|Longcheer confirms tablet-line deployment and an eight-hour no-intervention test; AGIBOT reports 64+ cumulative hours, about 3,000 units per shift, and downtime loss below 4% (customer, vendor)|Enterprise deployment; no standard public price or open ordering path in reviewed sources|**Production deployed, bounded workflow**|\n|**Apollo / Apollo 2**|Apptronik|August 23, 2023 (source)|Customer evaluation and industrial partnership activity; Apollo 2 is the current platform (source)|Partner-led commercial engagement; no public retail price or standard delivery schedule|**Piloting**|\n|**Atlas, electric/product generation**|Boston Dynamics|Electric Atlas unveiled April 2024 (source); product version January 5, 2026 (source)|Manufacturing announced; 2026 fleets scheduled for Hyundai and Google DeepMind|2026 allocation committed to selected partners; broader customers planned for 2027|**Commercially allocated; deployment scheduled**|\n|**IRON, 2025 generation**|XPENG|November 2025 (source)|XPENG says a dedicated line is commissioned, more than 80% of core processes are automated, and one assembled robot walked off the line autonomously (announcement, report)|Launch and deliveries scheduled for 2027; no public price or open order path in reviewed sources|**Manufacturing line commissioned; mass production scheduled**|\n|**Figure 03**|Figure|October 9, 2025 (source)|Figure reports 350+ units built; Figure and BMW describe a new BMW sequencing project and first workflow demonstration (production, Figure, BMW)|Selected commercial programs; no open sales channel|**Scheduled project / demonstrated workflow**|\n|**Phoenix, generation 7**|Sanctuary AI|Phoenix unveiled May 2023 (source)|Seventh generation demonstrated with updated hardware and Carbon AI (source)|Commercial inquiries and partner programs; no public retail offer|**Demonstrated; commercial programs disclosed**|\n|**NEO**|1X|Consumer NEO launched October 28, 2025 (source)|Orders accepted; expert assistance disclosed; 1X specifies new 25-DoF tactile hands and says hundreds have been produced (hands)|Orderable for initial 2026 delivery, according to 1X; broad fulfillment not yet evidenced|**Commercially orderable / pre-delivery**|\n|**G1**|Unitree|Introduced in 2024; current primary product page reviewed (source)|Product listed with configurations and a starting price|Public starting price of US$13,500; shipping terms and capabilities depend on configuration|**Commercially available**|\n|**H1 / H1-2**|Unitree|Introduced in 2023; current product family page reviewed (source)|Product family marketed with specifications and autonomous locomotion claims|Commercial inquiry/product channel; no standard price shown on the cited page|**Commercially available**|\n...\nThat public product and price information supports a **commercially available** classification.\n...\n**Verdict:** commercially available as a product/development platform; no source-backed production deployment identified on the official product page.\n...\nWhich humanoid robots are commercially available in 2026?\nUnitree lists the G1 with a starting price, while Agility sells Digit through commercial agreements and robotics-as-a-service deployments.\n...\nIs Digit 5 commercially available in 2026?",
+       "source": "web",
+       "title": "Humanoid Robots in 2026: What Is Actually Available, Piloting ...",
+       "url": "https://physicalaiguide.com/guides/humanoid-robots-2026-availability/"
+      },
+      {
+       "id": 6,
+       "last_updated": "2026-11-01",
+       "snippet": "The Humanoid Index: which humanoid robots are actually shipping\n...\n107 robots scored out of 100 on three questions: is it working for paying customers, is it doing so without a person on a controller, and can you buy one.\n...\n|#|Robot|Company|Status|Deployment /50|Autonomy /30|Availability /20|Score|\n|--|--|--|--|--|--|--|--|\n|1|AgiBot A2|AgiBot|Commercial|20|18|20|58|\n|2|Unitree G1|Unitree Robotics|Commercial|20|18|20|58|\n|3|Figure 02|Figure AI|In pilots|20|28|8|56|\n|4|Galbot G1|Galbot|Commercial|20|28|8|56|\n|5|Kawada NEXTAGE|Kawada Robotics|Commercial|14|28|14|56|\n|6|ROBOTIS OP3|Robotis|Commercial|14|28|14|56|\n|7|UBTech Walker S1|UBTech Robotics|Limited production|28|18|8|54|\n|8|AgiBot Lingxi X2|AgiBot|Commercial|14|18|20|52|\n|9|Fourier GR-1|Fourier|Commercial|20|18|14|52|\n|10|Fourier N1|Fourier|Commercial|14|18|20|52|\n|11|LimX TRON 1|LimX Dynamics|Commercial|14|18|20|52|\n|12|Noetix N2|Noetix Robotics|Commercial|14|18|20|52|\n|13|Unitree R1|Unitree Robotics|Commercial|14|18|20|52|\n|14|UBTech Walker S2|UBTech Robotics|Commercial|20|18|12|50|\n|15|Figure 03|Figure AI|Limited production|20|28|0|48|\n|16|Dobot Atom|Dobot|Commercial|14|18|15|47|\n|17|Apollo|Apptronik|In pilots|28|18|0|46|\n|18|Booster K1|Booster Robotics|Commercial|14|12|20|46|\n|19|Booster T1|Booster Robotics|Commercial|14|12|20|46|\n|20|EngineAI PM01|EngineAI|Commercial|14|12|20|46|\n|21|Kepler K2 Bumblebee|Kepler Robotics|In pilots|20|18|8|46|\n|22|Leju Kuavo|Leju Robotics|Commercial|14|18|14|46|\n|23|MagicLab MagicBot|MagicLab|In pilots|20|18|8|46|\n|24|Robotera Q5|Robotera|Commercial|14|12|20|46|\n|25|Robotera Star1|Robotera|Commercial|14|18|14|46|\n|26|Sophia|Hanson Robotics|Commercial|20|18|8|46|\n|27|Fourier GR-2|Fourier|Commercial|14|18|12|44|\n|28|Unitree H1|Unitree Robotics|Commercial|14|18|12|44|\n|29|NEO|1X Technologies|Limited production|20|8|15|43|\n|30|Kondo KHR-3HV|Kondo Kagaku|Commercial|14|8|20|42|\n|31|UBTech Alpha series|UBTech Robotics|Commercial|14|8|20|42|\n|32|Noetix Bumi|Noetix Robotics|Commercial|14|12|15|41|\n|33|Weave Isaac 1|Weave Robotics|Limited production|14|12|15|41|\n|34|Z-Bot|K-Scale Labs|Limited production|14|12|15|41|\n|35|4NE-1|Neura Robotics|Prototype|20|12|8|40|\n|36|AgiBot Lingxi X1|AgiBot|Commercial|14|12|14|40|\n|37|Ameca|Engineered Arts|Commercial|20|12|8|40|\n|38|Astribot S1|Astribot|Limited production|14|18|8|40|\n|39|Digit|Agility Robotics|Commercial|14|18|8|40|\n|40|LimX Oli|LimX Dynamics|Commercial|14|12|14|40|\n|41|MagicLab MagicBot Z1|MagicLab|Commercial|14|12|14|40|\n|42|NAO|Aldebaran|Commercial|20|12|8|40|\n|43|PNDbotics Adam|PNDbotics|Commercial|14|12|14|40|\n|44|Qinglong (OpenLoong)|Humanoid Robots (Shanghai) Co|Commercial|14|12|14|40|\n|45|Robotera L7|Robotera|Limited production|14|18|8|40|\n|46|Tiangong 1.0|X-Humanoid (Beijing Humanoid Robot Innovation Center)|Commercial|14|12|14|40|\n|47|Tiangong 2.0|X-Humanoid (Beijing Humanoid Robot Innovation Center)|Commercial|14|12|14|40|\n|48|Unitree H1-2|Unitree Robotics|Commercial|14|18|8|40|\n|49|Unitree H2|Unitree Robotics|Limited production|14|10|15|39|\n|50|AgiBot Genie G2|AgiBot|Limited production|14|12|12|38|\n|51|EngineAI SE01|EngineAI|Limited production|14|12|12|38|\n|52|Reachy 2|Pollen Robotics|Commercial|14|4|20|38|\n|53|UBTech Walker S|UBTech Robotics|In pilots|20|10|8|38|\n|54|Hiwonder Tonybot|Hiwonder|Commercial|14|2|20|36|\n|55|Hiwonder TonyPi Pro|Hiwonder|Commercial|14|2|20|36|\n|56|K-Bot|K-Scale Labs|Limited production|14|12|10|36|\n|57|Rainbow Robotics RB-Y1|Rainbow Robotics|Commercial|14|8|14|36|\n|58|Robosen K1 Pro|Robosen Robotics|Commercial|14|2|20|36|\n|59|ROBOTIS MINI|Robotis|Commercial|14|2|20|36|\n|60|Akinrobotics ADA GH5|Akinrobotics|Limited production|14|12|8|34|\n|61|Grace|Hanson Robotics|Limited production|14|12|8|34|\n|62|Keenon XMAN-R1|Keenon Robotics|Limited production|14|12|8|34|\n|63|Pudu D7|Pudu Robotics|Limited production|14|12|8|34|\n|64|REEM-C|PAL Robotics|Commercial|14|12|8|34|\n|65|RoBee|Oversonic Robotics|Commercial|14|12|8|34|\n|66|TALOS|PAL Robotics|Commercial|14|12|8|34|\n|67|HopeJR|Hugging Face|Limited production|14|4|15|33|\n|68|AgiBot Genie G1|AgiBot|Commercial|14|4|14|32|\n|69|Reachy Mini|Pollen Robotics|Commercial|14|2|15|31|\n|70|AEON|Hexagon AB (Hexagon Robotics)|In pilots|10|12|8|30|\n|71|Menteebot|Mentee Robotics|In pilots|10|12|8|30|\n|72|Mirokai|Enchanted Tools|In pilots|10|12|8|30|\n|73|Tien Kung Xingzhe|UBTech Robotics|Commercial|14|2|14|30|\n|74|Xpeng Iron|Xpeng|Prototype|20|10|0|30|\n|75|Atlas (electric)|Boston Dynamics|In pilots|10|18|0|28|\n|76|Chery Mornine|Chery|Limited production|14|2|12|28|\n|77|Fourier GR-3|Fourier|Limited production|14|2|12|28|\n|78|Optimus Gen 2|Tesla|In pilots|20|8|0|28|\n|79|RoboThespian|Engineered Arts|Commercial|14|4|8|26|\n|80|UBTech Walker C|UBTech Robotics|Limited production|14|2|8|24|\n|81|EngineAI T800|EngineAI|Prototype|0|2|20|22|\n|82|Robody|Devanthro|In pilots|10|4|8|22|\n|83|Alex|Boardwalk Robotics|Prototype|0|12|8|20|\n|84|HMND 01|Humanoid|Prototype|0|12|8|20|\n|85|Midea humanoid|Midea Group|In pilots|10|10|0|20|\n|86|Phoenix|Sanctuary AI|In pilots|10|8|0|18|\n|87|Tiangong Ultra|X-Humanoid (Beijing Humanoid Robot Innovation Center)|Prototype|0|18|0|18|\n|88|Calvin-40|Wandercraft|Prototype|0|12|0|12|\n|89|CASBOT 01|CASBOT|Prototype|0|12|0|12|\n|90|Kawasaki Friends|Kawasaki Heavy Industries|Prototype|0|12|0|12|\n|91|Kawasaki Kaleido|Kawasaki Heavy Industries|Prototype|0|12|0|12|\n|92|NEO Beta|1X Technologies|Prototype|0|12|0|12|\n|93|NEO Gamma|1X Technologies|Prototype|0|12|0|12|\n|94|Phantom|Foundation Robotics Labs|Prototype|0|12|0|12|\n|95|Pudu D9|Pudu Robotics|Prototype|0|12|0|12|\n|96|LimX CL-1|LimX Dynamics|Prototype|0|10|0|10|\n|97|Reflex|Reflex Robotics|Prototype|0|4|0|4|\n|98|Agile ONE|Agile Robots|Prototype|0|2|0|2|\n|99|AIDOL|New Technology Coalition|Prototype|0|2|0|2|\n|100|GAC GoMate|GAC Group|Prototype|0|2|0|2|\n|101|Noetix Hobbs|Noetix Robotics|Prototype|0|2|0|2|\n|102|Optimus V3|Tesla|Prototype|0|2|0|2|\n|103|Persona AI industrial humanoid|Persona AI|Prototype|0|2|0|2|\n|104|Protoclone|Clone Robotics|Prototype|0|2|0|2|\n|105|Robbyant R1|Ant Group (Robbyant)|Prototype|0|2|0|2|\n|106|VinMotion humanoid|VinMotion|Prototype|0|2|0|2|\n|107|Yogi|Cartwheel Robotics|Prototype|0|2|0|2|",
+       "source": "web",
+       "title": "The Humanoid Index: which humanoid robots are actually shipping",
+       "url": "https://humanoid.observer/index/"
+      },
+      {
+       "id": 7,
+       "last_updated": "2026-10-27",
+       "snippet": "Every humanoid robot you can buy | humanoid.observer\nObservatory**182** bodies on file**44** orderableupdated **2026-09-04**\n...\nToyota Research Institute) · 210 cm · Retired **Valkyrie** NASA (Johnson Space Center) · 188 cm · Research **EVE** 1X Technologies · 186 cm · Discontinued **Qinglong (OpenLoong)** Humanoid Robots (Shanghai) Co · 185 cm\n...\n** X-Humanoid (Beijing Humanoid Robot Innovation Center) · 180 cm · Prototype **Unitree H1** Unitree Robotics · 180 cm · Commercial **Unitree H1-2** Unitree Robotics · 180 cm · Commercial **Unitree H2** Unitree Robotics · 180\n...\ncommercial or limited productionin pilotsprototyperesearch, retiredhuman, 175 cm104 robots with a documented height, tallest first\n**Unitree G1** Unitree Robotics · CN · 132 cm $13,500 to $73,900List price in stock **77** **AgiBot A2** AgiBot · CN · 169 cm $44,560Street price in stock **68** **Unitree R1**\n...\nstock **39** **ROBOTIS MINI** Robotis · KR · 27 cm $539Street price in stock **38** **PNDbotics Adam** PNDbotics · CN · 160 cm No public priceOn request in stock **37** **Qinglong (OpenLoong)** Humanoid Robots\n...\npriceUnconfirmed not for sale **12** **Addverb Heal** Addverb Technologies · IN No public priceUnconfirmed not for sale **11** **Agile ONE** Agile Robots · DE No public priceUnconfirmed not for sale **10** **AIDOL** New Technology Coalition · RU No public priceUnconfirmed",
+       "source": "web",
+       "title": "Every humanoid robot you can buy",
+       "url": "https://humanoid.observer/robots/"
+      },
+      {
+       "id": 8,
+       "last_updated": "2026-10-04",
+       "snippet": "As of Jul 2026, 7 humanoid models are commercially available; the rest are in pilot, prototype, or research stage.\n...\nVerified pricing across the humanoid cohort is documented at deploy.report/humanoids on the consumer surface, with per-entity pricing pages for Tesla Optimus, Boston Dynamics Atlas, Unitree G1 + R1 + H1, Fourier GR-3, Sanctuary Phoenix, Mentee Robotics MenteeBot, UBTech Walker S2, AgiBot Yuanzheng A2, PAL TALOS, and the broader cohort.\n...\n1X NEO is the only consumer-available option ($20,000 outright or $499/month subscription with six-month minimum, late-2026 US delivery).\n...\nIt is not available for consumer purchase as of mid-2026.\n...\nBoth are made by Unitree Robotics, a Chinese manufacturer based in Hangzhou, and represent the most aggressively priced humanoid platforms commercially available in 2026.\n...\n### Is Boston Dynamics Atlas commercially available?\n...\nThe company's quadruped Spot is the commercially-verified product line; Atlas commercial deployment timeline has not been announced.\n...\nAgility Robotics ships Digit at GXO Flowery Branch under a multi-year Robots-as-a-Service contract.\n...\nThe Unitree R1 is the cheapest walking humanoid robot commercially available in 2026 at $5,900 base (smaller-form mass-market consumer + developer platform launched July 2025).\n...\nHumanoid robots are bipedal robots with arms, hands, and roughly human-like proportions designed to operate in human environments and perform general-purpose tasks (Tesla Optimus, 1X NEO, Figure 03, Apptronik Apollo, Boston Dynamics Atlas, Unitree G1).",
+       "source": "web",
+       "title": "Humanoid robots, DEPLOY explainers",
+       "url": "https://deploy.report/explainers/humanoid-robots"
+      },
+      {
+       "date": "2026-05-23",
+       "id": 9,
+       "last_updated": "2026-11-29",
+       "snippet": "Humanoid Robots for Sale in 2026: 19 Models Compared\n...\n# Humanoid Robots for Sale in 2026: Complete Buyers Guide\nCompare 18 humanoid robots for sale in 2026.\n...\nAs of August 2026, 18 humanoid robots are currently on the market or open for pre-order and compared in this guide.\n...\nThe remaining six, all commercially deployed industrial platforms, sell by quote only and publish no unit price.\n...\nWhether you’re a manufacturer scouting automation, a research lab evaluating platforms, or simply curious about owning a humanoid robot, this guide covers every model currently available.\n...\nHumanoid robots for sale are available through four main channels: online marketplaces, direct manufacturer sales, authorized resellers, and RaaS subscriptions.\n...\nAvailable models include Unitree R1 (29,900 yuan), the EngineAI T800 (EngineAI’s own Buy Now button leads to JD.com), and AiMoga Mornine M1 (285,800 yuan).\n...\nThe table below shows all 18 models available or coming to market in 2026, sorted by price.\n...\n|Model|Manufacturer|Price (USD)|Price source|Availability|Best For|\n|--|--|--|--|--|--|\n|Unitree R1 AIR|Unitree|$4,900|Manufacturer store|Shipping|Entry-level / education|\n|Unitree R1|Unitree|$5,900|Manufacturer store|Shipping|Hobbyist / developer|\n|Weave Isaac 1|Weave Robotics|$7,999 or $449/mo|Manufacturer order page|Reservations; CA autumn 2026|Home chores / domestic tasks|\n|Astribot T1|Astribot|No current price|Earlier ¥89,900 listing removed; maker site documents only the S1 (checked 1 Aug 2026)|No current order path for the T1|Home / general-purpose entry model|\n|Unitree G1|Unitree|$13,500|Manufacturer store|Shipping|Research / light industry|\n|1X NEO|1X Technologies|$20,000 or $499/mo|Manufacturer|US deliveries 2026|Home / domestic tasks|\n|EngineAI T800|EngineAI|List price withdrawn (last listed $40,500 to $80,800 intl)|Removed from EngineAI’s international and Chinese sites after 15 Sep 2026; JD.com listing not verifiable (checked 5 Oct 2026)|Via JD.com (China)|Industrial / research|\n|AiMoga Mornine M1|AiMoga (Chery)|¥285,800 (~$42,200)|JD.com self-operated flagship store|Shipping (China)|Retail / showroom|\n|Unitree H1|Unitree|$90,000|Manufacturer store (listed \"contact us for real price\")|Contact sales|Full-size research platform|\n|AGIBOT X2 Neo|AGIBOT|$25,600|Manufacturer store (cart, in stock; checked 5 Oct 2026)|Shipping|Performance / entertainment|\n|AGIBOT A2 Lite|AGIBOT|$44,560|Manufacturer store (cart, in stock)|Shipping|Performance / entertainment|\n|Leju Kuavo-5|Leju|No published price|None published (series average ¥308,100 in 2025 per IPO filing)|Contact sales|Industrial pilots|\n|Apptronik Apollo 2|Apptronik|No published price|None published ($50,000 is a 2023 at-scale target)|Enterprise pilots|Warehouse / logistics|\n|Figure 03|Figure AI|No published price|None published ($130,000 figure derives from Figure 02)|Partner deployments only|Enterprise deployment|\n|HMND 01 Alpha|Humanoid|No published price|None published|Enterprise|Enterprise deployment|\n|UBTech Walker S2|UBTech|No published price|None published ($180,000 is a reseller listing)|Contact sales|Industrial logistics|\n|Agility Digit|Agility Robotics|$8,500/mo RaaS (~$100k/yr)|Manufacturer investor deck (SEC exhibit)|RaaS, purchase available|Warehouse logistics|\n|Boston Dynamics Atlas|Boston Dynamics|No published price|None published (~$320,000 reported anonymously)|Select early adopters|Heavy industrial|\n...\nThe Unitree R1 AIR is the cheapest humanoid robot available globally at $4,900.\n...\nThe $25,000 to $100,000 range now holds seven of the robots in this guide, from AGIBOT’s performance-focused X2 Neo to full-size industrial platforms.\n...\nFor Chinese-manufactured robots, verify that English-language documentation and support are available.\n...\nEnterprise platforms such as Figure 03, Boston Dynamics Atlas, Apptronik Apollo and UBTech Walker S2 have no public order path: you go through a sales team, and Figure places its robots only through partner deployments.",
+       "source": "web",
+       "title": "Humanoid Robots for Sale in 2026: Complete Buyers Guide",
+       "url": "https://theresarobotforthat.com/blog/humanoid-robots-for-sale/"
+      },
+      {
+       "date": "2026-06-17",
+       "id": 10,
+       "last_updated": "2026-09-10",
+       "snippet": "The Humanoid Robots You Can Actually Buy Right Now\n- - Forbes 101\n- ## Download The Forbes App\n...\n# The Humanoid Robots You Can Actually Buy Right Now\n...\nHumanoid robots are transitioning from sci-fi to commercial products, with manufacturers shipping thousands.\n...\nThe Unitree G1, at around $16,000, is available online, while Agility Robotics' Digit, costing about $250,000, targets industrial clients like Amazon.\n1X's Neo Gamma is opening pre-orders for home use at $20,000 or $499/month, with 2026 shipping.\nOther models like Figure O3 and Agibot A2 serve enterprise or industrial roles.\nNotably, Tesla Optimus and Boston Dynamics Atlas remain unavailable for purchase.\n...\nHumanoid robots are moving from science fiction into the real world, with several models now available for homes, research labs and industrial deployments.\n...\nSome models are available through online stores, others through pilot programs and partnership deals, while some of the most famous names remain locked inside testing labs or early commercial deployments.\n...\nThe Unitree G1 is one of the few humanoid robots that can easily be ordered by anyone today.\n...\nMost of the humanoid robots that are available today aren’t as easily accessible as the G1, and purchases are negotiated through enterprise procurement channels rather than websites.\n...\nNeo Gamma, from 1X, has been available to companies running enterprise deployments for a while, but pre-orders have just opened up for individual private purchasers.\nNeo Gamma, standing at 5ft 5in tall and weighing 30kg, is among the first commercially available humanoids designed specifically for the home.\n...\nFigure AI’s general-purpose humanoid is another model that’s apparently available to buy, although this is through enterprise partnership and piloting channels rather than retail.\n...\nBoston Dynamics’ electric Atlas is one of the most advanced humanoid platforms in the world, but it is not available to ordinary customers.\n...\nElon Musk has talked about its potential to become one of Tesla's most important products, and the company has shown robots walking, sorting objects and performing factory tasks.",
+       "source": "web",
+       "title": "The Humanoid Robots You Can Actually Buy Right Now",
+       "url": "https://www.forbes.com/sites/bernardmarr/2026/06/17/the-humanoid-robots-you-can-actually-buy-right-now/"
+      }
+     ],
+     "type": "search_results"
+    },
+    {
+     "content": [
+      {
+       "annotations": [],
+       "text": "“Commercially available” ranges from **buyable off the shelf** to **available only by quote or enterprise contract**. As of late November 2026, examples include:\n\n- **Publicly orderable:** Unitree **R1** and **G1**; AgiBot **A2** and **X2 Neo**; and, depending on region and configuration, Fourier **GR-1**, Booster **K1/T1**, and Noetix **N2**. Availability, pricing, and shipping vary by model and market.[2][6][7][9]\n- **Preorder or limited release:** 1X **NEO** is taking orders for future delivery; other limited-production models may have restricted reservations rather than ordinary stock.[5][8]\n- **Commercial or enterprise contracts, not typical retail:** Agility Robotics **Digit**, UBTECH **Walker** models, and some deployments of Figure **03**, Apptronik **Apollo**, and Boston Dynamics **Atlas**. These generally require contacting the maker or joining a selected customer program.[2][5][9]\n\nSo, for an individual buyer, Unitree’s R1 and G1 are among the clearest purchase options; for companies, there are more choices through direct sales and contracts. “Commercially available” does **not** necessarily mean in stock, broadly shipped, or ready to work autonomously without supervision.[5][7]",
+       "type": "output_text"
+      }
+     ],
+     "id": "msg_5666b226-a06c-4cc6-87cd-17fa4b3083d2",
+     "role": "assistant",
+     "status": "completed",
+     "type": "message"
+    }
+   ],
+   "parallel_tool_calls": true,
+   "presence_penalty": 0,
+   "preset": "fast@2026-11-11.0",
+   "previous_response_id": null,
+   "prompt_cache_key": null,
+   "reasoning": null,
+   "safety_identifier": null,
+   "service_tier": "fast",
+   "status": "completed",
+   "store": true,
+   "temperature": 1,
+   "text": {
+    "format": {
+     "type": "text"
+    }
+   },
+   "tool_choice": "auto",
+   "tools": [
+    {
+     "type": "web_search"
+    }
+   ],
+   "top_logprobs": 0,
+   "top_p": 1,
+   "truncation": "",
+   "usage": {
+    "cost": {
+     "cache_creation_cost": 0.00118,
+     "cache_read_cost": 2e-05,
+     "currency": "USD",
+     "input_cost": 0,
+     "output_cost": 0.00015,
+     "tool_calls_cost": 0.001,
+     "tool_calls_cost_details": {
+      "search_web": 0.001
+     },
+     "total_cost": 0.00235
+    },
+    "input_tokens": 11259,
+    "input_tokens_details": {
+     "cache_creation_input_tokens": 9476,
+     "cache_read_input_tokens": 1780,
+     "cached_tokens": 1780
+    },
+    "output_tokens": 292,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "tool_calls_details": {
+     "search_web": {
+      "cost_usd": 0.001,
+      "invocation": 1
+     }
+    },
+    "total_tokens": 11551
+   },
+   "user": null
+  },
+  "_treg": {
+   "http_status": 200,
+   "call_id": "721732f2a4444d4c87f557d875d892a9",
+   "charged_micro": 2350,
+   "hint": "review"
+  }
+ }
+}

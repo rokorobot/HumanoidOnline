@@ -1,0 +1,135 @@
+{
+ "observed_at": "2026-11-29T07:16:35+00:00",
+ "endpoint": "cloro.ai-search.chatgpt.scrape",
+ "request": {
+  "prompt": "How much does the Unitree G1 cost?",
+  "country": "DE",
+  "include": {
+   "markdown": true
+  }
+ },
+ "exit_code": 0,
+ "stdout": null,
+ "stderr": null,
+ "response": {
+  "result": {
+   "success": true,
+   "result": {
+    "model": null,
+    "text": "The Unitree G1 starts at US$13,500 (approximately €11,700).\n\nHowever, the price depends on the version and where you buy it.\n\nPrices in Germany (November 2026)\n\nVersion\n\nApproximate price\n\nG1 Basic\n\n€16,900–€27,370\n\nG1 Pro\n\nAround €23,099\n\nG1 EDU\n\n€31,500–€46,410+\n\nG1 EDU with advanced hands\n\n€53,000–€63,070+\n\nGerman retailer prices vary by configuration and VAT.\n\nWhere to buy\n\nStandard G1\n\n€16,900\n\nJoybuy Germany listing\n\nG1 EDU U1\n\n€37,485\n\nIGO3D\n\nThe official manufacturer's price excludes taxes and shipping.\n\nWhat is the difference?\n\nG1 Basic: Primarily intended for running the manufacturer's existing robot functions.\n\nG1 EDU: Designed for research, programming, AI development and custom applications.\n\nG1 EDU advanced versions: Add more capable robotic hands, sensors and degrees of freedom depending on configuration.\n\nOne question: Are you interested in buying one for personal use, programming and AI experiments, or business purposes? I can help identify the cheapest version that actually meets your needs.",
+    "sources": [
+     {
+      "position": 1,
+      "label": "Unitree G1: technische Daten, Preis und Eignung für die Baustelle",
+      "url": "https://sitebots.org/de/robots/unitree/g1",
+      "footnote": false
+     },
+     {
+      "position": 2,
+      "label": "Unitree G1",
+      "url": "https://shop.unitree.com/products/unitree-g1",
+      "footnote": false
+     },
+     {
+      "position": 3,
+      "label": "Anbieter in Ihrer Nähe",
+      "url": "https://roboter-zentrale.de/anbieter",
+      "footnote": false
+     },
+     {
+      "position": 4,
+      "label": "Humanoid robot G1_Humanoid Robot Functions_Humanoid Robot Price",
+      "url": "https://www.unitree.com/g1/",
+      "footnote": false
+     },
+     {
+      "position": 5,
+      "label": "Unitree G1 Humanoid Robot Canada | SpeedyDrone Canada – SpeedyDrone Canada",
+      "url": "https://www.speedydrone.ca/collections/unitree-g1",
+      "footnote": true
+     },
+     {
+      "position": 6,
+      "label": "G1 EDU-U1 | RobotHeros",
+      "url": "https://www.robotheros.org/roboter-1/g1-edu-u1",
+      "footnote": true
+     }
+    ],
+    "entities": [
+     {
+      "type": "product",
+      "name": "Unitree G1"
+     }
+    ],
+    "map": [],
+    "followUpForm": null,
+    "markdown": "The Unitree G1 starts at US$13,500 (approximately €11,700).\n\nHowever, the price depends on the version and where you buy it.\n\n## Prices in Germany (November 2026)\n\n| Version | Approximate price |\n| --- | --- |\n| G1 Basic | €16,900–€27,370 |\n| G1 Pro | Around €23,099 |\n| G1 EDU | €31,500–€46,410+ |\n| G1 EDU with advanced hands | €53,000–€63,070+ |\n\nGerman retailer prices vary by configuration and VAT. [Unitree G1: technische Daten, Preis und Eignung für die Baustelle](https://sitebots.org/de/robots/unitree/g1)[Anbieter in Ihrer Nähe](https://roboter-zentrale.de/anbieter)[Unitree G1](https://shop.unitree.com/products/unitree-g1)\n\n## Where to buy\n\nStandard G1\n\n# €16,900\n\nJoybuy Germany listing\n\nG1 EDU U1\n\n# €37,485\n\nIGO3D\n\nThe official manufacturer's price excludes taxes and shipping. [Humanoid robot G1\\_Humanoid Robot Functions\\_Humanoid Robot Price](https://www.unitree.com/g1/)[Unitree G1](https://shop.unitree.com/products/unitree-g1)\n\n## What is the difference?\n\n- G1 Basic: Primarily intended for running the manufacturer's existing robot functions.\n- G1 EDU: Designed for research, programming, AI development and custom applications.\n- G1 EDU advanced versions: Add more capable robotic hands, sensors and degrees of freedom depending on configuration.\n\nOne question: Are you interested in buying one for personal use, programming and AI experiments, or business purposes? I can help identify the cheapest version that actually meets your needs.",
+    "citationPills": [
+     {
+      "url": "https://sitebots.org/de/robots/unitree/g1",
+      "label": "Unitree G1: technische Daten, Preis und Eignung für die Baustelle",
+      "domain": "sitebots.org",
+      "type": "groupedWebpage",
+      "citationPillId": 0,
+      "position": 1
+     },
+     {
+      "url": "https://roboter-zentrale.de/anbieter",
+      "label": "Anbieter in Ihrer Nähe",
+      "domain": "roboter-zentrale.de",
+      "type": "groupedWebpage",
+      "citationPillId": 0,
+      "position": 3
+     },
+     {
+      "url": "https://shop.unitree.com/products/unitree-g1",
+      "label": "Unitree G1",
+      "domain": "shop.unitree.com",
+      "type": "groupedWebpage",
+      "citationPillId": 0,
+      "position": 2
+     },
+     {
+      "url": "https://www.unitree.com/g1/",
+      "label": "Humanoid robot G1_Humanoid Robot Functions_Humanoid Robot Price",
+      "domain": "unitree.com",
+      "type": "groupedWebpage",
+      "citationPillId": 1,
+      "position": 4
+     },
+     {
+      "url": "https://shop.unitree.com/products/unitree-g1",
+      "label": "Unitree G1",
+      "domain": "shop.unitree.com",
+      "type": "groupedWebpage",
+      "citationPillId": 1,
+      "position": 2
+     },
+     {
+      "url": "https://www.speedydrone.ca/collections/unitree-g1",
+      "label": "Unitree G1 Humanoid Robot Canada | SpeedyDrone Canada – SpeedyDrone Canada",
+      "domain": "speedydrone.ca",
+      "type": "groupedWebpage",
+      "citationPillId": 2,
+      "position": 5
+     },
+     {
+      "url": "https://www.robotheros.org/roboter-1/g1-edu-u1",
+      "label": "G1 EDU-U1 | RobotHeros",
+      "domain": "robotheros.org",
+      "type": "groupedWebpage",
+      "citationPillId": 3,
+      "position": 6
+     }
+    ]
+   }
+  },
+  "_treg": {
+   "http_status": 200,
+   "call_id": "44d304206dca42e8a92086373b2f5207",
+   "charged_micro": 2800,
+   "hint": "review",
+   "routed_tool": "treg.ai-search.chatgpt.scrape"
+  }
+ }
+}

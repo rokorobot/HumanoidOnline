@@ -1,0 +1,277 @@
+{
+ "observed_at": "2026-11-29T07:18:12+00:00",
+ "endpoint": "cloro.google.serp.ai_mode",
+ "request": {
+  "prompt": "How many commercial humanoid robots exist?",
+  "gl": "DE",
+  "hl": "en",
+  "include": {
+   "markdown": true
+  }
+ },
+ "exit_code": 0,
+ "stdout": null,
+ "stderr": null,
+ "response": {
+  "result": {
+   "success": true,
+   "result": {
+    "text": "There is no single exact count because manufacturers do not publish uniform sales numbers, and the industry blurs the line between active pilots and mass-market units. However, tens of thousands of commercial humanoid robots exist globally as of late 2026, spanning roughly 30 to 40 distinct models that are actively shipping or operating in paid pilots.\n\nTotal Units Deployed & Shipped\n\nCumulative fleet size. Roughly 7,000 to 13,000 units were shipped globally in 2025, followed by an estimated 30,000 units shipped in the first half of 2026 alone.\n\nAnnual projections. Industry analysts at Forbes estimate full-year 2026 shipments will land between 50,000 and 85,000 units, while Bank of America projects up to 90,000 units.\n\nMarket dominance. Chinese manufacturers account for roughly 70% to 90% of global unit volume, led by companies like Unitree.\n\nCommercial Models on the Market\n\nWhile over 150 companies worldwide are developing humanoid hardware, far fewer have moved past the lab prototype phase into commercial availability:\n\nIndustrial and logistics. Models such as Agility Robotics' Digit, Figure's Figure 02, UBTECH's Walker S2, and Tesla's Optimus (which entered early production in October 2026) are working in automotive plants and warehouses.\n\nResearch, service, and domestic. Platforms like Unitree's G1, 1X's NEO, PAL Robotics' TALOS (Spain), and NEURA Robotics' 4NE-1 (Germany) are deployed across universities, hospitality, and early home trials.\n\nIf you'd like to narrow this down, let me know if you are looking for:\n\nSpecific models available for purchase or lease today\nDeployment use cases (manufacturing, research, or home)\nLeading manufacturers in Europe, the US, or Asia",
+    "sources": [
+     {
+      "position": 1,
+      "label": "38 Best Humanoid Robots in 2026 (Evidence-Ranked) - Blog",
+      "url": "https://blog.robozaps.com/b/best-humanoid-robots",
+      "description": "K-Scale Labs shut down in November 2025, Cartwheel Robotics in February 2026. The humanoid robot industry crossed real thresholds ...",
+      "redirectLink": "https://www.google.com/goto?url=CAESaAHEIkXXNU2BbbGpHggHRhf9O2fZRzz6SwyLnyhY4nxFYP8BFxgedJH5uGvkOUhXJHHis09BJrrLtCIRHFm74KMkkCYtd6hzSNlBzVhV0Rqv-UWA-0t2lRFI73dJYvAv52UJw5lS3JF8"
+     },
+     {
+      "position": 2,
+      "label": "Humanoid robots: From concept to reality",
+      "url": "https://www.mckinsey.com/industries/industrials/our-insights/humanoid-robots-crossing-the-chasm-from-concept-to-commercial-reality",
+      "description": "1X, founded in Norway and now backed by OpenAI, is advancing its NEO and EVE androids with a clear focus on embodied AI—robots tha...",
+      "redirectLink": "https://www.google.com/goto?url=CAESuwEBxCJF10bqBI_rDZi2LLkU5tYRZ4K4IaRkEfGDDR6Y-1ZubHtGIXUA3t3HciKT4Q_6lqCuCZJJshc4vhupdoIJ8p_hdO7SdmE7Ev-mDtsj-9oOQM7B4Vpu7WKEHw3xd6GsYNNJBWAm7G-ejY3op7ieDi2EJlYQLCeYqhh6vNG5qBFf9S9RrWtR0ROo394A1KuI0xl7rtMNd0faTqtOR4rpgAvpzN4jLrkbWHYNkTuQ3gPtPTbHQnMym73d"
+     },
+     {
+      "position": 3,
+      "label": "Humanoid Robot Manufacturers",
+      "url": "https://humanoid.guide/manufacturers/",
+      "description": "Figure 02 Figure 03 Flexiv Robotics. Phantom MK1 Fourier Intelligence Nationality:China",
+      "redirectLink": "https://www.google.com/goto?url=CAESXQHEIkXXrndtOvk-nSRqUdF_BxVoUxe1frmDw3IejITMh1b6K7ypbpJ3dMzaV8VPRHX-6Ofz0RgnDfDXiVtQhvZVMIXBzjwSQjCPpf0s48UbcJVyh279hUmWMpbS0A"
+     },
+     {
+      "position": 4,
+      "label": "Humanoid Robot Shipments Up 300%: Up To 30,000 So Far In 2026",
+      "url": "https://www.forbes.com/sites/johnkoetsier/2026/08/20/humanoid-robot-shipments-up-300-up-to-30000-so-far-in-2026/",
+      "description": "Forecasts for 2026 predict global shipments between 50,000 and 85,000 units, many humanoid robots shipped in the first half of 202...",
+      "redirectLink": "https://www.google.com/goto?url=CAESqAEBxCJF1yej5Y2iZsemZqkOFbQQ3zR7fDgEJ6mNnGPkSBMt3V-OwuRDW6R0jU51PvPiJ4maf8Ys2ZmqkPneMOqkLpfeCC0_mQofxhRjfDQmXfafvr4WUl-cGQNrQZfMFNNPz_eQ17_IKhcJr7k2UDlgG_Gc-8BEa-FscAxSNhoqHtYc_6gJCJJ3Ll3dwnSedG9bbzuV3cyTbpu2tPiTmSzjp7LvAUJqKaI"
+     },
+     {
+      "position": 5,
+      "label": "Top Examples of Humanoid Robots in Use Right Now | Built In",
+      "url": "https://builtin.com/robotics/humanoid-robots",
+      "description": "Humanoid robots: AI-driven systems adapt to unstructured environments, reason through multi-step tasks, and operate across hospita...",
+      "redirectLink": "https://www.google.com/goto?url=CAESZAHEIkXX689pqendkVI8LfW-fO7t1_4pZeZWSdnEspIM3dSer9dSENudU1y0LuVfQAM6YEyY8SElCPKt1Rk0w39jGor_Gw9fkEZXVtY-K4AM20GcwawNtPODbwulyp8JanEbOKk"
+     },
+     {
+      "position": 6,
+      "label": "Humanoid robot sales reach 7000 units globally",
+      "url": "https://www.youtube.com/watch?v=AvjfHcaqHR0",
+      "description": "Approximately 7,000 humanoid robots have been sold globally this year, with 70-80% of those sold by leading Chinese humanoid compa...",
+      "redirectLink": "https://www.google.com/goto?url=CAESYwHEIkXXF9SZGUYIIk-S9yfPwOrDizT9CkrwUFvtDYz1xRn8AnXZysiqIuccVzhmLdcGS7_HLCBwP4YWI8zIKBwXEz7gCJXFyYbwR95Yr4wONX66dENk7HG-JK9-y5PAz0YC2w"
+     },
+     {
+      "position": 7,
+      "label": "The humanoid robot industry is booming. Last year, 90% of ...",
+      "url": "https://www.facebook.com/ABCAsia.au/videos/the-humanoid-robot-industry-is-booming-last-year-90-of-humanoid-robots-sold-came/1065674852655888/",
+      "description": "In 2025, 90% of humanoid robots sold originated from over 150 different Chinese companies. The Chinese government has cautioned co...",
+      "redirectLink": "https://www.google.com/goto?url=CAESxgEBxCJF1564_X5yUcZgompcZyy93gpLJXDZlBLNAa4oPfROsEkW9FGp_ovCAFRWziHPA0dFqciL6Q82o8t2lFmuxsTiP_DDlDQyEC0-__PjCDKg85yqqko5l6EYnYWI952DFghEP0_BdzKgVPebJr4sysCq3sJ0yI0wPn8oIh9GpGt6Pej2NSbxc2A1S42wxoNGxtewdvWnkl3cThEcEZdHBOj0RtkFUE9GTYghezPy8PIC3lges-45BRZmikK07sHIXu7fbBk"
+     },
+     {
+      "position": 8,
+      "label": "20 top companies in the vanguard of the rise of humanoid robots - Ross Dawson",
+      "url": "https://rossdawson.com/futurist/companies-creating-future/top-companies-rise-humanoid-robots/",
+      "description": "Agility Robotics, Figure and UBTECH report robots in paid work at customer sites, mostly in logistics and automotive plants.",
+      "redirectLink": "https://www.google.com/goto?url=CAESlQEBxCJF19v4vQmMpBC-zddbaqhaNxP16zjbdbS50L1GOsKz1OGopY3J8ptuIBscg61bERcAIKZszhiC-_BWDHSNfYJOfbb1rqlLYuqx0Bntm22X_aM54YlCojB6JeoIW9bCXSLo1ayvBztQUOeqeeS2WLuZ2ePTSdGmaltr1ebhvLRvwhS-RG6Ijsk70Ol9JzHFui9CCA"
+     },
+     {
+      "position": 9,
+      "label": "All Humanoid Robots",
+      "url": "https://www.humanoid-robots.io/robots",
+      "description": "Domestic Service robots, privately or professionally used. Service Research robots in universities and labs. Research Features Art...",
+      "redirectLink": "https://www.google.com/goto?url=CAESXQHEIkXXeRln4DUs81fj0IfPtHJgNfg7TV1r5ObHYrjxSSh2qTUw4fDPhKmybasHQMv99xqXfGiK636pajLN9KfaEwPG2DjcaPBLDrHiaVYe2aEFR2wuatQHP-EAfA"
+     }
+    ],
+    "citationPills": [
+     {
+      "label": "38 Best Humanoid Robots in 2026 (Evidence-Ranked) - Blog",
+      "citationPillId": 1,
+      "url": "https://blog.robozaps.com/b/best-humanoid-robots",
+      "domain": "blog.robozaps.com",
+      "description": "K-Scale Labs shut down in November 2025, Cartwheel Robotics in February 2026. The humanoid robot industry crossed real thresholds ...",
+      "position": 1,
+      "redirectLink": "https://www.google.com/goto?url=CAESaAHEIkXXNU2BbbGpHggHRhf9O2fZRzz6SwyLnyhY4nxFYP8BFxgedJH5uGvkOUhXJHHis09BJrrLtCIRHFm74KMkkCYtd6hzSNlBzVhV0Rqv-UWA-0t2lRFI73dJYvAv52UJw5lS3JF8"
+     },
+     {
+      "label": "Humanoid Robot Shipments Up 300%: Up To 30,000 So Far In 2026",
+      "citationPillId": 1,
+      "url": "https://www.forbes.com/sites/johnkoetsier/2026/08/20/humanoid-robot-shipments-up-300-up-to-30000-so-far-in-2026/",
+      "domain": "forbes.com",
+      "description": "Forecasts for 2026 predict global shipments between 50,000 and 85,000 units, many humanoid robots shipped in the first half of 202...",
+      "position": 4,
+      "redirectLink": "https://www.google.com/goto?url=CAESqAEBxCJF1yej5Y2iZsemZqkOFbQQ3zR7fDgEJ6mNnGPkSBMt3V-OwuRDW6R0jU51PvPiJ4maf8Ys2ZmqkPneMOqkLpfeCC0_mQofxhRjfDQmXfafvr4WUl-cGQNrQZfMFNNPz_eQ17_IKhcJr7k2UDlgG_Gc-8BEa-FscAxSNhoqHtYc_6gJCJJ3Ll3dwnSedG9bbzuV3cyTbpu2tPiTmSzjp7LvAUJqKaI"
+     },
+     {
+      "label": "Top Examples of Humanoid Robots in Use Right Now | Built In",
+      "citationPillId": 1,
+      "url": "https://builtin.com/robotics/humanoid-robots",
+      "domain": "builtin.com",
+      "description": "Humanoid robots: AI-driven systems adapt to unstructured environments, reason through multi-step tasks, and operate across hospita...",
+      "position": 5,
+      "redirectLink": "https://www.google.com/goto?url=CAESZAHEIkXX689pqendkVI8LfW-fO7t1_4pZeZWSdnEspIM3dSer9dSENudU1y0LuVfQAM6YEyY8SElCPKt1Rk0w39jGor_Gw9fkEZXVtY-K4AM20GcwawNtPODbwulyp8JanEbOKk"
+     },
+     {
+      "label": "Humanoid Robot Shipments Up 300%: Up To 30,000 So Far In 2026",
+      "citationPillId": 2,
+      "url": "https://www.forbes.com/sites/johnkoetsier/2026/08/20/humanoid-robot-shipments-up-300-up-to-30000-so-far-in-2026/",
+      "domain": "forbes.com",
+      "description": "Forecasts for 2026 predict global shipments between 50,000 and 85,000 units, many humanoid robots shipped in the first half of 202...",
+      "position": 4,
+      "redirectLink": "https://www.google.com/goto?url=CAESqAEBxCJF1yej5Y2iZsemZqkOFbQQ3zR7fDgEJ6mNnGPkSBMt3V-OwuRDW6R0jU51PvPiJ4maf8Ys2ZmqkPneMOqkLpfeCC0_mQofxhRjfDQmXfafvr4WUl-cGQNrQZfMFNNPz_eQ17_IKhcJr7k2UDlgG_Gc-8BEa-FscAxSNhoqHtYc_6gJCJJ3Ll3dwnSedG9bbzuV3cyTbpu2tPiTmSzjp7LvAUJqKaI"
+     },
+     {
+      "label": "38 Best Humanoid Robots in 2026 (Evidence-Ranked) - Blog",
+      "citationPillId": 2,
+      "url": "https://blog.robozaps.com/b/best-humanoid-robots",
+      "domain": "blog.robozaps.com",
+      "description": "K-Scale Labs shut down in November 2025, Cartwheel Robotics in February 2026. The humanoid robot industry crossed real thresholds ...",
+      "position": 1,
+      "redirectLink": "https://www.google.com/goto?url=CAESaAHEIkXXNU2BbbGpHggHRhf9O2fZRzz6SwyLnyhY4nxFYP8BFxgedJH5uGvkOUhXJHHis09BJrrLtCIRHFm74KMkkCYtd6hzSNlBzVhV0Rqv-UWA-0t2lRFI73dJYvAv52UJw5lS3JF8"
+     },
+     {
+      "label": "Humanoid robot sales reach 7000 units globally",
+      "citationPillId": 2,
+      "url": "https://www.youtube.com/watch?v=AvjfHcaqHR0",
+      "domain": "youtube.com",
+      "description": "Approximately 7,000 humanoid robots have been sold globally this year, with 70-80% of those sold by leading Chinese humanoid compa...",
+      "position": 6,
+      "redirectLink": "https://www.google.com/goto?url=CAESYwHEIkXXF9SZGUYIIk-S9yfPwOrDizT9CkrwUFvtDYz1xRn8AnXZysiqIuccVzhmLdcGS7_HLCBwP4YWI8zIKBwXEz7gCJXFyYbwR95Yr4wONX66dENk7HG-JK9-y5PAz0YC2w"
+     },
+     {
+      "label": "Humanoid robot sales reach 7000 units globally",
+      "citationPillId": 3,
+      "url": "https://www.youtube.com/watch?v=AvjfHcaqHR0",
+      "domain": "youtube.com",
+      "description": "Approximately 7,000 humanoid robots have been sold globally this year, with 70-80% of those sold by leading Chinese humanoid compa...",
+      "position": 6,
+      "redirectLink": "https://www.google.com/goto?url=CAESYwHEIkXXF9SZGUYIIk-S9yfPwOrDizT9CkrwUFvtDYz1xRn8AnXZysiqIuccVzhmLdcGS7_HLCBwP4YWI8zIKBwXEz7gCJXFyYbwR95Yr4wONX66dENk7HG-JK9-y5PAz0YC2w"
+     },
+     {
+      "label": "Humanoid Robot Shipments Up 300%: Up To 30,000 So Far In 2026",
+      "citationPillId": 3,
+      "url": "https://www.forbes.com/sites/johnkoetsier/2026/08/20/humanoid-robot-shipments-up-300-up-to-30000-so-far-in-2026/",
+      "domain": "forbes.com",
+      "description": "Forecasts for 2026 predict global shipments between 50,000 and 85,000 units, many humanoid robots shipped in the first half of 202...",
+      "position": 4,
+      "redirectLink": "https://www.google.com/goto?url=CAESqAEBxCJF1yej5Y2iZsemZqkOFbQQ3zR7fDgEJ6mNnGPkSBMt3V-OwuRDW6R0jU51PvPiJ4maf8Ys2ZmqkPneMOqkLpfeCC0_mQofxhRjfDQmXfafvr4WUl-cGQNrQZfMFNNPz_eQ17_IKhcJr7k2UDlgG_Gc-8BEa-FscAxSNhoqHtYc_6gJCJJ3Ll3dwnSedG9bbzuV3cyTbpu2tPiTmSzjp7LvAUJqKaI"
+     },
+     {
+      "label": "The humanoid robot industry is booming. Last year, 90% of ...",
+      "citationPillId": 4,
+      "url": "https://www.facebook.com/ABCAsia.au/videos/the-humanoid-robot-industry-is-booming-last-year-90-of-humanoid-robots-sold-came/1065674852655888/",
+      "domain": "facebook.com",
+      "description": "In 2025, 90% of humanoid robots sold originated from over 150 different Chinese companies. The Chinese government has cautioned co...",
+      "position": 7,
+      "redirectLink": "https://www.google.com/goto?url=CAESxgEBxCJF1564_X5yUcZgompcZyy93gpLJXDZlBLNAa4oPfROsEkW9FGp_ovCAFRWziHPA0dFqciL6Q82o8t2lFmuxsTiP_DDlDQyEC0-__PjCDKg85yqqko5l6EYnYWI952DFghEP0_BdzKgVPebJr4sysCq3sJ0yI0wPn8oIh9GpGt6Pej2NSbxc2A1S42wxoNGxtewdvWnkl3cThEcEZdHBOj0RtkFUE9GTYghezPy8PIC3lges-45BRZmikK07sHIXu7fbBk"
+     },
+     {
+      "label": "Humanoid robot sales reach 7000 units globally",
+      "citationPillId": 4,
+      "url": "https://www.youtube.com/watch?v=AvjfHcaqHR0",
+      "domain": "youtube.com",
+      "description": "Approximately 7,000 humanoid robots have been sold globally this year, with 70-80% of those sold by leading Chinese humanoid compa...",
+      "position": 6,
+      "redirectLink": "https://www.google.com/goto?url=CAESYwHEIkXXF9SZGUYIIk-S9yfPwOrDizT9CkrwUFvtDYz1xRn8AnXZysiqIuccVzhmLdcGS7_HLCBwP4YWI8zIKBwXEz7gCJXFyYbwR95Yr4wONX66dENk7HG-JK9-y5PAz0YC2w"
+     },
+     {
+      "label": "Humanoid Robot Manufacturers",
+      "citationPillId": 5,
+      "url": "https://humanoid.guide/manufacturers/",
+      "domain": "humanoid.guide",
+      "description": "Figure 02 Figure 03 Flexiv Robotics. Phantom MK1 Fourier Intelligence Nationality:China",
+      "position": 3,
+      "redirectLink": "https://www.google.com/goto?url=CAESXQHEIkXXrndtOvk-nSRqUdF_BxVoUxe1frmDw3IejITMh1b6K7ypbpJ3dMzaV8VPRHX-6Ofz0RgnDfDXiVtQhvZVMIXBzjwSQjCPpf0s48UbcJVyh279hUmWMpbS0A"
+     },
+     {
+      "label": "The humanoid robot industry is booming. Last year, 90% of ...",
+      "citationPillId": 5,
+      "url": "https://www.facebook.com/ABCAsia.au/videos/the-humanoid-robot-industry-is-booming-last-year-90-of-humanoid-robots-sold-came/1065674852655888/",
+      "domain": "facebook.com",
+      "description": "In 2025, 90% of humanoid robots sold originated from over 150 different Chinese companies. The Chinese government has cautioned co...",
+      "position": 7,
+      "redirectLink": "https://www.google.com/goto?url=CAESxgEBxCJF1564_X5yUcZgompcZyy93gpLJXDZlBLNAa4oPfROsEkW9FGp_ovCAFRWziHPA0dFqciL6Q82o8t2lFmuxsTiP_DDlDQyEC0-__PjCDKg85yqqko5l6EYnYWI952DFghEP0_BdzKgVPebJr4sysCq3sJ0yI0wPn8oIh9GpGt6Pej2NSbxc2A1S42wxoNGxtewdvWnkl3cThEcEZdHBOj0RtkFUE9GTYghezPy8PIC3lges-45BRZmikK07sHIXu7fbBk"
+     },
+     {
+      "label": "38 Best Humanoid Robots in 2026 (Evidence-Ranked) - Blog",
+      "citationPillId": 5,
+      "url": "https://blog.robozaps.com/b/best-humanoid-robots",
+      "domain": "blog.robozaps.com",
+      "description": "K-Scale Labs shut down in November 2025, Cartwheel Robotics in February 2026. The humanoid robot industry crossed real thresholds ...",
+      "position": 1,
+      "redirectLink": "https://www.google.com/goto?url=CAESaAHEIkXXNU2BbbGpHggHRhf9O2fZRzz6SwyLnyhY4nxFYP8BFxgedJH5uGvkOUhXJHHis09BJrrLtCIRHFm74KMkkCYtd6hzSNlBzVhV0Rqv-UWA-0t2lRFI73dJYvAv52UJw5lS3JF8"
+     },
+     {
+      "label": "20 top companies in the vanguard of the rise of humanoid robots - Ross Dawson",
+      "citationPillId": 6,
+      "url": "https://rossdawson.com/futurist/companies-creating-future/top-companies-rise-humanoid-robots/",
+      "domain": "rossdawson.com",
+      "description": "Agility Robotics, Figure and UBTECH report robots in paid work at customer sites, mostly in logistics and automotive plants.",
+      "position": 8,
+      "redirectLink": "https://www.google.com/goto?url=CAESlQEBxCJF19v4vQmMpBC-zddbaqhaNxP16zjbdbS50L1GOsKz1OGopY3J8ptuIBscg61bERcAIKZszhiC-_BWDHSNfYJOfbb1rqlLYuqx0Bntm22X_aM54YlCojB6JeoIW9bCXSLo1ayvBztQUOeqeeS2WLuZ2ePTSdGmaltr1ebhvLRvwhS-RG6Ijsk70Ol9JzHFui9CCA"
+     },
+     {
+      "label": "Top Examples of Humanoid Robots in Use Right Now | Built In",
+      "citationPillId": 6,
+      "url": "https://builtin.com/robotics/humanoid-robots",
+      "domain": "builtin.com",
+      "description": "Humanoid robots: AI-driven systems adapt to unstructured environments, reason through multi-step tasks, and operate across hospita...",
+      "position": 5,
+      "redirectLink": "https://www.google.com/goto?url=CAESZAHEIkXX689pqendkVI8LfW-fO7t1_4pZeZWSdnEspIM3dSer9dSENudU1y0LuVfQAM6YEyY8SElCPKt1Rk0w39jGor_Gw9fkEZXVtY-K4AM20GcwawNtPODbwulyp8JanEbOKk"
+     },
+     {
+      "label": "Humanoid Robot Manufacturers",
+      "citationPillId": 6,
+      "url": "https://humanoid.guide/manufacturers/",
+      "domain": "humanoid.guide",
+      "description": "Figure 02 Figure 03 Flexiv Robotics. Phantom MK1 Fourier Intelligence Nationality:China",
+      "position": 3,
+      "redirectLink": "https://www.google.com/goto?url=CAESXQHEIkXXrndtOvk-nSRqUdF_BxVoUxe1frmDw3IejITMh1b6K7ypbpJ3dMzaV8VPRHX-6Ofz0RgnDfDXiVtQhvZVMIXBzjwSQjCPpf0s48UbcJVyh279hUmWMpbS0A"
+     },
+     {
+      "label": "Humanoid robots: From concept to reality",
+      "citationPillId": 7,
+      "url": "https://www.mckinsey.com/industries/industrials/our-insights/humanoid-robots-crossing-the-chasm-from-concept-to-commercial-reality",
+      "domain": "mckinsey.com",
+      "description": "1X, founded in Norway and now backed by OpenAI, is advancing its NEO and EVE androids with a clear focus on embodied AI—robots tha...",
+      "position": 2,
+      "redirectLink": "https://www.google.com/goto?url=CAESuwEBxCJF10bqBI_rDZi2LLkU5tYRZ4K4IaRkEfGDDR6Y-1ZubHtGIXUA3t3HciKT4Q_6lqCuCZJJshc4vhupdoIJ8p_hdO7SdmE7Ev-mDtsj-9oOQM7B4Vpu7WKEHw3xd6GsYNNJBWAm7G-ejY3op7ieDi2EJlYQLCeYqhh6vNG5qBFf9S9RrWtR0ROo394A1KuI0xl7rtMNd0faTqtOR4rpgAvpzN4jLrkbWHYNkTuQ3gPtPTbHQnMym73d"
+     },
+     {
+      "label": "20 top companies in the vanguard of the rise of humanoid robots - Ross Dawson",
+      "citationPillId": 7,
+      "url": "https://rossdawson.com/futurist/companies-creating-future/top-companies-rise-humanoid-robots/",
+      "domain": "rossdawson.com",
+      "description": "Agility Robotics, Figure and UBTECH report robots in paid work at customer sites, mostly in logistics and automotive plants.",
+      "position": 8,
+      "redirectLink": "https://www.google.com/goto?url=CAESlQEBxCJF19v4vQmMpBC-zddbaqhaNxP16zjbdbS50L1GOsKz1OGopY3J8ptuIBscg61bERcAIKZszhiC-_BWDHSNfYJOfbb1rqlLYuqx0Bntm22X_aM54YlCojB6JeoIW9bCXSLo1ayvBztQUOeqeeS2WLuZ2ePTSdGmaltr1ebhvLRvwhS-RG6Ijsk70Ol9JzHFui9CCA"
+     },
+     {
+      "label": "All Humanoid Robots",
+      "citationPillId": 7,
+      "url": "https://www.humanoid-robots.io/robots",
+      "domain": "humanoid-robots.io",
+      "description": "Domestic Service robots, privately or professionally used. Service Research robots in universities and labs. Research Features Art...",
+      "position": 9,
+      "redirectLink": "https://www.google.com/goto?url=CAESXQHEIkXXeRln4DUs81fj0IfPtHJgNfg7TV1r5ObHYrjxSSh2qTUw4fDPhKmybasHQMv99xqXfGiK636pajLN9KfaEwPG2DjcaPBLDrHiaVYe2aEFR2wuatQHP-EAfA"
+     },
+     {
+      "label": "Top Examples of Humanoid Robots in Use Right Now | Built In",
+      "citationPillId": 7,
+      "url": "https://builtin.com/robotics/humanoid-robots",
+      "domain": "builtin.com",
+      "description": "Humanoid robots: AI-driven systems adapt to unstructured environments, reason through multi-step tasks, and operate across hospita...",
+      "position": 5,
+      "redirectLink": "https://www.google.com/goto?url=CAESZAHEIkXX689pqendkVI8LfW-fO7t1_4pZeZWSdnEspIM3dSer9dSENudU1y0LuVfQAM6YEyY8SElCPKt1Rk0w39jGor_Gw9fkEZXVtY-K4AM20GcwawNtPODbwulyp8JanEbOKk"
+     }
+    ],
+    "markdown": "There is no single exact count because manufacturers do not publish uniform sales numbers, and the industry blurs the line between active pilots and mass-market units. However, **tens of thousands of commercial humanoid robots exist globally** as of late 2026, spanning roughly **30 to 40 distinct models** that are actively shipping or operating in paid pilots. [38 Best Humanoid Robots in 2026 (Evidence-Ranked) - Blog](https://blog.robozaps.com/b/best-humanoid-robots)[Humanoid Robot Shipments Up 300%: Up To 30,000 So Far In 2026](https://www.forbes.com/sites/johnkoetsier/2026/08/20/humanoid-robot-shipments-up-300-up-to-30000-so-far-in-2026/)[Top Examples of Humanoid Robots in Use Right Now | Built In](https://builtin.com/robotics/humanoid-robots)\n\nTotal Units Deployed & Shipped\n\n  * **Cumulative fleet size.** Roughly 7,000 to 13,000 units were shipped globally in 2025, followed by an estimated 30,000 units shipped in the first half of 2026 alone. [Humanoid Robot Shipments Up 300%: Up To 30,000 So Far In 2026](https://www.forbes.com/sites/johnkoetsier/2026/08/20/humanoid-robot-shipments-up-300-up-to-30000-so-far-in-2026/)[38 Best Humanoid Robots in 2026 (Evidence-Ranked) - Blog](https://blog.robozaps.com/b/best-humanoid-robots)[Humanoid robot sales reach 7000 units globally](https://www.youtube.com/watch?v=AvjfHcaqHR0)\n\n  * **Annual projections.** Industry analysts at [Forbes](https://www.forbes.com/sites/johnkoetsier/2026/08/20/humanoid-robot-shipments-up-300-up-to-30000-so-far-in-2026/) estimate full-year 2026 shipments will land between 50,000 and 85,000 units, while Bank of America projects up to 90,000 units. [Humanoid robot sales reach 7000 units globally](https://www.youtube.com/watch?v=AvjfHcaqHR0)[Humanoid Robot Shipments Up 300%: Up To 30,000 So Far In 2026](https://www.forbes.com/sites/johnkoetsier/2026/08/20/humanoid-robot-shipments-up-300-up-to-30000-so-far-in-2026/)\n\n  * **Market dominance.** Chinese manufacturers account for roughly 70% to 90% of global unit volume, led by companies like Unitree. [The humanoid robot industry is booming. Last year, 90% of](https://www.facebook.com/ABCAsia.au/videos/the-humanoid-robot-industry-is-booming-last-year-90-of-humanoid-robots-sold-came/1065674852655888/)[Humanoid robot sales reach 7000 units globally](https://www.youtube.com/watch?v=AvjfHcaqHR0)\n\nCommercial Models on the Market\n\nWhile over 150 companies worldwide are developing humanoid hardware, far fewer have moved past the lab prototype phase into commercial availability: [Humanoid Robot Manufacturers](https://humanoid.guide/manufacturers/)[The humanoid robot industry is booming. Last year, 90% of](https://www.facebook.com/ABCAsia.au/videos/the-humanoid-robot-industry-is-booming-last-year-90-of-humanoid-robots-sold-came/1065674852655888/)[38 Best Humanoid Robots in 2026 (Evidence-Ranked) - Blog](https://blog.robozaps.com/b/best-humanoid-robots)\n\n  * **Industrial and logistics.** Models such as Agility Robotics' Digit, Figure's Figure 02, UBTECH's Walker S2, and Tesla's Optimus (which entered early production in October 2026) are working in automotive plants and warehouses. [20 top companies in the vanguard of the rise of humanoid robots - Ross Dawson](https://rossdawson.com/futurist/companies-creating-future/top-companies-rise-humanoid-robots/)[Top Examples of Humanoid Robots in Use Right Now | Built In](https://builtin.com/robotics/humanoid-robots)[Humanoid Robot Manufacturers](https://humanoid.guide/manufacturers/)\n\n  * **Research, service, and domestic.** Platforms like Unitree's G1, 1X's NEO, PAL Robotics' TALOS (Spain), and NEURA Robotics' 4NE-1 (Germany) are deployed across universities, hospitality, and early home trials. [Humanoid robots: From concept to reality](https://www.mckinsey.com/industries/industrials/our-insights/humanoid-robots-crossing-the-chasm-from-concept-to-commercial-reality)[20 top companies in the vanguard of the rise of humanoid robots - Ross Dawson](https://rossdawson.com/futurist/companies-creating-future/top-companies-rise-humanoid-robots/)[All Humanoid Robots](https://www.humanoid-robots.io/robots)[Top Examples of Humanoid Robots in Use Right Now | Built In](https://builtin.com/robotics/humanoid-robots)\n\nIf you'd like to narrow this down, let me know if you are looking for:\n\n  * **Specific models** available for purchase or lease today\n  * **Deployment use cases** (manufacturing, research, or home)\n  * **Leading manufacturers** in Europe, the US, or Asia"
+   }
+  },
+  "_treg": {
+   "http_status": 200,
+   "call_id": "e632cf8f8113406886313bb853efc63f",
+   "charged_micro": 2400,
+   "hint": "feedback"
+  }
+ }
+}

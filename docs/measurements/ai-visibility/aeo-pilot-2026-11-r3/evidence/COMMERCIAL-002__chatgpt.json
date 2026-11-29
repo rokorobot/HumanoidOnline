@@ -1,0 +1,423 @@
+{
+ "observed_at": "2026-11-29T07:16:28+00:00",
+ "endpoint": "cloro.ai-search.chatgpt.scrape",
+ "request": {
+  "prompt": "Which humanoid robots are commercially available?",
+  "country": "DE",
+  "include": {
+   "markdown": true
+  }
+ },
+ "exit_code": 0,
+ "stdout": null,
+ "stderr": null,
+ "response": {
+  "result": {
+   "success": true,
+   "result": {
+    "model": null,
+    "text": "As of November 2026, humanoid robots are commercially available from several manufacturers, but there is a significant distinction between robots you can actually purchase, robots available to businesses through contracts, and robots that are still prototypes.\n\nThe market is led by Chinese manufacturers in terms of purchasable hardware, while American companies are particularly active in industrial deployments.\n\n1. Humanoid robots you can buy today\n\nThese are the more interesting commercially available platforms.\n\n1. Unitree G1\n\nAvailable to buy\n\nManufacturer: Unitree, China\n\nApprox. price: €27,370 in Germany\n\nHeight: 127–132 cm\n\nApplications: Research, AI development, education, manipulation and locomotion.\n\nProbably the most accessible serious humanoid development platform.\n\n2. Unitree R1\n\nAvailable to buy\n\nManufacturer: Unitree, China\n\nApprox. price: $5,900 starting price\n\nHeight: approximately 123 cm\n\nApplications: Education, research and robotics experimentation.\n\nLower-cost entry into humanoid robotics.\n\n3. Unitree H2\n\nCommercial orders\n\nManufacturer: Unitree, China\n\nApprox. price: $29,900\n\nHeight: 182 cm\n\nApplications: Full-size humanoid research and industrial development.\n\nMore human-sized than the G1.\n\n4. Fourier GR-1\n\nManufacturer: Fourier Intelligence, China\n\nAvailability: Business and research enquiries\n\nHeight: Approximately 165 cm\n\nApplications: Healthcare research, rehabilitation, research and manipulation.\n\nOne of the earlier full-sized commercially marketed humanoids.\n\n5. UBTECH Walker S2\n\nManufacturer: UBTECH, China\n\nAvailability: Enterprise sales\n\nHeight: Approximately 176 cm\n\nApplications: Manufacturing, logistics and industrial automation.\n\nParticularly interesting for factory applications, including autonomous battery swapping.\n\n6. AgiBot A2\n\nManufacturer: AgiBot, China\n\nAvailability: Enterprise sales\n\nHeight: Approximately 169 cm\n\nApplications: Industrial work, services and human interaction.\n\nOne of the Chinese manufacturers scaling production particularly aggressively.\n\nSources:\n\n2. Commercially deployed, but not generally available for purchase\n\nThese are arguably some of the most advanced industrial humanoids.\n\nDigit\n\nManufacturer: Agility Robotics, USA.\n\nDesigned for warehouses and logistics.\n\nMoves containers and totes.\n\nAlready deployed commercially at GXO and other customers.\n\nAvailable through enterprise commercial arrangements rather than ordinary retail.\n\nFigure 03\n\nManufacturer: Figure AI, USA.\n\nGeneral-purpose humanoid.\n\nFocus on industrial manipulation and household tasks.\n\nCommercial production and customer programmes.\n\nNot available through normal retail purchasing.\n\nApollo\n\nManufacturer: Apptronik, USA.\n\nApproximately 173 cm tall.\n\nDesigned for industrial applications.\n\nPartnerships and deployments involving Mercedes-Benz and GXO.\n\nAvailable through commercial enquiries.\n\nAtlas\n\nManufacturer: Boston Dynamics, USA.\n\nAdvanced dynamic movement and manipulation.\n\nIntended primarily for industrial manufacturing.\n\nInitial deployment programme with Hyundai and Google DeepMind.\n\nNot generally available for independent purchase.\n\n3. Consumer-oriented humanoid robots\n\nThese are particularly interesting if the goal is a robot that can eventually operate in a normal home.\n\nNEO\n\nManufacturer: 1X Technologies, USA/Norway.\n\nPre-orders available\n\nApprox. $20,000 purchase price.\n\nAlternative subscription: $499/month.\n\nDesigned for household assistance.\n\nEarly access deliveries planned for 2026.\n\nOne of the most interesting attempts to create a consumer humanoid.\n\nOptimus\n\nManufacturer: Tesla, USA.\n\nIntended for factories and eventually households.\n\nInternal manufacturing development.\n\nNo general public sales.\n\nExternal availability not expected before 2027 according to current plans.\n\n4. Quick comparison\n\nRobot\n\nManufacturer\n\nCommercial status\n\nMain application\n\nG1\n\nUnitree\n\nBuy\n\nResearch / AI\n\nR1\n\nUnitree\n\nBuy\n\nEducation / research\n\nH2\n\nUnitree\n\nBuy\n\nResearch / industry\n\nGR-1\n\nFourier\n\nEnquiry\n\nResearch / healthcare\n\nWalker S2\n\nUBTECH\n\nEnterprise sales\n\nManufacturing\n\nAgiBot A2\n\nAgiBot\n\nEnterprise sales\n\nIndustry / services\n\nDigit\n\nAgility\n\nCommercial deployment\n\nLogistics\n\nFigure 03\n\nFigure\n\nEnterprise programmes\n\nGeneral purpose\n\nApollo\n\nApptronik\n\nCommercial enquiries\n\nManufacturing\n\nAtlas\n\nBoston Dynamics\n\nRestricted deployment\n\nIndustry\n\nNEO\n\n1X\n\nPre-order\n\nHome\n\nOptimus\n\nTesla\n\nNot generally for sale\n\nIndustry / home\n\n5. What I would recommend looking at\n\nDepending on what you want to achieve:\n\nBuy a robot today and experiment with AI: Unitree G1.\n\nGet started at a lower price: Unitree R1.\n\nDevelop industrial applications: Unitree H2, UBTECH Walker S2 or AgiBot A2.\n\nEvaluate advanced industrial automation: Figure 03, Digit or Apollo.\n\nExplore home robotics: 1X NEO.\n\nFor a buyer in Germany, the Unitree G1 is particularly worth investigating. There are already European distributors and retail listings, with different configurations and prices.\n\nOne important question\n\nWhat is your intended application?\n\nPersonal use: A humanoid robot for your home, capable of talking, walking and performing household tasks.\n\nIndustrial use: Manufacturing, handling, assembly, logistics or material transport.\n\nResearch and development: Programming, AI, ROS 2, manipulation and autonomous navigation.\n\nGeneral-purpose AI platform: A robot that can be equipped with your own AI models, sensors and software.\n\nI can then narrow this down to the 5–10 most capable robots, including actual prices, specifications, availability in Germany and software-development possibilities.",
+    "sources": [
+     {
+      "position": 1,
+      "label": "Humanoid robots 2026: who ships, who pilots, who demos",
+      "url": "https://www.humanrobots.si/humanoid-robots-2026-industry/",
+      "footnote": false
+     },
+     {
+      "position": 2,
+      "label": "2.7 ROBOTICS AND AUTONOMOUS MOTION | TECHNICAL PERFORMANCE",
+      "url": "https://hai.stanford.edu/assets/files/ai_index_report_2026.pdf",
+      "footnote": false
+     },
+     {
+      "position": 3,
+      "label": "Humanoid robots: what is real and what you can buy",
+      "url": "https://www.thehumanoid.report/",
+      "footnote": false
+     },
+     {
+      "position": 4,
+      "label": "Every humanoid robot that matters, compared",
+      "url": "https://www.thehumanoid.report/robots/",
+      "footnote": false
+     },
+     {
+      "position": 5,
+      "label": "Who are the leading humanoid robot makers?",
+      "url": "https://deploy.report/explainers/leading-humanoid-robot-makers",
+      "footnote": false
+     },
+     {
+      "position": 6,
+      "label": "Humanoid Robots in 2026: What Is Actually Available, Piloting, or Deployed?",
+      "url": "https://physicalaiguide.com/guides/humanoid-robots-2026-availability/",
+      "footnote": false
+     },
+     {
+      "position": 7,
+      "label": "Humanoid Robot Companies (2026)",
+      "url": "https://ctaio.dev/en/physical-ai/humanoid-robot-companies/",
+      "footnote": false
+     },
+     {
+      "position": 8,
+      "label": "Robotics Primer: Every Robot Type and Application",
+      "url": "https://www.atomgigs.com/robots/",
+      "footnote": false
+     },
+     {
+      "position": 9,
+      "label": "Робот Unitree G1: гуманоид basic, edu, обзор что умеет",
+      "url": "https://unitree.ru/products/g1/",
+      "footnote": true
+     },
+     {
+      "position": 10,
+      "label": "Unitree R1 - Humanoid robot - Kompakt méret, kedvező ár",
+      "url": "https://robot.infuze.hu/products/unitree-r1-alapmodell-elorendeles",
+      "footnote": true
+     },
+     {
+      "position": 11,
+      "label": "Unitree H2 (Humanoid Robot) | MYBOTSHOP.DE",
+      "url": "https://www.mybotshop.de/Unitree-H2-Humanoid-Robot",
+      "footnote": true
+     },
+     {
+      "position": 12,
+      "label": "Humanoid Robot Design Iterations Continue: Here's the GR-1  - Core77",
+      "url": "https://www.core77.com/posts/125020/Humanoid-Robot-Design-Iterations-Continue-Heres-the-GR-1",
+      "footnote": true
+     },
+     {
+      "position": 13,
+      "label": "UBTECH Walker S2 | Humanoider Roboter | 52 DOF",
+      "url": "https://rbtx.de/de-DE/components/humanoid/ubtech-humanoid-walker-s2",
+      "footnote": true
+     },
+     {
+      "position": 14,
+      "label": "AGIBOT A2-AGIBOT Innovation (Shanghai) Technology Co., Ltd.",
+      "url": "https://www.agibot.com/products/A2",
+      "footnote": true
+     },
+     {
+      "position": 15,
+      "label": "Humanoid Robots Are Attending to Work - Info A Day",
+      "url": "https://infoaday.com/humanoid-robots-are-attending-to-work/",
+      "footnote": true
+     },
+     {
+      "position": 16,
+      "label": "Apollo",
+      "url": "https://apptronik.com/apollo",
+      "footnote": true
+     },
+     {
+      "position": 17,
+      "label": "Figure 03 - Figure AI Humanoid Robot - Full Analysis",
+      "url": "https://roboselect360.com/en/robots/figure-03.html",
+      "footnote": true
+     },
+     {
+      "position": 18,
+      "label": "CES 2026: Diese Messe-Neuheiten bringen die KI mitten in den Alltag | Leben & Wissen | BILD.de",
+      "url": "https://www.bild.de/leben-wissen/digital/ces-2026-diese-messe-neuheiten-bringen-die-ki-mitten-in-den-alltag-695ce070fb77630dac27907a",
+      "footnote": true
+     },
+     {
+      "position": 19,
+      "label": "월 71만원에 설거지·청소 뚝딱 '로봇 이모'…\"주문 완료\" vs \"해킹 불안\" - 머니투데이",
+      "url": "https://www.mt.co.kr/world/2025/11/03/2025110307440659699",
+      "footnote": true
+     },
+     {
+      "position": 20,
+      "label": "Así es el nuevo robot humanoide de Elon Musk: tan avanzado que hace sentadillas y baila",
+      "url": "https://www.elespanol.com/omicrono/tecnologia/20231213/nuevo-robot-humanoide-elon-musk-avanzado-hace-sentadillas-baila/816918421_0.html",
+      "footnote": true
+     }
+    ],
+    "entities": [
+     {
+      "type": "product",
+      "name": "Unitree G1"
+     },
+     {
+      "type": "product",
+      "name": "Unitree R1"
+     },
+     {
+      "type": "product",
+      "name": "Unitree H2"
+     },
+     {
+      "type": "product",
+      "name": "Fourier GR-1"
+     },
+     {
+      "type": "product",
+      "name": "UBTECH Walker S2"
+     },
+     {
+      "type": "product",
+      "name": "AgiBot A2"
+     },
+     {
+      "type": "product",
+      "name": "Digit"
+     },
+     {
+      "type": "company",
+      "name": "Agility Robotics"
+     },
+     {
+      "type": "product",
+      "name": "Figure 03"
+     },
+     {
+      "type": "company",
+      "name": "Figure AI"
+     },
+     {
+      "type": "product",
+      "name": "Apollo"
+     },
+     {
+      "type": "company",
+      "name": "Apptronik"
+     },
+     {
+      "type": "product",
+      "name": "Atlas"
+     },
+     {
+      "type": "company",
+      "name": "Boston Dynamics"
+     },
+     {
+      "type": "product",
+      "name": "NEO"
+     },
+     {
+      "type": "company",
+      "name": "1X Technologies"
+     },
+     {
+      "type": "product",
+      "name": "Optimus"
+     },
+     {
+      "type": "company",
+      "name": "Tesla"
+     }
+    ],
+    "map": [],
+    "followUpForm": null,
+    "markdown": "As of November 2026, humanoid robots are commercially available from several manufacturers, but there is a significant distinction between robots you can actually purchase, robots available to businesses through contracts, and robots that are still prototypes.\n\nThe market is led by Chinese manufacturers in terms of purchasable hardware, while American companies are particularly active in industrial deployments.\n\n## 1. Humanoid robots you can buy today\n\nThese are the more interesting commercially available platforms.\n\n1. Unitree G1\n\nAvailable to buy\n\n- Manufacturer: Unitree, China\n- Approx. price: €27,370 in Germany\n- Height: 127–132 cm\n- Applications: Research, AI development, education, manipulation and locomotion.\n\nProbably the most accessible serious humanoid development platform.\n\n2. Unitree R1\n\nAvailable to buy\n\n- Manufacturer: Unitree, China\n- Approx. price: $5,900 starting price\n- Height: approximately 123 cm\n- Applications: Education, research and robotics experimentation.\n\nLower-cost entry into humanoid robotics.\n\n3. Unitree H2\n\nCommercial orders\n\n- Manufacturer: Unitree, China\n- Approx. price: $29,900\n- Height: 182 cm\n- Applications: Full-size humanoid research and industrial development.\n\nMore human-sized than the G1.\n\n4. Fourier GR-1\n\n- Manufacturer: Fourier Intelligence, China\n- Availability: Business and research enquiries\n- Height: Approximately 165 cm\n- Applications: Healthcare research, rehabilitation, research and manipulation.\n\nOne of the earlier full-sized commercially marketed humanoids.\n\n5. UBTECH Walker S2\n\n- Manufacturer: UBTECH, China\n- Availability: Enterprise sales\n- Height: Approximately 176 cm\n- Applications: Manufacturing, logistics and industrial automation.\n\nParticularly interesting for factory applications, including autonomous battery swapping.\n\n6. AgiBot A2\n\n- Manufacturer: AgiBot, China\n- Availability: Enterprise sales\n- Height: Approximately 169 cm\n- Applications: Industrial work, services and human interaction.\n\nOne of the Chinese manufacturers scaling production particularly aggressively.\n\nSources: [Humanoid robots: what is real and what you can buy](https://www.thehumanoid.report/)[Every humanoid robot that matters, compared](https://www.thehumanoid.report/robots/)[Humanoid robots 2026: who ships, who pilots, who demos](https://www.humanrobots.si/humanoid-robots-2026-industry/)[2.7 ROBOTICS AND AUTONOMOUS MOTION | TECHNICAL PERFORMANCE](https://hai.stanford.edu/assets/files/ai_index_report_2026.pdf)\n\n## 2. Commercially deployed, but not generally available for purchase\n\nThese are arguably some of the most advanced industrial humanoids.\n\nDigit\n\nManufacturer: Agility Robotics, USA.\n\n- Designed for warehouses and logistics.\n- Moves containers and totes.\n- Already deployed commercially at GXO and other customers.\n- Available through enterprise commercial arrangements rather than ordinary retail.\n\nFigure 03\n\nManufacturer: Figure AI, USA.\n\n- General-purpose humanoid.\n- Focus on industrial manipulation and household tasks.\n- Commercial production and customer programmes.\n- Not available through normal retail purchasing.\n\nApollo\n\nManufacturer: Apptronik, USA.\n\n- Approximately 173 cm tall.\n- Designed for industrial applications.\n- Partnerships and deployments involving Mercedes-Benz and GXO.\n- Available through commercial enquiries.\n\nAtlas\n\nManufacturer: Boston Dynamics, USA.\n\n- Advanced dynamic movement and manipulation.\n- Intended primarily for industrial manufacturing.\n- Initial deployment programme with Hyundai and Google DeepMind.\n- Not generally available for independent purchase.\n\n[Who are the leading humanoid robot makers?](https://deploy.report/explainers/leading-humanoid-robot-makers)[Humanoid Robots in 2026: What Is Actually Available, Piloting, or Deployed?](https://physicalaiguide.com/guides/humanoid-robots-2026-availability/)[Humanoid Robot Companies (2026)](https://ctaio.dev/en/physical-ai/humanoid-robot-companies/)[Humanoid robots 2026: who ships, who pilots, who demos](https://www.humanrobots.si/humanoid-robots-2026-industry/)\n\n## 3. Consumer-oriented humanoid robots\n\nThese are particularly interesting if the goal is a robot that can eventually operate in a normal home.\n\nNEO\n\nManufacturer: 1X Technologies, USA/Norway.\n\nPre-orders available\n\n- Approx. $20,000 purchase price.\n- Alternative subscription: $499/month.\n- Designed for household assistance.\n- Early access deliveries planned for 2026.\n\nOne of the most interesting attempts to create a consumer humanoid.\n\nOptimus\n\nManufacturer: Tesla, USA.\n\n- Intended for factories and eventually households.\n- Internal manufacturing development.\n- No general public sales.\n- External availability not expected before 2027 according to current plans.\n\n[Humanoid robots: what is real and what you can buy](https://www.thehumanoid.report/)[Humanoid Robot Companies (2026)](https://ctaio.dev/en/physical-ai/humanoid-robot-companies/)[Robotics Primer: Every Robot Type and Application](https://www.atomgigs.com/robots/)\n\n## 4. Quick comparison\n\n| Robot | Manufacturer | Commercial status | Main application |\n| --- | --- | --- | --- |\n| G1 | Unitree | Buy | Research / AI |\n| R1 | Unitree | Buy | Education / research |\n| H2 | Unitree | Buy | Research / industry |\n| GR-1 | Fourier | Enquiry | Research / healthcare |\n| Walker S2 | UBTECH | Enterprise sales | Manufacturing |\n| AgiBot A2 | AgiBot | Enterprise sales | Industry / services |\n| Digit | Agility | Commercial deployment | Logistics |\n| Figure 03 | Figure | Enterprise programmes | General purpose |\n| Apollo | Apptronik | Commercial enquiries | Manufacturing |\n| Atlas | Boston Dynamics | Restricted deployment | Industry |\n| NEO | 1X | Pre-order | Home |\n| Optimus | Tesla | Not generally for sale | Industry / home |\n\n## 5. What I would recommend looking at\n\nDepending on what you want to achieve:\n\n- Buy a robot today and experiment with AI: Unitree G1.\n- Get started at a lower price: Unitree R1.\n- Develop industrial applications: Unitree H2, UBTECH Walker S2 or AgiBot A2.\n- Evaluate advanced industrial automation: Figure 03, Digit or Apollo.\n- Explore home robotics: 1X NEO.\n\nFor a buyer in Germany, the Unitree G1 is particularly worth investigating. There are already European distributors and retail listings, with different configurations and prices. [Humanoid robots: what is real and what you can buy](https://www.thehumanoid.report/)\n\n## One important question\n\nWhat is your intended application?\n\n1. Personal use: A humanoid robot for your home, capable of talking, walking and performing household tasks.\n2. Industrial use: Manufacturing, handling, assembly, logistics or material transport.\n3. Research and development: Programming, AI, ROS 2, manipulation and autonomous navigation.\n4. General-purpose AI platform: A robot that can be equipped with your own AI models, sensors and software.\n\nI can then narrow this down to the 5–10 most capable robots, including actual prices, specifications, availability in Germany and software-development possibilities.",
+    "citationPills": [
+     {
+      "url": "https://www.thehumanoid.report/",
+      "label": "Humanoid robots: what is real and what you can buy",
+      "domain": "thehumanoid.report",
+      "type": "groupedWebpage",
+      "citationPillId": 0,
+      "position": 3
+     },
+     {
+      "url": "https://www.thehumanoid.report/robots/",
+      "label": "Every humanoid robot that matters, compared",
+      "domain": "thehumanoid.report",
+      "type": "groupedWebpage",
+      "citationPillId": 0,
+      "position": 4
+     },
+     {
+      "url": "https://www.humanrobots.si/humanoid-robots-2026-industry/",
+      "label": "Humanoid robots 2026: who ships, who pilots, who demos",
+      "domain": "humanrobots.si",
+      "type": "groupedWebpage",
+      "citationPillId": 0,
+      "position": 1
+     },
+     {
+      "url": "https://hai.stanford.edu/assets/files/ai_index_report_2026.pdf",
+      "label": "2.7 ROBOTICS AND AUTONOMOUS MOTION | TECHNICAL PERFORMANCE",
+      "domain": "hai.stanford.edu",
+      "type": "groupedWebpage",
+      "citationPillId": 0,
+      "position": 2
+     },
+     {
+      "url": "https://deploy.report/explainers/leading-humanoid-robot-makers",
+      "label": "Who are the leading humanoid robot makers?",
+      "domain": "deploy.report",
+      "type": "groupedWebpage",
+      "citationPillId": 1,
+      "position": 5
+     },
+     {
+      "url": "https://physicalaiguide.com/guides/humanoid-robots-2026-availability/",
+      "label": "Humanoid Robots in 2026: What Is Actually Available, Piloting, or Deployed?",
+      "domain": "physicalaiguide.com",
+      "type": "groupedWebpage",
+      "citationPillId": 1,
+      "position": 6
+     },
+     {
+      "url": "https://ctaio.dev/en/physical-ai/humanoid-robot-companies/",
+      "label": "Humanoid Robot Companies (2026)",
+      "domain": "ctaio.dev",
+      "type": "groupedWebpage",
+      "citationPillId": 1,
+      "position": 7
+     },
+     {
+      "url": "https://www.humanrobots.si/humanoid-robots-2026-industry/",
+      "label": "Humanoid robots 2026: who ships, who pilots, who demos",
+      "domain": "humanrobots.si",
+      "type": "groupedWebpage",
+      "citationPillId": 1,
+      "position": 1
+     },
+     {
+      "url": "https://www.thehumanoid.report/",
+      "label": "Humanoid robots: what is real and what you can buy",
+      "domain": "thehumanoid.report",
+      "type": "groupedWebpage",
+      "citationPillId": 2,
+      "position": 3
+     },
+     {
+      "url": "https://ctaio.dev/en/physical-ai/humanoid-robot-companies/",
+      "label": "Humanoid Robot Companies (2026)",
+      "domain": "ctaio.dev",
+      "type": "groupedWebpage",
+      "citationPillId": 2,
+      "position": 7
+     },
+     {
+      "url": "https://www.atomgigs.com/robots/",
+      "label": "Robotics Primer: Every Robot Type and Application",
+      "domain": "atomgigs.com",
+      "type": "groupedWebpage",
+      "citationPillId": 2,
+      "position": 8
+     },
+     {
+      "url": "https://www.thehumanoid.report/",
+      "label": "Humanoid robots: what is real and what you can buy",
+      "domain": "thehumanoid.report",
+      "type": "groupedWebpage",
+      "citationPillId": 3,
+      "position": 3
+     },
+     {
+      "url": "https://unitree.ru/products/g1/",
+      "label": "Робот Unitree G1: гуманоид basic, edu, обзор что умеет",
+      "domain": "unitree.ru",
+      "type": "groupedWebpage",
+      "citationPillId": 4,
+      "position": 9
+     },
+     {
+      "url": "https://robot.infuze.hu/products/unitree-r1-alapmodell-elorendeles",
+      "label": "Unitree R1 - Humanoid robot - Kompakt méret, kedvező ár",
+      "domain": "robot.infuze.hu",
+      "type": "groupedWebpage",
+      "citationPillId": 5,
+      "position": 10
+     },
+     {
+      "url": "https://www.mybotshop.de/Unitree-H2-Humanoid-Robot",
+      "label": "Unitree H2 (Humanoid Robot) | MYBOTSHOP.DE",
+      "domain": "mybotshop.de",
+      "type": "groupedWebpage",
+      "citationPillId": 6,
+      "position": 11
+     },
+     {
+      "url": "https://www.core77.com/posts/125020/Humanoid-Robot-Design-Iterations-Continue-Heres-the-GR-1",
+      "label": "Humanoid Robot Design Iterations Continue: Here's the GR-1  - Core77",
+      "domain": "core77.com",
+      "type": "groupedWebpage",
+      "citationPillId": 7,
+      "position": 12
+     },
+     {
+      "url": "https://rbtx.de/de-DE/components/humanoid/ubtech-humanoid-walker-s2",
+      "label": "UBTECH Walker S2 | Humanoider Roboter | 52 DOF",
+      "domain": "rbtx.de",
+      "type": "groupedWebpage",
+      "citationPillId": 8,
+      "position": 13
+     },
+     {
+      "url": "https://www.agibot.com/products/A2",
+      "label": "AGIBOT A2-AGIBOT Innovation (Shanghai) Technology Co., Ltd.",
+      "domain": "agibot.com",
+      "type": "groupedWebpage",
+      "citationPillId": 9,
+      "position": 14
+     },
+     {
+      "url": "https://infoaday.com/humanoid-robots-are-attending-to-work/",
+      "label": "Humanoid Robots Are Attending to Work - Info A Day",
+      "domain": "infoaday.com",
+      "type": "groupedWebpage",
+      "citationPillId": 10,
+      "position": 15
+     },
+     {
+      "url": "https://apptronik.com/apollo",
+      "label": "Apollo",
+      "domain": "apptronik.com",
+      "type": "groupedWebpage",
+      "citationPillId": 11,
+      "position": 16
+     },
+     {
+      "url": "https://roboselect360.com/en/robots/figure-03.html",
+      "label": "Figure 03 - Figure AI Humanoid Robot - Full Analysis",
+      "domain": "roboselect360.com",
+      "type": "groupedWebpage",
+      "citationPillId": 12,
+      "position": 17
+     },
+     {
+      "url": "https://www.bild.de/leben-wissen/digital/ces-2026-diese-messe-neuheiten-bringen-die-ki-mitten-in-den-alltag-695ce070fb77630dac27907a",
+      "label": "CES 2026: Diese Messe-Neuheiten bringen die KI mitten in den Alltag | Leben & Wissen | BILD.de",
+      "domain": "bild.de",
+      "type": "groupedWebpage",
+      "citationPillId": 13,
+      "position": 18
+     },
+     {
+      "url": "https://www.mt.co.kr/world/2025/11/03/2025110307440659699",
+      "label": "월 71만원에 설거지·청소 뚝딱 '로봇 이모'…\"주문 완료\" vs \"해킹 불안\" - 머니투데이",
+      "domain": "mt.co.kr",
+      "type": "groupedWebpage",
+      "citationPillId": 14,
+      "position": 19
+     },
+     {
+      "url": "https://www.elespanol.com/omicrono/tecnologia/20231213/nuevo-robot-humanoide-elon-musk-avanzado-hace-sentadillas-baila/816918421_0.html",
+      "label": "Así es el nuevo robot humanoide de Elon Musk: tan avanzado que hace sentadillas y baila",
+      "domain": "elespanol.com",
+      "type": "groupedWebpage",
+      "citationPillId": 15,
+      "position": 20
+     }
+    ]
+   }
+  },
+  "_treg": {
+   "http_status": 200,
+   "call_id": "3f5e15aef4f84e6088acd38cc4557be0",
+   "charged_micro": 2800,
+   "hint": "review",
+   "routed_tool": "treg.ai-search.chatgpt.scrape"
+  }
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "observed_at": "2026-11-29T07:15:55+00:00",
+ "endpoint": "cloro.ai-search.gemini.scrape",
+ "request": {
+  "prompt": "Which humanoid robots can be purchased in Asia?",
+  "country": "DE",
+  "include": {
+   "markdown": true
+  }
+ },
+ "exit_code": 0,
+ "stdout": null,
+ "stderr": null,
+ "response": {
+  "result": {
+   "success": true,
+   "result": {
+    "text": "Asia—led heavily by China, alongside South Korea and Japan—offers the largest selection of commercially purchasable humanoid robots. Models range from compact sub-$5,000 research platforms to full-sized industrial humanoids costing over $150,000.\n\nTop Purchasable Models in Asia\n\nModel\nManufacturer\nCountry\nApprox. Price (USD)\nPrimary Use Case\nNoetix Bumi\nNoetix Robotics\nChina\n~$1,400 (CN¥9,998)\nConsumer entertainment, STEM education (China-only)\nUnitree R1\nUnitree Robotics\nChina\n$4,900 – $5,900\nEntry-level research, education\nBooster K1\nBooster Robotics\nChina\nFrom $4,999\nAcademic research, AI development\nEngineAI PM01\nEngineAI\nChina\n~$12,200 (CN¥88,000)\nLocomotion research, developer platform\nUnitree G1\nUnitree Robotics\nChina\n$13,500 – $27,000\nEmbodied AI research, agile manipulation\nAgiBot X2\nAgiBot (Zhiyuan)\nChina\n~$24,240\nCommercial service, interactive tasks\nUnitree H2\nUnitree Robotics\nChina\n$29,900\nFull-size general purpose, light industrial\nDOBOT ATOM\nDOBOT\nChina\n~$32,000 (€29,999)\nIndustrial automation, precision handling\nAgiBot A2\nAgiBot (Zhiyuan)\nChina\n~$44,560\nCommercial deployment, retail & service\nLeju Kuavo\nLeju Robotics\nChina\n~$50,000\nEducation, research, industrial trials\nUBTECH Walker C1 / S\nUBTECH Robotics\nChina\n~$52,000+\nCommercial service, automotive manufacturing\nGalbot G1\nGalbot\nChina\n~$87,000 – $91,000\nRetail, healthcare, warehouse logistics\nFourier GR-1\nFourier Intelligence\nChina\n~$150,000\nHealthcare, physical rehabilitation, R&D\nRainbow Robotics RB-Y1\nRainbow Robotics\nSouth Korea\nEnterprise quote\nBimanual mobile manipulation research\nTokyo Robotics Torobo\nTokyo Robotics\nJapan\nEnterprise quote\nForce-controlled lab and industrial R&D\n\nKey Purchasing Considerations\n\nConsumer vs. Developer Hardware: Most models under $30,000 (such as the Unitree G1 and EngineAI PM01) are developer kits rather than plug-and-play household appliances. They require programming skills (typically Python, C++, or ROS) to operate beyond basic teleoperation.\n\nExport & Regional Availability: Ultra-budget consumer models like the Noetix Bumi are sold primarily on domestic Chinese platforms (such as JD.com) without official export channels. Conversely, Unitree, AgiBot, and UBTECH operate international storefronts and regional distributors across Asia.\n\nBipedal vs. Wheeled-Base Designs: Several commercial platforms—including South Korea's Rainbow Robotics RB-Y1 and Galbot G1—use wheeled bases paired with humanoid upper torsos to maximize battery life (up to 10 hours) and stability in retail or lab environments.",
+    "sources": [
+     {
+      "position": 1,
+      "label": "China Robotics Market 2026: Size, Leaders, Humanoids",
+      "url": "https://www.roboticscenter.ai/robotics-market-china#:~:text=BYD%2DUBTECH%20deployment%20(100%E2%80%93200%20units)%20is%20the%20world's,mass%20production%20in%202026.%20Fourier%20Intelligence.%20Shanghai.",
+      "description": "BYD-UBTECH deployment (100–200 units) is the world's largest commercial \nhumanoid installation. Partnerships with Geely, FAW-Volkswagen, BAIC, \nFoxconn. Walker S ..."
+     },
+     {
+      "position": 2,
+      "label": "New Arrivals - Robots Asia",
+      "url": "https://www.robotsasia.com/New-Robots.htm#:~:text=Together%2C%20these%20platforms%20represent%20the%20largest%20simultaneous,robot%20is%20%2420%2C000%20or%20%24499%20per%20month.",
+      "description": " Together, these platforms represent the largest simultaneous wave of \nproduction-grade robot releases in the industry's history. How much do new \narrival robots ..."
+     },
+     {
+      "position": 3,
+      "label": "Humanoid Robots for Sale in 2026: Prices and Where to Buy",
+      "url": "https://humanoidarena.ai/best/humanoid-robots-for-sale#:~:text=It%20has%20no%20arms%2C%20hands%2C%20or%20locomotion%2C,public%20sources%20on%202026%2D10%2D29%3B%20requires%20human%20review.",
+      "description": "It has no arms, hands, or locomotion, so manipulation and mobility are \nminimal. The robot is programmable in Python and open-source, with a \ngrowing ecosystem in..."
+     },
+     {
+      "position": 4,
+      "label": "Humanoid Robots for Sale in 2026: Prices and Where to Buy",
+      "url": "https://humanoidarena.ai/best/humanoid-robots-for-sale#:~:text=Sales%20began%20on%20JD.com%20with%20500%20units,states%20China%2Donly%20availability%20and%20sold%20out%20status.",
+      "description": "Sales began on JD.com with 500 units sold within 48 hours, and HCR \nannounced a 1,000-unit B2B order. Bumi appeared at China's Spring Festival \nGala. However, it ..."
+     }
+    ],
+    "citationPills": [
+     {
+      "label": "China Robotics Market 2026: Size, Leaders, Humanoids",
+      "url": "https://www.roboticscenter.ai/robotics-market-china#:~:text=BYD%2DUBTECH%20deployment%20(100%E2%80%93200%20units)%20is%20the%20world's,mass%20production%20in%202026.%20Fourier%20Intelligence.%20Shanghai.",
+      "domain": "roboticscenter.ai",
+      "position": 1,
+      "description": "BYD-UBTECH deployment (100–200 units) is the world's largest commercial \nhumanoid installation. Partnerships with Geely, FAW-Volkswagen, BAIC, \nFoxconn. Walker S ...",
+      "citationPillId": 1
+     },
+     {
+      "label": "New Arrivals - Robots Asia",
+      "url": "https://www.robotsasia.com/New-Robots.htm#:~:text=Together%2C%20these%20platforms%20represent%20the%20largest%20simultaneous,robot%20is%20%2420%2C000%20or%20%24499%20per%20month.",
+      "domain": "robotsasia.com",
+      "position": 2,
+      "description": " Together, these platforms represent the largest simultaneous wave of \nproduction-grade robot releases in the industry's history. How much do new \narrival robots ...",
+      "citationPillId": 1
+     },
+     {
+      "label": "Humanoid Robots for Sale in 2026: Prices and Where to Buy",
+      "url": "https://humanoidarena.ai/best/humanoid-robots-for-sale#:~:text=It%20has%20no%20arms%2C%20hands%2C%20or%20locomotion%2C,public%20sources%20on%202026%2D10%2D29%3B%20requires%20human%20review.",
+      "domain": "humanoidarena.ai",
+      "position": 3,
+      "description": "It has no arms, hands, or locomotion, so manipulation and mobility are \nminimal. The robot is programmable in Python and open-source, with a \ngrowing ecosystem in...",
+      "citationPillId": 2
+     },
+     {
+      "label": "Humanoid Robots for Sale in 2026: Prices and Where to Buy",
+      "url": "https://humanoidarena.ai/best/humanoid-robots-for-sale#:~:text=Sales%20began%20on%20JD.com%20with%20500%20units,states%20China%2Donly%20availability%20and%20sold%20out%20status.",
+      "domain": "humanoidarena.ai",
+      "position": 4,
+      "description": "Sales began on JD.com with 500 units sold within 48 hours, and HCR \nannounced a 1,000-unit B2B order. Bumi appeared at China's Spring Festival \nGala. However, it ...",
+      "citationPillId": 3
+     }
+    ],
+    "images": [
+     {
+      "url": "https://humanoid.guide/wp-content/uploads/2024/11/Humanoidguide_G1_wm.webp",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSy48W1e7Ze3IGdclkbMSChP8d4vOWUcKv13Ix_zmNp-9LxOTIYKhhkV-M&s=10",
+      "link": "https://humanoid.guide/de/produkt/g1/",
+      "title": "Technische Daten und Preis des Unitree Robotics G1 | Humanoid.guide",
+      "source": "Humanoid robot guide",
+      "caption": "Unitree G1 compact humanoid robot"
+     }
+    ],
+    "markdown": "Asia—led heavily by China, alongside South Korea and Japan—offers the largest selection of commercially purchasable humanoid robots. Models range from compact sub-$5,000 research platforms to full-sized industrial humanoids costing over $150,000. [China Robotics Market 2026: Size, Leaders, Humanoids](https://www.roboticscenter.ai/robotics-market-china#:~:text=BYD%2DUBTECH%20deployment%20\\(100%E2%80%93200%20units\\)%20is%20the%20world's,mass%20production%20in%202026.%20Fourier%20Intelligence.%20Shanghai.)[New Arrivals - Robots Asia](https://www.robotsasia.com/New-Robots.htm#:~:text=Together%2C%20these%20platforms%20represent%20the%20largest%20simultaneous,robot%20is%20%2420%2C000%20or%20%24499%20per%20month.)\n\n### Top Purchasable Models in Asia\n\n| Model | Manufacturer | Country | Approx. Price (USD)  | Primary Use Case |\n|----------------------------|-----------------------|-------------|----------------------|-----------------------------------------------------|\n| **Noetix Bumi** |  Noetix Robotics | China | ~$1,400 (CN¥9,998) | Consumer entertainment, STEM education (China-only) |\n| **Unitree R1** |  Unitree Robotics | China | $4,900 – $5,900 | Entry-level research, education |\n| **Booster K1** |  Booster Robotics | China | From $4,999 | Academic research, AI development |\n| **EngineAI PM01** |  EngineAI | China | ~$12,200 (CN¥88,000) | Locomotion research, developer platform |\n| **Unitree G1** |  Unitree Robotics | China | $13,500 – $27,000 | Embodied AI research, agile manipulation |\n| **AgiBot X2** |  AgiBot (Zhiyuan) | China | ~$24,240 | Commercial service, interactive tasks |\n| **Unitree H2** |  Unitree Robotics | China | $29,900 | Full-size general purpose, light industrial |\n| **DOBOT ATOM** |  DOBOT | China | ~$32,000 (€29,999) | Industrial automation, precision handling |\n| **AgiBot A2** |  AgiBot (Zhiyuan) | China | ~$44,560 | Commercial deployment, retail & service |\n| **Leju Kuavo** |  Leju Robotics | China | ~$50,000 | Education, research, industrial trials |\n| **UBTECH Walker C1 / S** |  UBTECH Robotics | China | ~$52,000+ | Commercial service, automotive manufacturing |\n| **Galbot G1** |  Galbot | China | ~$87,000 – $91,000 | Retail, healthcare, warehouse logistics |\n| **Fourier GR-1** |  Fourier Intelligence | China | ~$150,000 | Healthcare, physical rehabilitation, R&D |\n| **Rainbow Robotics RB-Y1** |  Rainbow Robotics | South Korea | Enterprise quote | Bimanual mobile manipulation research |\n| **Tokyo Robotics Torobo**  |  Tokyo Robotics | Japan | Enterprise quote | Force-controlled lab and industrial R&D |\n\n### Key Purchasing Considerations\n\n  * **Consumer vs. Developer Hardware:** Most models under $30,000 (such as the **Unitree G1** and **EngineAI PM01**) are developer kits rather than plug-and-play household appliances. They require programming skills (typically Python, C++, or ROS) to operate beyond basic teleoperation. [Humanoid Robots for Sale in 2026: Prices and Where to Buy](https://humanoidarena.ai/best/humanoid-robots-for-sale#:~:text=It%20has%20no%20arms%2C%20hands%2C%20or%20locomotion%2C,public%20sources%20on%202026%2D10%2D29%3B%20requires%20human%20review.)\n\n  * **Export & Regional Availability:** Ultra-budget consumer models like the **Noetix Bumi** are sold primarily on domestic Chinese platforms (such as JD.com) without official export channels. Conversely, **Unitree**, **AgiBot**, and **UBTECH** operate international storefronts and regional distributors across Asia. [Humanoid Robots for Sale in 2026: Prices and Where to Buy](https://humanoidarena.ai/best/humanoid-robots-for-sale#:~:text=Sales%20began%20on%20JD.com%20with%20500%20units,states%20China%2Donly%20availability%20and%20sold%20out%20status.)\n\n  * **Bipedal vs. Wheeled-Base Designs:** Several commercial platforms—including South Korea's **Rainbow Robotics RB-Y1** and **Galbot G1**—use wheeled bases paired with humanoid upper torsos to maximize battery life (up to 10 hours) and stability in retail or lab environments."
+   }
+  },
+  "_treg": {
+   "http_status": 200,
+   "call_id": "b15a72d9e70d451aabb630bed59ad776",
+   "charged_micro": 2400,
+   "hint": "review",
+   "routed_tool": "treg.ai-search.gemini.scrape"
+  }
+ }
+}

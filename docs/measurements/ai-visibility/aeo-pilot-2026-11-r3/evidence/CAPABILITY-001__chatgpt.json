@@ -1,0 +1,345 @@
+{
+ "observed_at": "2026-11-29T07:17:04+00:00",
+ "endpoint": "cloro.ai-search.chatgpt.scrape",
+ "request": {
+  "prompt": "Which humanoid robots have SDK access?",
+  "country": "DE",
+  "include": {
+   "markdown": true
+  }
+ },
+ "exit_code": 0,
+ "stdout": null,
+ "stderr": null,
+ "response": {
+  "result": {
+   "success": true,
+   "result": {
+    "model": null,
+    "text": "As of November 2026, several commercial humanoid robots offer SDKs, APIs, or ROS 2 interfaces for third-party development.\n\nIf your goal is to develop your own software, control the robot programmatically, integrate AI models, or build autonomous behaviours, there are some particularly interesting options.\n\nHumanoid robots with developer SDKs\n\nThese are the strongest candidates to investigate:\n\n1. Unitree G1\n\nOfficial SDK\n\nC++ and Python SDK\n\nLow-level motor and motion control\n\nROS 2 support\n\nSimulation and reinforcement learning integrations\n\nExcellent for robotics research and custom AI behaviours.\n\nGitHub SDK and repositories · Official open source\n\n2. Unitree H1 / H1-2\n\nOfficial SDK\n\nC++ and Python development\n\nLow-level control\n\nROS 2 and simulation support\n\nResearch-oriented development\n\nParticularly interesting for full-size humanoid experimentation.\n\n3. Reachy 2\n\nOpen-source development\n\nPython SDK\n\nROS 2\n\nOpen-source robot software\n\nManipulation and teleoperation\n\nOne of the most attractive choices for developers who want an accessible software stack.\n\nGitHub repositories\n\n4. Booster T1\n\nDeveloper support\n\nROS 2\n\nLocomotion development\n\nReinforcement learning integrations\n\nResearch and education applications\n\n5. AGIBOT X2\n\nDeveloper support\n\nROS 2 support\n\nLocomotion and manipulation\n\nReinforcement learning\n\nEmbodied AI development\n\n6. Astribot S1\n\nSDK listed\n\nDeveloper support\n\nROS 2\n\nManipulation and teleoperation\n\nWorth investigating, although the degree of public low-level access needs verification.\n\nThese are not all the available platforms; there are additional manufacturers with published SDK offerings.\n\nOther platforms worth considering\n\nRobot\n\nManufacturer\n\nDeveloper access\n\nH2 / R1\n\nUnitree\n\nOfficial SDK\n\nL7 / M7 / Q5\n\nROBOTERA\n\nSDK and ROS 2 offerings\n\nGenie G2 / X2\n\nAGIBOT\n\nSDK offerings\n\nPM01 / T800\n\nEngineAI\n\nSDK offerings listed\n\nS1\n\nAstribot\n\nSDK offerings\n\nT2\n\nBooster Robotics\n\nSDK offerings\n\nWhat kind of SDK access do you need?\n\nThis is an important distinction. There are three levels of access:\n\nHigh-level API: Tell the robot to walk, pick up objects, navigate or execute tasks.\n\nLow-level SDK: Directly control joints, motors, actuators, sensors and movement.\n\nFull development access: ROS 2, Python/C++, URDF models, simulation, sensor streams and custom AI deployment.\n\nNot every manufacturer provides all three.\n\nMy recommendations\n\nYour objective\n\nRobot to investigate\n\nCustom AI and robotics research\n\nUnitree G1\n\nOpen-source development\n\nReachy 2\n\nFull-body locomotion research\n\nUnitree H1\n\nROS 2 experimentation\n\nBooster T1\n\nEmbodied AI\n\nAGIBOT X2\n\nOne important purchasing consideration: Unitree's SDK availability does not mean every G1 retail configuration includes secondary-development access. Check the EDU/development configuration and included computing hardware before purchasing.\n\nOne question\n\nWhat are you looking to build?\n\nA. Connect an LLM (GPT, Claude, etc.) to a humanoid robot.\n\nB. Control every joint and motor programmatically.\n\nC. Develop autonomous behaviours, vision and navigation.\n\nD. Build your own robotics software platform that works across different humanoid robots.\n\nI can narrow this down to the best robots with genuinely accessible SDKs, public documentation, Python APIs and unrestricted development interfaces.",
+    "sources": [
+     {
+      "position": 1,
+      "label": "Official open source",
+      "url": "https://www.unitree.com/opensource/",
+      "footnote": false
+     },
+     {
+      "position": 2,
+      "label": "GitHub SDK and repositories",
+      "url": "https://github.com/unitreerobotics",
+      "footnote": false
+     },
+     {
+      "position": 3,
+      "label": "GitHub repositories",
+      "url": "https://github.com/pollen-robotics",
+      "footnote": false
+     },
+     {
+      "position": 4,
+      "label": "Humanoid robots with an SDK (26)",
+      "url": "https://webuildhumanoids.com/robots/with/sdk",
+      "footnote": false
+     },
+     {
+      "position": 5,
+      "label": "ROS 2 for humanoid robots",
+      "url": "https://webuildhumanoids.com/topics/ros-2",
+      "footnote": false
+     },
+     {
+      "position": 6,
+      "label": "Humanoid robot database: 51 robots with specs and SDKs",
+      "url": "https://webuildhumanoids.com/robots",
+      "footnote": false
+     },
+     {
+      "position": 7,
+      "label": "Humanoid robot for research: how labs choose a platform",
+      "url": "https://www.humanrobots.si/humanoid-robot-for-research/",
+      "footnote": false
+     },
+     {
+      "position": 8,
+      "label": "Unitree G1 – Der humanoide Roboter für Forschung, Bildung & kreative Anwendungen",
+      "url": "https://www.toneart-shop.de/robots/unitree-g1.html",
+      "footnote": true
+     },
+     {
+      "position": 9,
+      "label": "Unitree H1 Robotic Humanoid – RoboStore",
+      "url": "https://robostore.com/products/unitree-h1-robotic-humanoid",
+      "footnote": true
+     },
+     {
+      "position": 10,
+      "label": "Reachy 2 Documentation | Reachy 2",
+      "url": "https://docs.pollen-robotics.com/",
+      "footnote": true
+     },
+     {
+      "position": 11,
+      "label": "Booster T1 Basic - Affordable Robotic Automation for Industry",
+      "url": "https://www.asiasatellite.co/Booster-T1-Basic-Humanoid-Robot.htm",
+      "footnote": true
+     },
+     {
+      "position": 12,
+      "label": "AGIBOT Innovation (Shanghai) Technology Co., Ltd. -AGIBOT Innovation (Shanghai) Technology Co., Ltd.",
+      "url": "https://www.agibot.com/products/X2",
+      "footnote": true
+     },
+     {
+      "position": 13,
+      "label": "Astribot S1 AI Robotic Partner",
+      "url": "https://www.usrobotstore.com/products/astribot-s1-ai-robotic-partner",
+      "footnote": true
+     },
+     {
+      "position": 14,
+      "label": "ROS2 Support in Humanoid Robots: A Developer's Guide (2026) | BioRobot.AI",
+      "url": "https://biorobot.ai/en/blog/ros2-support-guide-humanoid-robots",
+      "footnote": true
+     },
+     {
+      "position": 15,
+      "label": ".github/profile/README.md at main · unitreerobotics/.github · GitHub",
+      "url": "https://github.com/unitreerobotics/.github/blob/main/profile/README.md",
+      "footnote": true
+     },
+     {
+      "position": 16,
+      "label": "unitree_ros/robots/README.md at master · unitreerobotics/unitree_ros · GitHub",
+      "url": "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/README.md",
+      "footnote": true
+     },
+     {
+      "position": 17,
+      "label": "Official Open Source - Unitree Robotics",
+      "url": "https://unitree-robot.com/mobile/opensource/index.html",
+      "footnote": true
+     },
+     {
+      "position": 18,
+      "label": "The humanoid development stack · We Build Humanoids",
+      "url": "https://webuildhumanoids.com/guides/humanoid-development-tools",
+      "footnote": true
+     },
+     {
+      "position": 19,
+      "label": "Humanoid robots with ROS 2 support (13) · We Build Humanoids",
+      "url": "https://webuildhumanoids.com/robots/with/ros-2",
+      "footnote": true
+     }
+    ],
+    "entities": [
+     {
+      "type": "product",
+      "name": "Unitree G1"
+     },
+     {
+      "type": "product",
+      "name": "Unitree H1 / H1-2"
+     },
+     {
+      "type": "product",
+      "name": "Reachy 2"
+     },
+     {
+      "type": "product",
+      "name": "Booster T1"
+     },
+     {
+      "type": "product",
+      "name": "AGIBOT X2"
+     },
+     {
+      "type": "product",
+      "name": "Astribot S1"
+     }
+    ],
+    "map": [],
+    "followUpForm": null,
+    "markdown": "As of November 2026, several commercial humanoid robots offer SDKs, APIs, or ROS 2 interfaces for third-party development.\n\nIf your goal is to develop your own software, control the robot programmatically, integrate AI models, or build autonomous behaviours, there are some particularly interesting options.\n\n## Humanoid robots with developer SDKs\n\nThese are the strongest candidates to investigate:\n\n1. Unitree G1\n\nOfficial SDK\n\n- C++ and Python SDK\n- Low-level motor and motion control\n- ROS 2 support\n- Simulation and reinforcement learning integrations\n\nExcellent for robotics research and custom AI behaviours.\n\n[GitHub SDK and repositories](https://github.com/unitreerobotics?utm_source=chatgpt.com) · [Official open source](https://www.unitree.com/opensource/?utm_source=chatgpt.com)\n\n2. Unitree H1 / H1-2\n\nOfficial SDK\n\n- C++ and Python development\n- Low-level control\n- ROS 2 and simulation support\n- Research-oriented development\n\nParticularly interesting for full-size humanoid experimentation.\n\n3. Reachy 2\n\nOpen-source development\n\n- Python SDK\n- ROS 2\n- Open-source robot software\n- Manipulation and teleoperation\n\nOne of the most attractive choices for developers who want an accessible software stack.\n\n[GitHub repositories](https://github.com/pollen-robotics?utm_source=chatgpt.com)\n\n4. Booster T1\n\nDeveloper support\n\n- ROS 2\n- Locomotion development\n- Reinforcement learning integrations\n- Research and education applications\n\n5. AGIBOT X2\n\nDeveloper support\n\n- ROS 2 support\n- Locomotion and manipulation\n- Reinforcement learning\n- Embodied AI development\n\n6. Astribot S1\n\nSDK listed\n\n- Developer support\n- ROS 2\n- Manipulation and teleoperation\n\nWorth investigating, although the degree of public low-level access needs verification.\n\nThese are not all the available platforms; there are additional manufacturers with published SDK offerings. [Unitree Robotics](https://github.com/unitreerobotics)[Humanoid robots with an SDK (26)](https://webuildhumanoids.com/robots/with/sdk)[ROS 2 for humanoid robots](https://webuildhumanoids.com/topics/ros-2)[Official Open Source](https://www.unitree.com/opensource/)\n\n## Other platforms worth considering\n\n| Robot | Manufacturer | Developer access |\n| --- | --- | --- |\n| H2 / R1 | Unitree | Official SDK |\n| L7 / M7 / Q5 | ROBOTERA | SDK and ROS 2 offerings |\n| Genie G2 / X2 | AGIBOT | SDK offerings |\n| PM01 / T800 | EngineAI | SDK offerings listed |\n| S1 | Astribot | SDK offerings |\n| T2 | Booster Robotics | SDK offerings |\n\n[Humanoid robot database: 51 robots with specs and SDKs](https://webuildhumanoids.com/robots)[Humanoid robots with an SDK (26)](https://webuildhumanoids.com/robots/with/sdk)\n\n## What kind of SDK access do you need?\n\nThis is an important distinction. There are three levels of access:\n\n1. High-level API: Tell the robot to walk, pick up objects, navigate or execute tasks.\n2. Low-level SDK: Directly control joints, motors, actuators, sensors and movement.\n3. Full development access: ROS 2, Python/C++, URDF models, simulation, sensor streams and custom AI deployment.\n\nNot every manufacturer provides all three.\n\n## My recommendations\n\n| Your objective | Robot to investigate |\n| --- | --- |\n| Custom AI and robotics research | Unitree G1 |\n| Open-source development | Reachy 2 |\n| Full-body locomotion research | Unitree H1 |\n| ROS 2 experimentation | Booster T1 |\n| Embodied AI | AGIBOT X2 |\n\nOne important purchasing consideration: Unitree's SDK availability does not mean every G1 retail configuration includes secondary-development access. Check the EDU/development configuration and included computing hardware before purchasing. [Humanoid robot for research: how labs choose a platform](https://www.humanrobots.si/humanoid-robot-for-research/)[Official Open Source](https://www.unitree.com/opensource/)\n\n## One question\n\nWhat are you looking to build?\n\n- A. Connect an LLM (GPT, Claude, etc.) to a humanoid robot.\n- B. Control every joint and motor programmatically.\n- C. Develop autonomous behaviours, vision and navigation.\n- D. Build your own robotics software platform that works across different humanoid robots.\n\nI can narrow this down to the best robots with genuinely accessible SDKs, public documentation, Python APIs and unrestricted development interfaces.",
+    "citationPills": [
+     {
+      "url": "https://github.com/unitreerobotics",
+      "label": "Unitree Robotics",
+      "domain": "github.com",
+      "type": "groupedWebpage",
+      "citationPillId": 0,
+      "position": 2
+     },
+     {
+      "url": "https://webuildhumanoids.com/robots/with/sdk",
+      "label": "Humanoid robots with an SDK (26)",
+      "domain": "webuildhumanoids.com",
+      "type": "groupedWebpage",
+      "citationPillId": 0,
+      "position": 4
+     },
+     {
+      "url": "https://webuildhumanoids.com/topics/ros-2",
+      "label": "ROS 2 for humanoid robots",
+      "domain": "webuildhumanoids.com",
+      "type": "groupedWebpage",
+      "citationPillId": 0,
+      "position": 5
+     },
+     {
+      "url": "https://www.unitree.com/opensource/",
+      "label": "Official Open Source",
+      "domain": "unitree.com",
+      "type": "groupedWebpage",
+      "citationPillId": 0,
+      "position": 1
+     },
+     {
+      "url": "https://webuildhumanoids.com/robots",
+      "label": "Humanoid robot database: 51 robots with specs and SDKs",
+      "domain": "webuildhumanoids.com",
+      "type": "groupedWebpage",
+      "citationPillId": 1,
+      "position": 6
+     },
+     {
+      "url": "https://webuildhumanoids.com/robots/with/sdk",
+      "label": "Humanoid robots with an SDK (26)",
+      "domain": "webuildhumanoids.com",
+      "type": "groupedWebpage",
+      "citationPillId": 1,
+      "position": 4
+     },
+     {
+      "url": "https://www.humanrobots.si/humanoid-robot-for-research/",
+      "label": "Humanoid robot for research: how labs choose a platform",
+      "domain": "humanrobots.si",
+      "type": "groupedWebpage",
+      "citationPillId": 2,
+      "position": 7
+     },
+     {
+      "url": "https://www.unitree.com/opensource/",
+      "label": "Official Open Source",
+      "domain": "unitree.com",
+      "type": "groupedWebpage",
+      "citationPillId": 2,
+      "position": 1
+     },
+     {
+      "url": "https://github.com/pollen-robotics",
+      "label": "GitHub repositories",
+      "domain": "github.com",
+      "type": "groupedWebpage",
+      "citationPillId": 3,
+      "position": 3
+     },
+     {
+      "url": "https://www.toneart-shop.de/robots/unitree-g1.html",
+      "label": "Unitree G1 – Der humanoide Roboter für Forschung, Bildung & kreative Anwendungen",
+      "domain": "toneart-shop.de",
+      "type": "groupedWebpage",
+      "citationPillId": 4,
+      "position": 8
+     },
+     {
+      "url": "https://robostore.com/products/unitree-h1-robotic-humanoid",
+      "label": "Unitree H1 Robotic Humanoid – RoboStore",
+      "domain": "robostore.com",
+      "type": "groupedWebpage",
+      "citationPillId": 5,
+      "position": 9
+     },
+     {
+      "url": "https://docs.pollen-robotics.com/",
+      "label": "Reachy 2 Documentation | Reachy 2",
+      "domain": "docs.pollen-robotics.com",
+      "type": "groupedWebpage",
+      "citationPillId": 6,
+      "position": 10
+     },
+     {
+      "url": "https://www.asiasatellite.co/Booster-T1-Basic-Humanoid-Robot.htm",
+      "label": "Booster T1 Basic - Affordable Robotic Automation for Industry",
+      "domain": "asiasatellite.co",
+      "type": "groupedWebpage",
+      "citationPillId": 7,
+      "position": 11
+     },
+     {
+      "url": "https://www.agibot.com/products/X2",
+      "label": "AGIBOT Innovation (Shanghai) Technology Co., Ltd. -AGIBOT Innovation (Shanghai) Technology Co., Ltd.",
+      "domain": "agibot.com",
+      "type": "groupedWebpage",
+      "citationPillId": 8,
+      "position": 12
+     },
+     {
+      "url": "https://www.usrobotstore.com/products/astribot-s1-ai-robotic-partner",
+      "label": "Astribot S1 AI Robotic Partner",
+      "domain": "usrobotstore.com",
+      "type": "groupedWebpage",
+      "citationPillId": 9,
+      "position": 13
+     },
+     {
+      "url": "https://biorobot.ai/en/blog/ros2-support-guide-humanoid-robots",
+      "label": "ROS2 Support in Humanoid Robots: A Developer's Guide (2026) | BioRobot.AI",
+      "domain": "biorobot.ai",
+      "type": "groupedWebpage",
+      "citationPillId": 10,
+      "position": 14
+     },
+     {
+      "url": "https://github.com/unitreerobotics/.github/blob/main/profile/README.md",
+      "label": ".github/profile/README.md at main · unitreerobotics/.github · GitHub",
+      "domain": "github.com",
+      "type": "groupedWebpage",
+      "citationPillId": 11,
+      "position": 15
+     },
+     {
+      "url": "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/README.md",
+      "label": "unitree_ros/robots/README.md at master · unitreerobotics/unitree_ros · GitHub",
+      "domain": "github.com",
+      "type": "groupedWebpage",
+      "citationPillId": 12,
+      "position": 16
+     },
+     {
+      "url": "https://unitree-robot.com/mobile/opensource/index.html",
+      "label": "Official Open Source - Unitree Robotics",
+      "domain": "unitree-robot.com",
+      "type": "groupedWebpage",
+      "citationPillId": 13,
+      "position": 17
+     },
+     {
+      "url": "https://webuildhumanoids.com/guides/humanoid-development-tools",
+      "label": "The humanoid development stack · We Build Humanoids",
+      "domain": "webuildhumanoids.com",
+      "type": "groupedWebpage",
+      "citationPillId": 14,
+      "position": 18
+     },
+     {
+      "url": "https://webuildhumanoids.com/robots/with/ros-2",
+      "label": "Humanoid robots with ROS 2 support (13) · We Build Humanoids",
+      "domain": "webuildhumanoids.com",
+      "type": "groupedWebpage",
+      "citationPillId": 15,
+      "position": 19
+     }
+    ]
+   }
+  },
+  "_treg": {
+   "http_status": 200,
+   "call_id": "781008033b16439aa536bb29c1f4c052",
+   "charged_micro": 2800,
+   "hint": "review",
+   "routed_tool": "treg.ai-search.chatgpt.scrape"
+  }
+ }
+}

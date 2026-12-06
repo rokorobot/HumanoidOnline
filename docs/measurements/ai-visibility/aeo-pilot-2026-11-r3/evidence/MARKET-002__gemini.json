@@ -1,0 +1,175 @@
+{
+ "observed_at": "2026-11-29T07:18:10+00:00",
+ "endpoint": "cloro.ai-search.gemini.scrape",
+ "request": {
+  "prompt": "How many commercial humanoid robots exist?",
+  "country": "DE",
+  "include": {
+   "markdown": true
+  }
+ },
+ "exit_code": 0,
+ "stdout": null,
+ "stderr": null,
+ "response": {
+  "result": {
+   "success": true,
+   "result": {
+    "text": "There is no single exact count because companies define \"commercial\" differently, but in 2026 the market breaks down into roughly 33 distinct commercial robot models and tens of thousands of individual physical units shipped worldwide.\n\n1. Number of Commercial Models (Product Lines)\n\nMore than 140 companies globally are developing humanoid robots, though most remain in the prototype stage. Market audits identify around 33 distinct commercial humanoid robot families that buyers can actively order, lease, or reserve:\n\nWork & Development (29 models): The vast majority are built for warehouses, factories, or AI research labs. Key examples include Agility Robotics' Digit, Figure AI's Figure 02/03, Apptronik's Apollo, Boston Dynamics' electric Atlas, Unitree's G1/H2, and AgiBot's product lines.\n\nHome & Consumer (4 models): Only a handful target everyday consumers or education, led by 1X's NEO (the first full-size home humanoid to open consumer preorders) and Neura Robotics' 4NE1 Mini.\n\n2. Number of Physical Units Deployed\n\nWhile over 5 million traditional industrial robots (like robotic arms) work in factories globally, humanoids still represent a tiny fraction of that total:\n\nTotal Shipments: Roughly 16,000 to 20,000 units were produced and installed globally in 2025, with industry forecasts projecting 25,000 to 50,000+ units shipped across 2026.\n\nVolume Leaders: Chinese manufacturers account for the vast majority of physical units shipped. In the first half of 2026 alone, AgiBot shipped roughly 8,400 units (reaching 15,000 cumulative deliveries) and Unitree shipped around 5,900 units.\n\nThe \"Commercial\" Caveat: According to the International Federation of Robotics (IFR), only around 7,000 humanoid robots were sold specifically for industrial and professional settings. Even among those sold to businesses, the majority are still used for AI data collection, software training, and pilot programs rather than fully autonomous, full-time production work. Only a few hundred to a few thousand units—such as Agility's Digit at GXO logistics or Figure's robots at BMW—are currently performing paid, continuous operational workflows.",
+    "sources": [
+     {
+      "position": 1,
+      "label": "Commercial humanoid robot market: 33 families, one home model",
+      "url": "https://blog.robozaps.com/b/commercial-humanoid-robots-work-not-home-2026#:~:text=Blog%20RobotsSolutionsChangesPricingInsightsAboutTrack%20a%20robot%20%E2%98%B0%20Blog%2FInsights%2FWe%20found,model%20targets%20the%20home.%20Dean%20Fankhauser.%20Founder.",
+      "description": "Blog RobotsSolutionsChangesPricingInsightsAboutTrack a robot ☰ \nBlog/Insights/We found 33 commercial humanoid robot families. Just one \nfull-size model targets th..."
+     },
+     {
+      "position": 2,
+      "label": "Commercial humanoid robot market: 33 families, one home model",
+      "url": "https://blog.robozaps.com/b/commercial-humanoid-robots-work-not-home-2026#:~:text=Duplicate%20listings%2C%20configurations%20and%20predecessor%20generations%20were,their%20commercial%20routes%2C%20primary%20sources%20and%20caveats.",
+      "description": "Duplicate listings, configurations and predecessor generations were \nconsolidated. Thirty-three families qualified: 29 work or developer \nfamilies and four home, ..."
+     },
+     {
+      "position": 3,
+      "label": "Commercial humanoid robot market: 33 families, one home model",
+      "url": "https://blog.robozaps.com/b/commercial-humanoid-robots-work-not-home-2026#:~:text=But%20those%20advances%20are%20concentrated%20where%20businesses,to%20make%20them%20useful%20has%20already%20begun.",
+      "description": "But those advances are concentrated where businesses can absorb high costs, \nnarrow the task and support the machine. For households, the humanoid \nfuture remains..."
+     },
+     {
+      "position": 4,
+      "label": "The Humanoid Robot Companies That Actually Matter in 2026",
+      "url": "https://www.3genrobotics.com/humanoid-robot-companies-2026#:~:text=Why%20it's%20here%3A%20it%20outsells%20everyone%2C%20and,R1.%20The%20price%20disruptor%20and%20now%20public.",
+      "description": "Why it's here: it outsells everyone, and the product breadth—bipedal, \ncompact, wheeled—suggests a company optimizing for markets rather than \ndemos. The caveat: ..."
+     },
+     {
+      "position": 5,
+      "label": "5 million robots are now at work in factories worldwide, reports the IFR",
+      "url": "https://www.reddit.com/r/Futurology/comments/1wpwd1q/5_million_robots_are_now_at_work_in_factories/#:~:text=5%20million%20robots%20are%20now%20at%20work,stated%20Jane%20Heffner%2C%20president%20of%20the%20IFR.",
+      "description": "5 million robots are now at work in factories worldwide, reports the IFR. \nRobotics. therobotreport.com. China still leads the world in industrial \nrobot installa..."
+     },
+     {
+      "position": 6,
+      "label": "Humanoid Robot Companies 2026: Specs, Prices, Deployments",
+      "url": "https://theresarobotforthat.com/blog/humanoid-robot-companies-2026-complete-guide/#:~:text=Approximately%2016%2C000%20units%20were%20installed%20globally%20in,to%20mass%20production%20in%20about%2018%20months.",
+      "description": " Approximately 16,000 units were installed globally in 2025, according to \nCounterpoint Research. Unitree led with 5,500 units, followed by AgiBot \nwith 5,168. Ch..."
+     },
+     {
+      "position": 7,
+      "label": "The Humanoid Robot Companies That Actually Matter in 2026",
+      "url": "https://www.3genrobotics.com/humanoid-robot-companies-2026#:~:text=%E2%80%8D%20%E2%80%8D%20The%20world's%20largest%20humanoid%20vendor,wheeled%20lines%20%5B1%5D.%20Revenue%20exceeded%20%E2%82%AC130%20million",
+      "description": " ‍ ‍ The world's largest humanoid vendor by shipments in the first half of \n2026: roughly 8,400 units and 44 percent global share, up 562 percent year \nover year,..."
+     },
+     {
+      "position": 8,
+      "label": "Humanoid robot sales reach 7,000 units globally - YouTube",
+      "url": "https://www.youtube.com/watch?v=AvjfHcaqHR0",
+      "description": "Humanoid robot sales reach 7,000 units globally - YouTube. This content \nisn't available. Around 7,000 humanoid robots were sold worldwide last year \nfor industri..."
+     },
+     {
+      "position": 9,
+      "label": "Humanoid Robots Head for 25,000 Factory Deployments as Bipedal and Wheeled \nDesigns Battle for Standard",
+      "url": "https://finance.biggo.com/news/f71d0151-a781-4b59-a939-e14ffb2d8e40#:~:text=Bipedal%20robots%20rack%20up%20operating%20hours%20in,in%20commercial%20settings%2C%20including%20at%20logistics%20companies.",
+      "description": "Bipedal robots rack up operating hours in commercial settings. Humanoid \nrobots are moving beyond the demonstration stage at research facilities and \nexpanding in..."
+     }
+    ],
+    "citationPills": [
+     {
+      "label": "Commercial humanoid robot market: 33 families, one home model",
+      "url": "https://blog.robozaps.com/b/commercial-humanoid-robots-work-not-home-2026#:~:text=Blog%20RobotsSolutionsChangesPricingInsightsAboutTrack%20a%20robot%20%E2%98%B0%20Blog%2FInsights%2FWe%20found,model%20targets%20the%20home.%20Dean%20Fankhauser.%20Founder.",
+      "domain": "blog.robozaps.com",
+      "position": 1,
+      "description": "Blog RobotsSolutionsChangesPricingInsightsAboutTrack a robot ☰ \nBlog/Insights/We found 33 commercial humanoid robot families. Just one \nfull-size model targets th...",
+      "citationPillId": 1
+     },
+     {
+      "label": "Commercial humanoid robot market: 33 families, one home model",
+      "url": "https://blog.robozaps.com/b/commercial-humanoid-robots-work-not-home-2026#:~:text=Duplicate%20listings%2C%20configurations%20and%20predecessor%20generations%20were,their%20commercial%20routes%2C%20primary%20sources%20and%20caveats.",
+      "domain": "blog.robozaps.com",
+      "position": 2,
+      "description": "Duplicate listings, configurations and predecessor generations were \nconsolidated. Thirty-three families qualified: 29 work or developer \nfamilies and four home, ...",
+      "citationPillId": 2
+     },
+     {
+      "label": "Commercial humanoid robot market: 33 families, one home model",
+      "url": "https://blog.robozaps.com/b/commercial-humanoid-robots-work-not-home-2026#:~:text=But%20those%20advances%20are%20concentrated%20where%20businesses,to%20make%20them%20useful%20has%20already%20begun.",
+      "domain": "blog.robozaps.com",
+      "position": 3,
+      "description": "But those advances are concentrated where businesses can absorb high costs, \nnarrow the task and support the machine. For households, the humanoid \nfuture remains...",
+      "citationPillId": 3
+     },
+     {
+      "label": "The Humanoid Robot Companies That Actually Matter in 2026",
+      "url": "https://www.3genrobotics.com/humanoid-robot-companies-2026#:~:text=Why%20it's%20here%3A%20it%20outsells%20everyone%2C%20and,R1.%20The%20price%20disruptor%20and%20now%20public.",
+      "domain": "3genrobotics.com",
+      "position": 4,
+      "description": "Why it's here: it outsells everyone, and the product breadth—bipedal, \ncompact, wheeled—suggests a company optimizing for markets rather than \ndemos. The caveat: ...",
+      "citationPillId": 3
+     },
+     {
+      "label": "Commercial humanoid robot market: 33 families, one home model",
+      "url": "https://blog.robozaps.com/b/commercial-humanoid-robots-work-not-home-2026#:~:text=Blog%20RobotsSolutionsChangesPricingInsightsAboutTrack%20a%20robot%20%E2%98%B0%20Blog%2FInsights%2FWe%20found,model%20targets%20the%20home.%20Dean%20Fankhauser.%20Founder.",
+      "domain": "blog.robozaps.com",
+      "position": 1,
+      "description": "Blog RobotsSolutionsChangesPricingInsightsAboutTrack a robot ☰ \nBlog/Insights/We found 33 commercial humanoid robot families. Just one \nfull-size model targets th...",
+      "citationPillId": 4
+     },
+     {
+      "label": "5 million robots are now at work in factories worldwide, reports the IFR",
+      "url": "https://www.reddit.com/r/Futurology/comments/1wpwd1q/5_million_robots_are_now_at_work_in_factories/#:~:text=5%20million%20robots%20are%20now%20at%20work,stated%20Jane%20Heffner%2C%20president%20of%20the%20IFR.",
+      "domain": "reddit.com",
+      "position": 5,
+      "description": "5 million robots are now at work in factories worldwide, reports the IFR. \nRobotics. therobotreport.com. China still leads the world in industrial \nrobot installa...",
+      "citationPillId": 5
+     },
+     {
+      "label": "Humanoid Robot Companies 2026: Specs, Prices, Deployments",
+      "url": "https://theresarobotforthat.com/blog/humanoid-robot-companies-2026-complete-guide/#:~:text=Approximately%2016%2C000%20units%20were%20installed%20globally%20in,to%20mass%20production%20in%20about%2018%20months.",
+      "domain": "theresarobotforthat.com",
+      "position": 6,
+      "description": " Approximately 16,000 units were installed globally in 2025, according to \nCounterpoint Research. Unitree led with 5,500 units, followed by AgiBot \nwith 5,168. Ch...",
+      "citationPillId": 6
+     },
+     {
+      "label": "Humanoid Robot Companies 2026: Specs, Prices, Deployments",
+      "url": "https://theresarobotforthat.com/blog/humanoid-robot-companies-2026-complete-guide/#:~:text=Approximately%2016%2C000%20units%20were%20installed%20globally%20in,to%20mass%20production%20in%20about%2018%20months.",
+      "domain": "theresarobotforthat.com",
+      "position": 6,
+      "description": " Approximately 16,000 units were installed globally in 2025, according to \nCounterpoint Research. Unitree led with 5,500 units, followed by AgiBot \nwith 5,168. Ch...",
+      "citationPillId": 7
+     },
+     {
+      "label": "The Humanoid Robot Companies That Actually Matter in 2026",
+      "url": "https://www.3genrobotics.com/humanoid-robot-companies-2026#:~:text=%E2%80%8D%20%E2%80%8D%20The%20world's%20largest%20humanoid%20vendor,wheeled%20lines%20%5B1%5D.%20Revenue%20exceeded%20%E2%82%AC130%20million",
+      "domain": "3genrobotics.com",
+      "position": 7,
+      "description": " ‍ ‍ The world's largest humanoid vendor by shipments in the first half of \n2026: roughly 8,400 units and 44 percent global share, up 562 percent year \nover year,...",
+      "citationPillId": 7
+     },
+     {
+      "label": "Humanoid robot sales reach 7,000 units globally - YouTube",
+      "url": "https://www.youtube.com/watch?v=AvjfHcaqHR0",
+      "domain": "youtube.com",
+      "position": 8,
+      "description": "Humanoid robot sales reach 7,000 units globally - YouTube. This content \nisn't available. Around 7,000 humanoid robots were sold worldwide last year \nfor industri...",
+      "citationPillId": 8
+     },
+     {
+      "label": "Humanoid Robots Head for 25,000 Factory Deployments as Bipedal and Wheeled \nDesigns Battle for Standard",
+      "url": "https://finance.biggo.com/news/f71d0151-a781-4b59-a939-e14ffb2d8e40#:~:text=Bipedal%20robots%20rack%20up%20operating%20hours%20in,in%20commercial%20settings%2C%20including%20at%20logistics%20companies.",
+      "domain": "finance.biggo.com",
+      "position": 9,
+      "description": "Bipedal robots rack up operating hours in commercial settings. Humanoid \nrobots are moving beyond the demonstration stage at research facilities and \nexpanding in...",
+      "citationPillId": 8
+     }
+    ],
+    "markdown": "There is no single exact count because companies define \"commercial\" differently, but in 2026 the market breaks down into **roughly 33 distinct commercial robot models** and **tens of thousands of individual physical units** shipped worldwide. [Commercial humanoid robot market: 33 families, one home model](https://blog.robozaps.com/b/commercial-humanoid-robots-work-not-home-2026#:~:text=Blog%20RobotsSolutionsChangesPricingInsightsAboutTrack%20a%20robot%20%E2%98%B0%20Blog%2FInsights%2FWe%20found,model%20targets%20the%20home.%20Dean%20Fankhauser.%20Founder.)\n\n### 1\\. Number of Commercial Models (Product Lines)\n\nMore than 140 companies globally are developing humanoid robots, though most remain in the prototype stage. Market audits identify **around 33 distinct commercial humanoid robot families** that buyers can actively order, lease, or reserve: [Commercial humanoid robot market: 33 families, one home model](https://blog.robozaps.com/b/commercial-humanoid-robots-work-not-home-2026#:~:text=Duplicate%20listings%2C%20configurations%20and%20predecessor%20generations%20were,their%20commercial%20routes%2C%20primary%20sources%20and%20caveats.)\n\n  * **Work & Development (29 models):** The vast majority are built for warehouses, factories, or AI research labs. Key examples include **Agility Robotics' Digit**, **Figure AI's Figure 02/03**, **Apptronik's Apollo**, **Boston Dynamics' electric Atlas**, **Unitree's G1/H2**, and **AgiBot's** product lines. [Commercial humanoid robot market: 33 families, one home model](https://blog.robozaps.com/b/commercial-humanoid-robots-work-not-home-2026#:~:text=But%20those%20advances%20are%20concentrated%20where%20businesses,to%20make%20them%20useful%20has%20already%20begun.)[The Humanoid Robot Companies That Actually Matter in 2026](https://www.3genrobotics.com/humanoid-robot-companies-2026#:~:text=Why%20it's%20here%3A%20it%20outsells%20everyone%2C%20and,R1.%20The%20price%20disruptor%20and%20now%20public.)\n\n  * **Home & Consumer (4 models):** Only a handful target everyday consumers or education, led by **1X's NEO** (the first full-size home humanoid to open consumer preorders) and **Neura Robotics' 4NE1 Mini**. [Commercial humanoid robot market: 33 families, one home model](https://blog.robozaps.com/b/commercial-humanoid-robots-work-not-home-2026#:~:text=Blog%20RobotsSolutionsChangesPricingInsightsAboutTrack%20a%20robot%20%E2%98%B0%20Blog%2FInsights%2FWe%20found,model%20targets%20the%20home.%20Dean%20Fankhauser.%20Founder.)\n\n### 2\\. Number of Physical Units Deployed\n\nWhile over 5 million traditional industrial robots (like robotic arms) work in factories globally, humanoids still represent a tiny fraction of that total: [5 million robots are now at work in factories worldwide, reports the IFR](https://www.reddit.com/r/Futurology/comments/1wpwd1q/5_million_robots_are_now_at_work_in_factories/#:~:text=5%20million%20robots%20are%20now%20at%20work,stated%20Jane%20Heffner%2C%20president%20of%20the%20IFR.)\n\n  * **Total Shipments:** Roughly **16,000 to 20,000 units** were produced and installed globally in 2025, with industry forecasts projecting **25,000 to 50,000+ units** shipped across 2026. [Humanoid Robot Companies 2026: Specs, Prices, Deployments](https://theresarobotforthat.com/blog/humanoid-robot-companies-2026-complete-guide/#:~:text=Approximately%2016%2C000%20units%20were%20installed%20globally%20in,to%20mass%20production%20in%20about%2018%20months.)\n\n  * **Volume Leaders:** Chinese manufacturers account for the vast majority of physical units shipped. In the first half of 2026 alone, **AgiBot** shipped roughly 8,400 units (reaching 15,000 cumulative deliveries) and **Unitree** shipped around 5,900 units. [Humanoid Robot Companies 2026: Specs, Prices, Deployments](https://theresarobotforthat.com/blog/humanoid-robot-companies-2026-complete-guide/#:~:text=Approximately%2016%2C000%20units%20were%20installed%20globally%20in,to%20mass%20production%20in%20about%2018%20months.)[The Humanoid Robot Companies That Actually Matter in 2026](https://www.3genrobotics.com/humanoid-robot-companies-2026#:~:text=%E2%80%8D%20%E2%80%8D%20The%20world's%20largest%20humanoid%20vendor,wheeled%20lines%20%5B1%5D.%20Revenue%20exceeded%20%E2%82%AC130%20million)\n\n  * **The \"Commercial\" Caveat:** According to the International Federation of Robotics (IFR), only around **7,000 humanoid robots** were sold specifically for industrial and professional settings. Even among those sold to businesses, the majority are still used for **AI data collection, software training, and pilot programs** rather than fully autonomous, full-time production work. Only a few hundred to a few thousand units—such as Agility's Digit at GXO logistics or Figure's robots at BMW—are currently performing paid, continuous operational workflows. [Humanoid robot sales reach 7,000 units globally - YouTube](https://www.youtube.com/watch?v=AvjfHcaqHR0)[Humanoid Robots Head for 25,000 Factory Deployments as Bipedal and Wheeled Designs Battle for Standard](https://finance.biggo.com/news/f71d0151-a781-4b59-a939-e14ffb2d8e40#:~:text=Bipedal%20robots%20rack%20up%20operating%20hours%20in,in%20commercial%20settings%2C%20including%20at%20logistics%20companies.)"
+   }
+  },
+  "_treg": {
+   "http_status": 200,
+   "call_id": "9da96fe741cb4122bf4be43334c5dc74",
+   "charged_micro": 2400,
+   "routed_tool": "treg.ai-search.gemini.scrape"
+  }
+ }
+}

@@ -1,0 +1,554 @@
+{
+ "observed_at": "2026-11-29T07:15:25+00:00",
+ "endpoint": "cloro.ai-search.chatgpt.scrape",
+ "request": {
+  "prompt": "Which humanoid robots can be purchased in Europe?",
+  "country": "DE",
+  "include": {
+   "markdown": true
+  }
+ },
+ "exit_code": 0,
+ "stdout": null,
+ "stderr": null,
+ "response": {
+  "result": {
+   "success": true,
+   "result": {
+    "model": null,
+    "text": "Several humanoid robots can be purchased in Europe, although there is an important distinction between robots available for private purchase, research and development platforms, and industrial humanoids intended for commercial deployment.\n\nThe most interesting options include robots from Unitree, Fourier Intelligence, PAL Robotics, Booster Robotics and Engineered Arts.\n\nBelow is a comparison focused on European availability, approximate pricing and intended use.\n\n1. Humanoid robots available from European sellers\n\nThese are the strongest options I found, with indicative European retail prices as of November 2026.\n\nUnitree R1\n\nLowest-cost option\n\n€6,799–€10,000\n\nUnitree · German and European retailers\n\nApproximately 123 cm tall.\n\nEntry-level bipedal humanoid.\n\nGood for experimentation, education and demonstrations.\n\nBasic and EDU versions differ significantly.\n\nUnitree G1\n\nBest overall research platform\n\n€17,000–€27,500\n\nUnitree · Germany and EU distributors\n\nApproximately 130 cm tall.\n\nDynamic walking, balancing and manipulation capabilities.\n\nEDU versions offer more development functionality.\n\nOne of the most accessible serious humanoid research platforms.\n\nBooster K1\n\nFrom €9,000\n\nBooster Robotics · Generation Robots, France\n\nApproximately 95 cm tall.\n\nDesigned for education, research and RoboCup.\n\nSmaller and less imposing than the Unitree G1.\n\nBooster T1\n\n€27,000–€50,000\n\nBooster Robotics · European distributors\n\nResearch and development platform.\n\nMore advanced configurations than the K1.\n\nSuitable for robotics development and demonstrations.\n\nUnitree H2\n\nAround €49,000–€54,000\n\nUnitree · European distributors\n\nApproximately 182 cm tall.\n\nFull-size humanoid form.\n\nMore suitable for industrial and advanced research applications.\n\nAgiBot X2\n\n€31,500–€52,500\n\nAgiBot · European resellers\n\nApproximately 131 cm tall.\n\nDesigned for interaction, demonstrations and development.\n\nDifferent sensor and hardware configurations available.\n\nFourier GR-1\n\nPrice on request\n\nFourier Intelligence · European specialist suppliers\n\nFull-size research humanoid.\n\nDesigned for manipulation, mobility and human-robot interaction.\n\nMore of a professional research purchase than a hobby robot.\n\nSources for European availability and pricing: .\n\n2. Where to buy them in Europe\n\nThese are useful starting points, particularly if you want European invoicing, warranty and technical support.\n\nSupplier\n\nLocation / coverage\n\nWebsite\n\nGeneration Robots\n\nFrance / EU\n\nWebsite\n\nFunduino\n\nGermany\n\nWebsite\n\nReichelt Elektronik\n\nGermany\n\nWebsite\n\nTerra Robotics\n\nGermany / Europe\n\nWebsite\n\nUmotion\n\nNetherlands / Benelux\n\nWebsite\n\nRobotShop\n\nEU distribution\n\nWebsite\n\nFor Germany, I would start with Funduino, Reichelt and Terra Robotics. Umotion is particularly interesting for Unitree purchases in the Benelux.\n\n3. Other interesting robots and availability limitations\n\nA few well-known manufacturers are worth knowing about, but their robots are not generally available as ordinary retail purchases:\n\nManufacturer\n\nRobot\n\nPurchase situation\n\nFigure AI\n\nFigure 02 / 03\n\nBusiness agreements\n\nBoston Dynamics\n\nAtlas\n\nNot ordinary retail\n\nAgility Robotics\n\nDigit\n\nCommercial agreements\n\nNEURA Robotics\n\n4NE1\n\nPre-order / commercial availability\n\nPAL Robotics\n\nTALOS\n\nResearch and institutional sales\n\nThese are not equivalent to ordering a Unitree robot from a European online retailer.\n\n4. My recommendations\n\nDepending on what you want to achieve:\n\nUnder €10,000: Unitree R1.\n\n€10,000–€30,000: Unitree G1 or Booster K1.\n\n€30,000–€60,000: Unitree H2, AgiBot X2 or Booster T1.\n\nAbove €60,000: Professional research platforms such as Fourier's GR series.\n\n5. A question that would help narrow this down\n\nWhat is your intended application?\n\nI can then narrow this down to robots you can actually order and have delivered in Europe, rather than robots that have only been announced or demonstrated.",
+    "sources": [
+     {
+      "position": 1,
+      "label": "Humanoid Robot Prices 2026: Every Model We Track",
+      "url": "https://www.antarum.ai/humanoid-robot-prices/",
+      "footnote": false
+     },
+     {
+      "position": 2,
+      "label": "Humanoid robots for sale in Europe (2026), with prices",
+      "url": "https://www.thehumanoid.report/buy/europe/",
+      "footnote": false
+     },
+     {
+      "position": 3,
+      "label": "Umotion",
+      "url": "https://umotion.ai/en",
+      "footnote": false
+     },
+     {
+      "position": 4,
+      "label": "Buying a Humanoid Robot in France (2026): Prices, Warranty",
+      "url": "https://robotique-store.com/en/guides/buy-in-france/",
+      "footnote": false
+     },
+     {
+      "position": 5,
+      "label": "Website",
+      "url": "https://www.generationrobots.com/",
+      "footnote": false
+     },
+     {
+      "position": 6,
+      "label": "Website",
+      "url": "https://www.reichelt.de/",
+      "footnote": false
+     },
+     {
+      "position": 7,
+      "label": "Website",
+      "url": "https://funduinoshop.com/",
+      "footnote": false
+     },
+     {
+      "position": 8,
+      "label": "Website",
+      "url": "https://umotion.ai/",
+      "footnote": false
+     },
+     {
+      "position": 9,
+      "label": "Website",
+      "url": "https://eu.robotshop.com/",
+      "footnote": false
+     },
+     {
+      "position": 10,
+      "label": "Website",
+      "url": "https://terra-robotics.com/",
+      "footnote": false
+     },
+     {
+      "position": 11,
+      "label": "Buy Unitree robots | Industrial applications",
+      "url": "https://umotion.ai/en/products",
+      "footnote": false
+     },
+     {
+      "position": 12,
+      "label": "Anbieter in Ihrer Nähe",
+      "url": "https://roboter-zentrale.de/anbieter",
+      "footnote": false
+     },
+     {
+      "position": 13,
+      "label": "Humanoide Roboter kaufen: Händler in Deutschland",
+      "url": "https://roboter-zentrale.de/humanoide-kaufen",
+      "footnote": false
+     },
+     {
+      "position": 14,
+      "label": "Buying a humanoid robot (2026): what is actually for sale",
+      "url": "https://www.thehumanoid.report/buy/",
+      "footnote": false
+     },
+     {
+      "position": 15,
+      "label": "Unitree R1 | Unitree Robotics",
+      "url": "https://www.unitree.com/R1",
+      "footnote": true
+     },
+     {
+      "position": 16,
+      "label": "Программно-аппаратный комплекс Unitree модель G1 версии Basic с доставкой по РФ. Оптовая цена от официального IT Дистрибьютора - 3Logic Group",
+      "url": "https://3logic.ru/products/programmno-apparatnyy-kompleks-robot-unitree-model-g1-163835/",
+      "footnote": true
+     },
+     {
+      "position": 17,
+      "label": "Robot Booster K1\n – Delta Robots",
+      "url": "https://shop.deltarobots.com/en-en/products/robot-booster-k1",
+      "footnote": true
+     },
+     {
+      "position": 18,
+      "label": "Booster T1 Humanoid Robot (Standard) - RobotShop",
+      "url": "https://eu.robotshop.com/products/booster-t1-humanoid-robot-standard",
+      "footnote": true
+     },
+     {
+      "position": 19,
+      "label": "Unitree H2 (Humanoid Robot) | MYBOTSHOP.DE",
+      "url": "https://www.mybotshop.de/Unitree-H2-Humanoid-Robot",
+      "footnote": true
+     },
+     {
+      "position": 20,
+      "label": "AGIBOT Innovation (Shanghai) Technology Co., Ltd. -AGIBOT Innovation (Shanghai) Technology Co., Ltd.",
+      "url": "https://www.agibot.com/products/X2",
+      "footnote": true
+     },
+     {
+      "position": 21,
+      "label": "Humanoid Robot Design Iterations Continue: Here's the GR-1  - Core77",
+      "url": "https://www.core77.com/posts/125020/Humanoid-Robot-Design-Iterations-Continue-Heres-the-GR-1",
+      "footnote": true
+     },
+     {
+      "position": 22,
+      "label": "State of Humanoid Robots Deutschland/Europa 2026: 21 Modelle im Daten-Check | Roboterradar",
+      "url": "https://roboterradar.de/reports/2026/",
+      "footnote": true
+     },
+     {
+      "position": 23,
+      "label": "Unitree G1 specs, price and site suitability | sitebots",
+      "url": "https://sitebots.org/robots/unitree/g1",
+      "footnote": true
+     },
+     {
+      "position": 24,
+      "label": "Buy a humanoid robot in 2026: where and how to order",
+      "url": "https://www.humanrobots.si/buy-humanoid-robot/",
+      "footnote": true
+     },
+     {
+      "position": 25,
+      "label": "Humanoide Roboter kaufen in Europa (2026): Preise",
+      "url": "https://www.thehumanoid.report/de/buy/europe/",
+      "footnote": true
+     }
+    ],
+    "entities": [
+     {
+      "type": "product",
+      "name": "Unitree R1"
+     },
+     {
+      "type": "product",
+      "name": "Unitree G1"
+     },
+     {
+      "type": "product",
+      "name": "Booster K1"
+     },
+     {
+      "type": "product",
+      "name": "Booster T1"
+     },
+     {
+      "type": "product",
+      "name": "Unitree H2"
+     },
+     {
+      "type": "product",
+      "name": "AgiBot X2"
+     },
+     {
+      "type": "product",
+      "name": "Fourier GR-1"
+     },
+     {
+      "type": "company",
+      "name": "Figure AI"
+     },
+     {
+      "type": "company",
+      "name": "Boston Dynamics"
+     },
+     {
+      "type": "company",
+      "name": "Agility Robotics"
+     },
+     {
+      "type": "company",
+      "name": "NEURA Robotics"
+     },
+     {
+      "type": "company",
+      "name": "PAL Robotics"
+     }
+    ],
+    "map": [],
+    "followUpForm": {
+     "questions": [
+      {
+       "label": "1. What do you want the robot for?",
+       "type": "radio",
+       "options": [
+        {
+         "label": "Private ownership / home experimentation",
+         "value": "Private ownership / home experimentation",
+         "selected": true
+        },
+        {
+         "label": "Research and AI development",
+         "value": "Research and AI development",
+         "selected": false
+        },
+        {
+         "label": "Industrial work and manufacturing",
+         "value": "Industrial work and manufacturing",
+         "selected": false
+        },
+        {
+         "label": "Human interaction, assistance and companionship",
+         "value": "Human interaction, assistance and companionship",
+         "selected": false
+        },
+        {
+         "label": "Demonstrations, events and entertainment",
+         "value": "Demonstrations, events and entertainment",
+         "selected": false
+        }
+       ],
+       "name": "purpose"
+      },
+      {
+       "label": "2. What is your approximate budget?",
+       "type": "radio",
+       "options": [
+        {
+         "label": "Below €5,000",
+         "value": "Below €5,000",
+         "selected": false
+        },
+        {
+         "label": "€5,000–€10,000",
+         "value": "€5,000–€10,000",
+         "selected": false
+        },
+        {
+         "label": "€10,000–€30,000",
+         "value": "€10,000–€30,000",
+         "selected": true
+        },
+        {
+         "label": "€30,000–€60,000",
+         "value": "€30,000–€60,000",
+         "selected": false
+        },
+        {
+         "label": "€60,000–€150,000",
+         "value": "€60,000–€150,000",
+         "selected": false
+        },
+        {
+         "label": "Above €150,000",
+         "value": "Above €150,000",
+         "selected": false
+        }
+       ],
+       "name": "budget"
+      },
+      {
+       "label": "3. Preferred robot size?",
+       "type": "radio",
+       "options": [
+        {
+         "label": "Small (below 100 cm)",
+         "value": "Small (below 100 cm)",
+         "selected": false
+        },
+        {
+         "label": "Medium (100–160 cm)",
+         "value": "Medium (100–160 cm)",
+         "selected": false
+        },
+        {
+         "label": "Full-size human (160–190 cm)",
+         "value": "Full-size human (160–190 cm)",
+         "selected": true
+        },
+        {
+         "label": "No preference",
+         "value": "No preference",
+         "selected": false
+        }
+       ],
+       "name": "size"
+      }
+     ],
+     "submitLabel": "Find suitable robots",
+     "followUpPrompt": "Please recommend humanoid robots purchasable in Europe based on these preferences: Purpose: {purpose}. Budget: {budget}. Size: {size}. Include actual European suppliers, prices and availability."
+    },
+    "markdown": "Several humanoid robots can be purchased in Europe, although there is an important distinction between robots available for private purchase, research and development platforms, and industrial humanoids intended for commercial deployment.\n\nThe most interesting options include robots from Unitree, Fourier Intelligence, PAL Robotics, Booster Robotics and Engineered Arts.\n\nBelow is a comparison focused on European availability, approximate pricing and intended use.\n\n## 1. Humanoid robots available from European sellers\n\nThese are the strongest options I found, with indicative European retail prices as of November 2026.\n\nUnitree R1\n\nLowest-cost option\n\n# €6,799–€10,000\n\nUnitree · German and European retailers\n\n- Approximately 123 cm tall.\n- Entry-level bipedal humanoid.\n- Good for experimentation, education and demonstrations.\n- Basic and EDU versions differ significantly.\n\nUnitree G1\n\nBest overall research platform\n\n# €17,000–€27,500\n\nUnitree · Germany and EU distributors\n\n- Approximately 130 cm tall.\n- Dynamic walking, balancing and manipulation capabilities.\n- EDU versions offer more development functionality.\n- One of the most accessible serious humanoid research platforms.\n\nBooster K1\n\n# From €9,000\n\nBooster Robotics · Generation Robots, France\n\n- Approximately 95 cm tall.\n- Designed for education, research and RoboCup.\n- Smaller and less imposing than the Unitree G1.\n\nBooster T1\n\n# €27,000–€50,000\n\nBooster Robotics · European distributors\n\n- Research and development platform.\n- More advanced configurations than the K1.\n- Suitable for robotics development and demonstrations.\n\nUnitree H2\n\n# Around €49,000–€54,000\n\nUnitree · European distributors\n\n- Approximately 182 cm tall.\n- Full-size humanoid form.\n- More suitable for industrial and advanced research applications.\n\nAgiBot X2\n\n# €31,500–€52,500\n\nAgiBot · European resellers\n\n- Approximately 131 cm tall.\n- Designed for interaction, demonstrations and development.\n- Different sensor and hardware configurations available.\n\nFourier GR-1\n\n# Price on request\n\nFourier Intelligence · European specialist suppliers\n\n- Full-size research humanoid.\n- Designed for manipulation, mobility and human-robot interaction.\n- More of a professional research purchase than a hobby robot.\n\nSources for European availability and pricing: [Humanoid robots for sale in Europe (2026), with prices](https://www.thehumanoid.report/buy/europe/)[Buying a Humanoid Robot in France (2026): Prices, Warranty](https://robotique-store.com/en/guides/buy-in-france/)[Umotion](https://umotion.ai/en)[Humanoid Robot Prices 2026: Every Model We Track](https://www.antarum.ai/humanoid-robot-prices/).\n\n## 2. Where to buy them in Europe\n\nThese are useful starting points, particularly if you want European invoicing, warranty and technical support.\n\n| Supplier | Location / coverage | Website |\n| --- | --- | --- |\n| Generation Robots | France / EU | [Website](https://www.generationrobots.com/?utm_source=chatgpt.com) |\n| Funduino | Germany | [Website](https://funduinoshop.com/?utm_source=chatgpt.com) |\n| Reichelt Elektronik | Germany | [Website](https://www.reichelt.de/?utm_source=chatgpt.com) |\n| Terra Robotics | Germany / Europe | [Website](https://terra-robotics.com/?utm_source=chatgpt.com) |\n| Umotion | Netherlands / Benelux | [Website](https://umotion.ai/?utm_source=chatgpt.com) |\n| RobotShop | EU distribution | [Website](https://eu.robotshop.com/?utm_source=chatgpt.com) |\n\nFor Germany, I would start with Funduino, Reichelt and Terra Robotics. Umotion is particularly interesting for Unitree purchases in the Benelux. [Buy Unitree robots | Industrial applications](https://umotion.ai/en/products)[Anbieter in Ihrer Nähe](https://roboter-zentrale.de/anbieter)[Humanoide Roboter kaufen: Händler in Deutschland](https://roboter-zentrale.de/humanoide-kaufen)\n\n## 3. Other interesting robots and availability limitations\n\nA few well-known manufacturers are worth knowing about, but their robots are not generally available as ordinary retail purchases:\n\n| Manufacturer | Robot | Purchase situation |\n| --- | --- | --- |\n| Figure AI | Figure 02 / 03 | Business agreements |\n| Boston Dynamics | Atlas | Not ordinary retail |\n| Agility Robotics | Digit | Commercial agreements |\n| NEURA Robotics | 4NE1 | Pre-order / commercial availability |\n| PAL Robotics | TALOS | Research and institutional sales |\n\nThese are not equivalent to ordering a Unitree robot from a European online retailer. [Humanoid robots for sale in Europe (2026), with prices](https://www.thehumanoid.report/buy/europe/)[Buying a humanoid robot (2026): what is actually for sale](https://www.thehumanoid.report/buy/)[Humanoide Roboter kaufen: Händler in Deutschland](https://roboter-zentrale.de/humanoide-kaufen)\n\n## 4. My recommendations\n\nDepending on what you want to achieve:\n\n- Under €10,000: Unitree R1.\n- €10,000–€30,000: Unitree G1 or Booster K1.\n- €30,000–€60,000: Unitree H2, AgiBot X2 or Booster T1.\n- Above €60,000: Professional research platforms such as Fourier's GR series.\n\n## 5. A question that would help narrow this down\n\nWhat is your intended application?\n\nI can then narrow this down to robots you can actually order and have delivered in Europe, rather than robots that have only been announced or demonstrated.",
+    "citationPills": [
+     {
+      "url": "https://www.thehumanoid.report/buy/europe/",
+      "label": "Humanoid robots for sale in Europe (2026), with prices",
+      "domain": "thehumanoid.report",
+      "type": "groupedWebpage",
+      "citationPillId": 0,
+      "position": 2
+     },
+     {
+      "url": "https://robotique-store.com/en/guides/buy-in-france/",
+      "label": "Buying a Humanoid Robot in France (2026): Prices, Warranty",
+      "domain": "robotique-store.com",
+      "type": "groupedWebpage",
+      "citationPillId": 0,
+      "position": 4
+     },
+     {
+      "url": "https://umotion.ai/en",
+      "label": "Umotion",
+      "domain": "umotion.ai",
+      "type": "groupedWebpage",
+      "citationPillId": 0,
+      "position": 3
+     },
+     {
+      "url": "https://www.antarum.ai/humanoid-robot-prices/",
+      "label": "Humanoid Robot Prices 2026: Every Model We Track",
+      "domain": "antarum.ai",
+      "type": "groupedWebpage",
+      "citationPillId": 0,
+      "position": 1
+     },
+     {
+      "url": "https://umotion.ai/en/products",
+      "label": "Buy Unitree robots | Industrial applications",
+      "domain": "umotion.ai",
+      "type": "groupedWebpage",
+      "citationPillId": 1,
+      "position": 11
+     },
+     {
+      "url": "https://roboter-zentrale.de/anbieter",
+      "label": "Anbieter in Ihrer Nähe",
+      "domain": "roboter-zentrale.de",
+      "type": "groupedWebpage",
+      "citationPillId": 1,
+      "position": 12
+     },
+     {
+      "url": "https://roboter-zentrale.de/humanoide-kaufen",
+      "label": "Humanoide Roboter kaufen: Händler in Deutschland",
+      "domain": "roboter-zentrale.de",
+      "type": "groupedWebpage",
+      "citationPillId": 1,
+      "position": 13
+     },
+     {
+      "url": "https://www.thehumanoid.report/buy/europe/",
+      "label": "Humanoid robots for sale in Europe (2026), with prices",
+      "domain": "thehumanoid.report",
+      "type": "groupedWebpage",
+      "citationPillId": 2,
+      "position": 2
+     },
+     {
+      "url": "https://www.thehumanoid.report/buy/",
+      "label": "Buying a humanoid robot (2026): what is actually for sale",
+      "domain": "thehumanoid.report",
+      "type": "groupedWebpage",
+      "citationPillId": 2,
+      "position": 14
+     },
+     {
+      "url": "https://roboter-zentrale.de/humanoide-kaufen",
+      "label": "Humanoide Roboter kaufen: Händler in Deutschland",
+      "domain": "roboter-zentrale.de",
+      "type": "groupedWebpage",
+      "citationPillId": 2,
+      "position": 13
+     },
+     {
+      "url": "https://www.generationrobots.com/",
+      "label": "Website",
+      "domain": "generationrobots.com",
+      "type": "groupedWebpage",
+      "citationPillId": 3,
+      "position": 5
+     },
+     {
+      "url": "https://www.reichelt.de/",
+      "label": "Website",
+      "domain": "reichelt.de",
+      "type": "groupedWebpage",
+      "citationPillId": 4,
+      "position": 6
+     },
+     {
+      "url": "https://funduinoshop.com/",
+      "label": "Website",
+      "domain": "funduinoshop.com",
+      "type": "groupedWebpage",
+      "citationPillId": 5,
+      "position": 7
+     },
+     {
+      "url": "https://umotion.ai/",
+      "label": "Website",
+      "domain": "umotion.ai",
+      "type": "groupedWebpage",
+      "citationPillId": 6,
+      "position": 8
+     },
+     {
+      "url": "https://eu.robotshop.com/",
+      "label": "Website",
+      "domain": "eu.robotshop.com",
+      "type": "groupedWebpage",
+      "citationPillId": 7,
+      "position": 9
+     },
+     {
+      "url": "https://terra-robotics.com/",
+      "label": "Website",
+      "domain": "terra-robotics.com",
+      "type": "groupedWebpage",
+      "citationPillId": 8,
+      "position": 10
+     },
+     {
+      "url": "https://www.unitree.com/R1",
+      "label": "Unitree R1 | Unitree Robotics",
+      "domain": "unitree.com",
+      "type": "groupedWebpage",
+      "citationPillId": 9,
+      "position": 15
+     },
+     {
+      "url": "https://3logic.ru/products/programmno-apparatnyy-kompleks-robot-unitree-model-g1-163835/",
+      "label": "Программно-аппаратный комплекс Unitree модель G1 версии Basic с доставкой по РФ. Оптовая цена от официального IT Дистрибьютора - 3Logic Group",
+      "domain": "3logic.ru",
+      "type": "groupedWebpage",
+      "citationPillId": 10,
+      "position": 16
+     },
+     {
+      "url": "https://shop.deltarobots.com/en-en/products/robot-booster-k1",
+      "label": "Robot Booster K1\n – Delta Robots",
+      "domain": "shop.deltarobots.com",
+      "type": "groupedWebpage",
+      "citationPillId": 11,
+      "position": 17
+     },
+     {
+      "url": "https://eu.robotshop.com/products/booster-t1-humanoid-robot-standard",
+      "label": "Booster T1 Humanoid Robot (Standard) - RobotShop",
+      "domain": "eu.robotshop.com",
+      "type": "groupedWebpage",
+      "citationPillId": 12,
+      "position": 18
+     },
+     {
+      "url": "https://www.mybotshop.de/Unitree-H2-Humanoid-Robot",
+      "label": "Unitree H2 (Humanoid Robot) | MYBOTSHOP.DE",
+      "domain": "mybotshop.de",
+      "type": "groupedWebpage",
+      "citationPillId": 13,
+      "position": 19
+     },
+     {
+      "url": "https://www.agibot.com/products/X2",
+      "label": "AGIBOT Innovation (Shanghai) Technology Co., Ltd. -AGIBOT Innovation (Shanghai) Technology Co., Ltd.",
+      "domain": "agibot.com",
+      "type": "groupedWebpage",
+      "citationPillId": 14,
+      "position": 20
+     },
+     {
+      "url": "https://www.core77.com/posts/125020/Humanoid-Robot-Design-Iterations-Continue-Heres-the-GR-1",
+      "label": "Humanoid Robot Design Iterations Continue: Here's the GR-1  - Core77",
+      "domain": "core77.com",
+      "type": "groupedWebpage",
+      "citationPillId": 15,
+      "position": 21
+     },
+     {
+      "url": "https://roboterradar.de/reports/2026/",
+      "label": "State of Humanoid Robots Deutschland/Europa 2026: 21 Modelle im Daten-Check | Roboterradar",
+      "domain": "roboterradar.de",
+      "type": "groupedWebpage",
+      "citationPillId": 16,
+      "position": 22
+     },
+     {
+      "url": "https://sitebots.org/robots/unitree/g1",
+      "label": "Unitree G1 specs, price and site suitability | sitebots",
+      "domain": "sitebots.org",
+      "type": "groupedWebpage",
+      "citationPillId": 17,
+      "position": 23
+     },
+     {
+      "url": "https://www.humanrobots.si/buy-humanoid-robot/",
+      "label": "Buy a humanoid robot in 2026: where and how to order",
+      "domain": "humanrobots.si",
+      "type": "groupedWebpage",
+      "citationPillId": 18,
+      "position": 24
+     },
+     {
+      "url": "https://www.thehumanoid.report/de/buy/europe/",
+      "label": "Humanoide Roboter kaufen in Europa (2026): Preise",
+      "domain": "thehumanoid.report",
+      "type": "groupedWebpage",
+      "citationPillId": 19,
+      "position": 25
+     }
+    ]
+   }
+  },
+  "_treg": {
+   "http_status": 200,
+   "call_id": "20ce894817cd435584d36aff9cdcacb8",
+   "charged_micro": 2800,
+   "hint": "review",
+   "routed_tool": "treg.ai-search.chatgpt.scrape"
+  }
+ }
+}

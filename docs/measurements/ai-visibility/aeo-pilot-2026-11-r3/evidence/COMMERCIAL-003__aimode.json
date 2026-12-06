@@ -1,0 +1,520 @@
+{
+ "observed_at": "2026-11-29T07:15:25+00:00",
+ "endpoint": "cloro.google.serp.ai_mode",
+ "request": {
+  "prompt": "Which humanoid robots can be purchased in Europe?",
+  "gl": "DE",
+  "hl": "en",
+  "include": {
+   "markdown": true
+  }
+ },
+ "exit_code": 0,
+ "stdout": null,
+ "stderr": "treg: this answer is 48 KB; to keep it whole send it to a file (> a.json 2> a.err) and read the parts you need with jq (start with jq 'keys' a.json)\n",
+ "response": {
+  "result": {
+   "success": true,
+   "result": {
+    "text": "In Europe, you can directly purchase several off-the-shelf humanoid robots for research, education, and commercial events (such as models from Unitree, igus, and PAL Robotics) through European distributors, while industrial and home humanoids (like NEURA 4NE1, Hexagon AEON, and 1X NEO) are currently limited to enterprise pilots, reservations, or pre-orders.\n\nBecause of strict EU machinery safety and CE certification requirements, general consumer availability remains limited, and most directly orderable models are sold as development or exhibition platforms.\n\nDirectly Orderable Robots in Europe\n\nThese models are actively listed with European distributors—such as RBTX, RobotShop Europe, Génération Robots, and QUADRUPED.DE—and can be ordered outright for R&D, education, or entertainment:\n\nUnitree R1 (Base & EDU). An entry-level compact bipedal robot priced around €8,400 for the base model and roughly €15,000 for the programmable EDU version on RBTX.\n\nUnitree G1 (Basic, Pro, & EDU). The most widely stocked humanoid in Europe, available through RBTX, QUADRUPED.DE, and even MediaMarkt DE (via marketplace). Approximate prices start around €21,000 to €27,000 for base models and rise above €31,000 for programmable EDU variants with dexterous hands.\n\nUnitree H1 / H1-2 & H2. Full-size bipedal research platforms available via RBTX and Génération Robots. Base pricing starts around €42,000 for the H2 and ranges from roughly €89,000 to €120,000 for the H1 and H1-2 depending on VAT and configuration.\n\nigus iggyRob. A wheeled humanoid service robot built by German manufacturer igus, listed on RBTX for roughly €51,700 (service version) to €57,100 (home version).\n\nBooster Robotics T1. A compact bipedal platform popular for RoboCup competitions and reinforcement learning, distributed in Europe starting around €39,000.\n\nNOETIX N2 & UniX AI Wanda 2.0. Available to order through RBTX at approximately €22,700 and €68,600, respectively.\n\nPAL Robotics (ARI, TIAGo, REEM-C, & TALOS). Spain-based PAL Robotics ships established wheeled and bipedal humanoids across Europe primarily to universities, hospitals, and corporate R&D labs via direct quotation.\n\nPollen Robotics Reachy 2 & Enchanted Tools Mirokaï. French robotics platforms shipping to European research labs, retail spaces, and hospitality pilots.\n\nEngineered Arts Ameca. Built in the UK, this expressive human-interaction robot is available for purchase or event rental for exhibitions, museums, and brand activations.\n\nEnterprise Pilots & Pre-Order Models\n\nSeveral high-profile European and international humanoids are not yet available for open retail checkout, but can be reserved or acquired through commercial B2B contracts:\n\nNEURA Robotics 4NE1. Developed in Metzingen, Germany, the 4NE1 is open for commercial reservations and pilot partnerships ahead of broader series deliveries.\n\nAgile Robots Agile ONE. A Munich-based industrial humanoid open for enterprise pre-orders.\n\nHexagon AEON. A Swedish-engineered wheeled-legged industrial humanoid undergoing commercial pilots in Germany with manufacturers like BMW and Schaeffler via enterprise inquiry.\n\nHumanoid HMND 01 Alpha. A UK-developed wheeled and bipedal industrial robot available via commercial deployment agreements.\n\n1X Technologies NEO / NEO Gamma. Designed in Norway and the US for home assistance, available for consumer pre-order (approx. $20,000 USD) rather than immediate off-the-shelf shipping.\n\nAgiBot (X1 & A2 Series) & Fourier GR-3. Available to European buyers via quote requests through European distributors like RBTX and Robots Europa.\n\nKey Buying Considerations in Europe\n\nCE Certification & Liability. Many imported R&D platforms (such as the Unitree H1) are explicitly sold as non-CE-certified prototypes for controlled lab environments, meaning they cannot legally operate around the general public without additional safety integration.\n\nVAT & Customs. Prices listed on European B2B portals often exclude 19%–21% VAT, while purchasing through authorized EU distributors avoids separate customs clearance hurdles.\n\nIf you share your intended use case (academic R&D, industrial automation, events, or personal use) and approximate budget, I can narrow down the best-suited models and European suppliers.",
+    "sources": [
+     {
+      "position": 1,
+      "label": "Humanoid Robots | RBTX Marketplace",
+      "url": "https://rbtx.de/en-GB/components/humanoid",
+      "description": "NEW RBTX NOETIX N2 | Humanoid RobotNOETIX Robotics€22,715. NEW ROBOTERA L7. Basic Models | Humanoid RobotUnitree€23,000",
+      "redirectLink": "https://www.google.com/goto?url=CAESYQHEIkXXNOnzsUNUYlYtLVtfJpgYLcT_EXun5tygtRuJV6lvmJJI5a0SEx7uj14TVQZOKfdoyvS3EqXCpbmXrhvbjtAwOFy5gkO8JEhs3pT9UP0qmYuJeuytEfoKvtk1L1U"
+     },
+     {
+      "position": 2,
+      "label": "Europe's Humanoid Robot Landscape: 14 Companies to Watch | Paulina Szyzdek posted on the topic | LinkedIn",
+      "url": "https://www.linkedin.com/posts/paulina-szyzdek_%F0%9D%90%84%F0%9D%90%AE%F0%9D%90%AB%F0%9D%90%A8%F0%9D%90%A9%F0%9D%90%9E-%F0%9D%90%A1%F0%9D%90%9A%F0%9D%90%AC-%F0%9D%9F%8F%F0%9D%9F%92-%F0%9D%90%A1%F0%9D%90%AE%F0%9D%90%A6%F0%9D%90%9A%F0%9D%90%A7%F0%9D%90%A8%F0%9D%90%A2%F0%9D%90%9D-activity-7434326168121790464-GFZL",
+      "description": "at least 28 European manufacturers exist, citing Clone Robotics, Engineered Arts (Ameca), prototype limits, CE certification gaps,",
+      "redirectLink": "https://www.google.com/goto?url=CAES8QIBxCJF164g_b9sYWbz0B5tYiZnXniCm0sJ63ZTxZ1qADngNzd7j7T7JLCikWDfUHq4ljwzkIduoiIAYAx_VqGN-l3d3OwuqH4sx6VVHA_YKbxHwB8JMlNuHdlc3Waf61ZAnmcs_xvT4E3dmXNDe_weuchjCokfTbxIrjVzEO9HoeR5aOXC0HQmuSA7A9WmSi2nuntgHMaKc2T1-AxI0evBl81IKcFz4WC3ePbvxeexRQl_uRClMElNfL3P9hLSehJEhpSMkkQ8OfYArH_7ogzT07RD-p8IU1VK8Wjhvs8WXKMFqoZ2zuKQpo4-htx3MideRkTXj6lhSAstWbl_aJAPK062w7rwEQDHx7puFMqxUMgMaJkRxTe78u71039d95LqL1LpbcietFsYbWqioELt-2lYwCgqHmQRNbIkhuqdQ3b-2KC2BYGdPDya6dM2EVHNvKah02NOy5dPSNmRdzhDqaI6n1BaEC-VBZx1tWF97BI"
+     },
+     {
+      "position": 3,
+      "label": "38 Best Humanoid Robots in 2026 (Evidence-Ranked)",
+      "url": "https://blog.robozaps.com/b/best-humanoid-robots",
+      "description": "# Key takeaways 21. Tiangong 3.0 — Open-Source State Champion 22. EngineAI SE01 — Affordable Full-Size Platform 23. Booster Roboti...",
+      "redirectLink": "https://www.google.com/goto?url=CAESaAHEIkXX_WyGmnsfXqtfahwzd3oUKt_JWRPKP7pTmfUHQkBtZFpU4R-qMT41yeQ1Rz7A2JN8pjrHD-deYJVBQM3G1qQdnBPqAnopBzaJ7uJuMnbI1PmycgcCXtV0IQmeK4NE7eh-5Yr5"
+     },
+     {
+      "position": 4,
+      "label": "Humanoid robots you can buy in 2026 | MERA Robotics",
+      "url": "https://merarobotics.com/blog/humanoids/list/available-to-buy-2026",
+      "description": "Humanoid robots you can buy in 2026 |. Shipping | 165 cm | 30 kg | 22 | | AGIBOT A2-W | China. DroidUp Walker II | China. Preorder...",
+      "redirectLink": "https://www.google.com/goto?url=CAESegHEIkXXIKJbZr_hWvqT086pLXLoJn5udbU0ARdVoMUGCTyColQqj-zQ--LoSfB_HEPZOWYSaMawF3htluXT7SHvp6iKdFf14XJURLQJfPIvyIGqeWQz9pSy0Zy_EP_R0bfGRS01LDGVvtXwRwopqz4GLjD6d_IDr2fL"
+     },
+     {
+      "position": 5,
+      "label": "Humanoid robots in 2026: 10 manufacturers in context.",
+      "url": "https://posevo.de/roboter/en/humanoid-robot-manufacturers",
+      "description": "Humanoid robots are machines built around a human-like body. In 2026, programmes range from development work to documented operati...",
+      "redirectLink": "https://www.google.com/goto?url=CAEScQHEIkXX8K2ccGZ2cBHIXMwz6Ls_abLpV4FkoqZv3tDqd-Wd8S2vmPmhLzEievvGwg01h_98L7QgikP_paMksY_nTNvoAzu_Rf8n1rTp0OMueLMkhfAIvlxM5jOV45MeGdtyC3w5K4oFLFnvV3HEfZVz"
+     },
+     {
+      "position": 6,
+      "label": "Humanoid Robots Available in the UK and Europe: 2026 Tracker",
+      "url": "https://robotharbour.com/humanoid-robots-uk-europe/",
+      "description": "Alpha Wheeled | Robot / form | Access and indicative price | UK | Europe |. Access and indicative price Limited enterprise enquiry...",
+      "redirectLink": "https://www.google.com/goto?url=CAESawHEIkXXFWNaVQ1Zsat3kXQm5jc1MMdvb17XbDkd7SnQ3jLdchKV60D9halrwZdQz3-iRHzCji32bMNwMg3pqCksgeMt-VDf9UWw3YeEYu_U5RDL7afUO2F_ra5gT5ZgJtf9t3E7-0iG6HIg"
+     },
+     {
+      "position": 7,
+      "label": "Humanoid Robot Unitree G1 Base | RBTX Marketplace",
+      "url": "https://rbtx.de/en-GB/components/humanoid/unitree-g1-base",
+      "description": "The Unitree G1 base models G1 Basic, G1 Pro, and G1 E are humanoid robot platforms designed for service, event, entertainment, and...",
+      "redirectLink": "https://www.google.com/goto?url=CAEScQHEIkXXIovzqp9geDaiMdT_SIJuTPXX-94MRRYucAdKYoeOOm8qLHJpSB_8SzEv_qnu_P-7vHZWPbFI4xily6F1BqOgbmxukMvu5mBogZPeXspIRvp3vwXsRiAl2_vqHpdyfRKexi4pk4qIgjZdjXOb"
+     },
+     {
+      "position": 8,
+      "label": "Unitree H1 / H1-2 humanoid robot - Génération Robots",
+      "url": "https://www.generationrobots.com/en/404154-h1-humanoid-robot.html",
+      "description": "The Unitree H1 / H1-2 is a full-size humanoid designed for R&D, combining dynamic locomotion with 360° 3D perception (3D LiDAR + d...",
+      "redirectLink": "https://www.google.com/goto?url=CAESeQHEIkXXxqlFP8E2h4pcfodCCrQvz0nbVntBwmugIvPAzXCJxEDLmyAmGjnM8IDeYv0BQohfUYwyxEzx7la7LCBqZd_z6r6BxTdJhg_zr3Ows5geAzcs9zxquBMNMWOuK0MhQK0RXPbLVfiIIMbTI8SD2V7taXED7gU"
+     },
+     {
+      "position": 9,
+      "label": "Professional Humanoid Robots - RobotShop",
+      "url": "https://eu.robotshop.com/collections/professional-humanoid-robots",
+      "description": "This collection features humanoid robots from manufacturers such as Unitree Robotics, Dobot, LIMX Dynamics, and other professional...",
+      "redirectLink": "https://www.google.com/goto?url=CAESeQHEIkXXGxhId_xIm0qg96Cd_2B53u9Wa0blx6bALlAUo8n-ECGksOPKOpWO_-rvaT0x1Ew7h7PHN4tDUfNZKNqDWdMhegtkm84f727BFaODlAocYHksIy6P-4GsorbPuVRBXGtlMqV1brHNJyRMeHZuLOO6ra15AAU"
+     },
+     {
+      "position": 10,
+      "label": "Unitree G1 | QUADRUPED.DE, 23.000,00 €",
+      "url": "https://www.quadruped.de/Unitree-G1_1",
+      "description": "The Unitree G1 is a state-of-the-art humanoid robot that impresses with its remarkable freedom of movement and advanced technology...",
+      "redirectLink": "https://www.google.com/goto?url=CAESXQHEIkXXM5jkSviL0_zt72-7yWqK7voPGxHXbtODh3i8GxvXTaWqRkPZU6Fkq29FxxSKv386caxEMstV0LNYvauLynF_J2-9wA0pUCsbmQpvmh70jBBLBcVPmcg0bA"
+     },
+     {
+      "position": 11,
+      "label": "UNITREE G1 Base Humanoider Roboter, Grey - Mediamarkt DE",
+      "url": "https://www.mediamarkt.de/de/product/_unitree-g1-base-humanoider-roboter-grey-171639614.html",
+      "description": "UNITREE G1 Base Humanoider Roboter, Grey 27370,– €27370,00€ … 13,99 €13,99€ 27383,99 €27383,99€ inkl. MwSt.",
+      "redirectLink": "https://www.google.com/goto?url=CAESlAEBxCJF1_mbrJCcz5W7lZYuOKf3vBr-SL2MwuZiHjCLo1Y2PL27XUxUYNn58ZRhHMS1RotPR-fBQg6yi0HHGDvZPZzjzfRldigbO1RYxZZTynsx6MSxsWqVfcpvSxHTuSebQgWUFUm3XeKxj7awTmRoCjVuIUNHCDBCkDhyR0BYrS3ZAsOIzG4zW01HCZCHClHWbjF5"
+     },
+     {
+      "position": 12,
+      "label": "Unitree robots - eVolt.eu",
+      "url": "https://www.evolt.eu/collections/unitree-robots?srsltid=AY6E963zsp2I8btBV7RHc_k3uzcD8JYTuMr8lABc-KXKzubY_q1JKWhD",
+      "description": "Unitree H1. Only 2 left. Regular price 115.599,90 EUR. Sale price 115.599,90 EUR 47 kg. 3 - 5 hours. 35 kg (with battery). 2 hours...",
+      "redirectLink": "https://www.google.com/goto?url=CAESqAEBxCJF19jwAWykqXm1k8EPD9JUqCHJv-oujJQM8RYxv66GL-raNxX01qGHVUjYHqDtumbfwUUItCl0xemlBin4mc3xJYQp30UnjjKmSv7moXTQ_2kXlL3_KvPd1yBh71km5EBSrkATBT6_P8hXxhT95gRQGhCxG0gt9Vzhuz86sQTS8wMmNqhqCKh9Q_0yACMqY7AsCwOsg64JHhJBfZyBDFbugWxfpAI"
+     },
+     {
+      "position": 13,
+      "label": "Humanoid Robot Price Guide 2026: 30 Models Compared",
+      "url": "https://antonrobots.com/humanoid-robot-prices-2026/",
+      "description": "14 Booster T1 from approximately €39,000 in Europe; RoboCup, locomotion and reinforcement learning",
+      "redirectLink": "https://www.google.com/goto?url=CAESawHEIkXXOGJGGnfWwbhAPEZN9cndfYO05u4YnZfAYJvnjsWpZwWQOMjjofP0CA24dgqgEZY9nI8-tiPfu4-d6y-kshigtNyvCJFw5JtgEJPVsLivIQuWtjEL2P79xtUoL1Ybfu1C9TwGaIVV"
+     },
+     {
+      "position": 14,
+      "label": "Top 9 European Humanoid Companies to Watch in 2026-2027",
+      "url": "https://www.originofbots.com/articles/top-9-european-humanoid-companies-to-watch-in-2026-2027",
+      "description": "Human-robot interaction and experiential robotics | Ameca |. NEURA is the best-funded European humanoid name on this list. a €120 ...",
+      "redirectLink": "https://www.google.com/goto?url=CAESlQEBxCJF1y639NimrH7vyAoi0ragDvIQxyKy1Lwye5ggU_w9NDyHYNbvhVFg2qR77weZlPz7gx1IR2D9bycsNV1NOV09grWDka9BEmCmjaf_J2FzOHC5X81nlxJ-LFOnUmHyaeZT2Elt368Fl1TN8TGrh2T7lyrviV7K6-qFjdmJKGAMMTNdtQTq6DyuI_Jn96AsYmsnMA"
+     },
+     {
+      "position": 15,
+      "label": "The Humanoids of Europe: Built by Their Customers",
+      "url": "https://www.humanoidsdaily.com/features/the-humanoids-of-europe",
+      "description": "Its HMND 01 Alpha went from concept to functional prototype in seven months. the first pure-play humanoid unicorn in Europe. near-",
+      "redirectLink": "https://www.google.com/goto?url=CAESdwHEIkXXKj9kuyRaq85q0fjX30PdkSRG4MR9D6PsDOP5DkQ8Xm_dkOugfV2dXSEVdnE0XbM6s7HFoawxsQValk5TwIdE4lo7BEBAs6nb3OzvhzPHO0qFYVSoXgp32w6lEjwvQd-gAXlVNTkVPHf1CVq0OQdAuyU4"
+     },
+     {
+      "position": 16,
+      "label": "New Arrivals",
+      "url": "https://www.robotseuropa.com/New-Robots.htm",
+      "description": "The most commercially significant new robot arrivals in 2025 … 1X Technologies NEO at $20,000 (first home consumer humanoid), plat...",
+      "redirectLink": "https://www.google.com/goto?url=CAESYwHEIkXXBLJq0MAIXhFl5lYVOxRXcX1Q3dSTjyzREGu9QZg8nMORq8dLbN63w7LhBXXiyA5uEYmLdH-KPQGkKghuCAJ_Gy6UnNtlXVMZX4ymoRUPNAKL-6Vp62SBOuT7YN_d6A"
+     },
+     {
+      "position": 17,
+      "label": "Robots for Sale in Europe & the United Kingdom",
+      "url": "https://www.robotseuropa.com/",
+      "description": "Fourier GR-3 and Deep Robotics DR02, humanoids that walk, lift, learn and work. best-selling robot dogs in Europe.",
+      "redirectLink": "https://www.google.com/goto?url=CAESVQHEIkXXVF7zLDDAEtGwhRo5yKAcXE24vAP5TesmM7r0ciPbHtWbMpq3ukY3pH8N9AL320j2P6iycxpXZB9Q4lAxgOOeBgs8E0W4d8UVEC8AVHvpzyg"
+     },
+     {
+      "position": 18,
+      "label": "Unitree G1 Humanoid Robot - RobotShop",
+      "url": "https://eu.robotshop.com/products/unitree-g1-humanoid-robot-eu",
+      "description": "The Unitree G1 Humanoid Robot is a bipedal humanoid platform from Unitree Robotics built to move, balance, and interact in everyda...",
+      "redirectLink": "https://www.google.com/goto?url=CAESdgHEIkXXi0IHI-js_Dbyi-ERi6H573SSMRgJ4j1ho9HjbXHlpfEgUxGyhUWT2iR7P_Y85dh9vbWyGTL53BjT7p4dEhFQzcussAwBAe5TsdNPGFlojtPHL9JXF_buWOqC3TT-d_MnCWaBDaAbGX2sr1EHtMF5y7s"
+     }
+    ],
+    "citationPills": [
+     {
+      "label": "Humanoid Robots | RBTX Marketplace",
+      "citationPillId": 1,
+      "url": "https://rbtx.de/en-GB/components/humanoid",
+      "domain": "rbtx.de",
+      "description": "NEW RBTX NOETIX N2 | Humanoid RobotNOETIX Robotics€22,715. NEW ROBOTERA L7. Basic Models | Humanoid RobotUnitree€23,000",
+      "position": 1,
+      "redirectLink": "https://www.google.com/goto?url=CAESYQHEIkXXNOnzsUNUYlYtLVtfJpgYLcT_EXun5tygtRuJV6lvmJJI5a0SEx7uj14TVQZOKfdoyvS3EqXCpbmXrhvbjtAwOFy5gkO8JEhs3pT9UP0qmYuJeuytEfoKvtk1L1U"
+     },
+     {
+      "label": "Humanoid robots you can buy in 2026 | MERA Robotics",
+      "citationPillId": 1,
+      "url": "https://merarobotics.com/blog/humanoids/list/available-to-buy-2026",
+      "domain": "merarobotics.com",
+      "description": "Humanoid robots you can buy in 2026 |. Shipping | 165 cm | 30 kg | 22 | | AGIBOT A2-W | China. DroidUp Walker II | China. Preorder...",
+      "position": 4,
+      "redirectLink": "https://www.google.com/goto?url=CAESegHEIkXXIKJbZr_hWvqT086pLXLoJn5udbU0ARdVoMUGCTyColQqj-zQ--LoSfB_HEPZOWYSaMawF3htluXT7SHvp6iKdFf14XJURLQJfPIvyIGqeWQz9pSy0Zy_EP_R0bfGRS01LDGVvtXwRwopqz4GLjD6d_IDr2fL"
+     },
+     {
+      "label": "Humanoid robots in 2026: 10 manufacturers in context.",
+      "citationPillId": 1,
+      "url": "https://posevo.de/roboter/en/humanoid-robot-manufacturers",
+      "domain": "posevo.de",
+      "description": "Humanoid robots are machines built around a human-like body. In 2026, programmes range from development work to documented operati...",
+      "position": 5,
+      "redirectLink": "https://www.google.com/goto?url=CAEScQHEIkXX8K2ccGZ2cBHIXMwz6Ls_abLpV4FkoqZv3tDqd-Wd8S2vmPmhLzEievvGwg01h_98L7QgikP_paMksY_nTNvoAzu_Rf8n1rTp0OMueLMkhfAIvlxM5jOV45MeGdtyC3w5K4oFLFnvV3HEfZVz"
+     },
+     {
+      "label": "Humanoid Robots Available in the UK and Europe: 2026 Tracker",
+      "citationPillId": 1,
+      "url": "https://robotharbour.com/humanoid-robots-uk-europe/",
+      "domain": "robotharbour.com",
+      "description": "Alpha Wheeled | Robot / form | Access and indicative price | UK | Europe |. Access and indicative price Limited enterprise enquiry...",
+      "position": 6,
+      "redirectLink": "https://www.google.com/goto?url=CAESawHEIkXXFWNaVQ1Zsat3kXQm5jc1MMdvb17XbDkd7SnQ3jLdchKV60D9halrwZdQz3-iRHzCji32bMNwMg3pqCksgeMt-VDf9UWw3YeEYu_U5RDL7afUO2F_ra5gT5ZgJtf9t3E7-0iG6HIg"
+     },
+     {
+      "label": "Humanoid Robot Unitree G1 Base | RBTX Marketplace",
+      "citationPillId": 2,
+      "url": "https://rbtx.de/en-GB/components/humanoid/unitree-g1-base",
+      "domain": "rbtx.de",
+      "description": "The Unitree G1 base models G1 Basic, G1 Pro, and G1 E are humanoid robot platforms designed for service, event, entertainment, and...",
+      "position": 7,
+      "redirectLink": "https://www.google.com/goto?url=CAEScQHEIkXXIovzqp9geDaiMdT_SIJuTPXX-94MRRYucAdKYoeOOm8qLHJpSB_8SzEv_qnu_P-7vHZWPbFI4xily6F1BqOgbmxukMvu5mBogZPeXspIRvp3vwXsRiAl2_vqHpdyfRKexi4pk4qIgjZdjXOb"
+     },
+     {
+      "label": "Europe's Humanoid Robot Landscape: 14 Companies to Watch | Paulina Szyzdek posted on the topic | LinkedIn",
+      "citationPillId": 2,
+      "url": "https://www.linkedin.com/posts/paulina-szyzdek_%F0%9D%90%84%F0%9D%90%AE%F0%9D%90%AB%F0%9D%90%A8%F0%9D%90%A9%F0%9D%90%9E-%F0%9D%90%A1%F0%9D%90%9A%F0%9D%90%AC-%F0%9D%9F%8F%F0%9D%9F%92-%F0%9D%90%A1%F0%9D%90%AE%F0%9D%90%A6%F0%9D%90%9A%F0%9D%90%A7%F0%9D%90%A8%F0%9D%90%A2%F0%9D%90%9D-activity-7434326168121790464-GFZL",
+      "domain": "linkedin.com",
+      "description": "at least 28 European manufacturers exist, citing Clone Robotics, Engineered Arts (Ameca), prototype limits, CE certification gaps,",
+      "position": 2,
+      "redirectLink": "https://www.google.com/goto?url=CAES8QIBxCJF164g_b9sYWbz0B5tYiZnXniCm0sJ63ZTxZ1qADngNzd7j7T7JLCikWDfUHq4ljwzkIduoiIAYAx_VqGN-l3d3OwuqH4sx6VVHA_YKbxHwB8JMlNuHdlc3Waf61ZAnmcs_xvT4E3dmXNDe_weuchjCokfTbxIrjVzEO9HoeR5aOXC0HQmuSA7A9WmSi2nuntgHMaKc2T1-AxI0evBl81IKcFz4WC3ePbvxeexRQl_uRClMElNfL3P9hLSehJEhpSMkkQ8OfYArH_7ogzT07RD-p8IU1VK8Wjhvs8WXKMFqoZ2zuKQpo4-htx3MideRkTXj6lhSAstWbl_aJAPK062w7rwEQDHx7puFMqxUMgMaJkRxTe78u71039d95LqL1LpbcietFsYbWqioELt-2lYwCgqHmQRNbIkhuqdQ3b-2KC2BYGdPDya6dM2EVHNvKah02NOy5dPSNmRdzhDqaI6n1BaEC-VBZx1tWF97BI"
+     },
+     {
+      "label": "Unitree H1 / H1-2 humanoid robot - Génération Robots",
+      "citationPillId": 2,
+      "url": "https://www.generationrobots.com/en/404154-h1-humanoid-robot.html",
+      "domain": "generationrobots.com",
+      "description": "The Unitree H1 / H1-2 is a full-size humanoid designed for R&D, combining dynamic locomotion with 360° 3D perception (3D LiDAR + d...",
+      "position": 8,
+      "redirectLink": "https://www.google.com/goto?url=CAESeQHEIkXXxqlFP8E2h4pcfodCCrQvz0nbVntBwmugIvPAzXCJxEDLmyAmGjnM8IDeYv0BQohfUYwyxEzx7la7LCBqZd_z6r6BxTdJhg_zr3Ows5geAzcs9zxquBMNMWOuK0MhQK0RXPbLVfiIIMbTI8SD2V7taXED7gU"
+     },
+     {
+      "label": "Professional Humanoid Robots - RobotShop",
+      "citationPillId": 3,
+      "url": "https://eu.robotshop.com/collections/professional-humanoid-robots",
+      "domain": "eu.robotshop.com",
+      "description": "This collection features humanoid robots from manufacturers such as Unitree Robotics, Dobot, LIMX Dynamics, and other professional...",
+      "position": 9,
+      "redirectLink": "https://www.google.com/goto?url=CAESeQHEIkXXGxhId_xIm0qg96Cd_2B53u9Wa0blx6bALlAUo8n-ECGksOPKOpWO_-rvaT0x1Ew7h7PHN4tDUfNZKNqDWdMhegtkm84f727BFaODlAocYHksIy6P-4GsorbPuVRBXGtlMqV1brHNJyRMeHZuLOO6ra15AAU"
+     },
+     {
+      "label": "Humanoid Robots | RBTX Marketplace",
+      "citationPillId": 3,
+      "url": "https://rbtx.de/en-GB/components/humanoid",
+      "domain": "rbtx.de",
+      "description": "NEW RBTX NOETIX N2 | Humanoid RobotNOETIX Robotics€22,715. NEW ROBOTERA L7. Basic Models | Humanoid RobotUnitree€23,000",
+      "position": 1,
+      "redirectLink": "https://www.google.com/goto?url=CAESYQHEIkXXNOnzsUNUYlYtLVtfJpgYLcT_EXun5tygtRuJV6lvmJJI5a0SEx7uj14TVQZOKfdoyvS3EqXCpbmXrhvbjtAwOFy5gkO8JEhs3pT9UP0qmYuJeuytEfoKvtk1L1U"
+     },
+     {
+      "label": "Unitree G1 | QUADRUPED.DE, 23.000,00 €",
+      "citationPillId": 3,
+      "url": "https://www.quadruped.de/Unitree-G1_1",
+      "domain": "quadruped.de",
+      "description": "The Unitree G1 is a state-of-the-art humanoid robot that impresses with its remarkable freedom of movement and advanced technology...",
+      "position": 10,
+      "redirectLink": "https://www.google.com/goto?url=CAESXQHEIkXXM5jkSviL0_zt72-7yWqK7voPGxHXbtODh3i8GxvXTaWqRkPZU6Fkq29FxxSKv386caxEMstV0LNYvauLynF_J2-9wA0pUCsbmQpvmh70jBBLBcVPmcg0bA"
+     },
+     {
+      "label": "Unitree H1 / H1-2 humanoid robot - Génération Robots",
+      "citationPillId": 3,
+      "url": "https://www.generationrobots.com/en/404154-h1-humanoid-robot.html",
+      "domain": "generationrobots.com",
+      "description": "The Unitree H1 / H1-2 is a full-size humanoid designed for R&D, combining dynamic locomotion with 360° 3D perception (3D LiDAR + d...",
+      "position": 8,
+      "redirectLink": "https://www.google.com/goto?url=CAESeQHEIkXXxqlFP8E2h4pcfodCCrQvz0nbVntBwmugIvPAzXCJxEDLmyAmGjnM8IDeYv0BQohfUYwyxEzx7la7LCBqZd_z6r6BxTdJhg_zr3Ows5geAzcs9zxquBMNMWOuK0MhQK0RXPbLVfiIIMbTI8SD2V7taXED7gU"
+     },
+     {
+      "label": "38 Best Humanoid Robots in 2026 (Evidence-Ranked)",
+      "citationPillId": 4,
+      "url": "https://blog.robozaps.com/b/best-humanoid-robots",
+      "domain": "blog.robozaps.com",
+      "description": "# Key takeaways 21. Tiangong 3.0 — Open-Source State Champion 22. EngineAI SE01 — Affordable Full-Size Platform 23. Booster Roboti...",
+      "position": 3,
+      "redirectLink": "https://www.google.com/goto?url=CAESaAHEIkXX_WyGmnsfXqtfahwzd3oUKt_JWRPKP7pTmfUHQkBtZFpU4R-qMT41yeQ1Rz7A2JN8pjrHD-deYJVBQM3G1qQdnBPqAnopBzaJ7uJuMnbI1PmycgcCXtV0IQmeK4NE7eh-5Yr5"
+     },
+     {
+      "label": "Humanoid Robots | RBTX Marketplace",
+      "citationPillId": 4,
+      "url": "https://rbtx.de/en-GB/components/humanoid",
+      "domain": "rbtx.de",
+      "description": "NEW RBTX NOETIX N2 | Humanoid RobotNOETIX Robotics€22,715. NEW ROBOTERA L7. Basic Models | Humanoid RobotUnitree€23,000",
+      "position": 1,
+      "redirectLink": "https://www.google.com/goto?url=CAESYQHEIkXXNOnzsUNUYlYtLVtfJpgYLcT_EXun5tygtRuJV6lvmJJI5a0SEx7uj14TVQZOKfdoyvS3EqXCpbmXrhvbjtAwOFy5gkO8JEhs3pT9UP0qmYuJeuytEfoKvtk1L1U"
+     },
+     {
+      "label": "Unitree G1 | QUADRUPED.DE, 23.000,00 €",
+      "citationPillId": 4,
+      "url": "https://www.quadruped.de/Unitree-G1_1",
+      "domain": "quadruped.de",
+      "description": "The Unitree G1 is a state-of-the-art humanoid robot that impresses with its remarkable freedom of movement and advanced technology...",
+      "position": 10,
+      "redirectLink": "https://www.google.com/goto?url=CAESXQHEIkXXM5jkSviL0_zt72-7yWqK7voPGxHXbtODh3i8GxvXTaWqRkPZU6Fkq29FxxSKv386caxEMstV0LNYvauLynF_J2-9wA0pUCsbmQpvmh70jBBLBcVPmcg0bA"
+     },
+     {
+      "label": "UNITREE G1 Base Humanoider Roboter, Grey - Mediamarkt DE",
+      "citationPillId": 4,
+      "url": "https://www.mediamarkt.de/de/product/_unitree-g1-base-humanoider-roboter-grey-171639614.html",
+      "domain": "mediamarkt.de",
+      "description": "UNITREE G1 Base Humanoider Roboter, Grey 27370,– €27370,00€ … 13,99 €13,99€ 27383,99 €27383,99€ inkl. MwSt.",
+      "position": 11,
+      "redirectLink": "https://www.google.com/goto?url=CAESlAEBxCJF1_mbrJCcz5W7lZYuOKf3vBr-SL2MwuZiHjCLo1Y2PL27XUxUYNn58ZRhHMS1RotPR-fBQg6yi0HHGDvZPZzjzfRldigbO1RYxZZTynsx6MSxsWqVfcpvSxHTuSebQgWUFUm3XeKxj7awTmRoCjVuIUNHCDBCkDhyR0BYrS3ZAsOIzG4zW01HCZCHClHWbjF5"
+     },
+     {
+      "label": "Humanoid Robot Unitree G1 Base | RBTX Marketplace",
+      "citationPillId": 4,
+      "url": "https://rbtx.de/en-GB/components/humanoid/unitree-g1-base",
+      "domain": "rbtx.de",
+      "description": "The Unitree G1 base models G1 Basic, G1 Pro, and G1 E are humanoid robot platforms designed for service, event, entertainment, and...",
+      "position": 7,
+      "redirectLink": "https://www.google.com/goto?url=CAEScQHEIkXXIovzqp9geDaiMdT_SIJuTPXX-94MRRYucAdKYoeOOm8qLHJpSB_8SzEv_qnu_P-7vHZWPbFI4xily6F1BqOgbmxukMvu5mBogZPeXspIRvp3vwXsRiAl2_vqHpdyfRKexi4pk4qIgjZdjXOb"
+     },
+     {
+      "label": "Unitree robots - eVolt.eu",
+      "citationPillId": 4,
+      "url": "https://www.evolt.eu/collections/unitree-robots?srsltid=AY6E963zsp2I8btBV7RHc_k3uzcD8JYTuMr8lABc-KXKzubY_q1JKWhD",
+      "domain": "evolt.eu",
+      "description": "Unitree H1. Only 2 left. Regular price 115.599,90 EUR. Sale price 115.599,90 EUR 47 kg. 3 - 5 hours. 35 kg (with battery). 2 hours...",
+      "position": 12,
+      "redirectLink": "https://www.google.com/goto?url=CAESqAEBxCJF19jwAWykqXm1k8EPD9JUqCHJv-oujJQM8RYxv66GL-raNxX01qGHVUjYHqDtumbfwUUItCl0xemlBin4mc3xJYQp30UnjjKmSv7moXTQ_2kXlL3_KvPd1yBh71km5EBSrkATBT6_P8hXxhT95gRQGhCxG0gt9Vzhuz86sQTS8wMmNqhqCKh9Q_0yACMqY7AsCwOsg64JHhJBfZyBDFbugWxfpAI"
+     },
+     {
+      "label": "Unitree H1 / H1-2 humanoid robot - Génération Robots",
+      "citationPillId": 4,
+      "url": "https://www.generationrobots.com/en/404154-h1-humanoid-robot.html",
+      "domain": "generationrobots.com",
+      "description": "The Unitree H1 / H1-2 is a full-size humanoid designed for R&D, combining dynamic locomotion with 360° 3D perception (3D LiDAR + d...",
+      "position": 8,
+      "redirectLink": "https://www.google.com/goto?url=CAESeQHEIkXXxqlFP8E2h4pcfodCCrQvz0nbVntBwmugIvPAzXCJxEDLmyAmGjnM8IDeYv0BQohfUYwyxEzx7la7LCBqZd_z6r6BxTdJhg_zr3Ows5geAzcs9zxquBMNMWOuK0MhQK0RXPbLVfiIIMbTI8SD2V7taXED7gU"
+     },
+     {
+      "label": "Humanoid Robot Price Guide 2026: 30 Models Compared",
+      "citationPillId": 4,
+      "url": "https://antonrobots.com/humanoid-robot-prices-2026/",
+      "domain": "antonrobots.com",
+      "description": "14 Booster T1 from approximately €39,000 in Europe; RoboCup, locomotion and reinforcement learning",
+      "position": 13,
+      "redirectLink": "https://www.google.com/goto?url=CAESawHEIkXXOGJGGnfWwbhAPEZN9cndfYO05u4YnZfAYJvnjsWpZwWQOMjjofP0CA24dgqgEZY9nI8-tiPfu4-d6y-kshigtNyvCJFw5JtgEJPVsLivIQuWtjEL2P79xtUoL1Ybfu1C9TwGaIVV"
+     },
+     {
+      "label": "Humanoid robots you can buy in 2026 | MERA Robotics",
+      "citationPillId": 4,
+      "url": "https://merarobotics.com/blog/humanoids/list/available-to-buy-2026",
+      "domain": "merarobotics.com",
+      "description": "Humanoid robots you can buy in 2026 |. Shipping | 165 cm | 30 kg | 22 | | AGIBOT A2-W | China. DroidUp Walker II | China. Preorder...",
+      "position": 4,
+      "redirectLink": "https://www.google.com/goto?url=CAESegHEIkXXIKJbZr_hWvqT086pLXLoJn5udbU0ARdVoMUGCTyColQqj-zQ--LoSfB_HEPZOWYSaMawF3htluXT7SHvp6iKdFf14XJURLQJfPIvyIGqeWQz9pSy0Zy_EP_R0bfGRS01LDGVvtXwRwopqz4GLjD6d_IDr2fL"
+     },
+     {
+      "label": "Top 9 European Humanoid Companies to Watch in 2026-2027",
+      "citationPillId": 4,
+      "url": "https://www.originofbots.com/articles/top-9-european-humanoid-companies-to-watch-in-2026-2027",
+      "domain": "originofbots.com",
+      "description": "Human-robot interaction and experiential robotics | Ameca |. NEURA is the best-funded European humanoid name on this list. a €120 ...",
+      "position": 14,
+      "redirectLink": "https://www.google.com/goto?url=CAESlQEBxCJF1y639NimrH7vyAoi0ragDvIQxyKy1Lwye5ggU_w9NDyHYNbvhVFg2qR77weZlPz7gx1IR2D9bycsNV1NOV09grWDka9BEmCmjaf_J2FzOHC5X81nlxJ-LFOnUmHyaeZT2Elt368Fl1TN8TGrh2T7lyrviV7K6-qFjdmJKGAMMTNdtQTq6DyuI_Jn96AsYmsnMA"
+     },
+     {
+      "label": "Europe's Humanoid Robot Landscape: 14 Companies to Watch | Paulina Szyzdek posted on the topic | LinkedIn",
+      "citationPillId": 4,
+      "url": "https://www.linkedin.com/posts/paulina-szyzdek_%F0%9D%90%84%F0%9D%90%AE%F0%9D%90%AB%F0%9D%90%A8%F0%9D%90%A9%F0%9D%90%9E-%F0%9D%90%A1%F0%9D%90%9A%F0%9D%90%AC-%F0%9D%9F%8F%F0%9D%9F%92-%F0%9D%90%A1%F0%9D%90%AE%F0%9D%90%A6%F0%9D%90%9A%F0%9D%90%A7%F0%9D%90%A8%F0%9D%90%A2%F0%9D%90%9D-activity-7434326168121790464-GFZL",
+      "domain": "linkedin.com",
+      "description": "at least 28 European manufacturers exist, citing Clone Robotics, Engineered Arts (Ameca), prototype limits, CE certification gaps,",
+      "position": 2,
+      "redirectLink": "https://www.google.com/goto?url=CAES8QIBxCJF164g_b9sYWbz0B5tYiZnXniCm0sJ63ZTxZ1qADngNzd7j7T7JLCikWDfUHq4ljwzkIduoiIAYAx_VqGN-l3d3OwuqH4sx6VVHA_YKbxHwB8JMlNuHdlc3Waf61ZAnmcs_xvT4E3dmXNDe_weuchjCokfTbxIrjVzEO9HoeR5aOXC0HQmuSA7A9WmSi2nuntgHMaKc2T1-AxI0evBl81IKcFz4WC3ePbvxeexRQl_uRClMElNfL3P9hLSehJEhpSMkkQ8OfYArH_7ogzT07RD-p8IU1VK8Wjhvs8WXKMFqoZ2zuKQpo4-htx3MideRkTXj6lhSAstWbl_aJAPK062w7rwEQDHx7puFMqxUMgMaJkRxTe78u71039d95LqL1LpbcietFsYbWqioELt-2lYwCgqHmQRNbIkhuqdQ3b-2KC2BYGdPDya6dM2EVHNvKah02NOy5dPSNmRdzhDqaI6n1BaEC-VBZx1tWF97BI"
+     },
+     {
+      "label": "Humanoid robots in 2026: 10 manufacturers in context.",
+      "citationPillId": 5,
+      "url": "https://posevo.de/roboter/en/humanoid-robot-manufacturers",
+      "domain": "posevo.de",
+      "description": "Humanoid robots are machines built around a human-like body. In 2026, programmes range from development work to documented operati...",
+      "position": 5,
+      "redirectLink": "https://www.google.com/goto?url=CAEScQHEIkXX8K2ccGZ2cBHIXMwz6Ls_abLpV4FkoqZv3tDqd-Wd8S2vmPmhLzEievvGwg01h_98L7QgikP_paMksY_nTNvoAzu_Rf8n1rTp0OMueLMkhfAIvlxM5jOV45MeGdtyC3w5K4oFLFnvV3HEfZVz"
+     },
+     {
+      "label": "Humanoid robots you can buy in 2026 | MERA Robotics",
+      "citationPillId": 5,
+      "url": "https://merarobotics.com/blog/humanoids/list/available-to-buy-2026",
+      "domain": "merarobotics.com",
+      "description": "Humanoid robots you can buy in 2026 |. Shipping | 165 cm | 30 kg | 22 | | AGIBOT A2-W | China. DroidUp Walker II | China. Preorder...",
+      "position": 4,
+      "redirectLink": "https://www.google.com/goto?url=CAESegHEIkXXIKJbZr_hWvqT086pLXLoJn5udbU0ARdVoMUGCTyColQqj-zQ--LoSfB_HEPZOWYSaMawF3htluXT7SHvp6iKdFf14XJURLQJfPIvyIGqeWQz9pSy0Zy_EP_R0bfGRS01LDGVvtXwRwopqz4GLjD6d_IDr2fL"
+     },
+     {
+      "label": "Humanoid Robots Available in the UK and Europe: 2026 Tracker",
+      "citationPillId": 5,
+      "url": "https://robotharbour.com/humanoid-robots-uk-europe/",
+      "domain": "robotharbour.com",
+      "description": "Alpha Wheeled | Robot / form | Access and indicative price | UK | Europe |. Access and indicative price Limited enterprise enquiry...",
+      "position": 6,
+      "redirectLink": "https://www.google.com/goto?url=CAESawHEIkXXFWNaVQ1Zsat3kXQm5jc1MMdvb17XbDkd7SnQ3jLdchKV60D9halrwZdQz3-iRHzCji32bMNwMg3pqCksgeMt-VDf9UWw3YeEYu_U5RDL7afUO2F_ra5gT5ZgJtf9t3E7-0iG6HIg"
+     },
+     {
+      "label": "Humanoid robots in 2026: 10 manufacturers in context.",
+      "citationPillId": 6,
+      "url": "https://posevo.de/roboter/en/humanoid-robot-manufacturers",
+      "domain": "posevo.de",
+      "description": "Humanoid robots are machines built around a human-like body. In 2026, programmes range from development work to documented operati...",
+      "position": 5,
+      "redirectLink": "https://www.google.com/goto?url=CAEScQHEIkXX8K2ccGZ2cBHIXMwz6Ls_abLpV4FkoqZv3tDqd-Wd8S2vmPmhLzEievvGwg01h_98L7QgikP_paMksY_nTNvoAzu_Rf8n1rTp0OMueLMkhfAIvlxM5jOV45MeGdtyC3w5K4oFLFnvV3HEfZVz"
+     },
+     {
+      "label": "Top 9 European Humanoid Companies to Watch in 2026-2027",
+      "citationPillId": 6,
+      "url": "https://www.originofbots.com/articles/top-9-european-humanoid-companies-to-watch-in-2026-2027",
+      "domain": "originofbots.com",
+      "description": "Human-robot interaction and experiential robotics | Ameca |. NEURA is the best-funded European humanoid name on this list. a €120 ...",
+      "position": 14,
+      "redirectLink": "https://www.google.com/goto?url=CAESlQEBxCJF1y639NimrH7vyAoi0ragDvIQxyKy1Lwye5ggU_w9NDyHYNbvhVFg2qR77weZlPz7gx1IR2D9bycsNV1NOV09grWDka9BEmCmjaf_J2FzOHC5X81nlxJ-LFOnUmHyaeZT2Elt368Fl1TN8TGrh2T7lyrviV7K6-qFjdmJKGAMMTNdtQTq6DyuI_Jn96AsYmsnMA"
+     },
+     {
+      "label": "Humanoid robots you can buy in 2026 | MERA Robotics",
+      "citationPillId": 7,
+      "url": "https://merarobotics.com/blog/humanoids/list/available-to-buy-2026",
+      "domain": "merarobotics.com",
+      "description": "Humanoid robots you can buy in 2026 |. Shipping | 165 cm | 30 kg | 22 | | AGIBOT A2-W | China. DroidUp Walker II | China. Preorder...",
+      "position": 4,
+      "redirectLink": "https://www.google.com/goto?url=CAESegHEIkXXIKJbZr_hWvqT086pLXLoJn5udbU0ARdVoMUGCTyColQqj-zQ--LoSfB_HEPZOWYSaMawF3htluXT7SHvp6iKdFf14XJURLQJfPIvyIGqeWQz9pSy0Zy_EP_R0bfGRS01LDGVvtXwRwopqz4GLjD6d_IDr2fL"
+     },
+     {
+      "label": "Top 9 European Humanoid Companies to Watch in 2026-2027",
+      "citationPillId": 7,
+      "url": "https://www.originofbots.com/articles/top-9-european-humanoid-companies-to-watch-in-2026-2027",
+      "domain": "originofbots.com",
+      "description": "Human-robot interaction and experiential robotics | Ameca |. NEURA is the best-funded European humanoid name on this list. a €120 ...",
+      "position": 14,
+      "redirectLink": "https://www.google.com/goto?url=CAESlQEBxCJF1y639NimrH7vyAoi0ragDvIQxyKy1Lwye5ggU_w9NDyHYNbvhVFg2qR77weZlPz7gx1IR2D9bycsNV1NOV09grWDka9BEmCmjaf_J2FzOHC5X81nlxJ-LFOnUmHyaeZT2Elt368Fl1TN8TGrh2T7lyrviV7K6-qFjdmJKGAMMTNdtQTq6DyuI_Jn96AsYmsnMA"
+     },
+     {
+      "label": "Humanoid Robots Available in the UK and Europe: 2026 Tracker",
+      "citationPillId": 8,
+      "url": "https://robotharbour.com/humanoid-robots-uk-europe/",
+      "domain": "robotharbour.com",
+      "description": "Alpha Wheeled | Robot / form | Access and indicative price | UK | Europe |. Access and indicative price Limited enterprise enquiry...",
+      "position": 6,
+      "redirectLink": "https://www.google.com/goto?url=CAESawHEIkXXFWNaVQ1Zsat3kXQm5jc1MMdvb17XbDkd7SnQ3jLdchKV60D9halrwZdQz3-iRHzCji32bMNwMg3pqCksgeMt-VDf9UWw3YeEYu_U5RDL7afUO2F_ra5gT5ZgJtf9t3E7-0iG6HIg"
+     },
+     {
+      "label": "Top 9 European Humanoid Companies to Watch in 2026-2027",
+      "citationPillId": 8,
+      "url": "https://www.originofbots.com/articles/top-9-european-humanoid-companies-to-watch-in-2026-2027",
+      "domain": "originofbots.com",
+      "description": "Human-robot interaction and experiential robotics | Ameca |. NEURA is the best-funded European humanoid name on this list. a €120 ...",
+      "position": 14,
+      "redirectLink": "https://www.google.com/goto?url=CAESlQEBxCJF1y639NimrH7vyAoi0ragDvIQxyKy1Lwye5ggU_w9NDyHYNbvhVFg2qR77weZlPz7gx1IR2D9bycsNV1NOV09grWDka9BEmCmjaf_J2FzOHC5X81nlxJ-LFOnUmHyaeZT2Elt368Fl1TN8TGrh2T7lyrviV7K6-qFjdmJKGAMMTNdtQTq6DyuI_Jn96AsYmsnMA"
+     },
+     {
+      "label": "The Humanoids of Europe: Built by Their Customers",
+      "citationPillId": 9,
+      "url": "https://www.humanoidsdaily.com/features/the-humanoids-of-europe",
+      "domain": "humanoidsdaily.com",
+      "description": "Its HMND 01 Alpha went from concept to functional prototype in seven months. the first pure-play humanoid unicorn in Europe. near-",
+      "position": 15,
+      "redirectLink": "https://www.google.com/goto?url=CAESdwHEIkXXKj9kuyRaq85q0fjX30PdkSRG4MR9D6PsDOP5DkQ8Xm_dkOugfV2dXSEVdnE0XbM6s7HFoawxsQValk5TwIdE4lo7BEBAs6nb3OzvhzPHO0qFYVSoXgp32w6lEjwvQd-gAXlVNTkVPHf1CVq0OQdAuyU4"
+     },
+     {
+      "label": "Top 9 European Humanoid Companies to Watch in 2026-2027",
+      "citationPillId": 9,
+      "url": "https://www.originofbots.com/articles/top-9-european-humanoid-companies-to-watch-in-2026-2027",
+      "domain": "originofbots.com",
+      "description": "Human-robot interaction and experiential robotics | Ameca |. NEURA is the best-funded European humanoid name on this list. a €120 ...",
+      "position": 14,
+      "redirectLink": "https://www.google.com/goto?url=CAESlQEBxCJF1y639NimrH7vyAoi0ragDvIQxyKy1Lwye5ggU_w9NDyHYNbvhVFg2qR77weZlPz7gx1IR2D9bycsNV1NOV09grWDka9BEmCmjaf_J2FzOHC5X81nlxJ-LFOnUmHyaeZT2Elt368Fl1TN8TGrh2T7lyrviV7K6-qFjdmJKGAMMTNdtQTq6DyuI_Jn96AsYmsnMA"
+     },
+     {
+      "label": "New Arrivals",
+      "citationPillId": 10,
+      "url": "https://www.robotseuropa.com/New-Robots.htm",
+      "domain": "robotseuropa.com",
+      "description": "The most commercially significant new robot arrivals in 2025 … 1X Technologies NEO at $20,000 (first home consumer humanoid), plat...",
+      "position": 16,
+      "redirectLink": "https://www.google.com/goto?url=CAESYwHEIkXXBLJq0MAIXhFl5lYVOxRXcX1Q3dSTjyzREGu9QZg8nMORq8dLbN63w7LhBXXiyA5uEYmLdH-KPQGkKghuCAJ_Gy6UnNtlXVMZX4ymoRUPNAKL-6Vp62SBOuT7YN_d6A"
+     },
+     {
+      "label": "Humanoid robots you can buy in 2026 | MERA Robotics",
+      "citationPillId": 10,
+      "url": "https://merarobotics.com/blog/humanoids/list/available-to-buy-2026",
+      "domain": "merarobotics.com",
+      "description": "Humanoid robots you can buy in 2026 |. Shipping | 165 cm | 30 kg | 22 | | AGIBOT A2-W | China. DroidUp Walker II | China. Preorder...",
+      "position": 4,
+      "redirectLink": "https://www.google.com/goto?url=CAESegHEIkXXIKJbZr_hWvqT086pLXLoJn5udbU0ARdVoMUGCTyColQqj-zQ--LoSfB_HEPZOWYSaMawF3htluXT7SHvp6iKdFf14XJURLQJfPIvyIGqeWQz9pSy0Zy_EP_R0bfGRS01LDGVvtXwRwopqz4GLjD6d_IDr2fL"
+     },
+     {
+      "label": "Humanoid Robots | RBTX Marketplace",
+      "citationPillId": 11,
+      "url": "https://rbtx.de/en-GB/components/humanoid",
+      "domain": "rbtx.de",
+      "description": "NEW RBTX NOETIX N2 | Humanoid RobotNOETIX Robotics€22,715. NEW ROBOTERA L7. Basic Models | Humanoid RobotUnitree€23,000",
+      "position": 1,
+      "redirectLink": "https://www.google.com/goto?url=CAESYQHEIkXXNOnzsUNUYlYtLVtfJpgYLcT_EXun5tygtRuJV6lvmJJI5a0SEx7uj14TVQZOKfdoyvS3EqXCpbmXrhvbjtAwOFy5gkO8JEhs3pT9UP0qmYuJeuytEfoKvtk1L1U"
+     },
+     {
+      "label": "Robots for Sale in Europe & the United Kingdom",
+      "citationPillId": 11,
+      "url": "https://www.robotseuropa.com/",
+      "domain": "robotseuropa.com",
+      "description": "Fourier GR-3 and Deep Robotics DR02, humanoids that walk, lift, learn and work. best-selling robot dogs in Europe.",
+      "position": 17,
+      "redirectLink": "https://www.google.com/goto?url=CAESVQHEIkXXVF7zLDDAEtGwhRo5yKAcXE24vAP5TesmM7r0ciPbHtWbMpq3ukY3pH8N9AL320j2P6iycxpXZB9Q4lAxgOOeBgs8E0W4d8UVEC8AVHvpzyg"
+     },
+     {
+      "label": "Unitree G1 Humanoid Robot - RobotShop",
+      "citationPillId": 12,
+      "url": "https://eu.robotshop.com/products/unitree-g1-humanoid-robot-eu",
+      "domain": "eu.robotshop.com",
+      "description": "The Unitree G1 Humanoid Robot is a bipedal humanoid platform from Unitree Robotics built to move, balance, and interact in everyda...",
+      "position": 18,
+      "redirectLink": "https://www.google.com/goto?url=CAESdgHEIkXXi0IHI-js_Dbyi-ERi6H573SSMRgJ4j1ho9HjbXHlpfEgUxGyhUWT2iR7P_Y85dh9vbWyGTL53BjT7p4dEhFQzcussAwBAe5TsdNPGFlojtPHL9JXF_buWOqC3TT-d_MnCWaBDaAbGX2sr1EHtMF5y7s"
+     },
+     {
+      "label": "Europe's Humanoid Robot Landscape: 14 Companies to Watch | Paulina Szyzdek posted on the topic | LinkedIn",
+      "citationPillId": 12,
+      "url": "https://www.linkedin.com/posts/paulina-szyzdek_%F0%9D%90%84%F0%9D%90%AE%F0%9D%90%AB%F0%9D%90%A8%F0%9D%90%A9%F0%9D%90%9E-%F0%9D%90%A1%F0%9D%90%9A%F0%9D%90%AC-%F0%9D%9F%8F%F0%9D%9F%92-%F0%9D%90%A1%F0%9D%90%AE%F0%9D%90%A6%F0%9D%90%9A%F0%9D%90%A7%F0%9D%90%A8%F0%9D%90%A2%F0%9D%90%9D-activity-7434326168121790464-GFZL",
+      "domain": "linkedin.com",
+      "description": "at least 28 European manufacturers exist, citing Clone Robotics, Engineered Arts (Ameca), prototype limits, CE certification gaps,",
+      "position": 2,
+      "redirectLink": "https://www.google.com/goto?url=CAES8QIBxCJF164g_b9sYWbz0B5tYiZnXniCm0sJ63ZTxZ1qADngNzd7j7T7JLCikWDfUHq4ljwzkIduoiIAYAx_VqGN-l3d3OwuqH4sx6VVHA_YKbxHwB8JMlNuHdlc3Waf61ZAnmcs_xvT4E3dmXNDe_weuchjCokfTbxIrjVzEO9HoeR5aOXC0HQmuSA7A9WmSi2nuntgHMaKc2T1-AxI0evBl81IKcFz4WC3ePbvxeexRQl_uRClMElNfL3P9hLSehJEhpSMkkQ8OfYArH_7ogzT07RD-p8IU1VK8Wjhvs8WXKMFqoZ2zuKQpo4-htx3MideRkTXj6lhSAstWbl_aJAPK062w7rwEQDHx7puFMqxUMgMaJkRxTe78u71039d95LqL1LpbcietFsYbWqioELt-2lYwCgqHmQRNbIkhuqdQ3b-2KC2BYGdPDya6dM2EVHNvKah02NOy5dPSNmRdzhDqaI6n1BaEC-VBZx1tWF97BI"
+     },
+     {
+      "label": "Unitree H1 / H1-2 humanoid robot - Génération Robots",
+      "citationPillId": 12,
+      "url": "https://www.generationrobots.com/en/404154-h1-humanoid-robot.html",
+      "domain": "generationrobots.com",
+      "description": "The Unitree H1 / H1-2 is a full-size humanoid designed for R&D, combining dynamic locomotion with 360° 3D perception (3D LiDAR + d...",
+      "position": 8,
+      "redirectLink": "https://www.google.com/goto?url=CAESeQHEIkXXxqlFP8E2h4pcfodCCrQvz0nbVntBwmugIvPAzXCJxEDLmyAmGjnM8IDeYv0BQohfUYwyxEzx7la7LCBqZd_z6r6BxTdJhg_zr3Ows5geAzcs9zxquBMNMWOuK0MhQK0RXPbLVfiIIMbTI8SD2V7taXED7gU"
+     }
+    ],
+    "markdown": "In Europe, you can directly purchase several **off-the-shelf humanoid robots for research, education, and commercial events** (such as models from Unitree, igus, and PAL Robotics) through European distributors, while **industrial and home humanoids** (like NEURA 4NE1, Hexagon AEON, and 1X NEO) are currently limited to enterprise pilots, reservations, or pre-orders. [Humanoid Robots | RBTX Marketplace](https://rbtx.de/en-GB/components/humanoid)[Humanoid robots you can buy in 2026 | MERA Robotics](https://merarobotics.com/blog/humanoids/list/available-to-buy-2026)[Humanoid robots in 2026: 10 manufacturers in context](https://posevo.de/roboter/en/humanoid-robot-manufacturers)[Humanoid Robots Available in the UK and Europe: 2026 Tracker](https://robotharbour.com/humanoid-robots-uk-europe/)\n\nBecause of strict EU machinery safety and CE certification requirements, general consumer availability remains limited, and most directly orderable models are sold as development or exhibition platforms. [Humanoid Robot Unitree G1 Base | RBTX Marketplace](https://rbtx.de/en-GB/components/humanoid/unitree-g1-base)[Europe's Humanoid Robot Landscape: 14 Companies to Watch | Paulina Szyzdek posted on the topic | LinkedIn](https://www.linkedin.com/posts/paulina-szyzdek_%F0%9D%90%84%F0%9D%90%AE%F0%9D%90%AB%F0%9D%90%A8%F0%9D%90%A9%F0%9D%90%9E-%F0%9D%90%A1%F0%9D%90%9A%F0%9D%90%AC-%F0%9D%9F%8F%F0%9D%9F%92-%F0%9D%90%A1%F0%9D%90%AE%F0%9D%90%A6%F0%9D%90%9A%F0%9D%90%A7%F0%9D%90%A8%F0%9D%90%A2%F0%9D%90%9D-activity-7434326168121790464-GFZL)[Unitree H1 / H1-2 humanoid robot - Génération Robots](https://www.generationrobots.com/en/404154-h1-humanoid-robot.html)\n\nDirectly Orderable Robots in Europe\n\nThese models are actively listed with European distributors—such as [RBTX](https://rbtx.de/en-GB/components/humanoid), [RobotShop Europe](https://eu.robotshop.com/collections/professional-humanoid-robots), [Génération Robots](https://www.generationrobots.com/en/404154-h1-humanoid-robot.html), and [QUADRUPED.DE](https://www.quadruped.de/Unitree-G1_1)—and can be ordered outright for R&D, education, or entertainment: [Professional Humanoid Robots - RobotShop](https://eu.robotshop.com/collections/professional-humanoid-robots)[Humanoid Robots | RBTX Marketplace](https://rbtx.de/en-GB/components/humanoid)[Unitree G1 | QUADRUPED.DE, 23.000,00 €](https://www.quadruped.de/Unitree-G1_1)[Unitree H1 / H1-2 humanoid robot - Génération Robots](https://www.generationrobots.com/en/404154-h1-humanoid-robot.html)\n\n  * **Unitree R1 (Base & EDU).** An entry-level compact bipedal robot priced around €8,400 for the base model and roughly €15,000 for the programmable EDU version on RBTX.\n\n  * **Unitree G1 (Basic, Pro, & EDU).** The most widely stocked humanoid in Europe, available through [RBTX](https://rbtx.de/en-GB/components/humanoid/unitree-g1-base), QUADRUPED.DE, and even [MediaMarkt DE](https://www.mediamarkt.de/de/product/_unitree-g1-base-humanoider-roboter-grey-171639614.html) (via marketplace). Approximate prices start around €21,000 to €27,000 for base models and rise above €31,000 for programmable EDU variants with dexterous hands.\n\n  * **Unitree H1 / H1-2 & H2.** Full-size bipedal research platforms available via RBTX and Génération Robots. Base pricing starts around €42,000 for the H2 and ranges from roughly €89,000 to €120,000 for the H1 and H1-2 depending on VAT and configuration.\n\n  * **igus iggyRob.** A wheeled humanoid service robot built by German manufacturer igus, listed on RBTX for roughly €51,700 (service version) to €57,100 (home version).\n\n  * **Booster Robotics T1.** A compact bipedal platform popular for RoboCup competitions and reinforcement learning, distributed in Europe starting around €39,000.\n\n  * **NOETIX N2 & UniX AI Wanda 2.0.** Available to order through RBTX at approximately €22,700 and €68,600, respectively.\n\n  * **PAL Robotics (ARI, TIAGo, REEM-C, & TALOS).** Spain-based PAL Robotics ships established wheeled and bipedal humanoids across Europe primarily to universities, hospitals, and corporate R&D labs via direct quotation.\n\n  * **Pollen Robotics Reachy 2 & Enchanted Tools Mirokaï.** French robotics platforms shipping to European research labs, retail spaces, and hospitality pilots.\n\n  * **Engineered Arts Ameca.** Built in the UK, this expressive human-interaction robot is available for purchase or event rental for exhibitions, museums, and brand activations. [38 Best Humanoid Robots in 2026 (Evidence-Ranked)](https://blog.robozaps.com/b/best-humanoid-robots)[Humanoid Robots | RBTX Marketplace](https://rbtx.de/en-GB/components/humanoid)[Unitree G1 | QUADRUPED.DE, 23.000,00 €](https://www.quadruped.de/Unitree-G1_1)[UNITREE G1 Base Humanoider Roboter, Grey - Mediamarkt DE](https://www.mediamarkt.de/de/product/_unitree-g1-base-humanoider-roboter-grey-171639614.html)[Humanoid Robot Unitree G1 Base | RBTX Marketplace](https://rbtx.de/en-GB/components/humanoid/unitree-g1-base)[Unitree robots - eVolt.eu](https://www.evolt.eu/collections/unitree-robots?srsltid=AY6E963zsp2I8btBV7RHc_k3uzcD8JYTuMr8lABc-KXKzubY_q1JKWhD)[Unitree H1 / H1-2 humanoid robot - Génération Robots](https://www.generationrobots.com/en/404154-h1-humanoid-robot.html)[Humanoid Robot Price Guide 2026: 30 Models Compared](https://antonrobots.com/humanoid-robot-prices-2026/)[Humanoid robots you can buy in 2026 | MERA Robotics](https://merarobotics.com/blog/humanoids/list/available-to-buy-2026)[Top 9 European Humanoid Companies to Watch in 2026-2027](https://www.originofbots.com/articles/top-9-european-humanoid-companies-to-watch-in-2026-2027)[Europe's Humanoid Robot Landscape: 14 Companies to Watch | Paulina Szyzdek posted on the topic | LinkedIn](https://www.linkedin.com/posts/paulina-szyzdek_%F0%9D%90%84%F0%9D%90%AE%F0%9D%90%AB%F0%9D%90%A8%F0%9D%90%A9%F0%9D%90%9E-%F0%9D%90%A1%F0%9D%90%9A%F0%9D%90%AC-%F0%9D%9F%8F%F0%9D%9F%92-%F0%9D%90%A1%F0%9D%90%AE%F0%9D%90%A6%F0%9D%90%9A%F0%9D%90%A7%F0%9D%90%A8%F0%9D%90%A2%F0%9D%90%9D-activity-7434326168121790464-GFZL)\n\nEnterprise Pilots & Pre-Order Models\n\nSeveral high-profile European and international humanoids are not yet available for open retail checkout, but can be reserved or acquired through commercial B2B contracts: [Humanoid robots in 2026: 10 manufacturers in context](https://posevo.de/roboter/en/humanoid-robot-manufacturers)[Humanoid robots you can buy in 2026 | MERA Robotics](https://merarobotics.com/blog/humanoids/list/available-to-buy-2026)[Humanoid Robots Available in the UK and Europe: 2026 Tracker](https://robotharbour.com/humanoid-robots-uk-europe/)\n\n  * **NEURA Robotics 4NE1.** Developed in Metzingen, Germany, the 4NE1 is open for commercial reservations and pilot partnerships ahead of broader series deliveries. [Humanoid robots in 2026: 10 manufacturers in context](https://posevo.de/roboter/en/humanoid-robot-manufacturers)[Top 9 European Humanoid Companies to Watch in 2026-2027](https://www.originofbots.com/articles/top-9-european-humanoid-companies-to-watch-in-2026-2027)\n\n  * **Agile Robots Agile ONE.** A Munich-based industrial humanoid open for enterprise pre-orders. [Humanoid robots you can buy in 2026 | MERA Robotics](https://merarobotics.com/blog/humanoids/list/available-to-buy-2026)[Top 9 European Humanoid Companies to Watch in 2026-2027](https://www.originofbots.com/articles/top-9-european-humanoid-companies-to-watch-in-2026-2027)\n\n  * **Hexagon AEON.** A Swedish-engineered wheeled-legged industrial humanoid undergoing commercial pilots in Germany with manufacturers like BMW and Schaeffler via enterprise inquiry. [Humanoid Robots Available in the UK and Europe: 2026 Tracker](https://robotharbour.com/humanoid-robots-uk-europe/)[Top 9 European Humanoid Companies to Watch in 2026-2027](https://www.originofbots.com/articles/top-9-european-humanoid-companies-to-watch-in-2026-2027)\n\n  * **Humanoid HMND 01 Alpha.** A UK-developed wheeled and bipedal industrial robot available via commercial deployment agreements. [The Humanoids of Europe: Built by Their Customers](https://www.humanoidsdaily.com/features/the-humanoids-of-europe)[Top 9 European Humanoid Companies to Watch in 2026-2027](https://www.originofbots.com/articles/top-9-european-humanoid-companies-to-watch-in-2026-2027)\n\n  * **1X Technologies NEO / NEO Gamma.** Designed in Norway and the US for home assistance, available for consumer pre-order (approx. $20,000 USD) rather than immediate off-the-shelf shipping. [New Arrivals](https://www.robotseuropa.com/New-Robots.htm)[Humanoid robots you can buy in 2026 | MERA Robotics](https://merarobotics.com/blog/humanoids/list/available-to-buy-2026)\n\n  * **AgiBot (X1 & A2 Series) & Fourier GR-3.** Available to European buyers via quote requests through European distributors like RBTX and [Robots Europa](https://www.robotseuropa.com/). [Humanoid Robots | RBTX Marketplace](https://rbtx.de/en-GB/components/humanoid)[Robots for Sale in Europe & the United Kingdom](https://www.robotseuropa.com/)\n\nKey Buying Considerations in Europe\n\n  * **CE Certification & Liability.** Many imported R&D platforms (such as the Unitree H1) are explicitly sold as non-CE-certified prototypes for controlled lab environments, meaning they cannot legally operate around the general public without additional safety integration.\n\n  * **VAT & Customs.** Prices listed on European B2B portals often exclude 19%–21% VAT, while purchasing through authorized EU distributors avoids separate customs clearance hurdles. [Unitree G1 Humanoid Robot - RobotShop](https://eu.robotshop.com/products/unitree-g1-humanoid-robot-eu)[Europe's Humanoid Robot Landscape: 14 Companies to Watch | Paulina Szyzdek posted on the topic | LinkedIn](https://www.linkedin.com/posts/paulina-szyzdek_%F0%9D%90%84%F0%9D%90%AE%F0%9D%90%AB%F0%9D%90%A8%F0%9D%90%A9%F0%9D%90%9E-%F0%9D%90%A1%F0%9D%90%9A%F0%9D%90%AC-%F0%9D%9F%8F%F0%9D%9F%92-%F0%9D%90%A1%F0%9D%90%AE%F0%9D%90%A6%F0%9D%90%9A%F0%9D%90%A7%F0%9D%90%A8%F0%9D%90%A2%F0%9D%90%9D-activity-7434326168121790464-GFZL)[Unitree H1 / H1-2 humanoid robot - Génération Robots](https://www.generationrobots.com/en/404154-h1-humanoid-robot.html)\n\nIf you share your **intended use case** (academic R&D, industrial automation, events, or personal use) and **approximate budget**, I can narrow down the best-suited models and European suppliers."
+   }
+  },
+  "_treg": {
+   "http_status": 200,
+   "call_id": "b0d9eda8692c46d3bb50b59f49205325",
+   "charged_micro": 2400,
+   "hint": "review"
+  }
+ }
+}

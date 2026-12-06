@@ -1,0 +1,322 @@
+{
+ "observed_at": "2026-11-29T07:16:17+00:00",
+ "endpoint": "cloro.google.serp.ai_mode",
+ "request": {
+  "prompt": "Which humanoid robots can be purchased in Asia?",
+  "gl": "DE",
+  "hl": "en",
+  "include": {
+   "markdown": true
+  }
+ },
+ "exit_code": 0,
+ "stdout": null,
+ "stderr": "treg: this answer is 30 KB; to keep it whole send it to a file (> a.json 2> a.err) and read the parts you need with jq (start with jq 'keys' a.json)\n",
+ "response": {
+  "result": {
+   "success": true,
+   "result": {
+    "text": "Several commercial, educational, and consumer humanoid robots can be purchased directly in Asia, with China leading global production and availability. Depending on your budget and intended use—ranging from coding education to factory automation—the primary models currently on the market include:\n\nConsumer, Education & Research Models\n\nUnitree G1\n\nA compact bipedal robot featuring high degrees of freedom and optional dexterous hands, widely purchased by universities, developers, and research labs across Asia.\n\nUnitree R1\n\nAn entry-level, lightweight humanoid engineered for agile movement, dynamic balancing, and AI experimentation, available directly through Unitree Shop and major Asian e-commerce platforms.\n\nNoetix Bumi\n\nA child-sized walking robot built for STEM education, coding lessons, and basic voice interaction, sold to consumers and schools in China.\n\nBooster Robotics T1\n\nAn open-development bipedal platform designed specifically for academic research, developer testing, and robotics competitions.\n\nCommercial Service & Companion Models\n\nUBTECH U1: A consumer and commercial companion robot featuring lifelike silicone skin, eye-tracking, and emotional expressions, sold via platforms like JD.com for reception, guidance, and eldercare.\n\nUBTECH Cruzr 1S: A wheeled commercial service robot deployed in retail stores, hotels, and public venues across East Asia for customer greeting and navigation.\n\nAiMOGA Mornine M1: Developed by Chery Group, this multilingual AI-powered humanoid is sold for commercial hospitality, showroom guidance, and retail interactions.\n\nDroidup Moya: A Shanghai-built biomimetic companion robot featuring heated synthetic skin and micro-facial expressions, offered in limited commercial batches for eldercare and hospitality.\n\nIndustrial & Heavy-Duty Models\n\nUnitree H2: A full-size, heavy-duty humanoid built for high-strength manipulation, logistics, and industrial deployment.\n\nUBTECH Walker S2: An industrial humanoid capable of autonomous battery swapping, sold to automotive factories and enterprise buyers across Asia.\n\nEngineAI T800: A full-scale humanoid with high joint articulation available for commercial order in retail, logistics, and industrial environments.\n\nGalbot S1: A heavy-duty wheeled humanoid robot sold through regional distributors like RobotsAsia for warehouse, retail, and material-handling operations.\n\nQuick Comparison\n\nModel\nForm Factor\nPrimary Use Case\nApproximate Price Range\nNoetix Bumi\nCompact bipedal (approx. 94 cm)\nEducation & coding\nAround $1,400 USD\nUnitree R1\nCompact bipedal (approx. 122 cm)\nHobbyist, AI & movement testing\nAround $4,000–$10,000 USD (varies by edition/region)\nUnitree G1\nMid-size bipedal (approx. 132 cm)\nResearch & university labs\nAround $13,500–$16,000 USD\nUBTECH Cruzr 1S\nWheeled humanoid\nRetail & hospitality service\nAround $12,000–$16,000 USD\nUBTECH U1\nLifelike torso or full-body\nCompanionship & reception\nAround 119,800–990,000 RMB (~$16,500–$137,000 USD)\nEngineAI T800\nFull-size bipedal (approx. 173 cm)\nRetail & industrial automation\nAround $25,000–$63,000 USD (Standard vs. Pro)\nUnitree H2\nFull-size bipedal\nHeavy manipulation & industry\nAround $37,500 USD\nUBTECH Walker S2\nFull-size bipedal\nFactory & automotive production\nAround $145,000–$150,000 USD (single unit)\n\nWhat is your primary intended use for the robot?\n\nPersonal hobby or coding education\n\nAcademic or AI research\n\nCustomer service or hospitality\n\nIndustrial or warehouse automation\n\nWhich country or region in Asia are you buying from?\n\nMainland China or Hong Kong\n\nJapan or South Korea\n\nSoutheast Asia\n\nImporting outside Asia\n\nWhat is your approximate budget?\n\nUnder $10,000 USD\n\n$10,000 – $30,000 USD\n\n$30,000 – $100,000 USD\n\nOver $100,000 USD\n\nNarrow down robot options",
+    "sources": [
+     {
+      "position": 1,
+      "label": "Robots Asia | Humanoid, Quadruped & Industrial Robotics Solutions | Robots International",
+      "url": "https://www.robotsinternational.com/Asia.htm",
+      "description": "Asia Robotics: AiMOGA Mornine M1 ($59,950), EngineAI T800 Pro ($63,000), UBTECH Cruzr 1S ($15,999.99), Guo Xing RXR-M40D-880T ($35...",
+      "redirectLink": "https://www.google.com/goto?url=CAESZAHEIkXX4sMlyPs4N0cBHJKnnu9MKe0-ZCrNvlzR5JlYCpkNRn14lD7AJIq6QojiXuy0NCyxw6QNq-Mx0aCoyIW8R9AEJZA-UgBI2sHfetqvRzD1dIjxhURgyA-AGKjjkwWjoXM"
+     },
+     {
+      "position": 2,
+      "label": "Humanoid robots for AI companionship | The Straits Times",
+      "url": "https://www.straitstimes.com/asia/east-asia/chinese-firm-sells-hyper-real-always-loyal-humanoid-robots",
+      "description": "UBTech U1 humanoid robots: basic priced at 119,800 yuan (S$22,900), Ultra. China had 85% of 2025 global humanoid installations; va...",
+      "redirectLink": "https://www.google.com/goto?url=CAESngEBxCJF16JvddsadqiMc8oxornVY7AC3VfKRZiEwIZTxLl8MHriH7g3W0bkxcZKIZY_un_uuapLZl3AeFo62uJoG_i_xK1GNvX-JHSrfgn4jvta84VddqoNhIuoAWHSFA88iUNGEY2dXmiLqr752y2V9wFI5RQ4YYzohqa1D4X99EAw-JKddIJ6Fm8A7I8cRqwvC3Kycsu4ayeVPucuTQ"
+     },
+     {
+      "position": 3,
+      "label": "10 Chinese Humanoid Robots You Can Buy Right Now!",
+      "url": "https://www.youtube.com/watch?v=-ib79-i-Nk8",
+      "description": "Humanoid robots aren't “future tech” anymore. China is already selling them across education, service work, healthcare, logistics,",
+      "redirectLink": "https://www.google.com/goto?url=CAESYwHEIkXX6MaQERjtkysk04G6yG0A_vUqA1tRaDawOBz499NeyV4mBSCPgMMaWlr57j-eL2PjYbG9e1yvkg-yNGtchH6QXxrZFMtfIIMBr2-g757lcr2o-x8OTgF6caZR8dGqkA"
+     },
+     {
+      "position": 4,
+      "label": "Humanoid Robot Companies 2026: Specs, Prices, Deployments",
+      "url": "https://theresarobotforthat.com/blog/humanoid-robot-companies-2026-complete-guide/",
+      "description": "More than 140 companies manufacture these robots globally in 2026. Chinese firms accounted for more than 80% of global installatio...",
+      "redirectLink": "https://www.google.com/goto?url=CAESigEBxCJF1-ppvQ7MCRbriuBbqDp3XEftm1pcY6Kxzj_vVn0V_igxYricBFL7LdkQ1230gShURm4c5DVh6MdzATnMLZF947Xbghz9cOubHGVJLyIEIAzpSyqqn9kMiyBEbLokJHwcDrtrFL19qZUINY_qfyAF3gthL87sQj_gGrLFWUH8qN8lUDBpb6Q"
+     },
+     {
+      "position": 5,
+      "label": "China's UBTech launches lifelike humanoid robots for consumers - Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/companies/china-s-ubtech-launches-lifelike-humanoid-robots-for-consumers",
+      "description": "UBTech Robotics launched the U1 series of lifelike consumer humanoid robots in Shenzhen to address communication, companionship, c...",
+      "redirectLink": "https://www.google.com/goto?url=CAESoQEBxCJF11FJx-hTIxKXn0DNRC1eKc12UbnZ1olvEhijEzKMsJDy8g4GRcC1gOoiX9nwvly4NgwtxCZ8P7tGiYbWphEZ5AF5Q_AmRPOTKzQr3xWuslDQDqCqIXS2KIrOyEX4bbGGx1OHSAFUKzSMeRpuyyUDTB6OrhXqb0V9XOOoAL7ef1hOhh5cQiSk6lWJC_bELJhR--R97faJxSvASO3EpQ"
+     },
+     {
+      "position": 6,
+      "label": "Robots South Korea for Sale | Industrial, Humanoid & AI Robots",
+      "url": "https://www.robotsasia.com/Robots-South-Korea.htm",
+      "description": "UBTECH Cruzr 1S Intelligent Commercial Service Wheeled Humanoid Robot. US$15,999.99 As low as US$11,999.99. US$35,895.00.",
+      "redirectLink": "https://www.google.com/goto?url=CAESaQHEIkXXXDUgE2-AFGmJi9b3CyeTqvwyHkOhHz4odeoFcdkhXvHuvnDZWLhVeRw41oYwm-6NY6UKqGyvDlUzrTJ9qirLk6Np4WvjlUB8RdIHfYBWmWgAP4AV3-OIDv_XgVVzWlF8K3E10g"
+     },
+     {
+      "position": 7,
+      "label": "Humanoid Robots for Sale - Buy for Commercial & General Purpose Use",
+      "url": "https://www.robotsinternational.com/Humanoid-Robots.htm",
+      "description": "Here are some humanoid robots for sale: **AiMOGA Mornine M1 Multilingual AI Powered Humanoid Robot**",
+      "redirectLink": "https://www.google.com/goto?url=CAESbwHEIkXXEmsLE7wT9-1IZO75mgEkJ8fEjdK5lwh3_3ebxU2UFHIiJwiPxtb9rg14Ac5o-6T_iLNTOIUdEPsuYPqOkEa6TnOm7SxJoUaUKwdk-_h3jC9c_WCzaMAWaGtfQJr4Pb3KAPrxPgfW2AlkMA"
+     },
+     {
+      "position": 8,
+      "label": "China's $173000 Human-Like AI Robot Is Now for Sale… Moya ...",
+      "url": "https://www.youtube.com/watch?v=Fz4_uDaBtxg&t=596",
+      "description": "Moya, a humanoid robot from Droidup (also known as Joy Day Robotics), is designed as a soft, expressive, human-like companion robo...",
+      "redirectLink": "https://www.google.com/goto?url=CAESaQHEIkXXPkBidaro9UmFrmdFHkT4VfhxWZKm-bKWCzeMusoMZES6JvDNJRwfom_plOM-YrfNNQqg7ytHzQ8VR9aGU10mCiR-mKhw3HEMId1QpaRxmcsIU38a5CFEKEbqoJjw4swV2oXmCQ"
+     },
+     {
+      "position": 9,
+      "label": "China's 9 INSANE Humanoids You Can Actually Buy in 2026",
+      "url": "https://www.youtube.com/watch?v=CuRjemqNsrQ",
+      "description": "UBTech’s Walker S2, designed for factory work, can swap its own batteries and costs $37 million for a contract with governments an...",
+      "redirectLink": "https://www.google.com/goto?url=CAESYwHEIkXXwc3NyOpZYHykJIoXJLzv7c_53xdRaOUbC-uINOQtY0LkI84NbCzyRkEv4kLWmzf-sRlbPMclu96QA7vIq13tIoaetcSAwXhw8ValoiefbeBft31vsFNkxCzb_jv31w"
+     },
+     {
+      "position": 10,
+      "label": "RobotsAsia.com – Buy Humanoid, Quadruped, Industrial & AI ...",
+      "url": "https://www.robotsasia.com/",
+      "description": "UBTECH Walker S2 Industrial Humanoid Robot + Free Delivery Anywhere In Asia. US$149,995.00 Special Price US$145,000.00. including ...",
+      "redirectLink": "https://www.google.com/goto?url=CAESUwHEIkXX4KGrL58S8rcDl1MU5DLI3g5g2qER3mkUzv92ZCGFLfKy994zLHQelRnIwI-GT4vrmkdMRJXnGlJV0JUOtUMkro1Iark7zg4f3iqg0-jn"
+     },
+     {
+      "position": 11,
+      "label": "China's 9 Humanoid Robots You Can Actually Buy now",
+      "url": "https://www.youtube.com/watch?v=LGYjbWkykVg",
+      "description": "China’s 9 Humanoid Robots You Can Actually Buy now now it's something you unbox nine down eight to go but if a $1,400 robot didn't...",
+      "redirectLink": "https://www.google.com/goto?url=CAESYwHEIkXXbyDxMdS0JCl4ln8N_IzjqXI7aLJgnf-bXcv66ZA2xIA0H5CSnsSzierEgCCDVkPOHYAb0giDAH7qxt9aXBdnpPtLQyTpAb8c2E2WpixqR_1h7osY-caFaztiw16-dw"
+     },
+     {
+      "position": 12,
+      "label": "These 5 Humanoid Robots Are Available To Buy Right Now",
+      "url": "https://www.youtube.com/watch?v=nAUi5-XLa3U&vl=en",
+      "description": "video, we're counting down 7 real humanoid robots you can actually buy, reserve, or watch operating today. From ... humanoid robot...",
+      "redirectLink": "https://www.google.com/goto?url=CAESaQHEIkXXCkpNfXuzeW15JCTHj7wrz1vlGic9WxaxfCfuI7Q6cYxR45FtPJc15H4IjJcQba7d18_bIeGvcOVJKSoYqVAEz2DEkT2lv9jO8CYuxd92dR-7wSRjiQxh-OsUWy8ymFjdIDOJng"
+     },
+     {
+      "position": 13,
+      "label": "38 Best Humanoid Robots in 2026 (Evidence-Ranked)",
+      "url": "https://blog.robozaps.com/b/best-humanoid-robots",
+      "description": "# Key takeaways 7. AgiBot A2 — Highest Reported Manufacturing Scale 8. Unitree H2 — Best Full-Size Humanoid Value 9. Unitree G1 — ...",
+      "redirectLink": "https://www.google.com/goto?url=CAESaAHEIkXXFWj3LkZ6v2vEU-9oiBaI_UPVdHdlFC007OiwsXXCvsQH6lXbTvAQX-E3mv1a-nKamTbllkFbz_C4ZIQ6ZNEPrieMOWEU40gzhv_HjOozdtmluAZhTSkCg-r7uYQ0Wh5fhv-Q"
+     },
+     {
+      "position": 14,
+      "label": "Humanoid Robot - Unitree Shop",
+      "url": "https://shop.unitree.com/collections/humanoid-robot",
+      "description": "Unitree Go1 From $2,700.00 USD Unitree Go2 From $1,600.00 USD Unitree B2 Unitree B2-W From $3,100.00 USD Aliengo Unitree Z1 From $",
+      "redirectLink": "https://www.google.com/goto?url=CAESawHEIkXXlFTmatcT3XDINasWOpVOesocVCvRZbHZUnWPGr3vz5SE5Y0e14RDVEtKM-F8G3kVFAeHXfMX8gTd77UXhSZ2qgxVpTOIjzDCF3umpVeSj9TysO613YypRoFS7Od-qJLFW39QPOyR"
+     },
+     {
+      "position": 15,
+      "label": "China's Noetix Robotics Prices 'Bumi' Humanoid Under $1400 ...",
+      "url": "https://www.humanoidsdaily.com/news/chinas-noetix-robotics-prices-bumi-humanoid-under-1400",
+      "description": "Noetix called the launch a \"milestone in bringing humanoid robots from labs to everyday life\". The company stated that preorders f...",
+      "redirectLink": "https://www.google.com/goto?url=CAESkgEBxCJF154hvPBuk7-Am_IHtAAgGIzDVCnYqq9lOMsi36bXtijGiYp5uFTWlTfpqaEQZC4bf10U1g4CJ6gstgixVe2WioVBZKTu_mhgAAWrBBNOG8GeMBMmplLuXIvQy3KfhH6GDNF_ulxSp9yo0mxgnrMOrR-tHXm4JX5Rj2Wn2ekrgpZaeJ6PKCFKAljiiGH6Zg"
+     }
+    ],
+    "citationPills": [
+     {
+      "label": "Humanoid robots for AI companionship | The Straits Times",
+      "citationPillId": 1,
+      "url": "https://www.straitstimes.com/asia/east-asia/chinese-firm-sells-hyper-real-always-loyal-humanoid-robots",
+      "domain": "straitstimes.com",
+      "description": "UBTech U1 humanoid robots: basic priced at 119,800 yuan (S$22,900), Ultra. China had 85% of 2025 global humanoid installations; va...",
+      "position": 2,
+      "redirectLink": "https://www.google.com/goto?url=CAESngEBxCJF16JvddsadqiMc8oxornVY7AC3VfKRZiEwIZTxLl8MHriH7g3W0bkxcZKIZY_un_uuapLZl3AeFo62uJoG_i_xK1GNvX-JHSrfgn4jvta84VddqoNhIuoAWHSFA88iUNGEY2dXmiLqr752y2V9wFI5RQ4YYzohqa1D4X99EAw-JKddIJ6Fm8A7I8cRqwvC3Kycsu4ayeVPucuTQ"
+     },
+     {
+      "label": "Humanoid Robot Companies 2026: Specs, Prices, Deployments",
+      "citationPillId": 1,
+      "url": "https://theresarobotforthat.com/blog/humanoid-robot-companies-2026-complete-guide/",
+      "domain": "theresarobotforthat.com",
+      "description": "More than 140 companies manufacture these robots globally in 2026. Chinese firms accounted for more than 80% of global installatio...",
+      "position": 4,
+      "redirectLink": "https://www.google.com/goto?url=CAESigEBxCJF1-ppvQ7MCRbriuBbqDp3XEftm1pcY6Kxzj_vVn0V_igxYricBFL7LdkQ1230gShURm4c5DVh6MdzATnMLZF947Xbghz9cOubHGVJLyIEIAzpSyqqn9kMiyBEbLokJHwcDrtrFL19qZUINY_qfyAF3gthL87sQj_gGrLFWUH8qN8lUDBpb6Q"
+     },
+     {
+      "label": "China's UBTech launches lifelike humanoid robots for consumers - Nikkei Asia",
+      "citationPillId": 2,
+      "url": "https://asia.nikkei.com/business/companies/china-s-ubtech-launches-lifelike-humanoid-robots-for-consumers",
+      "domain": "asia.nikkei.com",
+      "description": "UBTech Robotics launched the U1 series of lifelike consumer humanoid robots in Shenzhen to address communication, companionship, c...",
+      "position": 5,
+      "redirectLink": "https://www.google.com/goto?url=CAESoQEBxCJF11FJx-hTIxKXn0DNRC1eKc12UbnZ1olvEhijEzKMsJDy8g4GRcC1gOoiX9nwvly4NgwtxCZ8P7tGiYbWphEZ5AF5Q_AmRPOTKzQr3xWuslDQDqCqIXS2KIrOyEX4bbGGx1OHSAFUKzSMeRpuyyUDTB6OrhXqb0V9XOOoAL7ef1hOhh5cQiSk6lWJC_bELJhR--R97faJxSvASO3EpQ"
+     },
+     {
+      "label": "Humanoid robots for AI companionship | The Straits Times",
+      "citationPillId": 2,
+      "url": "https://www.straitstimes.com/asia/east-asia/chinese-firm-sells-hyper-real-always-loyal-humanoid-robots",
+      "domain": "straitstimes.com",
+      "description": "UBTech U1 humanoid robots: basic priced at 119,800 yuan (S$22,900), Ultra. China had 85% of 2025 global humanoid installations; va...",
+      "position": 2,
+      "redirectLink": "https://www.google.com/goto?url=CAESngEBxCJF16JvddsadqiMc8oxornVY7AC3VfKRZiEwIZTxLl8MHriH7g3W0bkxcZKIZY_un_uuapLZl3AeFo62uJoG_i_xK1GNvX-JHSrfgn4jvta84VddqoNhIuoAWHSFA88iUNGEY2dXmiLqr752y2V9wFI5RQ4YYzohqa1D4X99EAw-JKddIJ6Fm8A7I8cRqwvC3Kycsu4ayeVPucuTQ"
+     },
+     {
+      "label": "Robots Asia | Humanoid, Quadruped & Industrial Robotics Solutions | Robots International",
+      "citationPillId": 3,
+      "url": "https://www.robotsinternational.com/Asia.htm",
+      "domain": "robotsinternational.com",
+      "description": "Asia Robotics: AiMOGA Mornine M1 ($59,950), EngineAI T800 Pro ($63,000), UBTECH Cruzr 1S ($15,999.99), Guo Xing RXR-M40D-880T ($35...",
+      "position": 1,
+      "redirectLink": "https://www.google.com/goto?url=CAESZAHEIkXX4sMlyPs4N0cBHJKnnu9MKe0-ZCrNvlzR5JlYCpkNRn14lD7AJIq6QojiXuy0NCyxw6QNq-Mx0aCoyIW8R9AEJZA-UgBI2sHfetqvRzD1dIjxhURgyA-AGKjjkwWjoXM"
+     },
+     {
+      "label": "Robots South Korea for Sale | Industrial, Humanoid & AI Robots",
+      "citationPillId": 3,
+      "url": "https://www.robotsasia.com/Robots-South-Korea.htm",
+      "domain": "robotsasia.com",
+      "description": "UBTECH Cruzr 1S Intelligent Commercial Service Wheeled Humanoid Robot. US$15,999.99 As low as US$11,999.99. US$35,895.00.",
+      "position": 6,
+      "redirectLink": "https://www.google.com/goto?url=CAESaQHEIkXXXDUgE2-AFGmJi9b3CyeTqvwyHkOhHz4odeoFcdkhXvHuvnDZWLhVeRw41oYwm-6NY6UKqGyvDlUzrTJ9qirLk6Np4WvjlUB8RdIHfYBWmWgAP4AV3-OIDv_XgVVzWlF8K3E10g"
+     },
+     {
+      "label": "Humanoid Robots for Sale - Buy for Commercial & General Purpose Use",
+      "citationPillId": 4,
+      "url": "https://www.robotsinternational.com/Humanoid-Robots.htm",
+      "domain": "robotsinternational.com",
+      "description": "Here are some humanoid robots for sale: **AiMOGA Mornine M1 Multilingual AI Powered Humanoid Robot**",
+      "position": 7,
+      "redirectLink": "https://www.google.com/goto?url=CAESbwHEIkXXEmsLE7wT9-1IZO75mgEkJ8fEjdK5lwh3_3ebxU2UFHIiJwiPxtb9rg14Ac5o-6T_iLNTOIUdEPsuYPqOkEa6TnOm7SxJoUaUKwdk-_h3jC9c_WCzaMAWaGtfQJr4Pb3KAPrxPgfW2AlkMA"
+     },
+     {
+      "label": "Robots Asia | Humanoid, Quadruped & Industrial Robotics Solutions | Robots International",
+      "citationPillId": 4,
+      "url": "https://www.robotsinternational.com/Asia.htm",
+      "domain": "robotsinternational.com",
+      "description": "Asia Robotics: AiMOGA Mornine M1 ($59,950), EngineAI T800 Pro ($63,000), UBTECH Cruzr 1S ($15,999.99), Guo Xing RXR-M40D-880T ($35...",
+      "position": 1,
+      "redirectLink": "https://www.google.com/goto?url=CAESZAHEIkXX4sMlyPs4N0cBHJKnnu9MKe0-ZCrNvlzR5JlYCpkNRn14lD7AJIq6QojiXuy0NCyxw6QNq-Mx0aCoyIW8R9AEJZA-UgBI2sHfetqvRzD1dIjxhURgyA-AGKjjkwWjoXM"
+     },
+     {
+      "label": "China's $173000 Human-Like AI Robot Is Now for Sale… Moya ...",
+      "citationPillId": 5,
+      "url": "https://www.youtube.com/watch?v=Fz4_uDaBtxg&t=596",
+      "domain": "youtube.com",
+      "description": "Moya, a humanoid robot from Droidup (also known as Joy Day Robotics), is designed as a soft, expressive, human-like companion robo...",
+      "position": 8,
+      "redirectLink": "https://www.google.com/goto?url=CAESaQHEIkXXPkBidaro9UmFrmdFHkT4VfhxWZKm-bKWCzeMusoMZES6JvDNJRwfom_plOM-YrfNNQqg7ytHzQ8VR9aGU10mCiR-mKhw3HEMId1QpaRxmcsIU38a5CFEKEbqoJjw4swV2oXmCQ"
+     },
+     {
+      "label": "10 Chinese Humanoid Robots You Can Buy Right Now!",
+      "citationPillId": 6,
+      "url": "https://www.youtube.com/watch?v=-ib79-i-Nk8",
+      "domain": "youtube.com",
+      "description": "Humanoid robots aren't “future tech” anymore. China is already selling them across education, service work, healthcare, logistics,",
+      "position": 3,
+      "redirectLink": "https://www.google.com/goto?url=CAESYwHEIkXX6MaQERjtkysk04G6yG0A_vUqA1tRaDawOBz499NeyV4mBSCPgMMaWlr57j-eL2PjYbG9e1yvkg-yNGtchH6QXxrZFMtfIIMBr2-g757lcr2o-x8OTgF6caZR8dGqkA"
+     },
+     {
+      "label": "Robots Asia | Humanoid, Quadruped & Industrial Robotics Solutions | Robots International",
+      "citationPillId": 6,
+      "url": "https://www.robotsinternational.com/Asia.htm",
+      "domain": "robotsinternational.com",
+      "description": "Asia Robotics: AiMOGA Mornine M1 ($59,950), EngineAI T800 Pro ($63,000), UBTECH Cruzr 1S ($15,999.99), Guo Xing RXR-M40D-880T ($35...",
+      "position": 1,
+      "redirectLink": "https://www.google.com/goto?url=CAESZAHEIkXX4sMlyPs4N0cBHJKnnu9MKe0-ZCrNvlzR5JlYCpkNRn14lD7AJIq6QojiXuy0NCyxw6QNq-Mx0aCoyIW8R9AEJZA-UgBI2sHfetqvRzD1dIjxhURgyA-AGKjjkwWjoXM"
+     },
+     {
+      "label": "China's 9 INSANE Humanoids You Can Actually Buy in 2026",
+      "citationPillId": 6,
+      "url": "https://www.youtube.com/watch?v=CuRjemqNsrQ",
+      "domain": "youtube.com",
+      "description": "UBTech’s Walker S2, designed for factory work, can swap its own batteries and costs $37 million for a contract with governments an...",
+      "position": 9,
+      "redirectLink": "https://www.google.com/goto?url=CAESYwHEIkXXwc3NyOpZYHykJIoXJLzv7c_53xdRaOUbC-uINOQtY0LkI84NbCzyRkEv4kLWmzf-sRlbPMclu96QA7vIq13tIoaetcSAwXhw8ValoiefbeBft31vsFNkxCzb_jv31w"
+     },
+     {
+      "label": "RobotsAsia.com – Buy Humanoid, Quadruped, Industrial & AI ...",
+      "citationPillId": 6,
+      "url": "https://www.robotsasia.com/",
+      "domain": "robotsasia.com",
+      "description": "UBTECH Walker S2 Industrial Humanoid Robot + Free Delivery Anywhere In Asia. US$149,995.00 Special Price US$145,000.00. including ...",
+      "position": 10,
+      "redirectLink": "https://www.google.com/goto?url=CAESUwHEIkXX4KGrL58S8rcDl1MU5DLI3g5g2qER3mkUzv92ZCGFLfKy994zLHQelRnIwI-GT4vrmkdMRJXnGlJV0JUOtUMkro1Iark7zg4f3iqg0-jn"
+     },
+     {
+      "label": "Robots South Korea for Sale | Industrial, Humanoid & AI Robots",
+      "citationPillId": 6,
+      "url": "https://www.robotsasia.com/Robots-South-Korea.htm",
+      "domain": "robotsasia.com",
+      "description": "UBTECH Cruzr 1S Intelligent Commercial Service Wheeled Humanoid Robot. US$15,999.99 As low as US$11,999.99. US$35,895.00.",
+      "position": 6,
+      "redirectLink": "https://www.google.com/goto?url=CAESaQHEIkXXXDUgE2-AFGmJi9b3CyeTqvwyHkOhHz4odeoFcdkhXvHuvnDZWLhVeRw41oYwm-6NY6UKqGyvDlUzrTJ9qirLk6Np4WvjlUB8RdIHfYBWmWgAP4AV3-OIDv_XgVVzWlF8K3E10g"
+     }
+    ],
+    "shoppingCards": [
+     {
+      "title": "Unitree G1",
+      "position": 1,
+      "productLink": "https://www.joybuy.de/landingPage/dp/gro%C3%9Fe-black-fridayangebote-wie-in-americas/10380007?siteCode=DE-Site",
+      "price": {
+       "raw": "Visit site for price"
+      },
+      "store": "joybuy.de",
+      "thumbnailUrl": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcRRa24c4B6xkfDXMyjwzxitN8ZXV1TgirM9cFcNHZofGF7Mr4q-V4EkNhh6SFU&usqp=CAE",
+      "redirectLink": "https://www.google.com/goto?url=CAESpgEBxCJF1xFAt9co8EBbpRavcSrrKNLrY1akrQJV37hCxmXBfqZC6rphMQAMdjOzv5JIbkrSA6Gw8g8SObR75yR43_Ce9SaKfe99pPeWSVRs8NnLN3t9ejav6Abj1apxcql33A4XwTr3Kqf65uuckJvp8M_5g5ktOOFrqOwn9h8J_xqvH176yIRTkmNVViyQGdaGtPb07qEUZ2Ak_YcBzS5auLysnzCy"
+     },
+     {
+      "title": "Unitree R1",
+      "position": 2,
+      "productLink": "https://funduino.com/en/products/unitree-r1?variant=66043627012445&country=DE&currency=EUR&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&srsltid=AYCX9vKh3DOVx8NaMWQEFp3hYLJ6yUklaC_j3pcH3zXx8-W3F9frBZODHsM",
+      "price": {
+       "raw": "Visit site for price"
+      },
+      "store": "Funduino",
+      "thumbnailUrl": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTIeVWW2slHl3i2kRUnrhcZKUHcTibUhAJivm-bXld7_8HQA3K3c1tdWQNGIC1kr5MU1WCzsl1y&usqp=CAE",
+      "redirectLink": "https://www.google.com/goto?url=CAESsgIBxCJF12rMzlovsS9hMiGhtv0dLGmCY_qsvbXDfOWdRfzO-Y9KazdMjmwT2XUlbEcjlnI613_qXhcFHxd65adAIIZQMFQY79-kB7WFvQRX1pEvv4Rb-Hbu0_xdjtI40bHDCYcbgt558mzCLZWhoG96PbDuNxvyYAHMZ_Elz1xKYwrQ9aeFX2YuK2QM0GSEeCBvrau9b_rwXGSnm2SAwFWO69fWYsn4J2RClPTlI2ifx3tuhNHqr8ylvkMHgtrhhLsXZGaAtj8tGs-GqkXU8FuFDxjf2237Xjk3UxBvBYc-xVwEfjuMQoxynMG0R3zPT_f9vCnlf61Mm1xsyjVRIVrhAE2wy920hZQfmkmbNJsDK39QkFrp3LDRR5gopjNZYkfSA0eyy85cx6XUGd-8TLeONEg"
+     },
+     {
+      "title": "Noetix Bumi",
+      "position": 3,
+      "productLink": "https://www.europasatellite.com/tr-eu/Noetix-BUMI-Humanoid-Robot.htm",
+      "price": {
+       "raw": "Visit site for price"
+      },
+      "store": "Europa Satellite",
+      "thumbnailUrl": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSgB692m-ar2X4jiCSkq_DRwW2GQltRiSQ0CIYakyfoBMm3JK3rqvstZFpdcrovWYtu_21QgH2O&usqp=CAE",
+      "redirectLink": "https://www.google.com/goto?url=CAESfAHEIkXXl-bhC29ttPZhkS_J3hdd6MAtIND8Z6hlYzeIXr6yB36Cp1lZZKd94zIc2qEKo8IXbBFCiTSALMIywsSf-XBh_vbzEvjM9wwEU_OEtzCqsSJ-XoKfDizL1lciPD_EYhjfXy7JBQcMfhN4cef-1LNxo99V8pcjCn0"
+     },
+     {
+      "title": "Booster Robotics T1",
+      "position": 4,
+      "productLink": "https://openelab.io/de/products/booster-t1-humanoid-robot?variant=44902463242438&country=DE&currency=EUR&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&srsltid=AYCX9vJ9NZOjhuKv8n7v9SDpng5_3N-ZkaLyOQD-LKNkLvmUU94lBLCDdc0",
+      "price": {
+       "raw": "Visit site for price"
+      },
+      "store": "OpenELAB",
+      "thumbnailUrl": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcSt_69uR2wCarJVWfpGyC8fpGeqKQ9hgi4iu9aBYAXxar71jZh1CwG13V4yb8CjJHAJW6Sc8H01&usqp=CAE",
+      "redirectLink": "https://www.google.com/goto?url=CAESwAIBxCJF1xcOy6_Bo_Wu5KBB338tpwZ0ZiXjknYuc1bvx04dxl0HOnjaQ4Cj9DBgtckD1i9IMq4GKNrd7Puq6q0_VnC-8jxlLlwbiMaQUucUG6Wfgwe2XIfQ7zVEn7MMneKm-P8V6TpTLf11hqp5qN0ap7T_fIQtPgxQbws-PtXk_aYVSpc6mcUTa21PZjFtdBkioXIVMyxKGEpbMv5xjI7EDAAAjspEQmgNRQ3A2lWrUDQOGPaVQBihtQwmTChDSGRni6AVj0DEkdN9fmwR4zgRs_t-coAxilKBRDZ101n4ppJgp1Kcb6hbxoBnVG7yIhM9VWw_qCDOPBJTBKZo5wKvMQ0mnReFueutvTAv3RHP-GchWgxbzVdfMGkCHGZhQqt38aat7ZoaIWBfPlklDfq1QdrBmrTZolUZTa1pxUN4cQ"
+     }
+    ],
+    "videos": [
+     {
+      "title": "10 Chinese Humanoid Robots You Can Buy Right Now!",
+      "link": "https://www.youtube.com/watch?v=-ib79-i-Nk8",
+      "platform": "YouTube",
+      "channel": "Evolving AI",
+      "duration": "12:08",
+      "thumbnail": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBwgHBhUIEwgKCgkLDRYPEgwMDRsUFRASFR0iIhUdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Ix8/RD8+QzQ5MDcBCgoKDgwNGg8PGjclHyU3NzI3NzI3Nzc1NTc3NS00NzUtLTc3Mjc1NzA3Nzc3NC03KzUxNzc3NzcwMDc3Ny03Nf/AABEIACAAIAMBEQACEQEDEQH/xAAaAAADAAMBAAAAAAAAAAAAAAABAgYEBQcA/8QAJxAAAgEDAwIGAwAAAAAAAAAAAQIDAAQRBRIhBnETMkFRYYIiMUL/xAAZAQACAwEAAAAAAAAAAAAAAAAAAQIDBQT/xAAkEQACAQMDAwUAAAAAAAAAAAAAAQMCIfARMUEEEsETIlFxsf/aAAwDAQACEQMRAD8A4geKlsMGSaLsQMkUXQDA7h80bjFbzUnuI3vTEEUXiatJGrwWKAqjjIknfiFSPXnLEeyGtHoo0tZKuMz7RbEtH3PgfqZEu4YtYVFUXaFJVUABbiLAk4HuCrfY1PraFWvUpWZ+BItfcifBway1ZlQW81HIFetxo1t03BG1wLjBaaS0iJVpJ2OPzb+VVQAMZJy2MZzW5HJDRAtXmePg6U6FGtTFXXLa/wBMl017W1tI2XxonhRhtmjB2g8nOQWXJ9SvNUvq6JaXTVYg5O5NMmf21ZXJSMRu70bjFIIpXEeAJouAwG3vT2Gf/9k=",
+      "redirectLink": "https://www.google.com/goto?url=CAESYwHEIkXX6MaQERjtkysk04G6yG0A_vUqA1tRaDawOBz499NeyV4mBSCPgMMaWlr57j-eL2PjYbG9e1yvkg-yNGtchH6QXxrZFMtfIIMBr2-g757lcr2o-x8OTgF6caZR8dGqkA"
+     }
+    ],
+    "markdown": "Several commercial, educational, and consumer **humanoid robots can be purchased directly in Asia**, with China leading global production and availability. Depending on your budget and intended use—ranging from coding education to factory automation—the primary models currently on the market include: [Humanoid robots for AI companionship | The Straits Times](https://www.straitstimes.com/asia/east-asia/chinese-firm-sells-hyper-real-always-loyal-humanoid-robots)[Humanoid Robot Companies 2026: Specs, Prices, Deployments](https://theresarobotforthat.com/blog/humanoid-robot-companies-2026-complete-guide/)\n\nConsumer, Education & Research Models\n\n* * *\n\nUnitree G1\n\nA compact bipedal robot featuring high degrees of freedom and optional dexterous hands, widely purchased by universities, developers, and research labs across Asia.\n\n* * *\n\nUnitree R1\n\nAn entry-level, lightweight humanoid engineered for agile movement, dynamic balancing, and AI experimentation, available directly through Unitree Shop and major Asian e-commerce platforms.\n\n* * *\n\nNoetix Bumi\n\nA child-sized walking robot built for STEM education, coding lessons, and basic voice interaction, sold to consumers and schools in China.\n\n* * *\n\nBooster Robotics T1\n\nAn open-development bipedal platform designed specifically for academic research, developer testing, and robotics competitions.\n\nCommercial Service & Companion Models\n\n  * **UBTECH U1**: A consumer and commercial companion robot featuring lifelike silicone skin, eye-tracking, and emotional expressions, sold via platforms like JD.com for reception, guidance, and eldercare. [China's UBTech launches lifelike humanoid robots for consumers - Nikkei Asia](https://asia.nikkei.com/business/companies/china-s-ubtech-launches-lifelike-humanoid-robots-for-consumers)[Humanoid robots for AI companionship | The Straits Times](https://www.straitstimes.com/asia/east-asia/chinese-firm-sells-hyper-real-always-loyal-humanoid-robots)\n\n  * **UBTECH Cruzr 1S**: A wheeled commercial service robot deployed in retail stores, hotels, and public venues across East Asia for customer greeting and navigation. [Robots Asia | Humanoid, Quadruped & Industrial Robotics Solutions | Robots International](https://www.robotsinternational.com/Asia.htm)[Robots South Korea for Sale | Industrial, Humanoid & AI Robots](https://www.robotsasia.com/Robots-South-Korea.htm)\n\n  * **AiMOGA Mornine M1**: Developed by Chery Group, this multilingual AI-powered humanoid is sold for commercial hospitality, showroom guidance, and retail interactions. [Humanoid Robots for Sale - Buy for Commercial & General Purpose Use](https://www.robotsinternational.com/Humanoid-Robots.htm)[Robots Asia | Humanoid, Quadruped & Industrial Robotics Solutions | Robots International](https://www.robotsinternational.com/Asia.htm)\n\n  * **Droidup Moya**: A Shanghai-built biomimetic companion robot featuring heated synthetic skin and micro-facial expressions, offered in limited commercial batches for eldercare and hospitality. [China's $173000 Human-Like AI Robot Is Now for Sale… Moya](https://www.youtube.com/watch?v=Fz4_uDaBtxg&t=596)\n\nIndustrial & Heavy-Duty Models\n\n  * **Unitree H2**: A full-size, heavy-duty humanoid built for high-strength manipulation, logistics, and industrial deployment.\n\n  * **UBTECH Walker S2**: An industrial humanoid capable of autonomous battery swapping, sold to automotive factories and enterprise buyers across Asia.\n\n  * **EngineAI T800**: A full-scale humanoid with high joint articulation available for commercial order in retail, logistics, and industrial environments.\n\n  * **Galbot S1**: A heavy-duty wheeled humanoid robot sold through regional distributors like [RobotsAsia](https://www.robotsasia.com/) for warehouse, retail, and material-handling operations. [10 Chinese Humanoid Robots You Can Buy Right Now!](https://www.youtube.com/watch?v=-ib79-i-Nk8)[Robots Asia | Humanoid, Quadruped & Industrial Robotics Solutions | Robots International](https://www.robotsinternational.com/Asia.htm)[China's 9 INSANE Humanoids You Can Actually Buy in 2026](https://www.youtube.com/watch?v=CuRjemqNsrQ)[RobotsAsia.com – Buy Humanoid, Quadruped, Industrial & AI](https://www.robotsasia.com/)[Robots South Korea for Sale | Industrial, Humanoid & AI Robots](https://www.robotsasia.com/Robots-South-Korea.htm)\n\nQuick Comparison\n\n| Model                | Form Factor                         | Primary Use Case                | Approximate Price Range                              |\n|----------------------|-------------------------------------|---------------------------------|------------------------------------------------------|\n| **Noetix Bumi**      |  Compact bipedal (approx. 94 cm)    | Education & coding              | Around $1,400 USD                                    |\n| **Unitree R1**       |  Compact bipedal (approx. 122 cm)   | Hobbyist, AI & movement testing | Around $4,000–$10,000 USD (varies by edition/region) |\n| **Unitree G1**       |  Mid-size bipedal (approx. 132 cm)  | Research & university labs      | Around $13,500–$16,000 USD                           |\n| **UBTECH Cruzr 1S**  |  Wheeled humanoid                   | Retail & hospitality service    | Around $12,000–$16,000 USD                           |\n| **UBTECH U1**        |  Lifelike torso or full-body        | Companionship & reception       | Around 119,800–990,000 RMB (~$16,500–$137,000 USD)   |\n| **EngineAI T800**    |  Full-size bipedal (approx. 173 cm) | Retail & industrial automation  | Around $25,000–$63,000 USD (Standard vs. Pro)        |\n| **Unitree H2**       |  Full-size bipedal                  | Heavy manipulation & industry   | Around $37,500 USD                                   |\n| **UBTECH Walker S2** |  Full-size bipedal                  | Factory & automotive production | Around $145,000–$150,000 USD (single unit)           |\n\n#### What is your primary intended use for the robot?\n\nPersonal hobby or coding education\n\nAcademic or AI research\n\nCustomer service or hospitality\n\nIndustrial or warehouse automation\n\n#### Which country or region in Asia are you buying from?\n\nMainland China or Hong Kong\n\nJapan or South Korea\n\nSoutheast Asia\n\nImporting outside Asia\n\n#### What is your approximate budget?\n\nUnder $10,000 USD\n\n$10,000 – $30,000 USD\n\n$30,000 – $100,000 USD\n\nOver $100,000 USD\n\nNarrow down robot options"
+   }
+  },
+  "_treg": {
+   "http_status": 200,
+   "call_id": "23e8c10ba6bc446b8f997964a4d2e10d",
+   "charged_micro": 2400,
+   "hint": "review"
+  }
+ }
+}

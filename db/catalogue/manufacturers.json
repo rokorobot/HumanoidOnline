@@ -134,6 +134,41 @@
       ]
     },
     {
+      "slug": "agile-robots",
+      "name": "Agile Robots",
+      "legal_name": null,
+      "country_region_code": null,
+      "headquarters_city": null,
+      "incorporation": null,
+      "operating_locations": null,
+      "website_url": "https://www.agile-robots.com",
+      "founded_year": null,
+      "description": "Agile Robots presents Agile ONE as a full-size humanoid for the production floor that 'handles industrial tasks autonomously', for manufacturing, logistics and beyond.",
+      "target_markets": [],
+      "commercial_model": null,
+      "deployment_status": null,
+      "deployment_note": null,
+      "is_public_company": null,
+      "ticker": null,
+      "parent_company": null,
+      "parent_listing": null,
+      "parent_relationship": null,
+      "evidence": [
+        {
+          "source_url": "https://www.agile-robots.com/en/products/humanoid-robots/agile-one/",
+          "source_type": "MANUFACTURER_SITE",
+          "source_title": "Agile ONE – Physical AI for the production floor",
+          "excerpt": "the humanoid robot handles industrial tasks autonomously, precisely, and efficiently",
+          "published_at": null,
+          "observed_at": "2026-12-12",
+          "verified_at": null,
+          "confidence": "HIGH",
+          "claim_fields": ["description"],
+          "note": "RETRIEVAL: AGENT_ASSISTED_RESEARCH (docs/26), standing work order HO-DATA-STANDING 2026-10-22; HO-NEW-EU-01 2026-12-12 by Claude in a session initiated by Robert Konecny; maker added on owner approval 2026-12-12 with its first robot record. Not a MANUAL_BOOTSTRAP reading. Not human-verified."
+        }
+      ]
+    },
+    {
       "slug": "agility-robotics",
       "name": "Agility Robotics",
       "legal_name": "Agility Robotics, Inc.",
@@ -982,6 +1017,53 @@
       ]
     },
     {
+      "slug": "humanoid",
+      "name": "Humanoid",
+      "legal_name": null,
+      "country_region_code": null,
+      "headquarters_city": null,
+      "incorporation": null,
+      "operating_locations": null,
+      "website_url": "https://thehumanoid.ai",
+      "founded_year": null,
+      "description": "Humanoid is a UK-based AI and robotics company (SKL Robotics LTD in its site footer). It presents HMND 01 Alpha in wheeled and bipedal forms, offered through an early-access request.",
+      "target_markets": [],
+      "commercial_model": null,
+      "deployment_status": null,
+      "deployment_note": null,
+      "is_public_company": null,
+      "ticker": null,
+      "parent_company": null,
+      "parent_listing": null,
+      "parent_relationship": null,
+      "evidence": [
+        {
+          "source_url": "https://thehumanoid.ai/hmnd-01-alpha-goes-to-work-humanoid-completes-automotive-manufacturing-logistics-poc-with-sap-and-martur-fompak/",
+          "source_type": "MANUFACTURER_SITE",
+          "source_title": "HMND 01 Alpha goes to work: Humanoid completes automotive manufacturing logistics POC with SAP and Martur Fompak",
+          "excerpt": "Humanoid, a UK-based AI and robotics company",
+          "published_at": null,
+          "observed_at": "2026-12-12",
+          "verified_at": null,
+          "confidence": "HIGH",
+          "claim_fields": ["description"],
+          "note": "RETRIEVAL: AGENT_ASSISTED_RESEARCH (docs/26), standing work order HO-DATA-STANDING 2026-10-22; HO-NEW-EU-01 2026-12-12 by Claude in a session initiated by Robert Konecny; maker added on owner approval 2026-12-12 with its first robot record. Not a MANUAL_BOOTSTRAP reading. Not human-verified."
+        },
+        {
+          "source_url": "https://thehumanoid.ai/hmnd-01-alpha-wheeled/",
+          "source_type": "MANUFACTURER_SITE",
+          "source_title": "HMND 01 ALPHA WHEELED",
+          "excerpt": "INTRODUCING Alpha Wheeled",
+          "published_at": null,
+          "observed_at": "2026-12-12",
+          "verified_at": null,
+          "confidence": "HIGH",
+          "claim_fields": ["description"],
+          "note": "RETRIEVAL: AGENT_ASSISTED_RESEARCH (docs/26), standing work order HO-DATA-STANDING 2026-10-22; HO-NEW-EU-01 2026-12-12 by Claude in a session initiated by Robert Konecny; maker added on owner approval 2026-12-12 with its first robot record. Not a MANUAL_BOOTSTRAP reading. Not human-verified."
+        }
+      ]
+    },
+    {
       "slug": "kepler-robotics",
       "name": "Kepler Robotics",
       "legal_name": "Shanghai Kepler Robotics Co., Ltd.",
@@ -1182,6 +1264,41 @@
             "description"
           ],
           "note": "RETRIEVAL: AGENT_ASSISTED_RESEARCH (docs/26) — retrieved 2026-11-02 by Claude Sonnet 5.5 (WebFetch; processed page text, no page hash available) in a session initiated by RK under research work order 'HO-CONTENT-01 thin-content enrichment' (2026-11-02; docs/26 §2.1). Not a MANUAL_BOOTSTRAP reading. Not human-verified. Timeline entries: 2005 REEM-A; 2014 first EU project 'Factory in a Day', 'Since then, we've been part of over 60 projects'; 2023 TIAGo Pro; 2025 'Our Kangaroo ready for sale'."
+        }
+      ]
+    },
+    {
+      "slug": "pink-robotics",
+      "name": "Pink Robotics",
+      "legal_name": null,
+      "country_region_code": null,
+      "headquarters_city": null,
+      "incorporation": null,
+      "operating_locations": null,
+      "website_url": "https://www.pink-robotics.com",
+      "founded_year": null,
+      "description": "Pink Robotics says it builds humanoid robots in Germany and presents the P0 humanoid on its site.",
+      "target_markets": [],
+      "commercial_model": null,
+      "deployment_status": null,
+      "deployment_note": null,
+      "is_public_company": null,
+      "ticker": null,
+      "parent_company": null,
+      "parent_listing": null,
+      "parent_relationship": null,
+      "evidence": [
+        {
+          "source_url": "https://www.pink-robotics.com/",
+          "source_type": "MANUFACTURER_SITE",
+          "source_title": "P0 Robot | Pink Robotics",
+          "excerpt": "We build Humanoid robots in Germany",
+          "published_at": null,
+          "observed_at": "2026-12-12",
+          "verified_at": null,
+          "confidence": "HIGH",
+          "claim_fields": ["description"],
+          "note": "RETRIEVAL: AGENT_ASSISTED_RESEARCH (docs/26), standing work order HO-DATA-STANDING 2026-10-22; HO-NEW-EU-01 2026-12-12 by Claude in a session initiated by Robert Konecny; maker added on owner approval 2026-12-12 with its first robot record. Not a MANUAL_BOOTSTRAP reading. Not human-verified."
         }
       ]
     },
@@ -1628,6 +1745,41 @@
             "description"
           ],
           "note": "RETRIEVAL: AGENT_ASSISTED_RESEARCH (docs/26) — retrieved 2026-11-02 by Claude Sonnet 5.5 (WebFetch; processed page text, no page hash available) in a session initiated by RK under research work order 'HO-CONTENT-01 thin-content enrichment' (2026-11-02; docs/26 §2.1). Not a MANUAL_BOOTSTRAP reading. Not human-verified. Company profile: 3,112 granted patents as of June 2026 (1,857 invention patents); HKEX main board 29 December 2023, code 9880.HK; Walker S series 'have begun training in multiple automotive factories'. The page names no partners and gives no employee or revenue figure."
+        }
+      ]
+    },
+    {
+      "slug": "united-robotics-group",
+      "name": "United Robotics Group",
+      "legal_name": null,
+      "country_region_code": null,
+      "headquarters_city": null,
+      "incorporation": null,
+      "operating_locations": null,
+      "website_url": "https://unitedrobotics.group",
+      "founded_year": null,
+      "description": "United Robotics Group presents uMe as a humanoid platform for education, research and healthcare, alongside its other service-robot series.",
+      "target_markets": [],
+      "commercial_model": null,
+      "deployment_status": null,
+      "deployment_note": null,
+      "is_public_company": null,
+      "ticker": null,
+      "parent_company": null,
+      "parent_listing": null,
+      "parent_relationship": null,
+      "evidence": [
+        {
+          "source_url": "https://unitedrobotics.group/en/robots/ume",
+          "source_type": "MANUFACTURER_SITE",
+          "source_title": "uMe — humanoid robotics for education, research and care",
+          "excerpt": "A humanoid platform for education, research and healthcare",
+          "published_at": null,
+          "observed_at": "2026-12-12",
+          "verified_at": null,
+          "confidence": "HIGH",
+          "claim_fields": ["description"],
+          "note": "RETRIEVAL: AGENT_ASSISTED_RESEARCH (docs/26), standing work order HO-DATA-STANDING 2026-10-22; HO-NEW-EU-01 2026-12-12 by Claude in a session initiated by Robert Konecny; maker added on owner approval 2026-12-12 with its first robot record. Not a MANUAL_BOOTSTRAP reading. Not human-verified."
         }
       ]
     },

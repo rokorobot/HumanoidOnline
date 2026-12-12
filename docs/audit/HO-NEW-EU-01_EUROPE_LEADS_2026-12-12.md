@@ -195,3 +195,23 @@ Search-engine queries (WebSearch) were used only to find maker sites for Synthev
 
 Verify: `python3 -I /tmp/eu-leads/check.py` on the 10 slugs gave OK for all, exit 0. `git status --short` shows my 10 new files plus other workers' files, and nothing else.
 
+
+## 5. Promotion record (owner approval 2026-12-12)
+
+Owner instruction: "promote the ones with clear humanoid specs". The criterion applied: the maker calls the robot a humanoid, it has a full humanoid form (not torso-only, an arm platform, a tabletop robot or a toy), and the maker's page states core physical specs (height plus weight or DoF).
+
+Moved to `robots/` **unpublished**, `commercial_status: UNKNOWN` (status proposals stay open for the owner), each with a HO-UC-01 assessment:
+
+| Robot | Specs | Fits (all MEDIUM, commercial_readiness NULL) |
+|---|---|---|
+| `agile-robots-agile-one` | 174 cm, 69 kg, 20 kg payload, 2.0 m/s | manufacturing (primary), warehouse-logistics: maker names both |
+| `humanoid-hmnd-01-alpha-bipedal` | 179 cm, 90 kg, 15 kg, 4 h, 29 DoF, bipedal | none; home and retail-service UNSUPPORTED_POSSIBILITY |
+| `humanoid-hmnd-01-alpha-wheeled` | 220 cm, 300 kg, 15 kg, 4 h, 29 DoF, wheeled | manufacturing (primary): maker's own PoC page (SAP / Martur Fompak, 2026-03-30) |
+| `pink-robotics-p0` | 175 cm, 82 kg, 8 kg, 32 DoF | none (no use stated) |
+| `united-robotics-group-ume` | 120 cm, 23 DoF, 6 h | research-education (primary), healthcare-rehabilitation (no clinical claim) |
+
+New manufacturer profiles, minimal and evidence-backed: `agile-robots`, `humanoid`, `pink-robotics`, `united-robotics-group`.
+
+Left as drafts. These are wheeled, torso or arm platforms, desktop or toy-class, concept-only, or have no specs: Robody, iggyRob, Workerbot9, PLEXA One, RH5 Manus, WORKMATE, KR1, Marty V2, Reachy 2, Mirokaï, AIR01, DXTR, Theo, RoBee R/M/F, QTrobot, Synthia 2, Kime v5, Green 2.0, Vesoma 1, pib.Pro, Calvin-40.
+
+Verification: a full `import_catalogue.py` into a scratch database (84 robots, 35 manufacturers), then `validate_catalogue.py` (G2 OK) and `readiness_check.py integrity` (PASS). The catalogue, use-case and manufacturer test files pass.

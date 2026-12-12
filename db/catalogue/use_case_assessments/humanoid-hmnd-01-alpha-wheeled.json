@@ -1,0 +1,44 @@
+{
+  "robot_slug": "humanoid-hmnd-01-alpha-wheeled",
+  "assessed_on": "2026-12-12",
+  "assessed_by": "Claude (Opus 5.5) in a session initiated by Robert Konecny, on owner approval 2026-12-12 ('promote the ones with clear humanoid specs'). Not human-verified.",
+  "method": "Evaluation against all categories in use_cases.json from the first-party pages recorded in robots/humanoid-hmnd-01-alpha-wheeled.json.",
+  "categories": {
+    "warehouse-logistics": {
+      "status": "UNSUPPORTED_POSSIBILITY",
+      "basis": "The recorded PoC is tote handling in a factory's production logistics; no warehouse or distribution-centre use is recorded."
+    },
+    "manufacturing": {
+      "status": "FIT",
+      "basis": "Humanoid's own news page (2026-03-30) reports a completed proof of concept 'in a live production logistics environment' at Martur Fompak (automotive) with SAP, testing the HMND 01 Alpha Wheeled; it 'handled three different tote types' (https://thehumanoid.ai/hmnd-01-alpha-goes-to-work-humanoid-completes-automotive-manufacturing-logistics-poc-with-sap-and-martur-fompak/). The product page calls it suited to 'a wide range of industrial use cases' (https://thehumanoid.ai/hmnd-01-alpha-wheeled/).",
+      "sources": [
+        "https://thehumanoid.ai/hmnd-01-alpha-wheeled/",
+        "https://thehumanoid.ai/hmnd-01-alpha-goes-to-work-humanoid-completes-automotive-manufacturing-logistics-poc-with-sap-and-martur-fompak/"
+      ]
+    },
+    "research-education": {
+      "status": "NO_BASIS",
+      "basis": "Nothing recorded links the robot to this category. Suitability is unknown, not negative."
+    },
+    "home": {
+      "status": "NO_BASIS",
+      "basis": "Nothing recorded links the robot to this category. Suitability is unknown, not negative."
+    },
+    "events-entertainment": {
+      "status": "NO_BASIS",
+      "basis": "Nothing recorded links the robot to this category. Suitability is unknown, not negative."
+    },
+    "retail-service": {
+      "status": "NO_BASIS",
+      "basis": "Nothing recorded links the robot to this category. Suitability is unknown, not negative."
+    },
+    "healthcare-rehabilitation": {
+      "status": "NO_BASIS",
+      "basis": "Nothing recorded links the robot to this category. Suitability is unknown, not negative."
+    },
+    "security-inspection": {
+      "status": "NO_BASIS",
+      "basis": "Nothing recorded links the robot to this category. Suitability is unknown, not negative."
+    }
+  }
+}

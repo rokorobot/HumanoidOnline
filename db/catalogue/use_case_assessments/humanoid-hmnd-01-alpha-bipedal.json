@@ -1,0 +1,40 @@
+{
+  "robot_slug": "humanoid-hmnd-01-alpha-bipedal",
+  "assessed_on": "2026-12-12",
+  "assessed_by": "Claude (Opus 5.5) in a session initiated by Robert Konecny, on owner approval 2026-12-12 ('promote the ones with clear humanoid specs'). Not human-verified.",
+  "method": "Evaluation against all categories in use_cases.json from the first-party pages recorded in robots/humanoid-hmnd-01-alpha-bipedal.json.",
+  "categories": {
+    "warehouse-logistics": {
+      "status": "NO_BASIS",
+      "basis": "Nothing recorded links the robot to this category. Suitability is unknown, not negative."
+    },
+    "manufacturing": {
+      "status": "NO_BASIS",
+      "basis": "Nothing recorded links the robot to this category. Suitability is unknown, not negative."
+    },
+    "research-education": {
+      "status": "NO_BASIS",
+      "basis": "Nothing recorded links the robot to this category. Suitability is unknown, not negative."
+    },
+    "home": {
+      "status": "UNSUPPORTED_POSSIBILITY",
+      "basis": "The page says it 'accelerates AI and R&D for home and service applications': an R&D aim, not a home product or deployment."
+    },
+    "events-entertainment": {
+      "status": "NO_BASIS",
+      "basis": "Nothing recorded links the robot to this category. Suitability is unknown, not negative."
+    },
+    "retail-service": {
+      "status": "UNSUPPORTED_POSSIBILITY",
+      "basis": "Same page wording ('R&D for home and service applications'); no service task, deployment or customer is recorded."
+    },
+    "healthcare-rehabilitation": {
+      "status": "NO_BASIS",
+      "basis": "Nothing recorded links the robot to this category. Suitability is unknown, not negative."
+    },
+    "security-inspection": {
+      "status": "NO_BASIS",
+      "basis": "Nothing recorded links the robot to this category. Suitability is unknown, not negative."
+    }
+  }
+}

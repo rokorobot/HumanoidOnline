@@ -5,7 +5,7 @@
   "model_code": null,
   "summary": null,
   "announced_year": null,
-  "commercial_status": null,
+  "commercial_status": "UNKNOWN",
   "is_published": false,
   "specs": {
     "height_cm": 175,
@@ -31,7 +31,7 @@
     "developer_edition": null,
     "simulation_support": null
   },
-  "specs_note": "IDENTITY DRAFT (owner decision pending; not imported). RETRIEVAL: HO-NEW 2026-12-12, lead from @techniahqrobot Europe infographic (lead only, not a source); first-party page https://www.pink-robotics.com/ read 2026-12-12 (robots.txt: 'Allow: /'; only '*?lightbox=' and Google Ads-bot partial paths disallowed). Page title 'P0 Robot | Pink Robotics'; heading 'HUMANOID P0'; 'We build Humanoid robots in Germany'. Stated verbatim: 'Height 1,75m' (converted to 175 cm); 'Weight 82kg'; 'Motion System 32 DoF'; 'Payload 8kg'. Everything else null. The page does not say whether the payload is per arm or total, whether the robot is bipedal, or anything about availability, price or deployment. Company shown as 'Pink Robotics - Anyscrew GmbH', Landwehrstraße 55, 64293 Darmstadt. Scope question: none on form (full-size humanoid), but the one-page site gives no information on maturity (prototype or product). commercial_status null: the page states none.",
+  "specs_note": "Owner approved 2026-12-12 (unpublished; publication is a separate decision). RETRIEVAL: HO-NEW 2026-12-12, lead from @techniahqrobot Europe infographic (lead only, not a source); first-party page https://www.pink-robotics.com/ read 2026-12-12 (robots.txt: 'Allow: /'; only '*?lightbox=' and Google Ads-bot partial paths disallowed). Page title 'P0 Robot | Pink Robotics'; heading 'HUMANOID P0'; 'We build Humanoid robots in Germany'. Stated verbatim: 'Height 1,75m' (converted to 175 cm); 'Weight 82kg'; 'Motion System 32 DoF'; 'Payload 8kg'. Everything else null. The page does not say whether the payload is per arm or total, whether the robot is bipedal, or anything about availability, price or deployment. Company shown as 'Pink Robotics - Anyscrew GmbH', Landwehrstraße 55, 64293 Darmstadt. Scope question: none on form (full-size humanoid), but the one-page site gives no information on maturity (prototype or product). commercial_status null: the page states none.",
   "official_url": "https://www.pink-robotics.com/",
   "commercial_status_evidence": [],
   "variants": [],

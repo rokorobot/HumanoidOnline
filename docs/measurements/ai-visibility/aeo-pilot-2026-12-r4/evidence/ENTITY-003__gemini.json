@@ -1,0 +1,162 @@
+{
+ "observed_at": "2026-12-13T07:17:33+00:00",
+ "endpoint": "cloro.ai-search.gemini.scrape",
+ "request": {
+  "prompt": "How tall is the Unitree G1?",
+  "country": "DE",
+  "include": {
+   "markdown": true
+  }
+ },
+ "exit_code": 0,
+ "stdout": null,
+ "stderr": null,
+ "response": {
+  "result": {
+   "success": true,
+   "result": {
+    "text": "The Unitree G1 stands 127 cm to 132 cm (approx. 4 ft 2 in to 4 ft 4 in) tall when standing, depending on the specific hardware version and head configuration.\n\nKey Dimensions\n\nStanding Height: 127 cm – 132 cm (4'2\" – 4'4\")\n\nFolded Height: 69 cm (2'3\") — its legs and torso fold compactly for transport\n\nWidth × Depth: 45 cm × 20 cm (17.7\" × 7.9\")\n\nWeight: ~35 kg (77 lbs) with battery\n\nFor context, its standing height is roughly equivalent to an average 8- to 10-year-old child, making it significantly more compact than Unitree's full-sized H1 humanoid (180 cm / 5'11\").",
+    "sources": [
+     {
+      "position": 1,
+      "label": "Unitree G1-Comp Football Icon Designed for Competitions",
+      "url": "https://www.unitree.com/robocup#:~:text=Mechanical%20Dimensions.%20*%20G1%20Comp.%20*%20Height%2C,2.%20*%20Single%20Hand%20Degrees%20of%20Freedom.",
+      "description": "Mechanical Dimensions. * G1 Comp. * Height, Width and Thickness（Stand） \n1320x450x200mm. * Height, Width and Thickness（Fold） 690x450x300mm. * Weight \n(With Battery..."
+     },
+     {
+      "position": 2,
+      "label": "1x G1 Humanoid Robot (Unitree Robotics)",
+      "url": "https://rpl-as-ucl.github.io/robots/",
+      "description": "Robot Specs: Control: high-level and low-level; Height: 1.27m; Weight: \n47kg; DoF: 23 (body), 34 (with dexterous hands); Max Speed: 2m/s; Battery: \n2h+ operation."
+     },
+     {
+      "position": 3,
+      "label": "Unitree Humanoid G1 Specs: Full 2026 Breakdown for Renters",
+      "url": "https://www.zmprobots.com/blog/unitree-g1-specs-2026/#:~:text=What%20is%20the%20height%20of%20the%20Unitree,and%20trade%20show%20booth%20corridors%20without%20modification.",
+      "description": " What is the height of the Unitree G1? The Unitree G1 stands 1.27 meters \ntall — approximately the height of an average 10-year-old. It fits standard \ndoorways, e..."
+     }
+    ],
+    "citationPills": [
+     {
+      "label": "Unitree G1-Comp Football Icon Designed for Competitions",
+      "url": "https://www.unitree.com/robocup#:~:text=Mechanical%20Dimensions.%20*%20G1%20Comp.%20*%20Height%2C,2.%20*%20Single%20Hand%20Degrees%20of%20Freedom.",
+      "domain": "unitree.com",
+      "position": 1,
+      "description": "Mechanical Dimensions. * G1 Comp. * Height, Width and Thickness（Stand） \n1320x450x200mm. * Height, Width and Thickness（Fold） 690x450x300mm. * Weight \n(With Battery...",
+      "citationPillId": 1
+     },
+     {
+      "label": "1x G1 Humanoid Robot (Unitree Robotics)",
+      "url": "https://rpl-as-ucl.github.io/robots/",
+      "domain": "rpl-as-ucl.github.io",
+      "position": 2,
+      "description": "Robot Specs: Control: high-level and low-level; Height: 1.27m; Weight: \n47kg; DoF: 23 (body), 34 (with dexterous hands); Max Speed: 2m/s; Battery: \n2h+ operation.",
+      "citationPillId": 2
+     },
+     {
+      "label": "Unitree G1-Comp Football Icon Designed for Competitions",
+      "url": "https://www.unitree.com/robocup#:~:text=Mechanical%20Dimensions.%20*%20G1%20Comp.%20*%20Height%2C,2.%20*%20Single%20Hand%20Degrees%20of%20Freedom.",
+      "domain": "unitree.com",
+      "position": 1,
+      "description": "Mechanical Dimensions. * G1 Comp. * Height, Width and Thickness（Stand） \n1320x450x200mm. * Height, Width and Thickness（Fold） 690x450x300mm. * Weight \n(With Battery...",
+      "citationPillId": 3
+     },
+     {
+      "label": "Unitree G1-Comp Football Icon Designed for Competitions",
+      "url": "https://www.unitree.com/robocup#:~:text=Mechanical%20Dimensions.%20*%20G1%20Comp.%20*%20Height%2C,2.%20*%20Single%20Hand%20Degrees%20of%20Freedom.",
+      "domain": "unitree.com",
+      "position": 1,
+      "description": "Mechanical Dimensions. * G1 Comp. * Height, Width and Thickness（Stand） \n1320x450x200mm. * Height, Width and Thickness（Fold） 690x450x300mm. * Weight \n(With Battery...",
+      "citationPillId": 4
+     },
+     {
+      "label": "Unitree G1-Comp Football Icon Designed for Competitions",
+      "url": "https://www.unitree.com/robocup#:~:text=Mechanical%20Dimensions.%20*%20G1%20Comp.%20*%20Height%2C,2.%20*%20Single%20Hand%20Degrees%20of%20Freedom.",
+      "domain": "unitree.com",
+      "position": 1,
+      "description": "Mechanical Dimensions. * G1 Comp. * Height, Width and Thickness（Stand） \n1320x450x200mm. * Height, Width and Thickness（Fold） 690x450x300mm. * Weight \n(With Battery...",
+      "citationPillId": 5
+     },
+     {
+      "label": "Unitree Humanoid G1 Specs: Full 2026 Breakdown for Renters",
+      "url": "https://www.zmprobots.com/blog/unitree-g1-specs-2026/#:~:text=What%20is%20the%20height%20of%20the%20Unitree,and%20trade%20show%20booth%20corridors%20without%20modification.",
+      "domain": "zmprobots.com",
+      "position": 3,
+      "description": " What is the height of the Unitree G1? The Unitree G1 stands 1.27 meters \ntall — approximately the height of an average 10-year-old. It fits standard \ndoorways, e...",
+      "citationPillId": 6
+     }
+    ],
+    "images": [
+     {
+      "url": "https://images.cdn.europe-west1.gcp.commercetools.com/e6e8fb78-82fb-4fc9-8ac7-7ac06b850514/unitree-g1-nwPABGQU.png",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQq4TozLWDS1ohlCkUF90aDKo_1w2U7gqVmndrAcE62HwgyhT0cLpTVoGA&s=10",
+      "link": "https://rbtx.de/de-DE/components/humanoid/unitree-g1-edu-humanoid-robot/edu-u9-professional-a",
+      "title": "Humanoider Roboter Unitree G1 EDU | RBTX Marktplatz",
+      "source": "RBTX",
+      "caption": "Unitree G1 humanoid robot"
+     }
+    ],
+    "searchedPages": [
+     {
+      "position": 1,
+      "url": "https://unchainedrobotics.de/en/products/humanoid-robots-quadrupedal-robots/unitree-g1",
+      "label": "Unitree G1 - Unchained Robotics"
+     },
+     {
+      "position": 2,
+      "url": "https://robotics.libella.io/de/blog/unitree-g1-technische-daten",
+      "label": "Unitree G1: technische Daten, Fähigkeiten und Grenzen"
+     },
+     {
+      "position": 3,
+      "url": "https://www.unitree.com/robocup",
+      "label": "Unitree G1-Comp Football Icon Designed for Competitions"
+     },
+     {
+      "position": 4,
+      "url": "https://humanoid.guide/de/produkt/g1/",
+      "label": "Technische Daten und Preis des Unitree Robotics G1"
+     },
+     {
+      "position": 5,
+      "url": "https://www.generationrobots.com/de/404241-humanoider-roboter-g1.html",
+      "label": "Humanoider Roboter G1 | Unitree Robotics"
+     },
+     {
+      "position": 6,
+      "url": "https://www.zmprobots.com/blog/unitree-g1-specs-2026/",
+      "label": "Unitree Humanoid G1 Specs: Full 2026 Breakdown for Renters"
+     },
+     {
+      "position": 7,
+      "url": "https://rpl-as-ucl.github.io/robots/",
+      "label": "1x G1 Humanoid Robot (Unitree Robotics)"
+     },
+     {
+      "position": 8,
+      "url": "https://www.quadruped.de/Unitree-G1",
+      "label": "Unitree G1 | QUADRUPED.DE, 23.000,00 €"
+     },
+     {
+      "position": 9,
+      "url": "https://merarobotics.com/blog/humanoids/unitree-g1",
+      "label": "Unitree G1: specs and availability | MERA humanoid catalogue"
+     },
+     {
+      "position": 10,
+      "url": "https://robotics.fandom.com/wiki/Unitree_G1_Humanoid_Robot",
+      "label": "Unitree G1 Humanoid Robot - Robot Wiki - Fandom"
+     }
+    ],
+    "markdown": "The Unitree G1 stands **127 cm to 132 cm (approx. 4 ft 2 in to 4 ft 4 in)** tall when standing, depending on the specific hardware version and head configuration. [Unitree G1-Comp Football Icon Designed for Competitions](https://www.unitree.com/robocup#:~:text=Mechanical%20Dimensions.%20*%20G1%20Comp.%20*%20Height%2C,2.%20*%20Single%20Hand%20Degrees%20of%20Freedom.)\n\n### Key Dimensions\n\n  * **Standing Height:** 127 cm – 132 cm (4'2\" – 4'4\") [1x G1 Humanoid Robot (Unitree Robotics)](https://rpl-as-ucl.github.io/robots/)\n\n  * **Folded Height:** 69 cm (2'3\") — its legs and torso fold compactly for transport [Unitree G1-Comp Football Icon Designed for Competitions](https://www.unitree.com/robocup#:~:text=Mechanical%20Dimensions.%20*%20G1%20Comp.%20*%20Height%2C,2.%20*%20Single%20Hand%20Degrees%20of%20Freedom.)\n\n  * **Width × Depth:** 45 cm × 20 cm (17.7\" × 7.9\") [Unitree G1-Comp Football Icon Designed for Competitions](https://www.unitree.com/robocup#:~:text=Mechanical%20Dimensions.%20*%20G1%20Comp.%20*%20Height%2C,2.%20*%20Single%20Hand%20Degrees%20of%20Freedom.)\n\n  * **Weight:** ~35 kg (77 lbs) with battery [Unitree G1-Comp Football Icon Designed for Competitions](https://www.unitree.com/robocup#:~:text=Mechanical%20Dimensions.%20*%20G1%20Comp.%20*%20Height%2C,2.%20*%20Single%20Hand%20Degrees%20of%20Freedom.)\n\nFor context, its standing height is roughly equivalent to an average 8- to 10-year-old child, making it significantly more compact than Unitree's full-sized H1 humanoid (180 cm / 5'11\"). [Unitree Humanoid G1 Specs: Full 2026 Breakdown for Renters](https://www.zmprobots.com/blog/unitree-g1-specs-2026/#:~:text=What%20is%20the%20height%20of%20the%20Unitree,and%20trade%20show%20booth%20corridors%20without%20modification.)"
+   }
+  },
+  "_treg": {
+   "http_status": 200,
+   "call_id": "01a26e439b967794a47c989d0b5577ef",
+   "charged_micro": 2400,
+   "hint": "review",
+   "routed_alternative": "treg.ai-search.gemini.scrape"
+  }
+ }
+}

@@ -1,0 +1,84 @@
+{
+ "observed_at": "2026-12-13T07:16:48+00:00",
+ "endpoint": "cloro.google.serp.ai_mode",
+ "request": {
+  "prompt": "How much does the Unitree G1 cost?",
+  "gl": "DE",
+  "hl": "en",
+  "include": {
+   "markdown": true
+  }
+ },
+ "exit_code": 0,
+ "stdout": null,
+ "stderr": null,
+ "response": {
+  "result": {
+   "success": true,
+   "result": {
+    "text": "The\n\nUnitree G1\n\nstarts at $13,500 USD directly from the\n\nUnitree Shop\n\n, while local European listings on\n\nQUADRUPED.DE\n\nstart around €23,000 (excluding 19% VAT and shipping) depending on the specific configuration.\n\nFinal pricing depends heavily on the version and add-ons you select:\n\nBase / Standard models: Entry-level pricing starts at $13,500 USD globally, with regional reseller configurations in Germany starting at €23,000 before tax and shipping.\n\nUpgraded & EDU configurations: Higher-tier setups (such as Pro, Comp, or EDU variants) add extra cost depending on hardware upgrades and sensors.\n\nAccessories & parts: Spare batteries for the G1 start from $500 USD on the\n\nUnitree Shop\n\n.\n\nIf you share your intended use (research, education, or development), preferred configuration, and target budget, I can help narrow down which G1 tier fits best.",
+    "sources": [
+     {
+      "position": 1,
+      "label": "Humanoid Robot - Unitree Shop",
+      "url": "https://shop.unitree.com/collections/humanoid-robot?srsltid=AY6E963MjpmllPiLfiNxF9bwZRkLkKY8i4_6YNPsEqGvJ2vJezcbU5K-",
+      "description": "Humanoid Robot · Unitree G1. From $13,500.00 USD · Unitree R1. From $4,900.00 USD · Unitree H2 ; Unitree G1. From $13,500.00 USD ·...",
+      "redirectLink": "https://www.google.com/goto?url=CAESrwEBxCJF1y52zWFRZ2U2s64wG2mHGva4-7kJ4cZRooBlTjmmIdOjNjS_zv1TZdBEWrjS0KIwZNZzek-4bfYckmyHVmnDeAsgcLlp_2nadOdnMjyDlbV42xDciDmyUxF9sZ5I6uJmVzmdyyB3GG3LvN4BeSjHBXGnoAAGmFDMom3igUxcH4tz5cTEM0367E4NKhB9eOgeao9XXj114yaxELy75DAntWcH1Qunec4Cp_wi"
+     },
+     {
+      "position": 2,
+      "label": "Unitree G1 | QUADRUPED.DE, 23.000,00 €",
+      "url": "https://www.quadruped.de/Unitree-G1_1",
+      "description": "EDU-U13+ 13.100,00 € EDU-U14+ 7.100,00 € EDU-Boxing+ 18.900,00 € Compversion+ 23.000,00 € G1 Pro+ 1.100,00 € G1 Edu Professional H...",
+      "redirectLink": "https://www.google.com/goto?url=CAESYAHEIkXX7_L3jSbbVM49ymLXh-FiAu0HLeuE7PuCQT8owi9BVie0Ex9Obu5NYv-aikQYX5T36sPPKWFD_7dJW3hEsrXeq5ZUK8Xrn8BCq0oE-sOA2TWAxQrctOuiNV98fg"
+     }
+    ],
+    "citationPills": [
+     {
+      "label": "Humanoid Robot - Unitree Shop",
+      "citationPillId": 1,
+      "url": "https://shop.unitree.com/collections/humanoid-robot?srsltid=AY6E963MjpmllPiLfiNxF9bwZRkLkKY8i4_6YNPsEqGvJ2vJezcbU5K-",
+      "domain": "shop.unitree.com",
+      "description": "Humanoid Robot · Unitree G1. From $13,500.00 USD · Unitree R1. From $4,900.00 USD · Unitree H2 ; Unitree G1. From $13,500.00 USD ·...",
+      "position": 1,
+      "redirectLink": "https://www.google.com/goto?url=CAESrwEBxCJF1y52zWFRZ2U2s64wG2mHGva4-7kJ4cZRooBlTjmmIdOjNjS_zv1TZdBEWrjS0KIwZNZzek-4bfYckmyHVmnDeAsgcLlp_2nadOdnMjyDlbV42xDciDmyUxF9sZ5I6uJmVzmdyyB3GG3LvN4BeSjHBXGnoAAGmFDMom3igUxcH4tz5cTEM0367E4NKhB9eOgeao9XXj114yaxELy75DAntWcH1Qunec4Cp_wi"
+     },
+     {
+      "label": "Unitree G1 | QUADRUPED.DE, 23.000,00 €",
+      "citationPillId": 1,
+      "url": "https://www.quadruped.de/Unitree-G1_1",
+      "domain": "quadruped.de",
+      "description": "EDU-U13+ 13.100,00 € EDU-U14+ 7.100,00 € EDU-Boxing+ 18.900,00 € Compversion+ 23.000,00 € G1 Pro+ 1.100,00 € G1 Edu Professional H...",
+      "position": 2,
+      "redirectLink": "https://www.google.com/goto?url=CAESYAHEIkXX7_L3jSbbVM49ymLXh-FiAu0HLeuE7PuCQT8owi9BVie0Ex9Obu5NYv-aikQYX5T36sPPKWFD_7dJW3hEsrXeq5ZUK8Xrn8BCq0oE-sOA2TWAxQrctOuiNV98fg"
+     },
+     {
+      "label": "Unitree G1 | QUADRUPED.DE, 23.000,00 €",
+      "citationPillId": 2,
+      "url": "https://www.quadruped.de/Unitree-G1_1",
+      "domain": "quadruped.de",
+      "description": "EDU-U13+ 13.100,00 € EDU-U14+ 7.100,00 € EDU-Boxing+ 18.900,00 € Compversion+ 23.000,00 € G1 Pro+ 1.100,00 € G1 Edu Professional H...",
+      "position": 2,
+      "redirectLink": "https://www.google.com/goto?url=CAESYAHEIkXX7_L3jSbbVM49ymLXh-FiAu0HLeuE7PuCQT8owi9BVie0Ex9Obu5NYv-aikQYX5T36sPPKWFD_7dJW3hEsrXeq5ZUK8Xrn8BCq0oE-sOA2TWAxQrctOuiNV98fg"
+     },
+     {
+      "label": "Humanoid Robot - Unitree Shop",
+      "citationPillId": 2,
+      "url": "https://shop.unitree.com/collections/humanoid-robot?srsltid=AY6E963MjpmllPiLfiNxF9bwZRkLkKY8i4_6YNPsEqGvJ2vJezcbU5K-",
+      "domain": "shop.unitree.com",
+      "description": "Humanoid Robot · Unitree G1. From $13,500.00 USD · Unitree R1. From $4,900.00 USD · Unitree H2 ; Unitree G1. From $13,500.00 USD ·...",
+      "position": 1,
+      "redirectLink": "https://www.google.com/goto?url=CAESrwEBxCJF1y52zWFRZ2U2s64wG2mHGva4-7kJ4cZRooBlTjmmIdOjNjS_zv1TZdBEWrjS0KIwZNZzek-4bfYckmyHVmnDeAsgcLlp_2nadOdnMjyDlbV42xDciDmyUxF9sZ5I6uJmVzmdyyB3GG3LvN4BeSjHBXGnoAAGmFDMom3igUxcH4tz5cTEM0367E4NKhB9eOgeao9XXj114yaxELy75DAntWcH1Qunec4Cp_wi"
+     }
+    ],
+    "markdown": "The \n\n[Unitree G1](https://www.quadruped.de/Unitree-G1_1)\n\nstarts at **$13,500 USD** directly from the \n\n[Unitree Shop](https://shop.unitree.com/collections/humanoid-robot)\n\n, while local European listings on \n\nQUADRUPED.DE\n\nstart around **€23,000** (excluding 19% VAT and shipping) depending on the specific configuration. [Humanoid Robot - Unitree Shop](https://shop.unitree.com/collections/humanoid-robot?srsltid=AY6E963MjpmllPiLfiNxF9bwZRkLkKY8i4_6YNPsEqGvJ2vJezcbU5K-)[Unitree G1 | QUADRUPED.DE, 23.000,00 €](https://www.quadruped.de/Unitree-G1_1)\n\nFinal pricing depends heavily on the version and add-ons you select:\n\n  * **Base / Standard models:** Entry-level pricing starts at $13,500 USD globally, with regional reseller configurations in Germany starting at €23,000 before tax and shipping.\n\n  * **Upgraded & EDU configurations:** Higher-tier setups (such as Pro, Comp, or EDU variants) add extra cost depending on hardware upgrades and sensors.\n\n  * **Accessories & parts:** Spare batteries for the G1 start from $500 USD on the \n\n[Unitree Shop](https://shop.unitree.com/collections/humanoid-robot)\n\n. [Unitree G1 | QUADRUPED.DE, 23.000,00 €](https://www.quadruped.de/Unitree-G1_1)[Humanoid Robot - Unitree Shop](https://shop.unitree.com/collections/humanoid-robot?srsltid=AY6E963MjpmllPiLfiNxF9bwZRkLkKY8i4_6YNPsEqGvJ2vJezcbU5K-)\n\nIf you share your **intended use** (research, education, or development), **preferred configuration**, and **target budget**, I can help narrow down which G1 tier fits best."
+   }
+  },
+  "_treg": {
+   "http_status": 200,
+   "call_id": "01a26e42e9977585bff2fdc8301afccb",
+   "charged_micro": 2400,
+   "hint": "review"
+  }
+ }
+}

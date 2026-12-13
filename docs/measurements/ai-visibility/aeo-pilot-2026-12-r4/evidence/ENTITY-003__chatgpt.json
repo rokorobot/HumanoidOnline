@@ -1,0 +1,71 @@
+{
+ "observed_at": "2026-12-13T07:17:32+00:00",
+ "endpoint": "cloro.ai-search.chatgpt.scrape",
+ "request": {
+  "prompt": "How tall is the Unitree G1?",
+  "country": "DE",
+  "include": {
+   "markdown": true
+  }
+ },
+ "exit_code": 0,
+ "stdout": null,
+ "stderr": null,
+ "response": {
+  "result": {
+   "success": true,
+   "result": {
+    "model": null,
+    "text": "The Unitree G1 is approximately 132 cm (1.32 metres) tall when standing upright.\n\nStanding height: 132 cm (4 ft 4 in)\n\nFolded height: 69 cm\n\nWeight: Approximately 35 kg\n\nThese specifications apply to both the standard G1 and G1 EDU.",
+    "sources": [
+     {
+      "position": 1,
+      "label": "Humanoid robot G1_Humanoid Robot Functions_Humanoid Robot Price",
+      "url": "https://www.unitree.com/g1/?trk=public_post_main-feed-card-text",
+      "footnote": false
+     },
+     {
+      "position": 2,
+      "label": "Buy Unitree G1 in the Netherlands | G1 & G1 EDU",
+      "url": "https://umotion.ai/en/products/g1",
+      "footnote": false
+     }
+    ],
+    "entities": [
+     {
+      "type": "product",
+      "name": "Unitree G1"
+     }
+    ],
+    "map": [],
+    "followUpForm": null,
+    "markdown": "The Unitree G1 is approximately 132 cm (1.32 metres) tall when standing upright.\n\n- Standing height: 132 cm (4 ft 4 in)\n- Folded height: 69 cm\n- Weight: Approximately 35 kg\n\nThese specifications apply to both the standard G1 and G1 EDU. [Humanoid robot G1\\_Humanoid Robot Functions\\_Humanoid Robot Price](https://www.unitree.com/g1/?trk=public_post_main-feed-card-text)[Buy Unitree G1 in the Netherlands | G1 & G1 EDU](https://umotion.ai/en/products/g1)",
+    "citationPills": [
+     {
+      "url": "https://www.unitree.com/g1/?trk=public_post_main-feed-card-text",
+      "label": "Humanoid robot G1_Humanoid Robot Functions_Humanoid Robot Price",
+      "domain": "unitree.com",
+      "type": "groupedWebpage",
+      "citationPillId": 0,
+      "position": 1
+     },
+     {
+      "url": "https://umotion.ai/en/products/g1",
+      "label": "Buy Unitree G1 in the Netherlands | G1 & G1 EDU",
+      "domain": "umotion.ai",
+      "type": "groupedWebpage",
+      "citationPillId": 0,
+      "position": 2
+     }
+    ]
+   }
+  },
+  "_treg": {
+   "http_status": 200,
+   "call_id": "01a26e43973c7d5e8d812e511d6a95a3",
+   "charged_micro": 2800,
+   "hint": "review",
+   "routed_alternative": "treg.ai-search.chatgpt.scrape"
+  }
+ }
+}

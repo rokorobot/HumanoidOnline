@@ -1,0 +1,386 @@
+{
+ "observed_at": "2026-12-13T07:17:00+00:00",
+ "endpoint": "cloro.ai-search.chatgpt.scrape",
+ "request": {
+  "prompt": "Which humanoid robots are suitable for research?",
+  "country": "DE",
+  "include": {
+   "markdown": true
+  }
+ },
+ "exit_code": 0,
+ "stdout": null,
+ "stderr": null,
+ "response": {
+  "result": {
+   "success": true,
+   "result": {
+    "model": null,
+    "text": "As of December 2026, several humanoid robots are suitable for academic research, university laboratories, and industrial R&D. The strongest candidates depend on whether your research focuses on locomotion, manipulation, artificial intelligence, human-robot interaction, or autonomous behavior.\n\nMy shortlist would be Unitree G1, Fourier GR-1/GR-2, PAL Robotics TALOS, IIT iCub, and ROBOTIS OP3.\n\n1. Best humanoid robots for research\n\n1. Unitree G1\n\nBest overall choice\n\nHeight: approximately 1.32 m\n\nDegrees of freedom: 23–43, depending on configuration\n\nResearch: locomotion, reinforcement learning, manipulation, embodied AI.\n\nSoftware: SDK, Python/C++, ROS 2 support depending on configuration.\n\nWhy consider it: A relatively accessible humanoid with a growing research ecosystem and simulation-to-real applications.\n\n2. Fourier GR-1 / GR-2\n\nBest for full-size research\n\nHeight: approximately 1.65–1.75 m\n\nDegrees of freedom: configuration-dependent\n\nResearch: whole-body control, bipedal locomotion, manipulation, human-robot collaboration.\n\nSoftware: Fourier development SDK.\n\nWhy consider it: More human-scale dimensions, useful for experiments involving human-sized environments.\n\n3. PAL Robotics TALOS\n\nAdvanced robotics research\n\nHeight: approximately 1.75 m\n\nResearch: dynamic walking, manipulation, force control, whole-body control.\n\nSoftware: ROS-based development environment.\n\nWhy consider it: A dedicated advanced research platform, particularly relevant for sophisticated control and manipulation experiments.\n\n4. iCub\n\nBest for cognitive robotics\n\nHeight: approximately 1.04 m\n\nDegrees of freedom: approximately 53, depending on version.\n\nResearch: cognitive robotics, perception, learning, manipulation, developmental robotics.\n\nSoftware: Open-source research ecosystem.\n\nWhy consider it: One of the established platforms in academic humanoid research, with a substantial history of scientific publications.\n\n5. ROBOTIS OP3\n\nHeight: approximately 0.51 m\n\nDegrees of freedom: 20\n\nResearch: gait generation, computer vision, robotics education, ROS.\n\nSoftware: ROS and open hardware/software resources.\n\nWhy consider it: A compact platform for experimental robotics, teaching and algorithm development.\n\n6. Booster T1\n\nHeight: approximately 1.2–1.3 m\n\nResearch: locomotion, reinforcement learning, motion planning and embodied AI.\n\nSoftware: Python/C++ development tools.\n\nWhy consider it: An interesting alternative for teams focusing on learning-based locomotion and humanoid control.\n\nSources:\n\n2. Comparison for research applications\n\nRobot\n\nMain research strength\n\nRelative investment\n\nUnitree G1\n\nEmbodied AI and locomotion\n\nMedium\n\nFourier GR-1/GR-2\n\nWhole-body control\n\nHigh\n\nPAL TALOS\n\nAdvanced control and manipulation\n\nVery high\n\niCub\n\nCognitive robotics and AI\n\nVery high\n\nROBOTIS OP3\n\nEducation and gait research\n\nLow–medium\n\nBooster T1\n\nLocomotion and reinforcement learning\n\nMedium\n\nInvestment categories are indicative, not verified quotations. Configuration, research access, support and accessories can significantly affect total costs.\n\n3. Which robot should you choose by research topic?\n\nResearch area\n\nRecommended platform\n\nHumanoid locomotion\n\nUnitree G1 / TALOS\n\nReinforcement learning\n\nUnitree G1 / Booster T1\n\nWhole-body control\n\nTALOS / Fourier GR-1\n\nHuman-robot interaction\n\niCub\n\nCognitive robotics\n\niCub\n\nComputer vision\n\nUnitree G1 / OP3\n\nDexterous manipulation\n\nFourier GR-2 / Unitree G1 EDU\n\nSim-to-real learning\n\nUnitree G1\n\nROS-based research\n\nTALOS / OP3 / Unitree G1\n\n4. Important considerations before purchasing\n\nFor a research laboratory, I would evaluate these seven criteria:\n\nAPI accessibility: Can researchers access joint-level commands and sensor data?\n\nROS 2 compatibility: Can the robot integrate with existing robotics software?\n\nSimulation: Are URDF, MuJoCo, Isaac Sim or Isaac Lab models available?\n\nManipulation: Are dexterous hands, tactile sensors and force feedback available?\n\nAI integration: Can you deploy your own neural networks and learning algorithms?\n\nHardware customization: Can you modify sensors, actuators and control systems?\n\nResearch support: Are technical documentation, spare parts and manufacturer support available?\n\nOne particularly important distinction: the standard Unitree G1 and its EDU configuration do not offer identical development capabilities. Verify the exact configuration and software access before ordering.\n\n5. My recommendation\n\nIf I were establishing a humanoid robotics research laboratory, I would shortlist:\n\nUnitree G1 EDU: A strong starting point for modern embodied AI, reinforcement learning and locomotion.\n\niCub: For cognitive robotics, perception and human-like learning.\n\nPAL TALOS: For advanced dynamics, whole-body control and manipulation.\n\nFourier GR-2: For human-scale manipulation and full-body robotics research.\n\nThese platforms cover complementary research directions rather than simply offering different versions of the same capability.\n\n6. Let me narrow this down to your research requirements\n\nOne important question: What type of research are you planning to conduct?\n\nI can then prepare a more targeted shortlist, including technical specifications, approximate European prices, software ecosystems and suitability for scientific publications.",
+    "sources": [
+     {
+      "position": 1,
+      "label": "Humanoid robot for research: how labs choose a platform",
+      "url": "https://www.humanrobots.si/humanoid-robot-for-research/",
+      "footnote": false
+     },
+     {
+      "position": 2,
+      "label": "Best Humanoid Robots for Research in 2026",
+      "url": "https://www.roboticscenter.ai/guides/best-humanoid-robots-research-2026",
+      "footnote": false
+     },
+     {
+      "position": 3,
+      "label": "Product catalog - iCub",
+      "url": "https://icub.iit.it/en-US/products/product-catalog",
+      "footnote": false
+     },
+     {
+      "position": 4,
+      "label": "GitHub - IoTTN/awesome-humanoid-robot: A curated list of awesome resources for humanoid robot research and development",
+      "url": "https://github.com/IoTTN/awesome-humanoid-robot",
+      "footnote": false
+     },
+     {
+      "position": 5,
+      "label": "Platform",
+      "url": "https://en.robotis.com/model/page.php?co_id=platform",
+      "footnote": false
+     },
+     {
+      "position": 6,
+      "label": "Which humanoid robot should a university or research lab buy, and where to buy it in Europe",
+      "url": "https://merarobotics.com/blog/which-humanoid-robot-for-university-research-lab-where-to-buy-europe",
+      "footnote": false
+     },
+     {
+      "position": 7,
+      "label": "Humanoid robots for AI labs: SDKs, sensors and safety",
+      "url": "https://www.joybuy.de/blog/humanoid-robots-ai-labs/hXh8ZT7B",
+      "footnote": false
+     },
+     {
+      "position": 8,
+      "label": "Unitree G1 Humanoid Robot Canada | SpeedyDrone Canada – SpeedyDrone Canada",
+      "url": "https://www.speedydrone.ca/collections/unitree-g1",
+      "footnote": true
+     },
+     {
+      "position": 9,
+      "label": "Fourier GR-1: Pushing the Boundaries of Humanoid Robotics with Advanced Capabilities",
+      "url": "https://www.asiasatellite.co/Fourier-GR1.htm",
+      "footnote": true
+     },
+     {
+      "position": 10,
+      "label": "Intelligent Autonomous Systems | Research / Our Robots",
+      "url": "https://www.ias.informatik.tu-darmstadt.de/Research/Robots",
+      "footnote": true
+     },
+     {
+      "position": 11,
+      "label": "Redirect Notice",
+      "url": "https://it.wikipedia.org/wiki/ICub",
+      "footnote": true
+     },
+     {
+      "position": 12,
+      "label": "휴머노이드 로봇 건설 프로그래밍... | 구매 | 레오보틱스",
+      "url": "https://ko.leobotics.com/comparateur-robot/robot-humanoide-construction-programmation-robotis-op3-plateforme-recherche-educatif",
+      "footnote": true
+     },
+     {
+      "position": 13,
+      "label": "Booster T1 Humanoid Robot (Standard) - RobotShop",
+      "url": "https://eu.robotshop.com/products/booster-t1-humanoid-robot-standard",
+      "footnote": true
+     }
+    ],
+    "entities": [
+     {
+      "type": "product",
+      "name": "Unitree G1"
+     },
+     {
+      "type": "product",
+      "name": "Fourier GR-1 / GR-2"
+     },
+     {
+      "type": "product",
+      "name": "PAL Robotics TALOS"
+     },
+     {
+      "type": "product",
+      "name": "iCub"
+     },
+     {
+      "type": "product",
+      "name": "ROBOTIS OP3"
+     },
+     {
+      "type": "product",
+      "name": "Booster T1"
+     }
+    ],
+    "map": [],
+    "followUpForm": {
+     "questions": [
+      {
+       "label": "Research area",
+       "type": "radio",
+       "options": [
+        {
+         "label": "Humanoid AI and embodied intelligence",
+         "value": "Humanoid AI and embodied intelligence",
+         "selected": true
+        },
+        {
+         "label": "Reinforcement learning and locomotion",
+         "value": "Reinforcement learning and locomotion",
+         "selected": false
+        },
+        {
+         "label": "Manipulation and dexterous hands",
+         "value": "Manipulation and dexterous hands",
+         "selected": false
+        },
+        {
+         "label": "Human-robot interaction",
+         "value": "Human-robot interaction",
+         "selected": false
+        },
+        {
+         "label": "Cognitive robotics and perception",
+         "value": "Cognitive robotics and perception",
+         "selected": false
+        },
+        {
+         "label": "Whole-body control and dynamics",
+         "value": "Whole-body control and dynamics",
+         "selected": false
+        },
+        {
+         "label": "General-purpose humanoid robotics",
+         "value": "General-purpose humanoid robotics",
+         "selected": false
+        }
+       ],
+       "name": "area"
+      },
+      {
+       "label": "Approximate budget",
+       "type": "radio",
+       "options": [
+        {
+         "label": "Below €10,000",
+         "value": "Below €10,000",
+         "selected": false
+        },
+        {
+         "label": "€10,000–€30,000",
+         "value": "€10,000–€30,000",
+         "selected": true
+        },
+        {
+         "label": "€30,000–€75,000",
+         "value": "€30,000–€75,000",
+         "selected": false
+        },
+        {
+         "label": "€75,000–€150,000",
+         "value": "€75,000–€150,000",
+         "selected": false
+        },
+        {
+         "label": "Above €150,000",
+         "value": "Above €150,000",
+         "selected": false
+        }
+       ],
+       "name": "budget"
+      },
+      {
+       "label": "Preferred robot size",
+       "type": "radio",
+       "options": [
+        {
+         "label": "Small humanoid (below 1 m)",
+         "value": "Small humanoid (below 1 m)",
+         "selected": false
+        },
+        {
+         "label": "Medium humanoid (1–1.4 m)",
+         "value": "Medium humanoid (1–1.4 m)",
+         "selected": false
+        },
+        {
+         "label": "Full-size humanoid",
+         "value": "Full-size humanoid",
+         "selected": true
+        },
+        {
+         "label": "No preference",
+         "value": "No preference",
+         "selected": false
+        }
+       ],
+       "name": "scale"
+      },
+      {
+       "label": "Research environment",
+       "type": "radio",
+       "options": [
+        {
+         "label": "University / academic research",
+         "value": "University / academic research",
+         "selected": true
+        },
+        {
+         "label": "Industrial R&D laboratory",
+         "value": "Industrial R&D laboratory",
+         "selected": false
+        },
+        {
+         "label": "PhD / individual research project",
+         "value": "PhD / individual research project",
+         "selected": false
+        },
+        {
+         "label": "Robotics startup",
+         "value": "Robotics startup",
+         "selected": false
+        }
+       ],
+       "name": "purpose"
+      }
+     ],
+     "submitLabel": "Find the most suitable robots",
+     "followUpPrompt": "Recommend suitable humanoid robots with technical specifications, research capabilities, approximate European prices and purchasing considerations. Research area: {area}. Budget: {budget}. Size: {scale}. Environment: {purpose}."
+    },
+    "markdown": "As of December 2026, several humanoid robots are suitable for academic research, university laboratories, and industrial R&D. The strongest candidates depend on whether your research focuses on locomotion, manipulation, artificial intelligence, human-robot interaction, or autonomous behavior.\n\nMy shortlist would be Unitree G1, Fourier GR-1/GR-2, PAL Robotics TALOS, IIT iCub, and ROBOTIS OP3.\n\n## 1. Best humanoid robots for research\n\n1. Unitree G1\n\nBest overall choice\n\n- Height: approximately 1.32 m\n- Degrees of freedom: 23–43, depending on configuration\n- Research: locomotion, reinforcement learning, manipulation, embodied AI.\n- Software: SDK, Python/C++, ROS 2 support depending on configuration.\n\nWhy consider it: A relatively accessible humanoid with a growing research ecosystem and simulation-to-real applications.\n\n2. Fourier GR-1 / GR-2\n\nBest for full-size research\n\n- Height: approximately 1.65–1.75 m\n- Degrees of freedom: configuration-dependent\n- Research: whole-body control, bipedal locomotion, manipulation, human-robot collaboration.\n- Software: Fourier development SDK.\n\nWhy consider it: More human-scale dimensions, useful for experiments involving human-sized environments.\n\n3. PAL Robotics TALOS\n\nAdvanced robotics research\n\n- Height: approximately 1.75 m\n- Research: dynamic walking, manipulation, force control, whole-body control.\n- Software: ROS-based development environment.\n\nWhy consider it: A dedicated advanced research platform, particularly relevant for sophisticated control and manipulation experiments.\n\n4. iCub\n\nBest for cognitive robotics\n\n- Height: approximately 1.04 m\n- Degrees of freedom: approximately 53, depending on version.\n- Research: cognitive robotics, perception, learning, manipulation, developmental robotics.\n- Software: Open-source research ecosystem.\n\nWhy consider it: One of the established platforms in academic humanoid research, with a substantial history of scientific publications.\n\n5. ROBOTIS OP3\n\n- Height: approximately 0.51 m\n- Degrees of freedom: 20\n- Research: gait generation, computer vision, robotics education, ROS.\n- Software: ROS and open hardware/software resources.\n\nWhy consider it: A compact platform for experimental robotics, teaching and algorithm development.\n\n6. Booster T1\n\n- Height: approximately 1.2–1.3 m\n- Research: locomotion, reinforcement learning, motion planning and embodied AI.\n- Software: Python/C++ development tools.\n\nWhy consider it: An interesting alternative for teams focusing on learning-based locomotion and humanoid control.\n\nSources: [Best Humanoid Robots for Research in 2026](https://www.roboticscenter.ai/guides/best-humanoid-robots-research-2026)[GitHub - IoTTN/awesome-humanoid-robot: A curated list of awesome resources for humanoid robot research and development](https://github.com/IoTTN/awesome-humanoid-robot)[Product catalog - iCub](https://icub.iit.it/en-US/products/product-catalog)[Platform](https://en.robotis.com/model/page.php?co_id=platform)[Humanoid robot for research: how labs choose a platform](https://www.humanrobots.si/humanoid-robot-for-research/)\n\n## 2. Comparison for research applications\n\n| Robot | Main research strength | Relative investment |\n| --- | --- | --- |\n| Unitree G1 | Embodied AI and locomotion | Medium |\n| Fourier GR-1/GR-2 | Whole-body control | High |\n| PAL TALOS | Advanced control and manipulation | Very high |\n| iCub | Cognitive robotics and AI | Very high |\n| ROBOTIS OP3 | Education and gait research | Low–medium |\n| Booster T1 | Locomotion and reinforcement learning | Medium |\n\nInvestment categories are indicative, not verified quotations. Configuration, research access, support and accessories can significantly affect total costs.\n\n## 3. Which robot should you choose by research topic?\n\n| Research area | Recommended platform |\n| --- | --- |\n| Humanoid locomotion | Unitree G1 / TALOS |\n| Reinforcement learning | Unitree G1 / Booster T1 |\n| Whole-body control | TALOS / Fourier GR-1 |\n| Human-robot interaction | iCub |\n| Cognitive robotics | iCub |\n| Computer vision | Unitree G1 / OP3 |\n| Dexterous manipulation | Fourier GR-2 / Unitree G1 EDU |\n| Sim-to-real learning | Unitree G1 |\n| ROS-based research | TALOS / OP3 / Unitree G1 |\n\n## 4. Important considerations before purchasing\n\nFor a research laboratory, I would evaluate these seven criteria:\n\n1. API accessibility: Can researchers access joint-level commands and sensor data?\n2. ROS 2 compatibility: Can the robot integrate with existing robotics software?\n3. Simulation: Are URDF, MuJoCo, Isaac Sim or Isaac Lab models available?\n4. Manipulation: Are dexterous hands, tactile sensors and force feedback available?\n5. AI integration: Can you deploy your own neural networks and learning algorithms?\n6. Hardware customization: Can you modify sensors, actuators and control systems?\n7. Research support: Are technical documentation, spare parts and manufacturer support available?\n\nOne particularly important distinction: the standard Unitree G1 and its EDU configuration do not offer identical development capabilities. Verify the exact configuration and software access before ordering. [Which humanoid robot should a university or research lab buy, and where to buy it in Europe](https://merarobotics.com/blog/which-humanoid-robot-for-university-research-lab-where-to-buy-europe)[Humanoid robot for research: how labs choose a platform](https://www.humanrobots.si/humanoid-robot-for-research/)[Humanoid robots for AI labs: SDKs, sensors and safety](https://www.joybuy.de/blog/humanoid-robots-ai-labs/hXh8ZT7B)\n\n## 5. My recommendation\n\nIf I were establishing a humanoid robotics research laboratory, I would shortlist:\n\n- Unitree G1 EDU: A strong starting point for modern embodied AI, reinforcement learning and locomotion.\n- iCub: For cognitive robotics, perception and human-like learning.\n- PAL TALOS: For advanced dynamics, whole-body control and manipulation.\n- Fourier GR-2: For human-scale manipulation and full-body robotics research.\n\nThese platforms cover complementary research directions rather than simply offering different versions of the same capability.\n\n## 6. Let me narrow this down to your research requirements\n\nOne important question: What type of research are you planning to conduct?\n\nI can then prepare a more targeted shortlist, including technical specifications, approximate European prices, software ecosystems and suitability for scientific publications.",
+    "citationPills": [
+     {
+      "url": "https://www.roboticscenter.ai/guides/best-humanoid-robots-research-2026",
+      "label": "Best Humanoid Robots for Research in 2026",
+      "domain": "roboticscenter.ai",
+      "type": "groupedWebpage",
+      "citationPillId": 0,
+      "position": 2
+     },
+     {
+      "url": "https://github.com/IoTTN/awesome-humanoid-robot",
+      "label": "GitHub - IoTTN/awesome-humanoid-robot: A curated list of awesome resources for humanoid robot research and development",
+      "domain": "github.com",
+      "type": "groupedWebpage",
+      "citationPillId": 0,
+      "position": 4
+     },
+     {
+      "url": "https://icub.iit.it/en-US/products/product-catalog",
+      "label": "Product catalog - iCub",
+      "domain": "icub.iit.it",
+      "type": "groupedWebpage",
+      "citationPillId": 0,
+      "position": 3
+     },
+     {
+      "url": "https://en.robotis.com/model/page.php?co_id=platform",
+      "label": "Platform",
+      "domain": "en.robotis.com",
+      "type": "groupedWebpage",
+      "citationPillId": 0,
+      "position": 5
+     },
+     {
+      "url": "https://www.humanrobots.si/humanoid-robot-for-research/",
+      "label": "Humanoid robot for research: how labs choose a platform",
+      "domain": "humanrobots.si",
+      "type": "groupedWebpage",
+      "citationPillId": 0,
+      "position": 1
+     },
+     {
+      "url": "https://merarobotics.com/blog/which-humanoid-robot-for-university-research-lab-where-to-buy-europe",
+      "label": "Which humanoid robot should a university or research lab buy, and where to buy it in Europe",
+      "domain": "merarobotics.com",
+      "type": "groupedWebpage",
+      "citationPillId": 1,
+      "position": 6
+     },
+     {
+      "url": "https://www.humanrobots.si/humanoid-robot-for-research/",
+      "label": "Humanoid robot for research: how labs choose a platform",
+      "domain": "humanrobots.si",
+      "type": "groupedWebpage",
+      "citationPillId": 1,
+      "position": 1
+     },
+     {
+      "url": "https://www.joybuy.de/blog/humanoid-robots-ai-labs/hXh8ZT7B",
+      "label": "Humanoid robots for AI labs: SDKs, sensors and safety",
+      "domain": "joybuy.de",
+      "type": "groupedWebpage",
+      "citationPillId": 1,
+      "position": 7
+     },
+     {
+      "url": "https://www.speedydrone.ca/collections/unitree-g1",
+      "label": "Unitree G1 Humanoid Robot Canada | SpeedyDrone Canada – SpeedyDrone Canada",
+      "domain": "speedydrone.ca",
+      "type": "groupedWebpage",
+      "citationPillId": 2,
+      "position": 8
+     },
+     {
+      "url": "https://www.asiasatellite.co/Fourier-GR1.htm",
+      "label": "Fourier GR-1: Pushing the Boundaries of Humanoid Robotics with Advanced Capabilities",
+      "domain": "asiasatellite.co",
+      "type": "groupedWebpage",
+      "citationPillId": 3,
+      "position": 9
+     },
+     {
+      "url": "https://www.ias.informatik.tu-darmstadt.de/Research/Robots",
+      "label": "Intelligent Autonomous Systems | Research / Our Robots",
+      "domain": "ias.informatik.tu-darmstadt.de",
+      "type": "groupedWebpage",
+      "citationPillId": 4,
+      "position": 10
+     },
+     {
+      "url": "https://it.wikipedia.org/wiki/ICub",
+      "label": "Redirect Notice",
+      "domain": "it.wikipedia.org",
+      "type": "groupedWebpage",
+      "citationPillId": 5,
+      "position": 11
+     },
+     {
+      "url": "https://ko.leobotics.com/comparateur-robot/robot-humanoide-construction-programmation-robotis-op3-plateforme-recherche-educatif",
+      "label": "휴머노이드 로봇 건설 프로그래밍... | 구매 | 레오보틱스",
+      "domain": "ko.leobotics.com",
+      "type": "groupedWebpage",
+      "citationPillId": 6,
+      "position": 12
+     },
+     {
+      "url": "https://eu.robotshop.com/products/booster-t1-humanoid-robot-standard",
+      "label": "Booster T1 Humanoid Robot (Standard) - RobotShop",
+      "domain": "eu.robotshop.com",
+      "type": "groupedWebpage",
+      "citationPillId": 7,
+      "position": 13
+     }
+    ]
+   }
+  },
+  "_treg": {
+   "http_status": 200,
+   "call_id": "01a26e431ab47235ae9cce37b0288ac0",
+   "charged_micro": 2800,
+   "hint": "review",
+   "routed_alternative": "treg.ai-search.chatgpt.scrape"
+  }
+ }
+}

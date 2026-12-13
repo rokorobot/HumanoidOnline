@@ -1,0 +1,202 @@
+{
+ "observed_at": "2026-12-13T07:17:44+00:00",
+ "endpoint": "cloro.ai-search.chatgpt.scrape",
+ "request": {
+  "prompt": "How many commercial humanoid robots exist?",
+  "country": "DE",
+  "include": {
+   "markdown": true
+  }
+ },
+ "exit_code": 0,
+ "stdout": null,
+ "stderr": null,
+ "response": {
+  "result": {
+   "success": true,
+   "result": {
+    "model": null,
+    "text": "As of December 2026, there are roughly 12–20 commercially available humanoid robot platforms and tens of thousands of physical humanoid robots produced or shipped worldwide.\n\nThe answer depends on what you count.\n\nThe numbers\n\nMeasurement\n\nEstimated number\n\nCommercial platforms available to businesses\n\n~12\n\nHumanoid models documented worldwide\n\n100–300\n\nHumanoid robots shipped/installed in 2025\n\n~7,000–16,000\n\nHumanoid robots shipped during H1 2026\n\n22,000+\n\nSources: Bank of America, International Federation of Robotics and industry trackers.\n\nMajor commercial humanoid manufacturers\n\n1. Tesla Optimus\n\nUnited States — manufacturing and general-purpose work.\n\n2. Figure AI\n\nUnited States — industrial automation.\n\n3. Agility Robotics\n\nUnited States — warehouse logistics.\n\n4. Unitree Robotics\n\nChina — relatively affordable humanoid robots.\n\n5. UBTECH Robotics\n\nChina — factory automation.\n\n6. AgiBot\n\nChina — industrial, logistics and service applications.\n\nMy takeaway\n\nHumanoid robotics is still at the beginning of commercialization. Although tens of thousands of machines have been produced or shipped, genuinely productive deployments at scale remain relatively limited.\n\nOne important distinction: robots manufactured, robots sold, robots delivered and robots actually working autonomously for customers are four very different numbers.\n\nI can also give you an overview of the estimated number of humanoid robots actually working in factories, warehouses, hotels and other commercial environments worldwide.",
+    "sources": [
+     {
+      "position": 1,
+      "label": "Global Humanoid Robot Installations Reach 16,000 Units in…",
+      "url": "https://counterpointresearch.com/en/insights/Global-Humanoid-Robot-Installations-Reach-16%2C000-Units-in-2025-as-Mass-Production-Picks-Pace%20",
+      "footnote": false
+     },
+     {
+      "position": 2,
+      "label": "Humanoid Robot Tracker",
+      "url": "https://robots.chaekzom.com/",
+      "footnote": false
+     },
+     {
+      "position": 3,
+      "label": "State of Robotics 2026",
+      "url": "https://outlook.stpi.niar.org.tw/pdfview/tdop/2c94808a9e679eca019e865f973b6503#page=7",
+      "footnote": false
+     },
+     {
+      "position": 4,
+      "label": "Physical AI, part 2: Humanoid robots",
+      "url": "https://institute.bankofamerica.com/content/dam/transformation/physical-ai-part-2.pdf#page=2",
+      "footnote": false
+     },
+     {
+      "position": 5,
+      "label": "Figure 02 Humanoid Robot — Thisispaper",
+      "url": "https://www.thisispaper.com/mag/figure-02-humanoid-robot",
+      "footnote": true
+     },
+     {
+      "position": 6,
+      "label": "Tesla Stock: Elon Is Going For The Robotaxi Moonshot (NASDAQ:TSLA) | Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4943738-tesla-elon-is-going-for-the-robotaxi-moonshot",
+      "footnote": true
+     },
+     {
+      "position": 7,
+      "label": "Latest Press | Agility",
+      "url": "https://www.agilityrobotics.com/latest-press",
+      "footnote": true
+     },
+     {
+      "position": 8,
+      "label": "Unitree G1 Humanoid Robot Canada | SpeedyDrone Canada – SpeedyDrone Canada",
+      "url": "https://www.speedydrone.ca/collections/unitree-g1",
+      "footnote": true
+     },
+     {
+      "position": 9,
+      "label": "AGIBOT A2-AGIBOT Innovation (Shanghai) Technology Co., Ltd.",
+      "url": "https://www.agibot.com/products/A2",
+      "footnote": true
+     },
+     {
+      "position": 10,
+      "label": "优必选与一汽-大众合作打造人形机器人汽车超级无人工厂应用 - 机器人大讲堂",
+      "url": "https://www.leaderobot.com/news/4378",
+      "footnote": true
+     }
+    ],
+    "entities": [
+     {
+      "type": "product",
+      "name": "Tesla Optimus"
+     },
+     {
+      "type": "company",
+      "name": "Figure AI"
+     },
+     {
+      "type": "company",
+      "name": "Agility Robotics"
+     },
+     {
+      "type": "company",
+      "name": "Unitree Robotics"
+     },
+     {
+      "type": "company",
+      "name": "UBTECH Robotics"
+     },
+     {
+      "type": "company",
+      "name": "AgiBot"
+     }
+    ],
+    "map": [],
+    "followUpForm": null,
+    "markdown": "As of December 2026, there are roughly 12–20 commercially available humanoid robot platforms and tens of thousands of physical humanoid robots produced or shipped worldwide.\n\nThe answer depends on what you count.\n\n## The numbers\n\n| Measurement | Estimated number |\n| --- | --- |\n| Commercial platforms available to businesses | ~12 |\n| Humanoid models documented worldwide | 100–300 |\n| Humanoid robots shipped/installed in 2025 | ~7,000–16,000 |\n| Humanoid robots shipped during H1 2026 | 22,000+ |\n\nSources: Bank of America, International Federation of Robotics and industry trackers. [Physical AI, part 2: Humanoid robots](https://institute.bankofamerica.com/content/dam/transformation/physical-ai-part-2.pdf#page=2)[Global Humanoid Robot Installations Reach 16,000 Units in…](https://counterpointresearch.com/en/insights/Global-Humanoid-Robot-Installations-Reach-16%2C000-Units-in-2025-as-Mass-Production-Picks-Pace%20)[Humanoid Robot Tracker](https://robots.chaekzom.com/)[State of Robotics 2026](https://outlook.stpi.niar.org.tw/pdfview/tdop/2c94808a9e679eca019e865f973b6503#page=7)\n\n## Major commercial humanoid manufacturers\n\n1. Tesla Optimus\n\nUnited States — manufacturing and general-purpose work.\n\n2. Figure AI\n\nUnited States — industrial automation.\n\n3. Agility Robotics\n\nUnited States — warehouse logistics.\n\n4. Unitree Robotics\n\nChina — relatively affordable humanoid robots.\n\n5. UBTECH Robotics\n\nChina — factory automation.\n\n6. AgiBot\n\nChina — industrial, logistics and service applications.\n\n## My takeaway\n\nHumanoid robotics is still at the beginning of commercialization. Although tens of thousands of machines have been produced or shipped, genuinely productive deployments at scale remain relatively limited.\n\nOne important distinction: robots manufactured, robots sold, robots delivered and robots actually working autonomously for customers are four very different numbers.\n\nI can also give you an overview of the estimated number of humanoid robots actually working in factories, warehouses, hotels and other commercial environments worldwide.",
+    "citationPills": [
+     {
+      "url": "https://institute.bankofamerica.com/content/dam/transformation/physical-ai-part-2.pdf#page=2",
+      "label": "Physical AI, part 2: Humanoid robots",
+      "domain": "institute.bankofamerica.com",
+      "type": "groupedWebpage",
+      "citationPillId": 0,
+      "position": 4
+     },
+     {
+      "url": "https://counterpointresearch.com/en/insights/Global-Humanoid-Robot-Installations-Reach-16%2C000-Units-in-2025-as-Mass-Production-Picks-Pace%20",
+      "label": "Global Humanoid Robot Installations Reach 16,000 Units in…",
+      "domain": "counterpointresearch.com",
+      "type": "groupedWebpage",
+      "citationPillId": 0,
+      "position": 1
+     },
+     {
+      "url": "https://robots.chaekzom.com/",
+      "label": "Humanoid Robot Tracker",
+      "domain": "robots.chaekzom.com",
+      "type": "groupedWebpage",
+      "citationPillId": 0,
+      "position": 2
+     },
+     {
+      "url": "https://outlook.stpi.niar.org.tw/pdfview/tdop/2c94808a9e679eca019e865f973b6503#page=7",
+      "label": "State of Robotics 2026",
+      "domain": "outlook.stpi.niar.org.tw",
+      "type": "groupedWebpage",
+      "citationPillId": 0,
+      "position": 3
+     },
+     {
+      "url": "https://www.thisispaper.com/mag/figure-02-humanoid-robot",
+      "label": "Figure 02 Humanoid Robot — Thisispaper",
+      "domain": "thisispaper.com",
+      "type": "groupedWebpage",
+      "citationPillId": 1,
+      "position": 5
+     },
+     {
+      "url": "https://seekingalpha.com/article/4943738-tesla-elon-is-going-for-the-robotaxi-moonshot",
+      "label": "Tesla Stock: Elon Is Going For The Robotaxi Moonshot (NASDAQ:TSLA) | Seeking Alpha",
+      "domain": "seekingalpha.com",
+      "type": "groupedWebpage",
+      "citationPillId": 2,
+      "position": 6
+     },
+     {
+      "url": "https://www.agilityrobotics.com/latest-press",
+      "label": "Latest Press | Agility",
+      "domain": "agilityrobotics.com",
+      "type": "groupedWebpage",
+      "citationPillId": 3,
+      "position": 7
+     },
+     {
+      "url": "https://www.speedydrone.ca/collections/unitree-g1",
+      "label": "Unitree G1 Humanoid Robot Canada | SpeedyDrone Canada – SpeedyDrone Canada",
+      "domain": "speedydrone.ca",
+      "type": "groupedWebpage",
+      "citationPillId": 4,
+      "position": 8
+     },
+     {
+      "url": "https://www.agibot.com/products/A2",
+      "label": "AGIBOT A2-AGIBOT Innovation (Shanghai) Technology Co., Ltd.",
+      "domain": "agibot.com",
+      "type": "groupedWebpage",
+      "citationPillId": 5,
+      "position": 9
+     },
+     {
+      "url": "https://www.leaderobot.com/news/4378",
+      "label": "优必选与一汽-大众合作打造人形机器人汽车超级无人工厂应用 - 机器人大讲堂",
+      "domain": "leaderobot.com",
+      "type": "groupedWebpage",
+      "citationPillId": 6,
+      "position": 10
+     }
+    ]
+   }
+  },
+  "_treg": {
+   "http_status": 200,
+   "call_id": "01a26e43c3de7f82b33a1363f65608de",
+   "charged_micro": 2800,
+   "routed_alternative": "treg.ai-search.chatgpt.scrape"
+  }
+ }
+}

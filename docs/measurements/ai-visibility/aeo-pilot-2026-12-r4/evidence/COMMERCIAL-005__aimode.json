@@ -1,0 +1,643 @@
+{
+ "observed_at": "2026-12-13T07:16:17+00:00",
+ "endpoint": "cloro.google.serp.ai_mode",
+ "request": {
+  "prompt": "Which humanoid robots can be purchased in Asia?",
+  "gl": "DE",
+  "hl": "en",
+  "include": {
+   "markdown": true
+  }
+ },
+ "exit_code": 0,
+ "stdout": null,
+ "stderr": "treg: this answer is 53 KB; to keep it whole send it to a file (> a.json 2> a.err) and read the parts you need with jq (start with jq 'keys' a.json)\n",
+ "response": {
+  "result": {
+   "success": true,
+   "result": {
+    "text": "Several humanoid robots are commercially available for purchase across Asia, led heavily by Chinese manufacturers. Options range from budget educational models under $5,000 to full-size industrial and realistic companion machines.\n\nEntry-Level & Educational Models\n\nThese compact robots are available to individual buyers, schools, and developers through direct manufacturer sites or online marketplaces like JD.com and AliExpress.\n\nNoetix Bumi\n\nUse case: STEM education, basic coding, and interactive demonstrations.\nSpecs: 94 cm tall, 12 kg, featuring conversational AI.\nPricing: Originally launched around $1,400 (¥9,998), with newer Pro and EDU tiers sold via direct inquiry.\n\nUnitree R1\n\nUse case: Locomotion experimentation, education, and agile demonstrations.\nSpecs: ~1.2 meters tall, 25–27 kg, capable of running and performing cartwheels.\nPricing: Starts around $4,900–$5,900 depending on the configuration (R1 Air vs. standard R1).\n\nBooster K1\n\nUse case: RoboCup competitions, reinforcement learning, and academic labs.\nPricing: Starts around $6,000 via Booster Robotics.\n\nResearch & Developer Platforms\n\nMid-tier models designed for universities, corporate R&D teams, and embodied-AI startups.\n\nUnitree G1\n\nUse case: General robotics research, dexterous manipulation, and prototyping.\nSpecs: 1.32 meters tall, 35 kg, with up to 43 degrees of freedom and optional multi-fingered hands.\nPricing: Base models start around $13,500–$16,000, while EDU variants require a quote.\n\nEngineAI SE01 & T800\n\nUse case: Bipedal locomotion research, retail deployment, and commercial development.\nSpecs: Full-size frames (up to 170–173 cm) with up to 43 joints on the T800.\nPricing: Starts around $12,000 (¥88,000) for the SE01 and roughly $25,000+ for the T800.\n\nLimX Dynamics Oli\n\nUse case: Whole-body control and university AI research.\nPricing: Starts around $21,800 through direct consultation.\n\nEnterprise, Healthcare & Companion Models\n\nFull-size robots built for factory floors, medical rehabilitation, retail service, or home companionship.\n\nAgiBot A2 & X2\n\nUse case: Automotive assembly, high-volume manufacturing, and commercial events.\nPricing: X2 starts around $28,000 (or daily event rentals), while industrial A2 configurations run $65,000–$120,000+.\n\nFourier GR-3\n\nUse case: Healthcare assistance, rehabilitation centers, and human-robot interaction.\nPricing: Starts above $27,500 (¥200,000+) for B2B buyers, scaling up to ~$100,000 depending on configuration.\n\nUBTECH Walker S2 & U1\n\nUse case: The Walker S2 handles factory logistics with autonomous battery swapping; the U1 features lifelike silicone skin for home companionship (sold mainly in China via JD.com).\nPricing: U1 starts around $17,000 (¥119,800) for the Lite torso version and reaches over $120,000 for full-body Ultra variants. Walker S2 is sold via enterprise quotes or Asian distributors like Robots Asia.\n\nDOBOT Atom\n\nUse case: Precision industrial assembly and embodied-AI development.\nPricing: Approximately $27,500 in China, with quote-based pricing elsewhere in Asia.\n\nComparison Overview\n\nModel\n\nPrimary Use\nApproximate Starting Price\nAvailability\n\nNoetix Bumi\n\nEducation & coding\n~$1,400\nDirect / JD.com (China)\n\nUnitree R1\n\nEntry R&D & demos\n~$4,900 – $5,900\nDirect / AliExpress\n\nUnitree G1\n\nResearch & prototyping\n~$13,500 – $16,000\nDirect / Regional dealers\n\nUBTECH U1\n\nLifelike companion\n~$17,000+ (Lite)\nChina domestic (JD.com)\n\nAgiBot X2 / A2\n\nEvents & manufacturing\n~$28,000 – $65,000+\nGlobal store / B2B\n\nFourier GR-3\n\nHealthcare & eldercare\n~$27,500 – $100,000\nB2B direct\n\nNote: Most models are manufactured in China. While platforms like Unitree and AgiBot ship across Asia (including Japan, South Korea, and Singapore) via regional distributors, consumer companion robots like the UBTECH U1 are largely restricted to mainland China.\n\nIf you share:\n\nYour target country or region in Asia\nYour intended use case (personal hobby, academic research, or commercial deployment)\nYour approximate budget\n\nI can narrow down the best options and purchasing channels for your needs.",
+    "sources": [
+     {
+      "position": 1,
+      "label": "China's 9 INSANE Humanoids You Can Actually Buy in 2026",
+      "url": "https://www.youtube.com/watch?v=CuRjemqNsrQ",
+      "description": "The Noetics Boommy, a 3-foot tall robot weighing 26 lbs, is the cheapest walking humanoid at approximately $1,400, designed as a c...",
+      "redirectLink": "https://www.google.com/goto?url=CAESYwHEIkXXT2_WkNXJv2zrmLD1Tc-yhgzYsztBenlWHaVMRWaZ-RBuOVCK0SuwUZXUnV1CY_XddTr_M6GnDtIGbjtkFzxzH41fdEblEIATrZbDj3Udw_K0o96P3oMbF-XQm6kTcA"
+     },
+     {
+      "position": 2,
+      "label": "Chinese firm sells hyper",
+      "url": "https://www.straitstimes.com/asia/east-asia/chinese-firm-sells-hyper-real-always-loyal-humanoid-robots",
+      "description": "the world's first full-sized, ultra-realistic humanoid … robots are priced at 119,800 yuan (S$22,900) for the most basic type and ...",
+      "redirectLink": "https://www.google.com/goto?url=CAESngEBxCJF10B21wNz62Q5HoknmKbhSMJZutPJhwbWs1pCtUWaLPUW-1iJy-pUnwcdKc4oM043XEK3jdElIidYrN9KUXYYRHJkPyhKl36mo0pwneZ5ki8SFlT4SmeVG2Woc-DDy9ihCRxc3Doa24u-kA601GMfYV_QJRxSjG3IGWWt5Bq5vz04F9Y19VTz2RdcTBR9fNfq-CUXD6j6IyVT8g"
+     },
+     {
+      "position": 3,
+      "label": "38 Best Humanoid Robots in 2026 (Evidence-Ranked) - Blog",
+      "url": "https://blog.robozaps.com/b/best-humanoid-robots",
+      "description": "94 cm | 12 kg | ¥9,998 (~$1,400) | STEM education | Presale; customer delivery unconfirmed",
+      "redirectLink": "https://www.google.com/goto?url=CAESaAHEIkXXK6ApZeNgtS2dC7qWmfk-FwB8522KbDxURWVmHQQDiDDEhDE59_qpgTutyyqPeo6giMEjeKc99yMb2PfDAGjmvM0iKfKndotkt3v33KYHufXKeqsv8az_uMqw2RHwjL2pUvR1"
+     },
+     {
+      "position": 4,
+      "label": "Humanoid Robot Companies 2026: Specs, Prices, Deployments",
+      "url": "https://theresarobotforthat.com/blog/humanoid-robot-companies-2026-complete-guide/",
+      "description": "More than 140 humanoid robot companies operate globally in 2026. China accounted for more than 80% of global installations in 2025...",
+      "redirectLink": "https://www.google.com/goto?url=CAESigEBxCJF13bPpxcexDNGaGrl_GBU0DekPwj3C81OX85Gh9HE1U0YsJI6ubaNkzy5weMjcMjHv1tNs7WixRAy8jkPjm-qySfv8T7n_NWh-3eUivBFhxjyELf2cH7mhSJkvTMcsyjylFP5u90SSPgczVqkvbmowAcHejVcA-QNhXLfJhox3P47cJE7JFM"
+     },
+     {
+      "position": 5,
+      "label": "Chinese Humanoid Robots (2026): Makers, Prices, US Access",
+      "url": "https://humanoza.com/chinese-humanoid-robots",
+      "description": "UBTech U1, UniX Wanda, AiMOGA Mornine and Zeroth M1. Almost all of them are sold only inside China; Chinese humanoid maker. Noetix...",
+      "redirectLink": "https://www.google.com/goto?url=CAESZAHEIkXXkkNLlkr7C8iZV7UNzih8tTYWCIE_HPjE2e8JMbA0axrAf65w4WKEpcg8oqQuhqRXb-rkhSUB0hym7g7j5lPkgyvhvorE3hTwrJnPcGAApub66oaddG4SvKPyAPCbZK4"
+     },
+     {
+      "position": 6,
+      "label": "Humanoid Robot Price Guide 2026: 30 Models Compared",
+      "url": "https://antonrobots.com/humanoid-robot-prices-2026/",
+      "description": "Compact educational humanoids: approximately $1,400 to $10,000 approximately $12,000 to $50,000. Full-size commercially priced hum...",
+      "redirectLink": "https://www.google.com/goto?url=CAESawHEIkXX1anL5ajJ_1rGTyme4agquFcFunUTQTsqVP5TzCWTNP5TiqSl5EwcT2yDcHgMnRuVYu1mElne2z8rsiUeaQcYLHaVBISfV3NbF4agxAb2fLDOmQRVDIsK_s5RGhpNWws74Ldadbz2"
+     },
+     {
+      "position": 7,
+      "label": "7 Cheapest Humanoid Robots (2026 Prices & Configs)",
+      "url": "https://blog.robozaps.com/b/cheapest-humanoid-robots-2026",
+      "description": "K2 is priced at RMB 248,000 per unit. For market-wide ranges … use our humanoid robot cost guide. newer Pro, EDU-Pro and EDU-Max c...",
+      "redirectLink": "https://www.google.com/goto?url=CAEScQHEIkXXiFGiK50ywH4CMMswLp2lRZ3hzfJIF2GSWO1s5iL47w1p-g63RJ2ZT-Rr_fnmL6NdSeWuq8fg52a0PO4CEtlzkizNmXl4XoFEMiDrmFSdv_YZfNvObV0M9m9HVpj8Zr3uZV1somD3VW18o4TG"
+     },
+     {
+      "position": 8,
+      "label": "A humanoid robot is now on sale for under US$6,000 – what can you do with it?",
+      "url": "https://theconversation.com/a-humanoid-robot-is-now-on-sale-for-under-us-6-000-what-can-you-do-with-it-262183",
+      "description": "Unitree Robotics priced under US$6,000 (£4,400), around 1.2 metres tall, roughly 25kg, 24 to 26 degrees of freedom, ~1-hour quick-",
+      "redirectLink": "https://www.google.com/goto?url=CAESpQEBxCJF120H3QV1fh4WEzKVLws9HEH32PA9nDTmFLe8Q2KV3E-1wLklT-Aonb71ym5PTb6Rsuz-1JHoMAqMDuVZ6X5xtmIx7NyTXBn-9b_Yn43E4fvEdNDNfD4bQqG0ur1mYQSNZITbn-tffpq8JOyoxBq8qM5Y_thaC6zudoGUZfvC9Vssog5OT77BsceSBdfmoBp6t4e6dKExXbP-i5wgKsHC3qk"
+     },
+     {
+      "position": 9,
+      "label": "China's 9 Humanoid Robots You Can Actually Buy now",
+      "url": "https://www.youtube.com/watch?v=LGYjbWkykVg",
+      "description": "is designed for movement, learning, and demonstration. The R1 can perform cartwheels, run downhill without tipping, and autonomous...",
+      "redirectLink": "https://www.google.com/goto?url=CAESYwHEIkXX6-1pN09dWXLVeHulcI--vs-4HqambaISMHHEZ2DA_KioZbU8cMIHFe5J228EURYI4COyyan1tbeLU7ciTA_pzzSt0rKGm70_V5TkLcq8o5aFcW85UGDCX0jBXPBIMw"
+     },
+     {
+      "position": 10,
+      "label": "How to Buy a China Humanoid Robot: 2026 Guide",
+      "url": "https://electronics.alibaba.com/buyingguides/china-humanoid-robot-buying-guide-2026",
+      "description": "RobotEra L7 variants. Ideal for prototyping, academic grants, or low-risk pilot zones. - $65,000–$95,000: AgiBot A2, UBTech Walker...",
+      "redirectLink": "https://www.google.com/goto?url=CAESiwEBxCJF130DMksjaGeQs2eZSSJX7ASHzv2NYffBTl1ZDScNdJEPxITi6CISG0LfGTNJQqDEBenzvM14IH_ge2qBVazcu3dfvmC821x9ZjIAlI-XaDEV8Rg974_E-1eVokq2_VFAW3EtMmJ67GjYkklvLewgVN3k4PPm3AHyufgbtLLwmc5RkcLkSR5b"
+     },
+     {
+      "position": 11,
+      "label": "10 Chinese Humanoid Robots You Can Buy Right Now!",
+      "url": "https://www.youtube.com/watch?v=-ib79-i-Nk8",
+      "description": "precise manipulation tasks such as handling. tools pressing buttons or picking up delicate objects the control system combines for...",
+      "redirectLink": "https://www.google.com/goto?url=CAESYwHEIkXXI_0rYOLUmy7ckxIjQ8fafrXz5XX_u_79P7-FFVHhYSe5Dsdn9nToCTKIHk0r9-CzjZwHAnGbvZlsaU1NNlAzVQePb1IKiGZN1DpT6gKWH1c6PLZkxDB-jl246qpufw"
+     },
+     {
+      "position": 12,
+      "label": "Humanoid robots you can buy in 2026",
+      "url": "https://merarobotics.com/blog/humanoids/list/available-to-buy-2026",
+      "description": "Height | Weight | ・ 173 cm | 92.5 kg ・ 80 kg | 43 | |. Compare two models and request separate quotes. Height | Weight | Degrees o...",
+      "redirectLink": "https://www.google.com/goto?url=CAESegHEIkXXwb-C1KleaC_VvQtHtnDgDJ1ExoTjO4xTbrIoiyw90ygJreibaFcTGJgA0PCjWycyX7WIrRym0zDwdJKU0w1RQoBDh_uKYnpSrl0gy12D7ugs0KbFLSSLy1iUhOUM9jREOSj6pLMP39BcvauKOSR0ei-WcJNg"
+     },
+     {
+      "position": 13,
+      "label": "Humanoid Robots: Complete Guide & Industry Overview 2026",
+      "url": "https://www.robotsasia.com/Humanoid-Robots.htm",
+      "description": "Humanoid Robot US$99,870.00. Humanoid Robot US$59,950.00 Add to Cart * US$15,999.99 As low as US$11,999.99. Robot US$39,800.00. US...",
+      "redirectLink": "https://www.google.com/goto?url=CAESZgHEIkXXarjWMPsyEJtk8k329BR4h0FXA-KJPjbj6WKg83BQQcE8rCLBc_VtZMTAXB2XLY5bwnFVW8FkP82aDoWeJ_0WpKP_NROU6ffJfTIBF5JOUmalO0pbJbsR-3xMmkb8UB0NGQ"
+     },
+     {
+      "position": 14,
+      "label": "5 100% Human Like Chinese Humanoids You Can Buy ...",
+      "url": "https://www.youtube.com/watch?v=PJ9P3GtBkgQ",
+      "description": "uworld is the new consumer brand announced ・ on JD.com. the U1 Lite which is a half torso version around $17,000. and the full bod...",
+      "redirectLink": "https://www.google.com/goto?url=CAESYwHEIkXXKhDB7sepgpnTK-yxCzowmin95wea2rGUWsS6XOS_5zQ8Cuy1uOCXEBAbHExH6UbJfMyRQaB5Jw3IO0YPVTuuTuxmtiZcITNngDfVP7iY41RkmmTpr88V0bnPPzQ06w"
+     },
+     {
+      "position": 15,
+      "label": "Robots Asia | Humanoid, Quadruped & Industrial Robotics ...",
+      "url": "https://www.robotsinternational.com/Asia.htm",
+      "description": "Unitree H2 Humanoid Robot $39,900.00 $37,500.00. Basic Humanoid Robot $9,990.00. Unitree Superman Humanoid Robot $55,000.00",
+      "redirectLink": "https://www.google.com/goto?url=CAESZAHEIkXXeHJa9o37qZpi_1_NDMM3n1Dbek3GxBWzdi5mQAfR5pL5WNPJXcL_7VLc_41k5vTP8Y-Btz5vfm9hFj93AdMSBY6cGg5snaRPQ3JNZs7PcIDOr0Htv_qb4pccNVjIdoM"
+     },
+     {
+      "position": 16,
+      "label": "Humanoid Robot Prices: From $4290 to $170000+ [2026 Guide]",
+      "url": "https://robotsourced.com/pricing/humanoid-robots/",
+      "description": "An estimated 13,000-18,000 humanoid robots sold globally in 2025, with Chinese companies producing roughly 90% of total units — an...",
+      "redirectLink": "https://www.google.com/goto?url=CAESaQHEIkXXaZikwywo8RbN7aG-4dtfYujlIHd6Q1XeP7c6aXirHwBaa-IXzv5moMH92BLWvge4xpTuufmah6o3HOr_4BtSyG0YUiVIGHgo6hXTsseJpifnVBk46Iq4NXyk5zM2gL2-x_G5qg"
+     }
+    ],
+    "citationPills": [
+     {
+      "label": "Chinese firm sells hyper",
+      "citationPillId": 1,
+      "url": "https://www.straitstimes.com/asia/east-asia/chinese-firm-sells-hyper-real-always-loyal-humanoid-robots",
+      "domain": "straitstimes.com",
+      "description": "the world's first full-sized, ultra-realistic humanoid … robots are priced at 119,800 yuan (S$22,900) for the most basic type and ...",
+      "position": 2,
+      "redirectLink": "https://www.google.com/goto?url=CAESngEBxCJF10B21wNz62Q5HoknmKbhSMJZutPJhwbWs1pCtUWaLPUW-1iJy-pUnwcdKc4oM043XEK3jdElIidYrN9KUXYYRHJkPyhKl36mo0pwneZ5ki8SFlT4SmeVG2Woc-DDy9ihCRxc3Doa24u-kA601GMfYV_QJRxSjG3IGWWt5Bq5vz04F9Y19VTz2RdcTBR9fNfq-CUXD6j6IyVT8g"
+     },
+     {
+      "label": "China's 9 INSANE Humanoids You Can Actually Buy in 2026",
+      "citationPillId": 1,
+      "url": "https://www.youtube.com/watch?v=CuRjemqNsrQ",
+      "domain": "youtube.com",
+      "description": "The Noetics Boommy, a 3-foot tall robot weighing 26 lbs, is the cheapest walking humanoid at approximately $1,400, designed as a c...",
+      "position": 1,
+      "redirectLink": "https://www.google.com/goto?url=CAESYwHEIkXXT2_WkNXJv2zrmLD1Tc-yhgzYsztBenlWHaVMRWaZ-RBuOVCK0SuwUZXUnV1CY_XddTr_M6GnDtIGbjtkFzxzH41fdEblEIATrZbDj3Udw_K0o96P3oMbF-XQm6kTcA"
+     },
+     {
+      "label": "Humanoid Robot Companies 2026: Specs, Prices, Deployments",
+      "citationPillId": 1,
+      "url": "https://theresarobotforthat.com/blog/humanoid-robot-companies-2026-complete-guide/",
+      "domain": "theresarobotforthat.com",
+      "description": "More than 140 humanoid robot companies operate globally in 2026. China accounted for more than 80% of global installations in 2025...",
+      "position": 4,
+      "redirectLink": "https://www.google.com/goto?url=CAESigEBxCJF13bPpxcexDNGaGrl_GBU0DekPwj3C81OX85Gh9HE1U0YsJI6ubaNkzy5weMjcMjHv1tNs7WixRAy8jkPjm-qySfv8T7n_NWh-3eUivBFhxjyELf2cH7mhSJkvTMcsyjylFP5u90SSPgczVqkvbmowAcHejVcA-QNhXLfJhox3P47cJE7JFM"
+     },
+     {
+      "label": "Chinese Humanoid Robots (2026): Makers, Prices, US Access",
+      "citationPillId": 1,
+      "url": "https://humanoza.com/chinese-humanoid-robots",
+      "domain": "humanoza.com",
+      "description": "UBTech U1, UniX Wanda, AiMOGA Mornine and Zeroth M1. Almost all of them are sold only inside China; Chinese humanoid maker. Noetix...",
+      "position": 5,
+      "redirectLink": "https://www.google.com/goto?url=CAESZAHEIkXXkkNLlkr7C8iZV7UNzih8tTYWCIE_HPjE2e8JMbA0axrAf65w4WKEpcg8oqQuhqRXb-rkhSUB0hym7g7j5lPkgyvhvorE3hTwrJnPcGAApub66oaddG4SvKPyAPCbZK4"
+     },
+     {
+      "label": "Humanoid Robot Price Guide 2026: 30 Models Compared",
+      "citationPillId": 1,
+      "url": "https://antonrobots.com/humanoid-robot-prices-2026/",
+      "domain": "antonrobots.com",
+      "description": "Compact educational humanoids: approximately $1,400 to $10,000 approximately $12,000 to $50,000. Full-size commercially priced hum...",
+      "position": 6,
+      "redirectLink": "https://www.google.com/goto?url=CAESawHEIkXX1anL5ajJ_1rGTyme4agquFcFunUTQTsqVP5TzCWTNP5TiqSl5EwcT2yDcHgMnRuVYu1mElne2z8rsiUeaQcYLHaVBISfV3NbF4agxAb2fLDOmQRVDIsK_s5RGhpNWws74Ldadbz2"
+     },
+     {
+      "label": "China's 9 INSANE Humanoids You Can Actually Buy in 2026",
+      "citationPillId": 2,
+      "url": "https://www.youtube.com/watch?v=CuRjemqNsrQ",
+      "domain": "youtube.com",
+      "description": "The Noetics Boommy, a 3-foot tall robot weighing 26 lbs, is the cheapest walking humanoid at approximately $1,400, designed as a c...",
+      "position": 1,
+      "redirectLink": "https://www.google.com/goto?url=CAESYwHEIkXXT2_WkNXJv2zrmLD1Tc-yhgzYsztBenlWHaVMRWaZ-RBuOVCK0SuwUZXUnV1CY_XddTr_M6GnDtIGbjtkFzxzH41fdEblEIATrZbDj3Udw_K0o96P3oMbF-XQm6kTcA"
+     },
+     {
+      "label": "Humanoid Robot Price Guide 2026: 30 Models Compared",
+      "citationPillId": 2,
+      "url": "https://antonrobots.com/humanoid-robot-prices-2026/",
+      "domain": "antonrobots.com",
+      "description": "Compact educational humanoids: approximately $1,400 to $10,000 approximately $12,000 to $50,000. Full-size commercially priced hum...",
+      "position": 6,
+      "redirectLink": "https://www.google.com/goto?url=CAESawHEIkXX1anL5ajJ_1rGTyme4agquFcFunUTQTsqVP5TzCWTNP5TiqSl5EwcT2yDcHgMnRuVYu1mElne2z8rsiUeaQcYLHaVBISfV3NbF4agxAb2fLDOmQRVDIsK_s5RGhpNWws74Ldadbz2"
+     },
+     {
+      "label": "38 Best Humanoid Robots in 2026 (Evidence-Ranked) - Blog",
+      "citationPillId": 3,
+      "url": "https://blog.robozaps.com/b/best-humanoid-robots",
+      "domain": "blog.robozaps.com",
+      "description": "94 cm | 12 kg | ¥9,998 (~$1,400) | STEM education | Presale; customer delivery unconfirmed",
+      "position": 3,
+      "redirectLink": "https://www.google.com/goto?url=CAESaAHEIkXXK6ApZeNgtS2dC7qWmfk-FwB8522KbDxURWVmHQQDiDDEhDE59_qpgTutyyqPeo6giMEjeKc99yMb2PfDAGjmvM0iKfKndotkt3v33KYHufXKeqsv8az_uMqw2RHwjL2pUvR1"
+     },
+     {
+      "label": "China's 9 INSANE Humanoids You Can Actually Buy in 2026",
+      "citationPillId": 3,
+      "url": "https://www.youtube.com/watch?v=CuRjemqNsrQ",
+      "domain": "youtube.com",
+      "description": "The Noetics Boommy, a 3-foot tall robot weighing 26 lbs, is the cheapest walking humanoid at approximately $1,400, designed as a c...",
+      "position": 1,
+      "redirectLink": "https://www.google.com/goto?url=CAESYwHEIkXXT2_WkNXJv2zrmLD1Tc-yhgzYsztBenlWHaVMRWaZ-RBuOVCK0SuwUZXUnV1CY_XddTr_M6GnDtIGbjtkFzxzH41fdEblEIATrZbDj3Udw_K0o96P3oMbF-XQm6kTcA"
+     },
+     {
+      "label": "7 Cheapest Humanoid Robots (2026 Prices & Configs)",
+      "citationPillId": 3,
+      "url": "https://blog.robozaps.com/b/cheapest-humanoid-robots-2026",
+      "domain": "blog.robozaps.com",
+      "description": "K2 is priced at RMB 248,000 per unit. For market-wide ranges … use our humanoid robot cost guide. newer Pro, EDU-Pro and EDU-Max c...",
+      "position": 7,
+      "redirectLink": "https://www.google.com/goto?url=CAEScQHEIkXXiFGiK50ywH4CMMswLp2lRZ3hzfJIF2GSWO1s5iL47w1p-g63RJ2ZT-Rr_fnmL6NdSeWuq8fg52a0PO4CEtlzkizNmXl4XoFEMiDrmFSdv_YZfNvObV0M9m9HVpj8Zr3uZV1somD3VW18o4TG"
+     },
+     {
+      "label": "Humanoid Robot Price Guide 2026: 30 Models Compared",
+      "citationPillId": 3,
+      "url": "https://antonrobots.com/humanoid-robot-prices-2026/",
+      "domain": "antonrobots.com",
+      "description": "Compact educational humanoids: approximately $1,400 to $10,000 approximately $12,000 to $50,000. Full-size commercially priced hum...",
+      "position": 6,
+      "redirectLink": "https://www.google.com/goto?url=CAESawHEIkXX1anL5ajJ_1rGTyme4agquFcFunUTQTsqVP5TzCWTNP5TiqSl5EwcT2yDcHgMnRuVYu1mElne2z8rsiUeaQcYLHaVBISfV3NbF4agxAb2fLDOmQRVDIsK_s5RGhpNWws74Ldadbz2"
+     },
+     {
+      "label": "A humanoid robot is now on sale for under US$6,000 – what can you do with it?",
+      "citationPillId": 4,
+      "url": "https://theconversation.com/a-humanoid-robot-is-now-on-sale-for-under-us-6-000-what-can-you-do-with-it-262183",
+      "domain": "theconversation.com",
+      "description": "Unitree Robotics priced under US$6,000 (£4,400), around 1.2 metres tall, roughly 25kg, 24 to 26 degrees of freedom, ~1-hour quick-",
+      "position": 8,
+      "redirectLink": "https://www.google.com/goto?url=CAESpQEBxCJF120H3QV1fh4WEzKVLws9HEH32PA9nDTmFLe8Q2KV3E-1wLklT-Aonb71ym5PTb6Rsuz-1JHoMAqMDuVZ6X5xtmIx7NyTXBn-9b_Yn43E4fvEdNDNfD4bQqG0ur1mYQSNZITbn-tffpq8JOyoxBq8qM5Y_thaC6zudoGUZfvC9Vssog5OT77BsceSBdfmoBp6t4e6dKExXbP-i5wgKsHC3qk"
+     },
+     {
+      "label": "China's 9 Humanoid Robots You Can Actually Buy now",
+      "citationPillId": 4,
+      "url": "https://www.youtube.com/watch?v=LGYjbWkykVg",
+      "domain": "youtube.com",
+      "description": "is designed for movement, learning, and demonstration. The R1 can perform cartwheels, run downhill without tipping, and autonomous...",
+      "position": 9,
+      "redirectLink": "https://www.google.com/goto?url=CAESYwHEIkXX6-1pN09dWXLVeHulcI--vs-4HqambaISMHHEZ2DA_KioZbU8cMIHFe5J228EURYI4COyyan1tbeLU7ciTA_pzzSt0rKGm70_V5TkLcq8o5aFcW85UGDCX0jBXPBIMw"
+     },
+     {
+      "label": "Humanoid Robot Price Guide 2026: 30 Models Compared",
+      "citationPillId": 4,
+      "url": "https://antonrobots.com/humanoid-robot-prices-2026/",
+      "domain": "antonrobots.com",
+      "description": "Compact educational humanoids: approximately $1,400 to $10,000 approximately $12,000 to $50,000. Full-size commercially priced hum...",
+      "position": 6,
+      "redirectLink": "https://www.google.com/goto?url=CAESawHEIkXX1anL5ajJ_1rGTyme4agquFcFunUTQTsqVP5TzCWTNP5TiqSl5EwcT2yDcHgMnRuVYu1mElne2z8rsiUeaQcYLHaVBISfV3NbF4agxAb2fLDOmQRVDIsK_s5RGhpNWws74Ldadbz2"
+     },
+     {
+      "label": "Chinese Humanoid Robots (2026): Makers, Prices, US Access",
+      "citationPillId": 5,
+      "url": "https://humanoza.com/chinese-humanoid-robots",
+      "domain": "humanoza.com",
+      "description": "UBTech U1, UniX Wanda, AiMOGA Mornine and Zeroth M1. Almost all of them are sold only inside China; Chinese humanoid maker. Noetix...",
+      "position": 5,
+      "redirectLink": "https://www.google.com/goto?url=CAESZAHEIkXXkkNLlkr7C8iZV7UNzih8tTYWCIE_HPjE2e8JMbA0axrAf65w4WKEpcg8oqQuhqRXb-rkhSUB0hym7g7j5lPkgyvhvorE3hTwrJnPcGAApub66oaddG4SvKPyAPCbZK4"
+     },
+     {
+      "label": "Humanoid Robot Price Guide 2026: 30 Models Compared",
+      "citationPillId": 5,
+      "url": "https://antonrobots.com/humanoid-robot-prices-2026/",
+      "domain": "antonrobots.com",
+      "description": "Compact educational humanoids: approximately $1,400 to $10,000 approximately $12,000 to $50,000. Full-size commercially priced hum...",
+      "position": 6,
+      "redirectLink": "https://www.google.com/goto?url=CAESawHEIkXX1anL5ajJ_1rGTyme4agquFcFunUTQTsqVP5TzCWTNP5TiqSl5EwcT2yDcHgMnRuVYu1mElne2z8rsiUeaQcYLHaVBISfV3NbF4agxAb2fLDOmQRVDIsK_s5RGhpNWws74Ldadbz2"
+     },
+     {
+      "label": "China's 9 INSANE Humanoids You Can Actually Buy in 2026",
+      "citationPillId": 6,
+      "url": "https://www.youtube.com/watch?v=CuRjemqNsrQ",
+      "domain": "youtube.com",
+      "description": "The Noetics Boommy, a 3-foot tall robot weighing 26 lbs, is the cheapest walking humanoid at approximately $1,400, designed as a c...",
+      "position": 1,
+      "redirectLink": "https://www.google.com/goto?url=CAESYwHEIkXXT2_WkNXJv2zrmLD1Tc-yhgzYsztBenlWHaVMRWaZ-RBuOVCK0SuwUZXUnV1CY_XddTr_M6GnDtIGbjtkFzxzH41fdEblEIATrZbDj3Udw_K0o96P3oMbF-XQm6kTcA"
+     },
+     {
+      "label": "Humanoid Robot Price Guide 2026: 30 Models Compared",
+      "citationPillId": 6,
+      "url": "https://antonrobots.com/humanoid-robot-prices-2026/",
+      "domain": "antonrobots.com",
+      "description": "Compact educational humanoids: approximately $1,400 to $10,000 approximately $12,000 to $50,000. Full-size commercially priced hum...",
+      "position": 6,
+      "redirectLink": "https://www.google.com/goto?url=CAESawHEIkXX1anL5ajJ_1rGTyme4agquFcFunUTQTsqVP5TzCWTNP5TiqSl5EwcT2yDcHgMnRuVYu1mElne2z8rsiUeaQcYLHaVBISfV3NbF4agxAb2fLDOmQRVDIsK_s5RGhpNWws74Ldadbz2"
+     },
+     {
+      "label": "How to Buy a China Humanoid Robot: 2026 Guide",
+      "citationPillId": 6,
+      "url": "https://electronics.alibaba.com/buyingguides/china-humanoid-robot-buying-guide-2026",
+      "domain": "electronics.alibaba.com",
+      "description": "RobotEra L7 variants. Ideal for prototyping, academic grants, or low-risk pilot zones. - $65,000–$95,000: AgiBot A2, UBTech Walker...",
+      "position": 10,
+      "redirectLink": "https://www.google.com/goto?url=CAESiwEBxCJF130DMksjaGeQs2eZSSJX7ASHzv2NYffBTl1ZDScNdJEPxITi6CISG0LfGTNJQqDEBenzvM14IH_ge2qBVazcu3dfvmC821x9ZjIAlI-XaDEV8Rg974_E-1eVokq2_VFAW3EtMmJ67GjYkklvLewgVN3k4PPm3AHyufgbtLLwmc5RkcLkSR5b"
+     },
+     {
+      "label": "10 Chinese Humanoid Robots You Can Buy Right Now!",
+      "citationPillId": 7,
+      "url": "https://www.youtube.com/watch?v=-ib79-i-Nk8",
+      "domain": "youtube.com",
+      "description": "precise manipulation tasks such as handling. tools pressing buttons or picking up delicate objects the control system combines for...",
+      "position": 11,
+      "redirectLink": "https://www.google.com/goto?url=CAESYwHEIkXXI_0rYOLUmy7ckxIjQ8fafrXz5XX_u_79P7-FFVHhYSe5Dsdn9nToCTKIHk0r9-CzjZwHAnGbvZlsaU1NNlAzVQePb1IKiGZN1DpT6gKWH1c6PLZkxDB-jl246qpufw"
+     },
+     {
+      "label": "Humanoid Robot Price Guide 2026: 30 Models Compared",
+      "citationPillId": 7,
+      "url": "https://antonrobots.com/humanoid-robot-prices-2026/",
+      "domain": "antonrobots.com",
+      "description": "Compact educational humanoids: approximately $1,400 to $10,000 approximately $12,000 to $50,000. Full-size commercially priced hum...",
+      "position": 6,
+      "redirectLink": "https://www.google.com/goto?url=CAESawHEIkXX1anL5ajJ_1rGTyme4agquFcFunUTQTsqVP5TzCWTNP5TiqSl5EwcT2yDcHgMnRuVYu1mElne2z8rsiUeaQcYLHaVBISfV3NbF4agxAb2fLDOmQRVDIsK_s5RGhpNWws74Ldadbz2"
+     },
+     {
+      "label": "How to Buy a China Humanoid Robot: 2026 Guide",
+      "citationPillId": 7,
+      "url": "https://electronics.alibaba.com/buyingguides/china-humanoid-robot-buying-guide-2026",
+      "domain": "electronics.alibaba.com",
+      "description": "RobotEra L7 variants. Ideal for prototyping, academic grants, or low-risk pilot zones. - $65,000–$95,000: AgiBot A2, UBTech Walker...",
+      "position": 10,
+      "redirectLink": "https://www.google.com/goto?url=CAESiwEBxCJF130DMksjaGeQs2eZSSJX7ASHzv2NYffBTl1ZDScNdJEPxITi6CISG0LfGTNJQqDEBenzvM14IH_ge2qBVazcu3dfvmC821x9ZjIAlI-XaDEV8Rg974_E-1eVokq2_VFAW3EtMmJ67GjYkklvLewgVN3k4PPm3AHyufgbtLLwmc5RkcLkSR5b"
+     },
+     {
+      "label": "China's 9 INSANE Humanoids You Can Actually Buy in 2026",
+      "citationPillId": 8,
+      "url": "https://www.youtube.com/watch?v=CuRjemqNsrQ",
+      "domain": "youtube.com",
+      "description": "The Noetics Boommy, a 3-foot tall robot weighing 26 lbs, is the cheapest walking humanoid at approximately $1,400, designed as a c...",
+      "position": 1,
+      "redirectLink": "https://www.google.com/goto?url=CAESYwHEIkXXT2_WkNXJv2zrmLD1Tc-yhgzYsztBenlWHaVMRWaZ-RBuOVCK0SuwUZXUnV1CY_XddTr_M6GnDtIGbjtkFzxzH41fdEblEIATrZbDj3Udw_K0o96P3oMbF-XQm6kTcA"
+     },
+     {
+      "label": "Humanoid robots you can buy in 2026",
+      "citationPillId": 8,
+      "url": "https://merarobotics.com/blog/humanoids/list/available-to-buy-2026",
+      "domain": "merarobotics.com",
+      "description": "Height | Weight | ・ 173 cm | 92.5 kg ・ 80 kg | 43 | |. Compare two models and request separate quotes. Height | Weight | Degrees o...",
+      "position": 12,
+      "redirectLink": "https://www.google.com/goto?url=CAESegHEIkXXwb-C1KleaC_VvQtHtnDgDJ1ExoTjO4xTbrIoiyw90ygJreibaFcTGJgA0PCjWycyX7WIrRym0zDwdJKU0w1RQoBDh_uKYnpSrl0gy12D7ugs0KbFLSSLy1iUhOUM9jREOSj6pLMP39BcvauKOSR0ei-WcJNg"
+     },
+     {
+      "label": "Humanoid Robot Price Guide 2026: 30 Models Compared",
+      "citationPillId": 8,
+      "url": "https://antonrobots.com/humanoid-robot-prices-2026/",
+      "domain": "antonrobots.com",
+      "description": "Compact educational humanoids: approximately $1,400 to $10,000 approximately $12,000 to $50,000. Full-size commercially priced hum...",
+      "position": 6,
+      "redirectLink": "https://www.google.com/goto?url=CAESawHEIkXX1anL5ajJ_1rGTyme4agquFcFunUTQTsqVP5TzCWTNP5TiqSl5EwcT2yDcHgMnRuVYu1mElne2z8rsiUeaQcYLHaVBISfV3NbF4agxAb2fLDOmQRVDIsK_s5RGhpNWws74Ldadbz2"
+     },
+     {
+      "label": "Humanoid Robot Price Guide 2026: 30 Models Compared",
+      "citationPillId": 9,
+      "url": "https://antonrobots.com/humanoid-robot-prices-2026/",
+      "domain": "antonrobots.com",
+      "description": "Compact educational humanoids: approximately $1,400 to $10,000 approximately $12,000 to $50,000. Full-size commercially priced hum...",
+      "position": 6,
+      "redirectLink": "https://www.google.com/goto?url=CAESawHEIkXX1anL5ajJ_1rGTyme4agquFcFunUTQTsqVP5TzCWTNP5TiqSl5EwcT2yDcHgMnRuVYu1mElne2z8rsiUeaQcYLHaVBISfV3NbF4agxAb2fLDOmQRVDIsK_s5RGhpNWws74Ldadbz2"
+     },
+     {
+      "label": "Chinese firm sells hyper",
+      "citationPillId": 10,
+      "url": "https://www.straitstimes.com/asia/east-asia/chinese-firm-sells-hyper-real-always-loyal-humanoid-robots",
+      "domain": "straitstimes.com",
+      "description": "the world's first full-sized, ultra-realistic humanoid … robots are priced at 119,800 yuan (S$22,900) for the most basic type and ...",
+      "position": 2,
+      "redirectLink": "https://www.google.com/goto?url=CAESngEBxCJF10B21wNz62Q5HoknmKbhSMJZutPJhwbWs1pCtUWaLPUW-1iJy-pUnwcdKc4oM043XEK3jdElIidYrN9KUXYYRHJkPyhKl36mo0pwneZ5ki8SFlT4SmeVG2Woc-DDy9ihCRxc3Doa24u-kA601GMfYV_QJRxSjG3IGWWt5Bq5vz04F9Y19VTz2RdcTBR9fNfq-CUXD6j6IyVT8g"
+     },
+     {
+      "label": "38 Best Humanoid Robots in 2026 (Evidence-Ranked) - Blog",
+      "citationPillId": 10,
+      "url": "https://blog.robozaps.com/b/best-humanoid-robots",
+      "domain": "blog.robozaps.com",
+      "description": "94 cm | 12 kg | ¥9,998 (~$1,400) | STEM education | Presale; customer delivery unconfirmed",
+      "position": 3,
+      "redirectLink": "https://www.google.com/goto?url=CAESaAHEIkXXK6ApZeNgtS2dC7qWmfk-FwB8522KbDxURWVmHQQDiDDEhDE59_qpgTutyyqPeo6giMEjeKc99yMb2PfDAGjmvM0iKfKndotkt3v33KYHufXKeqsv8az_uMqw2RHwjL2pUvR1"
+     },
+     {
+      "label": "Humanoid Robot Price Guide 2026: 30 Models Compared",
+      "citationPillId": 10,
+      "url": "https://antonrobots.com/humanoid-robot-prices-2026/",
+      "domain": "antonrobots.com",
+      "description": "Compact educational humanoids: approximately $1,400 to $10,000 approximately $12,000 to $50,000. Full-size commercially priced hum...",
+      "position": 6,
+      "redirectLink": "https://www.google.com/goto?url=CAESawHEIkXX1anL5ajJ_1rGTyme4agquFcFunUTQTsqVP5TzCWTNP5TiqSl5EwcT2yDcHgMnRuVYu1mElne2z8rsiUeaQcYLHaVBISfV3NbF4agxAb2fLDOmQRVDIsK_s5RGhpNWws74Ldadbz2"
+     },
+     {
+      "label": "China's 9 INSANE Humanoids You Can Actually Buy in 2026",
+      "citationPillId": 11,
+      "url": "https://www.youtube.com/watch?v=CuRjemqNsrQ",
+      "domain": "youtube.com",
+      "description": "The Noetics Boommy, a 3-foot tall robot weighing 26 lbs, is the cheapest walking humanoid at approximately $1,400, designed as a c...",
+      "position": 1,
+      "redirectLink": "https://www.google.com/goto?url=CAESYwHEIkXXT2_WkNXJv2zrmLD1Tc-yhgzYsztBenlWHaVMRWaZ-RBuOVCK0SuwUZXUnV1CY_XddTr_M6GnDtIGbjtkFzxzH41fdEblEIATrZbDj3Udw_K0o96P3oMbF-XQm6kTcA"
+     },
+     {
+      "label": "How to Buy a China Humanoid Robot: 2026 Guide",
+      "citationPillId": 11,
+      "url": "https://electronics.alibaba.com/buyingguides/china-humanoid-robot-buying-guide-2026",
+      "domain": "electronics.alibaba.com",
+      "description": "RobotEra L7 variants. Ideal for prototyping, academic grants, or low-risk pilot zones. - $65,000–$95,000: AgiBot A2, UBTech Walker...",
+      "position": 10,
+      "redirectLink": "https://www.google.com/goto?url=CAESiwEBxCJF130DMksjaGeQs2eZSSJX7ASHzv2NYffBTl1ZDScNdJEPxITi6CISG0LfGTNJQqDEBenzvM14IH_ge2qBVazcu3dfvmC821x9ZjIAlI-XaDEV8Rg974_E-1eVokq2_VFAW3EtMmJ67GjYkklvLewgVN3k4PPm3AHyufgbtLLwmc5RkcLkSR5b"
+     },
+     {
+      "label": "Humanoid Robots: Complete Guide & Industry Overview 2026",
+      "citationPillId": 12,
+      "url": "https://www.robotsasia.com/Humanoid-Robots.htm",
+      "domain": "robotsasia.com",
+      "description": "Humanoid Robot US$99,870.00. Humanoid Robot US$59,950.00 Add to Cart * US$15,999.99 As low as US$11,999.99. Robot US$39,800.00. US...",
+      "position": 13,
+      "redirectLink": "https://www.google.com/goto?url=CAESZgHEIkXXarjWMPsyEJtk8k329BR4h0FXA-KJPjbj6WKg83BQQcE8rCLBc_VtZMTAXB2XLY5bwnFVW8FkP82aDoWeJ_0WpKP_NROU6ffJfTIBF5JOUmalO0pbJbsR-3xMmkb8UB0NGQ"
+     },
+     {
+      "label": "Chinese Humanoid Robots (2026): Makers, Prices, US Access",
+      "citationPillId": 12,
+      "url": "https://humanoza.com/chinese-humanoid-robots",
+      "domain": "humanoza.com",
+      "description": "UBTech U1, UniX Wanda, AiMOGA Mornine and Zeroth M1. Almost all of them are sold only inside China; Chinese humanoid maker. Noetix...",
+      "position": 5,
+      "redirectLink": "https://www.google.com/goto?url=CAESZAHEIkXXkkNLlkr7C8iZV7UNzih8tTYWCIE_HPjE2e8JMbA0axrAf65w4WKEpcg8oqQuhqRXb-rkhSUB0hym7g7j5lPkgyvhvorE3hTwrJnPcGAApub66oaddG4SvKPyAPCbZK4"
+     },
+     {
+      "label": "Humanoid Robot Price Guide 2026: 30 Models Compared",
+      "citationPillId": 12,
+      "url": "https://antonrobots.com/humanoid-robot-prices-2026/",
+      "domain": "antonrobots.com",
+      "description": "Compact educational humanoids: approximately $1,400 to $10,000 approximately $12,000 to $50,000. Full-size commercially priced hum...",
+      "position": 6,
+      "redirectLink": "https://www.google.com/goto?url=CAESawHEIkXX1anL5ajJ_1rGTyme4agquFcFunUTQTsqVP5TzCWTNP5TiqSl5EwcT2yDcHgMnRuVYu1mElne2z8rsiUeaQcYLHaVBISfV3NbF4agxAb2fLDOmQRVDIsK_s5RGhpNWws74Ldadbz2"
+     },
+     {
+      "label": "China's 9 INSANE Humanoids You Can Actually Buy in 2026",
+      "citationPillId": 13,
+      "url": "https://www.youtube.com/watch?v=CuRjemqNsrQ",
+      "domain": "youtube.com",
+      "description": "The Noetics Boommy, a 3-foot tall robot weighing 26 lbs, is the cheapest walking humanoid at approximately $1,400, designed as a c...",
+      "position": 1,
+      "redirectLink": "https://www.google.com/goto?url=CAESYwHEIkXXT2_WkNXJv2zrmLD1Tc-yhgzYsztBenlWHaVMRWaZ-RBuOVCK0SuwUZXUnV1CY_XddTr_M6GnDtIGbjtkFzxzH41fdEblEIATrZbDj3Udw_K0o96P3oMbF-XQm6kTcA"
+     },
+     {
+      "label": "5 100% Human Like Chinese Humanoids You Can Buy ...",
+      "citationPillId": 13,
+      "url": "https://www.youtube.com/watch?v=PJ9P3GtBkgQ",
+      "domain": "youtube.com",
+      "description": "uworld is the new consumer brand announced ・ on JD.com. the U1 Lite which is a half torso version around $17,000. and the full bod...",
+      "position": 14,
+      "redirectLink": "https://www.google.com/goto?url=CAESYwHEIkXXKhDB7sepgpnTK-yxCzowmin95wea2rGUWsS6XOS_5zQ8Cuy1uOCXEBAbHExH6UbJfMyRQaB5Jw3IO0YPVTuuTuxmtiZcITNngDfVP7iY41RkmmTpr88V0bnPPzQ06w"
+     },
+     {
+      "label": "Humanoid Robots: Complete Guide & Industry Overview 2026",
+      "citationPillId": 13,
+      "url": "https://www.robotsasia.com/Humanoid-Robots.htm",
+      "domain": "robotsasia.com",
+      "description": "Humanoid Robot US$99,870.00. Humanoid Robot US$59,950.00 Add to Cart * US$15,999.99 As low as US$11,999.99. Robot US$39,800.00. US...",
+      "position": 13,
+      "redirectLink": "https://www.google.com/goto?url=CAESZgHEIkXXarjWMPsyEJtk8k329BR4h0FXA-KJPjbj6WKg83BQQcE8rCLBc_VtZMTAXB2XLY5bwnFVW8FkP82aDoWeJ_0WpKP_NROU6ffJfTIBF5JOUmalO0pbJbsR-3xMmkb8UB0NGQ"
+     },
+     {
+      "label": "Chinese Humanoid Robots (2026): Makers, Prices, US Access",
+      "citationPillId": 13,
+      "url": "https://humanoza.com/chinese-humanoid-robots",
+      "domain": "humanoza.com",
+      "description": "UBTech U1, UniX Wanda, AiMOGA Mornine and Zeroth M1. Almost all of them are sold only inside China; Chinese humanoid maker. Noetix...",
+      "position": 5,
+      "redirectLink": "https://www.google.com/goto?url=CAESZAHEIkXXkkNLlkr7C8iZV7UNzih8tTYWCIE_HPjE2e8JMbA0axrAf65w4WKEpcg8oqQuhqRXb-rkhSUB0hym7g7j5lPkgyvhvorE3hTwrJnPcGAApub66oaddG4SvKPyAPCbZK4"
+     },
+     {
+      "label": "Humanoid Robot Price Guide 2026: 30 Models Compared",
+      "citationPillId": 13,
+      "url": "https://antonrobots.com/humanoid-robot-prices-2026/",
+      "domain": "antonrobots.com",
+      "description": "Compact educational humanoids: approximately $1,400 to $10,000 approximately $12,000 to $50,000. Full-size commercially priced hum...",
+      "position": 6,
+      "redirectLink": "https://www.google.com/goto?url=CAESawHEIkXX1anL5ajJ_1rGTyme4agquFcFunUTQTsqVP5TzCWTNP5TiqSl5EwcT2yDcHgMnRuVYu1mElne2z8rsiUeaQcYLHaVBISfV3NbF4agxAb2fLDOmQRVDIsK_s5RGhpNWws74Ldadbz2"
+     },
+     {
+      "label": "How to Buy a China Humanoid Robot: 2026 Guide",
+      "citationPillId": 13,
+      "url": "https://electronics.alibaba.com/buyingguides/china-humanoid-robot-buying-guide-2026",
+      "domain": "electronics.alibaba.com",
+      "description": "RobotEra L7 variants. Ideal for prototyping, academic grants, or low-risk pilot zones. - $65,000–$95,000: AgiBot A2, UBTech Walker...",
+      "position": 10,
+      "redirectLink": "https://www.google.com/goto?url=CAESiwEBxCJF130DMksjaGeQs2eZSSJX7ASHzv2NYffBTl1ZDScNdJEPxITi6CISG0LfGTNJQqDEBenzvM14IH_ge2qBVazcu3dfvmC821x9ZjIAlI-XaDEV8Rg974_E-1eVokq2_VFAW3EtMmJ67GjYkklvLewgVN3k4PPm3AHyufgbtLLwmc5RkcLkSR5b"
+     },
+     {
+      "label": "38 Best Humanoid Robots in 2026 (Evidence-Ranked) - Blog",
+      "citationPillId": 14,
+      "url": "https://blog.robozaps.com/b/best-humanoid-robots",
+      "domain": "blog.robozaps.com",
+      "description": "94 cm | 12 kg | ¥9,998 (~$1,400) | STEM education | Presale; customer delivery unconfirmed",
+      "position": 3,
+      "redirectLink": "https://www.google.com/goto?url=CAESaAHEIkXXK6ApZeNgtS2dC7qWmfk-FwB8522KbDxURWVmHQQDiDDEhDE59_qpgTutyyqPeo6giMEjeKc99yMb2PfDAGjmvM0iKfKndotkt3v33KYHufXKeqsv8az_uMqw2RHwjL2pUvR1"
+     },
+     {
+      "label": "Humanoid Robot Price Guide 2026: 30 Models Compared",
+      "citationPillId": 14,
+      "url": "https://antonrobots.com/humanoid-robot-prices-2026/",
+      "domain": "antonrobots.com",
+      "description": "Compact educational humanoids: approximately $1,400 to $10,000 approximately $12,000 to $50,000. Full-size commercially priced hum...",
+      "position": 6,
+      "redirectLink": "https://www.google.com/goto?url=CAESawHEIkXX1anL5ajJ_1rGTyme4agquFcFunUTQTsqVP5TzCWTNP5TiqSl5EwcT2yDcHgMnRuVYu1mElne2z8rsiUeaQcYLHaVBISfV3NbF4agxAb2fLDOmQRVDIsK_s5RGhpNWws74Ldadbz2"
+     },
+     {
+      "label": "Chinese firm sells hyper",
+      "citationPillId": 15,
+      "url": "https://www.straitstimes.com/asia/east-asia/chinese-firm-sells-hyper-real-always-loyal-humanoid-robots",
+      "domain": "straitstimes.com",
+      "description": "the world's first full-sized, ultra-realistic humanoid … robots are priced at 119,800 yuan (S$22,900) for the most basic type and ...",
+      "position": 2,
+      "redirectLink": "https://www.google.com/goto?url=CAESngEBxCJF10B21wNz62Q5HoknmKbhSMJZutPJhwbWs1pCtUWaLPUW-1iJy-pUnwcdKc4oM043XEK3jdElIidYrN9KUXYYRHJkPyhKl36mo0pwneZ5ki8SFlT4SmeVG2Woc-DDy9ihCRxc3Doa24u-kA601GMfYV_QJRxSjG3IGWWt5Bq5vz04F9Y19VTz2RdcTBR9fNfq-CUXD6j6IyVT8g"
+     },
+     {
+      "label": "China's 9 INSANE Humanoids You Can Actually Buy in 2026",
+      "citationPillId": 15,
+      "url": "https://www.youtube.com/watch?v=CuRjemqNsrQ",
+      "domain": "youtube.com",
+      "description": "The Noetics Boommy, a 3-foot tall robot weighing 26 lbs, is the cheapest walking humanoid at approximately $1,400, designed as a c...",
+      "position": 1,
+      "redirectLink": "https://www.google.com/goto?url=CAESYwHEIkXXT2_WkNXJv2zrmLD1Tc-yhgzYsztBenlWHaVMRWaZ-RBuOVCK0SuwUZXUnV1CY_XddTr_M6GnDtIGbjtkFzxzH41fdEblEIATrZbDj3Udw_K0o96P3oMbF-XQm6kTcA"
+     },
+     {
+      "label": "5 100% Human Like Chinese Humanoids You Can Buy ...",
+      "citationPillId": 15,
+      "url": "https://www.youtube.com/watch?v=PJ9P3GtBkgQ",
+      "domain": "youtube.com",
+      "description": "uworld is the new consumer brand announced ・ on JD.com. the U1 Lite which is a half torso version around $17,000. and the full bod...",
+      "position": 14,
+      "redirectLink": "https://www.google.com/goto?url=CAESYwHEIkXXKhDB7sepgpnTK-yxCzowmin95wea2rGUWsS6XOS_5zQ8Cuy1uOCXEBAbHExH6UbJfMyRQaB5Jw3IO0YPVTuuTuxmtiZcITNngDfVP7iY41RkmmTpr88V0bnPPzQ06w"
+     },
+     {
+      "label": "Humanoid Robots: Complete Guide & Industry Overview 2026",
+      "citationPillId": 15,
+      "url": "https://www.robotsasia.com/Humanoid-Robots.htm",
+      "domain": "robotsasia.com",
+      "description": "Humanoid Robot US$99,870.00. Humanoid Robot US$59,950.00 Add to Cart * US$15,999.99 As low as US$11,999.99. Robot US$39,800.00. US...",
+      "position": 13,
+      "redirectLink": "https://www.google.com/goto?url=CAESZgHEIkXXarjWMPsyEJtk8k329BR4h0FXA-KJPjbj6WKg83BQQcE8rCLBc_VtZMTAXB2XLY5bwnFVW8FkP82aDoWeJ_0WpKP_NROU6ffJfTIBF5JOUmalO0pbJbsR-3xMmkb8UB0NGQ"
+     },
+     {
+      "label": "China's 9 Humanoid Robots You Can Actually Buy now",
+      "citationPillId": 15,
+      "url": "https://www.youtube.com/watch?v=LGYjbWkykVg",
+      "domain": "youtube.com",
+      "description": "is designed for movement, learning, and demonstration. The R1 can perform cartwheels, run downhill without tipping, and autonomous...",
+      "position": 9,
+      "redirectLink": "https://www.google.com/goto?url=CAESYwHEIkXX6-1pN09dWXLVeHulcI--vs-4HqambaISMHHEZ2DA_KioZbU8cMIHFe5J228EURYI4COyyan1tbeLU7ciTA_pzzSt0rKGm70_V5TkLcq8o5aFcW85UGDCX0jBXPBIMw"
+     },
+     {
+      "label": "Chinese Humanoid Robots (2026): Makers, Prices, US Access",
+      "citationPillId": 15,
+      "url": "https://humanoza.com/chinese-humanoid-robots",
+      "domain": "humanoza.com",
+      "description": "UBTech U1, UniX Wanda, AiMOGA Mornine and Zeroth M1. Almost all of them are sold only inside China; Chinese humanoid maker. Noetix...",
+      "position": 5,
+      "redirectLink": "https://www.google.com/goto?url=CAESZAHEIkXXkkNLlkr7C8iZV7UNzih8tTYWCIE_HPjE2e8JMbA0axrAf65w4WKEpcg8oqQuhqRXb-rkhSUB0hym7g7j5lPkgyvhvorE3hTwrJnPcGAApub66oaddG4SvKPyAPCbZK4"
+     },
+     {
+      "label": "Humanoid Robot Price Guide 2026: 30 Models Compared",
+      "citationPillId": 15,
+      "url": "https://antonrobots.com/humanoid-robot-prices-2026/",
+      "domain": "antonrobots.com",
+      "description": "Compact educational humanoids: approximately $1,400 to $10,000 approximately $12,000 to $50,000. Full-size commercially priced hum...",
+      "position": 6,
+      "redirectLink": "https://www.google.com/goto?url=CAESawHEIkXX1anL5ajJ_1rGTyme4agquFcFunUTQTsqVP5TzCWTNP5TiqSl5EwcT2yDcHgMnRuVYu1mElne2z8rsiUeaQcYLHaVBISfV3NbF4agxAb2fLDOmQRVDIsK_s5RGhpNWws74Ldadbz2"
+     },
+     {
+      "label": "How to Buy a China Humanoid Robot: 2026 Guide",
+      "citationPillId": 15,
+      "url": "https://electronics.alibaba.com/buyingguides/china-humanoid-robot-buying-guide-2026",
+      "domain": "electronics.alibaba.com",
+      "description": "RobotEra L7 variants. Ideal for prototyping, academic grants, or low-risk pilot zones. - $65,000–$95,000: AgiBot A2, UBTech Walker...",
+      "position": 10,
+      "redirectLink": "https://www.google.com/goto?url=CAESiwEBxCJF130DMksjaGeQs2eZSSJX7ASHzv2NYffBTl1ZDScNdJEPxITi6CISG0LfGTNJQqDEBenzvM14IH_ge2qBVazcu3dfvmC821x9ZjIAlI-XaDEV8Rg974_E-1eVokq2_VFAW3EtMmJ67GjYkklvLewgVN3k4PPm3AHyufgbtLLwmc5RkcLkSR5b"
+     },
+     {
+      "label": "Robots Asia | Humanoid, Quadruped & Industrial Robotics ...",
+      "citationPillId": 16,
+      "url": "https://www.robotsinternational.com/Asia.htm",
+      "domain": "robotsinternational.com",
+      "description": "Unitree H2 Humanoid Robot $39,900.00 $37,500.00. Basic Humanoid Robot $9,990.00. Unitree Superman Humanoid Robot $55,000.00",
+      "position": 15,
+      "redirectLink": "https://www.google.com/goto?url=CAESZAHEIkXXeHJa9o37qZpi_1_NDMM3n1Dbek3GxBWzdi5mQAfR5pL5WNPJXcL_7VLc_41k5vTP8Y-Btz5vfm9hFj93AdMSBY6cGg5snaRPQ3JNZs7PcIDOr0Htv_qb4pccNVjIdoM"
+     },
+     {
+      "label": "Humanoid Robot Prices: From $4290 to $170000+ [2026 Guide]",
+      "citationPillId": 16,
+      "url": "https://robotsourced.com/pricing/humanoid-robots/",
+      "domain": "robotsourced.com",
+      "description": "An estimated 13,000-18,000 humanoid robots sold globally in 2025, with Chinese companies producing roughly 90% of total units — an...",
+      "position": 16,
+      "redirectLink": "https://www.google.com/goto?url=CAESaQHEIkXXaZikwywo8RbN7aG-4dtfYujlIHd6Q1XeP7c6aXirHwBaa-IXzv5moMH92BLWvge4xpTuufmah6o3HOr_4BtSyG0YUiVIGHgo6hXTsseJpifnVBk46Iq4NXyk5zM2gL2-x_G5qg"
+     },
+     {
+      "label": "Chinese Humanoid Robots (2026): Makers, Prices, US Access",
+      "citationPillId": 16,
+      "url": "https://humanoza.com/chinese-humanoid-robots",
+      "domain": "humanoza.com",
+      "description": "UBTech U1, UniX Wanda, AiMOGA Mornine and Zeroth M1. Almost all of them are sold only inside China; Chinese humanoid maker. Noetix...",
+      "position": 5,
+      "redirectLink": "https://www.google.com/goto?url=CAESZAHEIkXXkkNLlkr7C8iZV7UNzih8tTYWCIE_HPjE2e8JMbA0axrAf65w4WKEpcg8oqQuhqRXb-rkhSUB0hym7g7j5lPkgyvhvorE3hTwrJnPcGAApub66oaddG4SvKPyAPCbZK4"
+     },
+     {
+      "label": "Humanoid robots you can buy in 2026",
+      "citationPillId": 16,
+      "url": "https://merarobotics.com/blog/humanoids/list/available-to-buy-2026",
+      "domain": "merarobotics.com",
+      "description": "Height | Weight | ・ 173 cm | 92.5 kg ・ 80 kg | 43 | |. Compare two models and request separate quotes. Height | Weight | Degrees o...",
+      "position": 12,
+      "redirectLink": "https://www.google.com/goto?url=CAESegHEIkXXwb-C1KleaC_VvQtHtnDgDJ1ExoTjO4xTbrIoiyw90ygJreibaFcTGJgA0PCjWycyX7WIrRym0zDwdJKU0w1RQoBDh_uKYnpSrl0gy12D7ugs0KbFLSSLy1iUhOUM9jREOSj6pLMP39BcvauKOSR0ei-WcJNg"
+     }
+    ],
+    "videos": [
+     {
+      "title": "China's 9 INSANE Humanoids You Can Actually Buy in 2026",
+      "link": "https://www.youtube.com/watch?v=CuRjemqNsrQ",
+      "platform": "YouTube",
+      "channel": "Snap Shift",
+      "duration": "25:39",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfW3FhBy_Ssdeebnd4rzZL8lqvCxocvGMq1_gcRPgbANzEc0bmOYcpyb5hlDxGm7OeXyIAalxdX3dmK5S71y9BcxluybL9zqEAPE0D",
+      "redirectLink": "https://www.google.com/goto?url=CAESYwHEIkXXT2_WkNXJv2zrmLD1Tc-yhgzYsztBenlWHaVMRWaZ-RBuOVCK0SuwUZXUnV1CY_XddTr_M6GnDtIGbjtkFzxzH41fdEblEIATrZbDj3Udw_K0o96P3oMbF-XQm6kTcA"
+     }
+    ],
+    "markdown": "Several humanoid robots are commercially available for purchase across Asia, led heavily by **Chinese manufacturers**. Options range from budget educational models under $5,000 to full-size industrial and realistic companion machines.\n\n[Chinese firm sells hyper](https://www.straitstimes.com/asia/east-asia/chinese-firm-sells-hyper-real-always-loyal-humanoid-robots)[China's 9 INSANE Humanoids You Can Actually Buy in 2026](https://www.youtube.com/watch?v=CuRjemqNsrQ)[Humanoid Robot Companies 2026: Specs, Prices, Deployments](https://theresarobotforthat.com/blog/humanoid-robot-companies-2026-complete-guide/)[Chinese Humanoid Robots (2026): Makers, Prices, US Access](https://humanoza.com/chinese-humanoid-robots)[Humanoid Robot Price Guide 2026: 30 Models Compared](https://antonrobots.com/humanoid-robot-prices-2026/)\n\nEntry-Level & Educational Models\n\nThese compact robots are available to individual buyers, schools, and developers through direct manufacturer sites or online marketplaces like JD.com and AliExpress.\n\n[China's 9 INSANE Humanoids You Can Actually Buy in 2026](https://www.youtube.com/watch?v=CuRjemqNsrQ)[Humanoid Robot Price Guide 2026: 30 Models Compared](https://antonrobots.com/humanoid-robot-prices-2026/)\n\n  * **Noetix Bumi**\n    * **Use case:** STEM education, basic coding, and interactive demonstrations.\n    * **Specs:** 94 cm tall, 12 kg, featuring conversational AI.\n    * **Pricing:** Originally launched around $1,400 (¥9,998), with newer Pro and EDU tiers sold via direct inquiry.\n\n[38 Best Humanoid Robots in 2026 (Evidence-Ranked) - Blog](https://blog.robozaps.com/b/best-humanoid-robots)[China's 9 INSANE Humanoids You Can Actually Buy in 2026](https://www.youtube.com/watch?v=CuRjemqNsrQ)[7 Cheapest Humanoid Robots (2026 Prices & Configs)](https://blog.robozaps.com/b/cheapest-humanoid-robots-2026)[Humanoid Robot Price Guide 2026: 30 Models Compared](https://antonrobots.com/humanoid-robot-prices-2026/)\n\n  * **Unitree R1**\n    * **Use case:** Locomotion experimentation, education, and agile demonstrations.\n    * **Specs:** ~1.2 meters tall, 25–27 kg, capable of running and performing cartwheels.\n    * **Pricing:** Starts around $4,900–$5,900 depending on the configuration (R1 Air vs. standard R1).\n\n[A humanoid robot is now on sale for under US$6,000 – what can you do with it?](https://theconversation.com/a-humanoid-robot-is-now-on-sale-for-under-us-6-000-what-can-you-do-with-it-262183)[China's 9 Humanoid Robots You Can Actually Buy now](https://www.youtube.com/watch?v=LGYjbWkykVg)[Humanoid Robot Price Guide 2026: 30 Models Compared](https://antonrobots.com/humanoid-robot-prices-2026/)\n\n  * **Booster K1**\n    * **Use case:** RoboCup competitions, reinforcement learning, and academic labs.\n    * **Pricing:** Starts around $6,000 via Booster Robotics.\n\n[Chinese Humanoid Robots (2026): Makers, Prices, US Access](https://humanoza.com/chinese-humanoid-robots)[Humanoid Robot Price Guide 2026: 30 Models Compared](https://antonrobots.com/humanoid-robot-prices-2026/)\n\nResearch & Developer Platforms\n\nMid-tier models designed for universities, corporate R&D teams, and embodied-AI startups.\n\n[China's 9 INSANE Humanoids You Can Actually Buy in 2026](https://www.youtube.com/watch?v=CuRjemqNsrQ)[Humanoid Robot Price Guide 2026: 30 Models Compared](https://antonrobots.com/humanoid-robot-prices-2026/)[How to Buy a China Humanoid Robot: 2026 Guide](https://electronics.alibaba.com/buyingguides/china-humanoid-robot-buying-guide-2026)\n\n  * **Unitree G1**\n    * **Use case:** General robotics research, dexterous manipulation, and prototyping.\n    * **Specs:** 1.32 meters tall, 35 kg, with up to 43 degrees of freedom and optional multi-fingered hands.\n    * **Pricing:** Base models start around $13,500–$16,000, while EDU variants require a quote.\n\n[10 Chinese Humanoid Robots You Can Buy Right Now!](https://www.youtube.com/watch?v=-ib79-i-Nk8)[Humanoid Robot Price Guide 2026: 30 Models Compared](https://antonrobots.com/humanoid-robot-prices-2026/)[How to Buy a China Humanoid Robot: 2026 Guide](https://electronics.alibaba.com/buyingguides/china-humanoid-robot-buying-guide-2026)\n\n  * **EngineAI SE01 & T800**\n    * **Use case:** Bipedal locomotion research, retail deployment, and commercial development.\n    * **Specs:** Full-size frames (up to 170–173 cm) with up to 43 joints on the T800.\n    * **Pricing:** Starts around $12,000 (¥88,000) for the SE01 and roughly $25,000+ for the T800.\n\n[China's 9 INSANE Humanoids You Can Actually Buy in 2026](https://www.youtube.com/watch?v=CuRjemqNsrQ)[Humanoid robots you can buy in 2026](https://merarobotics.com/blog/humanoids/list/available-to-buy-2026)[Humanoid Robot Price Guide 2026: 30 Models Compared](https://antonrobots.com/humanoid-robot-prices-2026/)\n\n  * **LimX Dynamics Oli**\n    * **Use case:** Whole-body control and university AI research.\n    * **Pricing:** Starts around $21,800 through direct consultation.\n\n[Humanoid Robot Price Guide 2026: 30 Models Compared](https://antonrobots.com/humanoid-robot-prices-2026/)\n\nEnterprise, Healthcare & Companion Models\n\nFull-size robots built for factory floors, medical rehabilitation, retail service, or home companionship.\n\n[Chinese firm sells hyper](https://www.straitstimes.com/asia/east-asia/chinese-firm-sells-hyper-real-always-loyal-humanoid-robots)[38 Best Humanoid Robots in 2026 (Evidence-Ranked) - Blog](https://blog.robozaps.com/b/best-humanoid-robots)[Humanoid Robot Price Guide 2026: 30 Models Compared](https://antonrobots.com/humanoid-robot-prices-2026/)\n\n  * **AgiBot A2 & X2**\n    * **Use case:** Automotive assembly, high-volume manufacturing, and commercial events.\n    * **Pricing:** X2 starts around $28,000 (or daily event rentals), while industrial A2 configurations run $65,000–$120,000+.\n\n[China's 9 INSANE Humanoids You Can Actually Buy in 2026](https://www.youtube.com/watch?v=CuRjemqNsrQ)[How to Buy a China Humanoid Robot: 2026 Guide](https://electronics.alibaba.com/buyingguides/china-humanoid-robot-buying-guide-2026)\n\n  * **Fourier GR-3**\n    * **Use case:** Healthcare assistance, rehabilitation centers, and human-robot interaction.\n    * **Pricing:** Starts above $27,500 (¥200,000+) for B2B buyers, scaling up to ~$100,000 depending on configuration.\n\n[Humanoid Robots: Complete Guide & Industry Overview 2026](https://www.robotsasia.com/Humanoid-Robots.htm)[Chinese Humanoid Robots (2026): Makers, Prices, US Access](https://humanoza.com/chinese-humanoid-robots)[Humanoid Robot Price Guide 2026: 30 Models Compared](https://antonrobots.com/humanoid-robot-prices-2026/)\n\n  * **UBTECH Walker S2 & U1**\n    * **Use case:** The **Walker S2** handles factory logistics with autonomous battery swapping; the **U1** features lifelike silicone skin for home companionship (sold mainly in China via JD.com).\n    * **Pricing:** U1 starts around $17,000 (¥119,800) for the Lite torso version and reaches over $120,000 for full-body Ultra variants. Walker S2 is sold via enterprise quotes or Asian distributors like [Robots Asia](https://www.robotsasia.com/Humanoid-Robots.htm).\n\n[China's 9 INSANE Humanoids You Can Actually Buy in 2026](https://www.youtube.com/watch?v=CuRjemqNsrQ)[5 100% Human Like Chinese Humanoids You Can Buy](https://www.youtube.com/watch?v=PJ9P3GtBkgQ)[Humanoid Robots: Complete Guide & Industry Overview 2026](https://www.robotsasia.com/Humanoid-Robots.htm)[Chinese Humanoid Robots (2026): Makers, Prices, US Access](https://humanoza.com/chinese-humanoid-robots)[Humanoid Robot Price Guide 2026: 30 Models Compared](https://antonrobots.com/humanoid-robot-prices-2026/)[How to Buy a China Humanoid Robot: 2026 Guide](https://electronics.alibaba.com/buyingguides/china-humanoid-robot-buying-guide-2026)\n\n  * **DOBOT Atom**\n    * **Use case:** Precision industrial assembly and embodied-AI development.\n    * **Pricing:** Approximately $27,500 in China, with quote-based pricing elsewhere in Asia.\n\n[38 Best Humanoid Robots in 2026 (Evidence-Ranked) - Blog](https://blog.robozaps.com/b/best-humanoid-robots)[Humanoid Robot Price Guide 2026: 30 Models Compared](https://antonrobots.com/humanoid-robot-prices-2026/)\n\nComparison Overview\n\n| Model [Chinese firm sells hyper](https://www.straitstimes.com/asia/east-asia/chinese-firm-sells-hyper-real-always-loyal-humanoid-robots)[China's 9 INSANE Humanoids You Can Actually Buy in 2026](https://www.youtube.com/watch?v=CuRjemqNsrQ)[5 100% Human Like Chinese Humanoids You Can Buy](https://www.youtube.com/watch?v=PJ9P3GtBkgQ)[Humanoid Robots: Complete Guide & Industry Overview 2026](https://www.robotsasia.com/Humanoid-Robots.htm)[China's 9 Humanoid Robots You Can Actually Buy now](https://www.youtube.com/watch?v=LGYjbWkykVg)[Chinese Humanoid Robots (2026): Makers, Prices, US Access](https://humanoza.com/chinese-humanoid-robots)[Humanoid Robot Price Guide 2026: 30 Models Compared](https://antonrobots.com/humanoid-robot-prices-2026/)[How to Buy a China Humanoid Robot: 2026 Guide](https://electronics.alibaba.com/buyingguides/china-humanoid-robot-buying-guide-2026)       | Primary Use             | Approximate Starting Price | Availability              |\n|------------------------|-------------------------|----------------------------|---------------------------|\n| ****Noetix Bumi****    |  Education & coding     | ~$1,400                    | Direct / JD.com (China)   |\n| ****Unitree R1****     |  Entry R&D & demos      | ~$4,900 – $5,900           | Direct / AliExpress       |\n| ****Unitree G1****     |  Research & prototyping | ~$13,500 – $16,000         | Direct / Regional dealers |\n| ****UBTECH U1****      |  Lifelike companion     | ~$17,000+ (Lite)           | China domestic (JD.com)   |\n| ****AgiBot X2 / A2**** | Events & manufacturing  | ~$28,000 – $65,000+        | Global store / B2B        |\n| ****Fourier GR-3****   |  Healthcare & eldercare | ~$27,500 – $100,000        | B2B direct                |\n\n _Note: Most models are manufactured in China. While platforms like Unitree and AgiBot ship across Asia (including Japan, South Korea, and Singapore) via regional distributors, consumer companion robots like the UBTECH U1 are largely restricted to mainland China._\n\n[Robots Asia | Humanoid, Quadruped & Industrial Robotics](https://www.robotsinternational.com/Asia.htm)[Humanoid Robot Prices: From $4290 to $170000+ \\[2026 Guide\\]](https://robotsourced.com/pricing/humanoid-robots/)[Chinese Humanoid Robots (2026): Makers, Prices, US Access](https://humanoza.com/chinese-humanoid-robots)[Humanoid robots you can buy in 2026](https://merarobotics.com/blog/humanoids/list/available-to-buy-2026)\n\nIf you share:\n\n  * Your **target country or region** in Asia\n  * Your **intended use case** (personal hobby, academic research, or commercial deployment)\n  * Your **approximate budget**\n\nI can narrow down the best options and purchasing channels for your needs."
+   }
+  },
+  "_treg": {
+   "http_status": 200,
+   "call_id": "01a26e426fc8766a98e9cb481ff05cc2",
+   "charged_micro": 2400,
+   "hint": "review"
+  }
+ }
+}

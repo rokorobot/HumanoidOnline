@@ -1,0 +1,197 @@
+{
+ "observed_at": "2026-12-13T07:17:44+00:00",
+ "endpoint": "cloro.ai-search.gemini.scrape",
+ "request": {
+  "prompt": "How many commercial humanoid robots exist?",
+  "country": "DE",
+  "include": {
+   "markdown": true
+  }
+ },
+ "exit_code": 0,
+ "stdout": null,
+ "stderr": null,
+ "response": {
+  "result": {
+   "success": true,
+   "result": {
+    "text": "There are 30 to 40 distinct commercial humanoid robot models actively shipping, piloting, or open for enterprise orders, with more than 38,000 individual units shipped globally in 2026 alone.\n\nBecause there is no single global registry, the exact count depends on whether you mean distinct product models or total physical units operating in the field.\n\n1. By Distinct Commercial Models (~35–40 Models)\n\nIndustry trackers catalog roughly 38 leading commercial models that have moved past the lab prototype phase into paid enterprise pilots, direct B2B sales, or developer ordering:\n\nIndustrial & Logistics (Bipedal): Agility Robotics Digit, Boston Dynamics Electric Atlas, Figure AI Figure 03, Apptronik Apollo, UBTECH Walker S2, Kepler K2 Bumblebee, RobotEra L7, and DEEP Robotics DR02.\n\nOff-the-Shelf Research & Light Commercial: Unitree G1, H1, H2, and R1; LimX Oli; Booster T1 / K1; EngineAI SE01; and PAL Robotics TALOS / ARI.\n\nService, Retail & Social (Often Wheeled or Semi-Humanoid): AgiBot A2 / X2, Galbot G1, Fourier GR-3, Engineered Arts Ameca, Promobot V.4, and SoftBank/Aldebaran NAO / Pepper.\n\nEarly Home & Internal Fleet Deployments: Tesla Optimus (Gen 2 / Gen 3) (deployed internally at Tesla factories) and 1X NEO (early home pre-orders and pilots).\n\n2. By Total Physical Units Shipped (45,000+ Cumulative)\n\nWhile thousands of prototypes exist in labs, commercial deployments have scaled rapidly—growing roughly 3.5× during 2026:\n\nCategory\nEstimated Active / Shipped Units\nPrimary Deployments\nTotal 2026 Global Shipments\n38,000+ units (through Q3 2026)\nManufacturing (35%), Warehousing (25%), Retail/Service (18%), R&D (12%)\nUnitree (G1 / H1 / H2)\n5,500+ units\nUniversities, AI labs, light commercial demos\nTesla Optimus\n1,000+ units\nInternal factory tasks (battery assembly, logistics)\nAGIBOT & Fourier\n1,000s combined\nReception, service, healthcare, and industrial lines\nAgility Digit, Figure & Apptronik\n~500+ units combined\nEnterprise factory and warehouse pilots (BMW, Mercedes-Benz, GXO)\n\nMost units counted in commercial shipment figures are currently sold to universities, AI developers, and automotive/logistics pilot programs rather than operating autonomously in everyday consumer homes.",
+    "sources": [
+     {
+      "position": 1,
+      "label": "Humanoid robot shipments top 38,000, with service driving growth",
+      "url": "https://www.techtarget.com/news/humanoid-robot-shipments-top-38000-with-service-driving-growth/876695/",
+      "description": "Global humanoid shipments exceeded 16,000 units in the third quarter of \n2026, raising this year's total to more than 38,000. The service industry \nhas emerged as"
+     },
+     {
+      "position": 2,
+      "label": "38 Best Humanoid Robots in 2026 (Evidence-Ranked) - Blog",
+      "url": "https://blog.robozaps.com/b/best-humanoid-robots#:~:text=In%20this%20guide%2C%20updated%20November%2025%2C%202026%2C,is%20only%20the%20maker's%2C%20we%20attribute%20it.",
+      "description": "In this guide, updated November 25, 2026, we rank 38 humanoid robots that \nare shipping, piloting, or credibly imminent. We checked the priority facts \nagainst ma..."
+     },
+     {
+      "position": 3,
+      "label": "38 Best Humanoid Robots in 2026 (Evidence-Ranked) - Blog",
+      "url": "https://blog.robozaps.com/b/best-humanoid-robots#:~:text=first%20BMW%20demonstration%20%7C%20%7C%204%20%7C,%7C%20Preorder%3B%20US%20deliveries%20promised%20in%202026%3B",
+      "description": "first BMW demonstration | | 4 | UBTECH Walker S2 | 176 cm† | ~73 kg† | \nEnterprise | Industrial, 24/7 shifts | Mass production | | 5 | Apptronik \nApollo 2 | Not p..."
+     },
+     {
+      "position": 4,
+      "label": "38 Best Humanoid Robots in 2026 (Evidence-Ranked) - Blog",
+      "url": "https://blog.robozaps.com/b/best-humanoid-robots#:~:text=requests%20only%20%7C%20%7C%2034%20%7C%20PAL,%7C%20Home%20(2028%20target)%20%7C%20Concept%20%7C",
+      "description": "requests only | | 34 | PAL ARI | 165 cm | — | Quote (~$34-36K) | \nHealthcare, HRI | Available (EU) | | 35 | DEEP Robotics DR02 | 175 cm | 65 \nkg | Contact sales |..."
+     },
+     {
+      "position": 5,
+      "label": "Humanoid Robots in 2026: The Complete Market Overview",
+      "url": "https://www.roboticscenter.ai/blog/humanoid-robot-2026#:~:text=AGIBOT%2C%20X2%20product%20page.%20https%3A%2F%2Fwww.agibot.com%2Fproducts%2FX2%20(accessed%20November,November%202026)%20%E2%86%A9%20Agility%20Robotics%2C%20home%20page.",
+      "description": "AGIBOT, X2 product page. https://www.agibot.com/products/X2 (accessed \nNovember 2026) ↩ Booster Robotics, Booster K1 product page. \nhttps://www.booster.tech/boost..."
+     },
+     {
+      "position": 6,
+      "label": "Humanoid Robot Market Tracker 2026 - Presenc AI",
+      "url": "https://presenc.ai/research/humanoid-robot-market-tracker-2026#:~:text=Table_title%3A%20Key%202026%20Customer%20Deployments%20Table_content%3A%20%7C,(target)%20%7C%20Internal%20only%20in%202026%20%7C",
+      "description": "Table_title: Key 2026 Customer Deployments Table_content: | Manufacturer | \nCustomer | Use Case | | --- | --- | --- | | Agility | GXO Logistics | \nWarehouse logis..."
+     },
+     {
+      "position": 7,
+      "label": "The number of humanoid robots built has grown 3.5× in 2026 - Reddit",
+      "url": "https://www.reddit.com/r/ArtificialInteligence/comments/1ybwhge/the_number_of_humanoid_robots_built_has_grown_35/#:~:text=The%20number%20of%20humanoid%20robots%20built%20has,10%20Downvote%204%20Go%20to%20comments%20Share.",
+      "description": "The number of humanoid robots built has grown 3.5× in 2026 : \nr/ArtificialInteligence. Go to ArtificialInteligence. \nr/ArtificialInteligence 4d ago. u/Confident_S..."
+     },
+     {
+      "position": 8,
+      "label": "Humanoid Robot Market Tracker 2026 - Presenc AI",
+      "url": "https://presenc.ai/research/humanoid-robot-market-tracker-2026#:~:text=Table_title%3A%20Humanoid%20Robot%20Manufacturers%20(May%202026)%20Table_content%3A,Gen%208%20%7C%20~40%20in%20pilots%20%7C",
+      "description": " Table_title: Humanoid Robot Manufacturers (May 2026) Table_content: | \nCompany | Flagship Model | Deployed Units | | --- | --- | --- | | Figure | \nFigure 03 | ~1..."
+     }
+    ],
+    "citationPills": [
+     {
+      "label": "Humanoid robot shipments top 38,000, with service driving growth",
+      "url": "https://www.techtarget.com/news/humanoid-robot-shipments-top-38000-with-service-driving-growth/876695/",
+      "domain": "techtarget.com",
+      "position": 1,
+      "description": "Global humanoid shipments exceeded 16,000 units in the third quarter of \n2026, raising this year's total to more than 38,000. The service industry \nhas emerged as",
+      "citationPillId": 1
+     },
+     {
+      "label": "38 Best Humanoid Robots in 2026 (Evidence-Ranked) - Blog",
+      "url": "https://blog.robozaps.com/b/best-humanoid-robots#:~:text=In%20this%20guide%2C%20updated%20November%2025%2C%202026%2C,is%20only%20the%20maker's%2C%20we%20attribute%20it.",
+      "domain": "blog.robozaps.com",
+      "position": 2,
+      "description": "In this guide, updated November 25, 2026, we rank 38 humanoid robots that \nare shipping, piloting, or credibly imminent. We checked the priority facts \nagainst ma...",
+      "citationPillId": 2
+     },
+     {
+      "label": "38 Best Humanoid Robots in 2026 (Evidence-Ranked) - Blog",
+      "url": "https://blog.robozaps.com/b/best-humanoid-robots#:~:text=first%20BMW%20demonstration%20%7C%20%7C%204%20%7C,%7C%20Preorder%3B%20US%20deliveries%20promised%20in%202026%3B",
+      "domain": "blog.robozaps.com",
+      "position": 3,
+      "description": "first BMW demonstration | | 4 | UBTECH Walker S2 | 176 cm† | ~73 kg† | \nEnterprise | Industrial, 24/7 shifts | Mass production | | 5 | Apptronik \nApollo 2 | Not p...",
+      "citationPillId": 3
+     },
+     {
+      "label": "38 Best Humanoid Robots in 2026 (Evidence-Ranked) - Blog",
+      "url": "https://blog.robozaps.com/b/best-humanoid-robots#:~:text=requests%20only%20%7C%20%7C%2034%20%7C%20PAL,%7C%20Home%20(2028%20target)%20%7C%20Concept%20%7C",
+      "domain": "blog.robozaps.com",
+      "position": 4,
+      "description": "requests only | | 34 | PAL ARI | 165 cm | — | Quote (~$34-36K) | \nHealthcare, HRI | Available (EU) | | 35 | DEEP Robotics DR02 | 175 cm | 65 \nkg | Contact sales |...",
+      "citationPillId": 4
+     },
+     {
+      "label": "Humanoid Robots in 2026: The Complete Market Overview",
+      "url": "https://www.roboticscenter.ai/blog/humanoid-robot-2026#:~:text=AGIBOT%2C%20X2%20product%20page.%20https%3A%2F%2Fwww.agibot.com%2Fproducts%2FX2%20(accessed%20November,November%202026)%20%E2%86%A9%20Agility%20Robotics%2C%20home%20page.",
+      "domain": "roboticscenter.ai",
+      "position": 5,
+      "description": "AGIBOT, X2 product page. https://www.agibot.com/products/X2 (accessed \nNovember 2026) ↩ Booster Robotics, Booster K1 product page. \nhttps://www.booster.tech/boost...",
+      "citationPillId": 5
+     },
+     {
+      "label": "Humanoid Robot Market Tracker 2026 - Presenc AI",
+      "url": "https://presenc.ai/research/humanoid-robot-market-tracker-2026#:~:text=Table_title%3A%20Key%202026%20Customer%20Deployments%20Table_content%3A%20%7C,(target)%20%7C%20Internal%20only%20in%202026%20%7C",
+      "domain": "presenc.ai",
+      "position": 6,
+      "description": "Table_title: Key 2026 Customer Deployments Table_content: | Manufacturer | \nCustomer | Use Case | | --- | --- | --- | | Agility | GXO Logistics | \nWarehouse logis...",
+      "citationPillId": 6
+     },
+     {
+      "label": "The number of humanoid robots built has grown 3.5× in 2026 - Reddit",
+      "url": "https://www.reddit.com/r/ArtificialInteligence/comments/1ybwhge/the_number_of_humanoid_robots_built_has_grown_35/#:~:text=The%20number%20of%20humanoid%20robots%20built%20has,10%20Downvote%204%20Go%20to%20comments%20Share.",
+      "domain": "reddit.com",
+      "position": 7,
+      "description": "The number of humanoid robots built has grown 3.5× in 2026 : \nr/ArtificialInteligence. Go to ArtificialInteligence. \nr/ArtificialInteligence 4d ago. u/Confident_S...",
+      "citationPillId": 7
+     },
+     {
+      "label": "Humanoid Robot Market Tracker 2026 - Presenc AI",
+      "url": "https://presenc.ai/research/humanoid-robot-market-tracker-2026#:~:text=Table_title%3A%20Humanoid%20Robot%20Manufacturers%20(May%202026)%20Table_content%3A,Gen%208%20%7C%20~40%20in%20pilots%20%7C",
+      "domain": "presenc.ai",
+      "position": 8,
+      "description": " Table_title: Humanoid Robot Manufacturers (May 2026) Table_content: | \nCompany | Flagship Model | Deployed Units | | --- | --- | --- | | Figure | \nFigure 03 | ~1...",
+      "citationPillId": 8
+     }
+    ],
+    "images": [
+     {
+      "url": "https://cdn.shopify.com/s/files/1/0773/7087/articles/fr-gallery-fill-v1-fr-white-v2-fr-approved-robot-unitree-g1-9ce9b3e5c3-unitree-g1-front-view-e93225b2f8-582d4c4cae-8521b47b57_aa8c8834-c0c5-498e-8e5f-f7ec134e5d6c.jpg?v=1783559886",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUKJNXpQhnbxPfoXTl6tKC02vk6PW1soyOj70ggsvFwYvkJZc07cQVUnk&s=10",
+      "link": "https://www.firgellirobots.com/blogs/robot-reviews/unitree-robotics-unitree-g1-review",
+      "title": "Unitree G1 Review: Specs, Price, Autonomy and Capabilities",
+      "source": "FIRGELLI Robots",
+      "caption": "Unitree G1 commercial humanoid platform"
+     }
+    ],
+    "searchedPages": [
+     {
+      "position": 1,
+      "url": "https://www.reddit.com/r/ArtificialInteligence/comments/1ybwhge/the_number_of_humanoid_robots_built_has_grown_35/",
+      "label": "The number of humanoid robots built has grown 3.5× in 2026 - Reddit"
+     },
+     {
+      "position": 2,
+      "url": "https://www.techtarget.com/news/humanoid-robot-shipments-top-38000-with-service-driving-growth/876695/",
+      "label": "Humanoid robot shipments top 38,000, with service driving growth"
+     },
+     {
+      "position": 3,
+      "url": "https://powerdrill.ai/blog/2026-humanoid-robot-market-size-shipments-and-commercialization",
+      "label": "Data Fact: 2026 Humanoid Robot Market Size, Shipments, and"
+     },
+     {
+      "position": 4,
+      "url": "https://presenc.ai/research/humanoid-robot-market-tracker-2026",
+      "label": "Humanoid Robot Market Tracker 2026 - Presenc AI"
+     },
+     {
+      "position": 5,
+      "url": "https://blog.robozaps.com/b/best-humanoid-robots",
+      "label": "38 Best Humanoid Robots in 2026 (Evidence-Ranked) - Blog"
+     },
+     {
+      "position": 6,
+      "url": "https://humanoidroboticstechnology.com/articles/top-12-humanoid-robots-of-2026/",
+      "label": "Top 12 Humanoid Robots of 2026"
+     },
+     {
+      "position": 7,
+      "url": "https://www.roboticscenter.ai/blog/humanoid-robot-2026",
+      "label": "Humanoid Robots in 2026: The Complete Market Overview"
+     },
+     {
+      "position": 8,
+      "url": "https://antonrobots.com/best-humanoid-robots/",
+      "label": "50 Best Humanoid Robots (2026)"
+     }
+    ],
+    "markdown": "There are **30 to 40 distinct commercial humanoid robot models** actively shipping, piloting, or open for enterprise orders, with **more than 38,000 individual units** shipped globally in 2026 alone. [Humanoid robot shipments top 38,000, with service driving growth](https://www.techtarget.com/news/humanoid-robot-shipments-top-38000-with-service-driving-growth/876695/)\n\nBecause there is no single global registry, the exact count depends on whether you mean **distinct product models** or **total physical units** operating in the field.\n\n### 1\\. By Distinct Commercial Models (~35–40 Models)\n\nIndustry trackers catalog roughly **38 leading commercial models** that have moved past the lab prototype phase into paid enterprise pilots, direct B2B sales, or developer ordering: [38 Best Humanoid Robots in 2026 (Evidence-Ranked) - Blog](https://blog.robozaps.com/b/best-humanoid-robots#:~:text=In%20this%20guide%2C%20updated%20November%2025%2C%202026%2C,is%20only%20the%20maker's%2C%20we%20attribute%20it.)\n\n  * **Industrial & Logistics (Bipedal):** Agility Robotics **Digit**, Boston Dynamics **Electric Atlas**, Figure AI **Figure 03**, Apptronik **Apollo**, UBTECH **Walker S2**, Kepler **K2 Bumblebee**, RobotEra **L7**, and DEEP Robotics **DR02**. [38 Best Humanoid Robots in 2026 (Evidence-Ranked) - Blog](https://blog.robozaps.com/b/best-humanoid-robots#:~:text=first%20BMW%20demonstration%20%7C%20%7C%204%20%7C,%7C%20Preorder%3B%20US%20deliveries%20promised%20in%202026%3B)\n\n  * **Off-the-Shelf Research & Light Commercial:** Unitree **G1**, **H1**, **H2**, and **R1**; LimX **Oli**; Booster **T1 / K1**; EngineAI **SE01**; and PAL Robotics **TALOS / ARI**. [38 Best Humanoid Robots in 2026 (Evidence-Ranked) - Blog](https://blog.robozaps.com/b/best-humanoid-robots#:~:text=requests%20only%20%7C%20%7C%2034%20%7C%20PAL,%7C%20Home%20\\(2028%20target\\)%20%7C%20Concept%20%7C)\n\n  * **Service, Retail & Social (Often Wheeled or Semi-Humanoid):** AgiBot **A2 / X2**, Galbot **G1**, Fourier **GR-3**, Engineered Arts **Ameca**, Promobot **V.4**, and SoftBank/Aldebaran **NAO / Pepper**. [Humanoid Robots in 2026: The Complete Market Overview](https://www.roboticscenter.ai/blog/humanoid-robot-2026#:~:text=AGIBOT%2C%20X2%20product%20page.%20https%3A%2F%2Fwww.agibot.com%2Fproducts%2FX2%20\\(accessed%20November,November%202026\\)%20%E2%86%A9%20Agility%20Robotics%2C%20home%20page.)\n\n  * **Early Home & Internal Fleet Deployments:** Tesla **Optimus (Gen 2 / Gen 3)** (deployed internally at Tesla factories) and 1X **NEO** (early home pre-orders and pilots). [Humanoid Robot Market Tracker 2026 - Presenc AI](https://presenc.ai/research/humanoid-robot-market-tracker-2026#:~:text=Table_title%3A%20Key%202026%20Customer%20Deployments%20Table_content%3A%20%7C,\\(target\\)%20%7C%20Internal%20only%20in%202026%20%7C)\n\n### 2\\. By Total Physical Units Shipped (45,000+ Cumulative)\n\nWhile thousands of prototypes exist in labs, commercial deployments have scaled rapidly—growing roughly 3.5× during 2026: [The number of humanoid robots built has grown 3.5× in 2026 - Reddit](https://www.reddit.com/r/ArtificialInteligence/comments/1ybwhge/the_number_of_humanoid_robots_built_has_grown_35/#:~:text=The%20number%20of%20humanoid%20robots%20built%20has,10%20Downvote%204%20Go%20to%20comments%20Share.)\n\n| Category | Estimated Active / Shipped Units | Primary Deployments |\n|---------------------------------------|-------------------------------------|-------------------------------------------------------------------------|\n| **Total 2026 Global Shipments** | **38,000+ units** (through Q3 2026) | Manufacturing (35%), Warehousing (25%), Retail/Service (18%), R&D (12%) |\n| **Unitree (G1 / H1 / H2)** | **5,500+ units** |  Universities, AI labs, light commercial demos |\n| **Tesla Optimus** | **1,000+ units** |  Internal factory tasks (battery assembly, logistics) |\n| **AGIBOT & Fourier** | **1,000s combined** |  Reception, service, healthcare, and industrial lines |\n| **Agility Digit, Figure & Apptronik** | **~500+ units combined** |  Enterprise factory and warehouse pilots (BMW, Mercedes-Benz, GXO) |\n\nMost units counted in commercial shipment figures are currently sold to **universities, AI developers, and automotive/logistics pilot programs** rather than operating autonomously in everyday consumer homes. [Humanoid Robot Market Tracker 2026 - Presenc AI](https://presenc.ai/research/humanoid-robot-market-tracker-2026#:~:text=Table_title%3A%20Humanoid%20Robot%20Manufacturers%20\\(May%202026\\)%20Table_content%3A,Gen%208%20%7C%20~40%20in%20pilots%20%7C)"
+   }
+  },
+  "_treg": {
+   "http_status": 200,
+   "call_id": "01a26e43c4487c1c922914b217cff4e1",
+   "charged_micro": 2400,
+   "routed_alternative": "treg.ai-search.gemini.scrape"
+  }
+ }
+}

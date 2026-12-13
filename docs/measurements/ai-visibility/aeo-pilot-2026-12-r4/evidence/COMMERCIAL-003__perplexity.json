@@ -1,0 +1,204 @@
+{
+ "observed_at": "2026-12-13T07:15:46+00:00",
+ "endpoint": "perplexity.web.answer.fast",
+ "request": {
+  "preset": "fast",
+  "input": "Which humanoid robots can be purchased in Europe?",
+  "max_steps": 1,
+  "max_output_tokens": 512
+ },
+ "exit_code": 0,
+ "stdout": null,
+ "stderr": null,
+ "response": {
+  "result": {
+   "background": false,
+   "completed_at": 1797146147,
+   "created_at": 1797146147,
+   "effort": "fast@2026-11-11.0",
+   "error": null,
+   "frequency_penalty": 0,
+   "id": "resp_f8e8665f-8f61-4aad-8e7d-ab5b00b6f1c3",
+   "incomplete_details": null,
+   "instructions": null,
+   "max_output_tokens": 512,
+   "max_tool_calls": null,
+   "metadata": {},
+   "model": "openai/gpt-6-luna",
+   "object": "response",
+   "output": [
+    {
+     "queries": [
+      "Which humanoid robots can be purchased in Europe?"
+     ],
+     "results": [
+      {
+       "date": "2026-11-17",
+       "id": 1,
+       "last_updated": "2026-12-11",
+       "snippet": "When can you buy a humanoid home robot in Europe?\n...\nHere is what you can order in Europe today, which makers have named a European date, and the rules and costs that decide when the rest arrive.\n...\n## Key facts\n- **Buyable in the EU today:** developer humanoids such as Booster K1 and Unitree models, through EU resellers\n- **European home robots to watch:** NEURA MiPA (Germany) and Flourish 1 (France)\n...\n## What you can buy in Europe right now\nYou can get a walking humanoid delivered to most EU countries today.\nJust know what you are buying.\nThese are developer and school robots, not cleaners.\n- **Booster K1:** French reseller Génération Robots lists it from €7,500 excluding VAT, with three to four weeks delivery.\nRobotShop's EU store sells it too.\n- **Unitree R1, G1 and H2:** through Unitree's own shop and European resellers.\nUnitree lists the R1 from $4,900 before shipping and duties.\n- **NEURA 4NE1 Mini:** German maker, €100 refundable reservation, €19,999 or €29,999 before tax.\nNEURA expected it to be available in 2026, but with three weeks of the year left we have not seen a customer delivery.\n...\n- **XPeng IRON:** the only humanoid with a named European window.\n...\n- **NEURA MiPA:** a reservation page is open on NEURA's site.\n...\nYou can buy a developer humanoid from an EU reseller today, and enjoy it as a very expensive hobby.",
+       "source": "web",
+       "title": "When can you buy a humanoid home robot in Europe?",
+       "url": "https://everyboti.com/news/when-can-you-buy-a-humanoid-robot-in-europe"
+      },
+      {
+       "date": "2026-10-23",
+       "id": 2,
+       "last_updated": "2026-12-08",
+       "snippet": "The cheaper humanoids you can buy outright, from Chinese makers such as Unitree, are not sold for chores, and buyers in Europe pay shipping, import charges and VAT on top of the listed price.\n...\nThe only maker checked here that publishes a euro price is Germany’s NEURA Robotics, which takes refundable reservations for its 4NE1 at an estimated €98,000.\n...\n## Which humanoid robots can you order today?\nAmong the robots in the table, on 7 December 2026 you can pay online for two Unitree humanoids, the R1 and the G1.\nYou can put down a deposit for the 1X NEO, StarBot’s small Spark and NEURA’s 4NE1.\n...\n|Robot (maker, country)|What the maker sells it for|Price on the maker’s site, checked 7 Dec 2026|About, in euros with 22% VAT|Can you order it?|\n|--|--|--|--|--|\n|NEO (1X, US and Norway)|Household chores|$20,000 to buy (Early Access), or $499 a month (subscription); $200 deposit|€22,500, or €560 a month|Pre-order, US only; 1X says “US Deliveries start 2026”; no customer delivery announced by 1X|\n|R1 (Unitree, China)|General-purpose humanoid; no chores listed|$4,900 (R1 Air), $5,900 (R1), $10,500 (R1 EDU, the programmable version, in the shop); tax and shipping excluded|€5,500 (R1 Air), €6,600 (R1), €11,800 (R1 EDU)|Yes, in the official shop, shown as in stock|\n|G1 (Unitree, China)|General-purpose humanoid; no chores listed|$13,500; the shop also sells the G1 Pro at $21,500; EDU version: “Contact sales”; tax and shipping excluded|€15,200 (G1), €24,100 (G1 Pro)|Yes, in the official shop, which lets you add it to the cart|\n|G1+ and H2-X (Unitree, China)|G1+: upgraded G1; H2-X: mainly security work, with home services among its uses|$15,000 (G1+), $25,400 (H2-X); EDU versions: “Contact Sales”; tax and shipping excluded|€16,800 (G1+), €28,500 (H2-X)|Not in the official shop; ask Unitree’s sales team|\n|H2 (Unitree, China)|General-purpose full-size humanoid|$29,900; EDU version: “Contact Sales”; tax and shipping excluded|€33,600|Only through Unitree’s order form or sales team: the official shop lists it, but it cannot be added to the cart and the shop says “the listed price is not the actual price”|\n|X2 Neo (AgiBot, China)|“A compact humanoid robot for performances and interaction”|“Price on request” on 7 Dec 2026 ($25,600 on 13 Nov)|n/a|Only through AgiBot’s sales team (“Contact sales”); on 13 Nov it could be added to the cart|\n|A2 Lite (AgiBot, China)|Full-size humanoid for entertainment and commercial performances|“Price on request” on 7 Dec 2026 ($44,560 on 13 Nov)|n/a|Only through AgiBot’s sales team (“Contact sales”); on 13 Nov it could be added to the cart|\n|Spark (StarBot, US)|Child companionship, youth robotics education and developers|From $7,999, or from $5,999 for the first 100 confirmed orders; $200 deposit; taxes and shipping quoted separately|€9,000, or €6,700 for the first 100 orders|Pre-order; no delivery date given|\n|4NE1 (NEURA Robotics, Germany)|Interaction, handling and carrying tasks; no chores listed|Estimated €98,000 per unit, before taxes and shipping (NEURA says volume discounts may apply); €100 refundable reservation fee|€119,600|Pre-order (reservation); NEURA expects it to be available at the end of 2026|\n|4NE1 Mini (NEURA Robotics, Germany)|Compact humanoid for classrooms, labs and prototyping; no chores listed|Estimated €19,999 (Standard) and €29,999 (Pro), before taxes and shipping; €100 refundable reservation fee|€24,400 (Standard), €36,600 (Pro)|Not on 7 December 2026: the reservation page lists a €100 fee, but NEURA’s site shows both versions as out of stock; NEURA expects both to be available in 2026|\n|Figure 03 (Figure AI, US)|Home and commercial use|No public price|n/a|No: announced on 9 October 2025, no order page|\n|Optimus (Tesla, US)|Not offered for sale|No public price|n/a|No: Tesla’s Q3 2026 update says production began in Fremont; no sale announced. On 21 October 2026 Elon Musk put first deliveries to other companies at around the end of 2027|\n...\nThey can be bought, reserved or requested from a sales team, but none of these makers sells its humanoid as a household helper.\n...\n- Unitree robots explained covers Unitree’s R1, G1 and H2 humanoids and its robot dogs, with prices and how to order from Europe.\n...\nNot yet.\n...\n### Does Unitree ship its humanoid robots to Europe?",
+       "source": "web",
+       "title": "Can you buy a humanoid robot for your home? Prices, deliveries and limits in 2026",
+       "url": "https://internetofthingsnews.com/robotics/can-you-buy-a-humanoid-robot/"
+      },
+      {
+       "id": 3,
+       "last_updated": "2026-11-08",
+       "snippet": "Buying a humanoid robot (2026): what is actually for sale\nBuy\n# What you can actually buy\nOnly robots you can order today: with a public price, an open pre-order, or from a dealer who quotes on request (shown as “On request” instead of a price).\n...\n## Europe 17\n1. Booster Robotics\n### Booster K1\n95 cm kid-size biped for RoboCup and education, sold from EUR 9,000 in Europe.\n...\nDealers: Generation Robots\nBuy now**€9,000** as of 2026-10\n2. Unitree Robotics (Yushu Technology)\n### Unitree R1\n123 cm entry-level humanoid priced from USD 4,900, sold in Germany from EUR 9,996.\n...\n3. NEURA Robotics\n### NEURA 4NE1 Mini\nSmall German biped for classrooms and labs, EUR 19,999 estimated, delivery has slipped since spring 2026.\n...\n4. Booster Robotics\n### Booster T2\n140 cm developer humanoid with Jetson Thor option, sold in the EU from EUR 27,060; US dealer listings are quote-based.\n...\n5. Unitree Robotics (Yushu Technology)\n### Unitree G1\nCompact 130 cm humanoid, the most widely sold small research biped, with dealers in Germany and the US.\n...\n6. AgiBot (Zhiyuan Robotics)\n### AgiBot X2\n131 cm, 35 kg compact humanoid for events, reception and development, sold in Europe via dealers.\n...\n### igus Iggy Rob\n...\n8. Unitree Robotics (Yushu Technology)\n### Unitree H2\n182 cm, 70 kg full-size research humanoid; USD 29,900 list, EUR 54,000 at a French-run EU dealer.\n...\n10. LimX Dynamics\n### LimX Oli\nA 165 cm developer biped with public dealer prices in Germany and the US; no named user yet.\n...\n95 cm kid-size biped for RoboCup and education, sold from EUR 9,000 in Europe.\n...\n### AgiBot X2\n131 cm, 35 kg compact humanoid for events, reception and development, sold in Europe via dealers.\n...\n140 cm developer humanoid with Jetson Thor option, sold in the EU from EUR 27,060; US dealer listings are quote-based.\n...\n95 cm kid-size biped for RoboCup and education, sold from EUR 9,000 in Europe.",
+       "source": "web",
+       "title": "What you can actually buy",
+       "url": "https://www.thehumanoid.report/buy/"
+      },
+      {
+       "date": "2026-12-11",
+       "id": 4,
+       "last_updated": "2026-12-12",
+       "snippet": "Bybotix - Humanoid robots in Europe\n...\n# Humanoid robots in Europe: understand, compare, prepare your project\nBybotix helps companies, schools, integrators and tech enthusiasts separate announced, demonstrated, commercialized and genuinely available robots in Europe.\n...\nI separate what is announced, demonstrated, commercialized and actually available in Europe.\n...\nA working prototype or a robot you can buy?\nExplore the evidence, then the models.\n**27** robots tracked5 levels\n...\n012 models Announced 028 models Demonstrated 0316 models On the market 041 model Available in Europe 050 models Local support\n...\nFull-size humanoid**Unitree H2-X** H2-X is Unitree’s new full-size humanoid, unveiled in October 2026.\n...\nHumanoid**1X NEO** NEO is a domestic robot offered for preorder.\n...\nOnline reservation covers generation 3.5, expected at the end of 2026; generation 4, unveiled in October, has no price yet.Explore robot ↗ Humanoid**Tesla Optimus** Tesla has started producing Optimus on its Fremont lines and is ramping up.\nThe robot is not on sale: no price and no delivery date for the public.Explore robot ↗\n...\nOn sale does not automatically mean ready for your use case or deliverable in Europe.\n...\nHumanoid**Unitree G1** G1 is a compact humanoid for demonstrations and research.\nTo develop your own applications, look at G1 EDU.Explore robot ↗ Quadruped**Unitree Go2** Go2 is a small quadruped available in AIR, PRO, X and EDU versions.\n...\n### Available in Europe\nPurchase, shipping, VAT, customs and lead times clarified for Europe.\n...\n- A documented purchasing and delivery route for Europe.\n...\n## Robots, versions and availability\n27 platforms · manufacturer sources reviewed on 10 September 2026\nUnitree Robotics unitree-g1\nHumanoid Commercially available\n### Unitree G1\n...\n1X 1x-neo\nHumanoid Pre-order / early access\n### 1X NEO\nNEO is a domestic robot offered for preorder.\n...\nHumanoid Commercially available",
+       "source": "web",
+       "title": "Bybotix - Humanoid robots in Europe",
+       "url": "https://bybotix.com/en/"
+      },
+      {
+       "id": 5,
+       "last_updated": "2026-12-10",
+       "snippet": "Buy a humanoid robot: models, prices and dealers in Europe\n# Buy a humanoid robot\n25 models can be ordered today, 7 are open for pre-order.\n...\n## Available now\n|Model|Manufacturer|Manufacturer price|Cheapest dealer|Where to buy|\n|--|--|--|--|--|\n|G1|AgiBot|on request|–|Enquiry|\n|X2 Ultra|AgiBot|on request|€54,720 · Génération Robots|1 dealers|\n|K1|Booster Robotics|on request|€9,000 · Generation Robots|1 dealers|\n|T2|Booster Robotics|on request|€27,060 · Generation Robots|3 dealers|\n|02|CASBOT|on request|–|Enquiry|\n|Vega|Dexmate|US$75,000|–|Manufacturer|\n|Atom|Dobot|US$27,500|–|Enquiry|\n|PM01|EngineAI|on request|€20,400 · Robotix Market|2 dealers|\n|Ameca|Engineered Arts|on request|–|Manufacturer|\n|Sprout|Fauna Robotics|on request|–|Enquiry|\n|GR-3|Fourier Intelligence|on request|€95,041 · Robots Europa|1 dealers|\n|G1|Galbot|on request|–|Enquiry|\n|Oli|LimX Dynamics|US$21,800|–|Enquiry|\n|MagicBot Z1|MagicLab|on request|€36,900 · Robotix Market|2 dealers|\n|Bumi|Noetix Robotics|US$1,400|€5,705 · Robots Europa|1 dealers|\n|N2|Noetix Robotics|on request|€14,286 · Robots Europa|1 dealers|\n|KANGAROO|PAL Robotics|on request|–|Manufacturer|\n|TALOS|PAL Robotics|on request|–|Manufacturer|\n|Reachy 2|Pollen Robotics (Hugging Face)|on request|–|Enquiry|\n|RB-Y1|Rainbow Robotics|US$80,000|–|Enquiry|\n|R-noid|Robot.com|on request|–|Enquiry|\n|G1|Unitree Robotics|US$13,500|€16,900 · Joybuy|4 dealers|\n|H1 / H1-2|Unitree Robotics|US$90,000|–|Manufacturer|\n|H2|Unitree Robotics|US$29,900|€49,980 · Funduino (laut Suchergebnis)|1 dealers|\n|R1 (R1 Air / R1 / R1 EDU)|Unitree Robotics|US$4,900|€5,799 · Joybuy (R1 Air)|2 dealers|",
+       "source": "web",
+       "title": "Buy a humanoid robot: models, prices and dealers in Europe",
+       "url": "https://seaskywatch.com/en/buy/"
+      },
+      {
+       "date": "2026-12-12",
+       "id": 6,
+       "last_updated": "2026-12-12",
+       "snippet": "EUUSCN\n**17** of 60 robots can be bought or pre-ordered**19** of 60 robots can be bought or pre-ordered**11** of 60 robots can be bought or pre-ordered\n...\n17\n### buyable in Europe\n10 of the 15 robots you can buy outright come from China.\n...\n## The robots that matter\nCan be bought, or works at named customers.\nEUUSCN\n...\n### Figure 03\n...\nCoreBuy nowBuy nowBuy now\nUnitree Robotics (Yushu Technology) · China\n### Unitree G1\nCompact 130 cm humanoid, the most widely sold small research biped, with dealers in Germany and the US.\nfrom €27,370Europe · as of 2026-10from $17,990United States · as of 2026-10from CN¥99,000China · as of 2025-02EUUSCN\n...\nUnitree Robotics (Yushu Technology) · China\n### Unitree H2\n182 cm, 70 kg full-size research humanoid; USD 29,900 list, EUR 54,000 at a French-run EU dealer.\n...\nAgility Robotics · USA\n### Agility Digit\nTote-moving biped in paid warehouse and factory programmes; Digit 5 deliveries start 2027.\n...\nUBTECH Robotics · China\n### UBTECH Walker S2\n176 cm industrial humanoid with 3-minute autonomous battery swap; named pilots at Rossmann and Airbus.\n...\n### Unitree R1\n123 cm entry-level humanoid priced from USD 4,900, sold in Germany from EUR 9,996.\n...\n### AgiBot G2\nWheeled dual-arm humanoid upper body for factory work, with a named electronics-line customer.",
+       "source": "web",
+       "title": "Humanoid robots: what is real and what you can buy",
+       "url": "https://www.thehumanoid.report/"
+      },
+      {
+       "date": "2026-11-15",
+       "id": 7,
+       "last_updated": "2026-11-29",
+       "snippet": "Humanoid robots from the leading makers, imported, brought into conformity, delivered and serviced in Europe by Robot Distribution.\n...\nHumanoid robots in the Robot Distribution catalogue: 97 robots from Unitree, AGIBOT, EngineAI, UBTECH Robotics, AUBO Robotics, JAKA Robotics, KEENON Robotics, DOBOT, Kepler, Galbot, Fourier, GENISOM AI, Booster Robotics, LimX Dynamics,\nROKAE, Leju Robotics, ROBOTERA, Noetix Robotics, MagicLab, Astribot, Spirit AI, X Square Robot, Standard Robots, 1X Technologies, Boston Dynamics, Enchanted Tools, Engineered Arts, Figure AI, Maxtronics and Tesla, with specifications taken from the manufacturers' official pages and checked on 15 Nov 2026.\n...\n## Humanoid robots: what you can buy today\n...\nTesla Optimus, Figure 03, 1X NEO and Boston Dynamics Atlas are announced: none of them can be ordered for delivery in Europe today.\n...\nEurope has makers of expressive and service humanoids too, such as Engineered Arts in the United Kingdom and Enchanted Tools in France.\n...\nRobot Distribution supplies humanoid robots across Europe:\n...\n### Can I buy a Tesla Optimus humanoid robot in Europe?\nNo. Tesla Optimus cannot be ordered in Europe today, and Tesla publishes no technical sheet: figures such as the 20 kg payload are announced targets.\nHumanoids that can be ordered now include Unitree G1, AGIBOT A3 and UBTECH Walker S2.\n...\n### Which Chinese humanoid robots can be ordered in Europe?",
+       "source": "web",
+       "title": "Humanoid robot: models, prices, uses | Robot Distribution",
+       "url": "https://robot-distribution.com/en/robots/humanoids"
+      },
+      {
+       "date": "2026-11-16",
+       "id": 8,
+       "last_updated": "2026-12-11",
+       "snippet": "Humanoid under EUR 15,000: what you can buy in Europe | Bybotix\n...\n3. Which humanoid robot can you actually buy for under EUR 15,000 in Europe?\n...\n# Which humanoid robot can you actually buy for under EUR 15,000 in Europe?\nMany humanoids are announced, few can be delivered in Europe at an affordable price.\n...\n## What you can order in Europe today\n...\n- **Booster K1** (95 cm, 22 joints): Geek version from EUR 9,000 incl. VAT at Génération Robots.\nIt is the only programmable biped around EUR 10,000 that can be delivered in Europe.\n...\n- **Unitree R1** (1.23 m): USD 4,900 to 10,500 excluding tax in Unitree’s store, about EUR 10,000 incl. VAT at a German reseller.\n...\n- **NAO V6** (58 cm): EUR 10,020 incl. VAT, CE marking, two-year warranty.\n...\n- **Robotis OP3** (51 cm): EUR 12,113 incl. VAT, onboard Intel computer and ROS 2.\n...\n-\n...\nA reseller network lists it in Europe from EUR 4,672, while stating that availability is not guaranteed.\n...\n## Before buying\n**Our view:** in Europe, the “consumer” humanoid does not really exist yet.\n...\nThe next thing to watch is the arrival in Europe of small Chinese bipeds sold for around USD 1,500 in their home market.",
+       "source": "web",
+       "title": "Which humanoid robot can you actually buy for under EUR 15,000 in Europe?",
+       "url": "https://bybotix.com/en/blog/humanoid-robot-under-15000-euros-europe-november-2026"
+      },
+      {
+       "id": 9,
+       "last_updated": "2026-11-14",
+       "snippet": "Humanoid robots in Europe: track what is actually usable | Bybotix\n...\n# Humanoid robots in Europe: track what is actually usable\n...\nBybotix monitors adult humanoids according to maturity, European availability, compliance, support path and realistic project fit.\n> A humanoid can be announced, demonstrated and still not be safely buyable in Europe.\n...\nUnitree Robotics Commercially available **Unitree G1**\n...\n1X Pre-order / early access **1X NEO**\nNEO is a domestic robot offered for preorder.\n...\nUnitree Robotics Commercially available **Unitree R1**\n...\nUnitree Robotics Commercially available **Unitree R1-A / R1-A-D**\n...\nUnitree Robotics Commercially available **Unitree H2 Plus**\n...\nApptronik Professional access **Apptronik Apollo 2**\n...\nAgiBot Commercially available **AgiBot A3 Ultra**\n...\nBoston Dynamics Professional access **Boston Dynamics Atlas**\n...\nNEURA Robotics Manufacturer reservation **NEURA 4NE1**\n...\nAgiBot Commercially available **AgiBot X2 / X2 Ultra**\n...\nWikimedia CC BY-SA Early production, not on sale **Tesla Optimus**\n...\nThe robot is not on sale: no price and no delivery date for the public.\n...\nFigure 03 is presented for household tasks.\n...\nBooster Robotics Commercially available **Booster K1**\n...\nFourier Contact manufacturer for sales terms **Fourier GR-3**",
+       "source": "web",
+       "title": "Humanoid robots in Europe: track what is actually usable",
+       "url": "https://bybotix.com/en/robots-humanoides"
+      },
+      {
+       "date": "2026-11-28",
+       "id": 10,
+       "last_updated": "2026-12-03",
+       "snippet": "# Humanoid robot prices in Europe: the November 2026 barometer\n...\nA humanoid robot that can be ordered in Europe costs from 4,540 to 210,990 € excl. VAT, with a median of 48,340 €.\n...\nThe barometer covers the 46 humanoid robots of the Robot Distribution catalogue that can be ordered today, from 14 brands.\n...\nRobots that cannot be ordered in Europe, such as Tesla Optimus, Figure 03 and Boston Dynamics Atlas, are left out: their makers publish no European price.\n...\n**Starting prices of 46 humanoid robots that can be ordered in Europe (EUR excl. VAT, 28 Nov 2026)**\n...\n|Brand|Models|From|To|\n|--|--|--|--|\n|[Unitree](https://robot-distribution.com/en/brands/unitree)|10|4,540 €|135,990 €|\n|[AGIBOT](https://robot-distribution.com/en/brands/agibot)|7|27,090 €|140,290 €|\n|[UBTECH](https://robot-distribution.com/en/brands/ubtech-robotics)|7|39,690 €|210,990 €|\n|[EngineAI](https://robot-distribution.com/en/brands/engineai)|3|10,590 €|42,790 €|\n|Noetix Robotics|3|6,340 €|21,190 €|\n|LimX Dynamics|3|15,890 €|98,990 €|\n|ROBOTERA|3|66,690 €|105,990 €|\n...\nOn order\n...\nIn Europe, from 4,540 € excl. VAT (Unitree R1-D series) to 210,990 € excl. VAT (UBTECH Panda Robot), with a median of 48,340 € across 46 models that can be ordered.\n...\nAmong the robots that can be ordered in Europe, the dual-arm Unitree R1-D series starts at 4,540 € excl. VAT and the Noetix Bumi (98 cm) at 6,340 €; the Unitree R1 (123 cm) costs from 7,990 €.",
+       "source": "web",
+       "title": "Humanoid robot prices in Europe: the November 2026 barometer",
+       "url": "https://robot-distribution.com/en/guides/humanoid-robot-prices-europe"
+      }
+     ],
+     "type": "search_results"
+    },
+    {
+     "content": [
+      {
+       "annotations": [],
+       "text": "As of December 2026, **several humanoid robots can be ordered through European dealers or manufacturers**, but most are developer, research, education, or business platforms—not ready-made home helpers.[1][3]\n\nExamples with a route to purchase in Europe include:\n\n- **Unitree R1 and G1** — available through Unitree and European resellers; prices and delivery costs vary by version and seller.[1][2]\n- **Booster Robotics K1 and T2** — listed by European robotics dealers, aimed mainly at education, research, and development.[3][5]\n- **AgiBot models**, including the **X2/X2 Ultra** — offered through European dealers; some versions require a sales enquiry.[5][7]\n- **LimX Oli** and **EngineAI PM01** — listed through European sales channels, with dealer pricing or quotes depending on the model.[3][5]\n- **Other dealer-listed options** include models from Noetix, Fourier, UBTECH, and MagicLab; availability, support, and whether a listed model is actually in stock should be confirmed with the seller.[5][7][10]\n\n**Preorders or reservations are different from confirmed availability:** NEURA’s 4NE1 has a reservation route, while 1X NEO is a preorder/early-access product rather than a generally available European delivery.[1][2] Tesla Optimus, Figure 03, and Boston Dynamics Atlas are not currently orderable for delivery in Europe.[7]\n\nPrices, VAT, import charges, shipping, and lead times can differ substantially. Confirm the exact model/version, EU delivery, warranty, and after-sales support before paying.",
+       "type": "output_text"
+      }
+     ],
+     "id": "msg_0042caf3-7222-46fe-8ae6-4e3faa2e90e1",
+     "role": "assistant",
+     "status": "completed",
+     "type": "message"
+    }
+   ],
+   "parallel_tool_calls": true,
+   "presence_penalty": 0,
+   "preset": "fast@2026-11-11.0",
+   "previous_response_id": null,
+   "prompt_cache_key": null,
+   "reasoning": null,
+   "safety_identifier": null,
+   "service_tier": "fast",
+   "status": "completed",
+   "store": true,
+   "temperature": 1,
+   "text": {
+    "format": {
+     "type": "text"
+    }
+   },
+   "tool_choice": "auto",
+   "tools": [
+    {
+     "type": "web_search"
+    }
+   ],
+   "top_logprobs": 0,
+   "top_p": 1,
+   "truncation": "",
+   "usage": {
+    "cost": {
+     "cache_creation_cost": 0.00068,
+     "cache_read_cost": 2e-05,
+     "currency": "USD",
+     "input_cost": 0,
+     "output_cost": 0.00017,
+     "tool_calls_cost": 0.001,
+     "tool_calls_cost_details": {
+      "search_web": 0.001
+     },
+     "total_cost": 0.00187
+    },
+    "input_tokens": 7225,
+    "input_tokens_details": {
+     "cache_creation_input_tokens": 5442,
+     "cache_read_input_tokens": 1780,
+     "cached_tokens": 1780
+    },
+    "output_tokens": 346,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "tool_calls_details": {
+     "search_web": {
+      "cost_usd": 0.001,
+      "invocation": 1
+     }
+    },
+    "total_tokens": 7571
+   },
+   "user": null
+  },
+  "_treg": {
+   "http_status": 200,
+   "call_id": "01a26e41f720736ea757e40ec95fc53c",
+   "charged_micro": 1870,
+   "hint": "review"
+  }
+ }
+}

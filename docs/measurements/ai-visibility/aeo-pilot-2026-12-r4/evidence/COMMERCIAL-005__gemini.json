@@ -1,0 +1,288 @@
+{
+ "observed_at": "2026-12-13T07:16:16+00:00",
+ "endpoint": "cloro.ai-search.gemini.scrape",
+ "request": {
+  "prompt": "Which humanoid robots can be purchased in Asia?",
+  "country": "DE",
+  "include": {
+   "markdown": true
+  }
+ },
+ "exit_code": 0,
+ "stdout": null,
+ "stderr": null,
+ "response": {
+  "result": {
+   "success": true,
+   "result": {
+    "text": "Asia leads global commercial availability for humanoid robots, with Chinese manufacturers supplying the overwhelming majority of models, alongside specialized research platforms from South Korea and legacy education models from Japan.\n\nBudget & Entry-Level Platforms (Under $15,000)\n\nThese compact bipedal robots are sold directly online and through regional distributors for developers, universities, and hobbyists:\n\nNoetix Bumi: One of the lowest-priced walking humanoids available in China, launching around ¥9,998 (~$1,400 USD).\n\nUnitree R1 / R1 Air: Compact bipedal models starting around ¥29,900 in China (~$4,900–$5,900 USD export list price).\n\nBooster K1: Entry-level educational and competition humanoid starting near $4,500–$12,000 depending on configuration.\n\nUnitree G1: A widely adopted 1.3-meter research and developer platform starting at $13,500 for the base model (higher for open-SDK EDU editions).\n\nMid-Range Research, Education & Service Robots ($15,000–$40,000)\n\nAGIBOT X1 & X2: Agile, mid-sized platforms (around 1.3 m) designed for embodied AI research, guided tours, and live demonstrations, retailing between ~$20,000 and $26,000.\n\nEngineAI PM01 & SE01: Full-size and compact bipedal platforms built for natural gait research and AI integration, priced roughly between $17,500 and $20,000.\n\nBooster T1 & T2: Programmable bipedal robots widely used in university research and RoboCup competitions (~$23,000–$27,000).\n\nUnitree H2: Full-size bipedal humanoid listing around $29,900.\n\nDobot Atom & Leju Kuavo Series: Precision manipulation and full-size research humanoids sold across Asian academic and commercial channels.\n\nAldebaran / SoftBank NAO V6: Legacy 58 cm educational humanoid still available in limited quantities through regional resellers for ~$17,000–$20,000 (while the larger Pepper wheeled robot is no longer in new production).\n\nEnterprise & Industrial Humanoids (Quote-Based / $40,000+)\n\nCompanies in China and South Korea also sell full-scale commercial models directly to factories, logistics centers, and labs:\n\nModel\nManufacturer\nCountry\nPrimary Use Case\nWalker S1 / S2 / U1\nUBTECH\nChina\nAutomotive assembly, factory logistics, and commercial service\nAGIBOT A2 / A3 & G2\nAGIBOT\nChina\nMaterial handling, palletizing, and commercial reception\nKepler Forerunner K2\nKepler\nChina\nHeavy-payload industrial lifting (up to 30 kg dual-arm)\nFourier GR-3\nFourier\nChina\nHealthcare, rehabilitation, and eldercare assistance\nRainbow Robotics RB-Y1\nRainbow Robotics\nSouth Korea\nBimanual mobile manipulation research\nDEEP Robotics DR01 / DR02\nDEEP Robotics\nChina\nOutdoor and harsh-environment industrial inspection\n\nPurchasing Channels in Asia\n\nDirect Manufacturer Stores: Brands like Unitree (shop.unitree.com) and AGIBOT (store.agibot.com) allow direct online ordering for standard models, while enterprise units require B2B sales inquiries.\n\nRegional Distributors & Marketplaces: Platforms such as RobotShop Japan, Robots Asia, and B2B portals like Alibaba supply both domestic buyers and regional importers across East and Southeast Asia. Note that high-performance models exported outside mainland China are subject to export licensing rules.",
+    "sources": [
+     {
+      "position": 1,
+      "label": "Humanoid robots drafted into escalating US-China tech war",
+      "url": "https://www.straitstimes.com/opinion/humanoid-robots-drafted-into-escalating-us-china-tech-war?utm_source=google-news&utm_medium=cf-syn#:~:text=The%20result%20was%20Washington%20agreed%20to%20a,restrictions%20will%20hurt%20Americans%20in%20two%20ways.",
+      "description": "The result was Washington agreed to a trade-war truce, which is still in \neffect. China owns 95% of the global market share for humanoid robot sales. \nThat is a h..."
+     },
+     {
+      "position": 2,
+      "label": "Chinese Humanoid Robots (2026): Makers, Prices, US Access",
+      "url": "https://humanoza.com/chinese-humanoid-robots#:~:text=Chinese%20humanoids%20fall%20into%20four%20rough%20groups%2C,do%20flips%3B%20they%20do%20not%20do%20housework.",
+      "description": " Chinese humanoids fall into four rough groups, and it helps to keep them \napart because they are bought by completely different people. * Low-cost \nresearch and ..."
+     },
+     {
+      "position": 3,
+      "label": "Chinese Humanoid Robots (2026): Makers, Prices, US Access",
+      "url": "https://humanoza.com/chinese-humanoid-robots#:~:text=Chinese%20humanoid%20robots%20%E2%80%94%20FAQ.%20How%20much,at%20RMB%209%2C998%20(about%20%241%2C400)%20inside%20China.",
+      "description": " Chinese humanoid robots — FAQ. How much does a Chinese humanoid robot \ncost? As of 13 November 2026 the range is very wide. The cheapest walking \nhumanoid we tra..."
+     },
+     {
+      "position": 4,
+      "label": "Humanoid Robot - Unitree Shop",
+      "url": "https://shop.unitree.com/collections/humanoid-robot#:~:text=From%20%244%2C900.00%20USD.%20From%20%2413%2C500.00%20USD.%20%24100%2C000.00,Humanoid%20Robot.%20From%20%244%2C290.00%20USD.%20%2429%2C900.00%20USD.",
+      "description": " From $4,900.00 USD. From $13,500.00 USD. $100,000.00 USD. Unitree \nR1-A/R1-A-D Dual-Arm Humanoid Robot. From $4,290.00 USD. $29,900.00 USD."
+     },
+     {
+      "position": 5,
+      "label": "Top 10 Humanoid Robot Manufacturers in China | Buyer's Guide",
+      "url": "https://www.starxrobot.com/humanoid-robot-manufacturers-china/#:~:text=How%20much%20does%20a%20humanoid%20robot%20from,sensors%2C%20and%20software%20rights%20affect%20the%20quote.",
+      "description": " How much does a humanoid robot from China cost? Prices vary widely. Some \nentry-level platforms start at a few thousand US dollars, while advanced \nresearch conf..."
+     },
+     {
+      "position": 6,
+      "label": "38 Best Humanoid Robots in 2026 (Evidence-Ranked) - Blog",
+      "url": "https://blog.robozaps.com/b/best-humanoid-robots#:~:text=Unitree%20G1%20is%20the%20best%2Dvalue%20entry%20hardware,the%20Unitree%20H2%20against%20the%20Kepler%20K2.",
+      "description": " Unitree G1 is the best-value entry hardware at $13,500, but researchers \nneed the quote-only G1 EDU for secondary development. A home robot in 2026 \nmeans pre-or..."
+     },
+     {
+      "position": 7,
+      "label": "AGIBOT Store | Humanoid Robots & Robotic Components",
+      "url": "https://store.agibot.com/#:~:text=Handling%2C%20interaction%20and%20robot%20learning.%20View%20product.,product.%20X2%20EDU.%20Robotics%20education%20and%20development.",
+      "description": "Handling, interaction and robot learning. View product. G2 Max. Heavy-duty \nhandling and palletizing. View product. * AGIBOT X Series. Fully \nIntelligent & Agile ..."
+     },
+     {
+      "position": 8,
+      "label": "Humanoid Robot for Sale | AI Service and Interactive Robots for",
+      "url": "https://china-robot.store/humanoid#:~:text=Sales%20price%3A%20%2417%2C520.00.%20*%20EngineAI%20SE%2001.,is%20a%20humanoid%20robot%20with%20natural%20human%2Dlike",
+      "description": " Sales price: $17,520.00. * EngineAI SE 01. EngineAI SE01 is a humanoid \nrobot with natural human-like "
+     },
+     {
+      "position": 9,
+      "label": "Chinese Humanoid Robots (2026): Makers, Prices, US Access",
+      "url": "https://humanoza.com/chinese-humanoid-robots#:~:text=%2443%2C900%E2%80%93%2473%2C900%20for%20EDU%20versions%20via%20US%20dealers,the%20US%20%7C%2013%20Nov%202026%20%7C",
+      "description": "$43,900–$73,900 for EDU versions via US dealers | 13 Nov 2026 (EDU: 30 Aug \n2026) | | Unitree H2 | Not compared here | $29,900 list on Unitree's store \n(sold out)..."
+     },
+     {
+      "position": 10,
+      "label": "Softbank Robotics NAO V6 Humanoid Robot - Asia Satellite",
+      "url": "https://www.asiasatellite.co/Softbank-Robotics-NAO.htm",
+      "description": "MODEL: NAO. AVAILABILITY: SUBJECT TO AVAILABILITY. SKU: SoftBank-NAO. \n$19,999.00. Quantity. Add to Cart."
+     },
+     {
+      "position": 11,
+      "label": "Humanoid robots drafted into escalating US-China tech war",
+      "url": "https://www.straitstimes.com/opinion/humanoid-robots-drafted-into-escalating-us-china-tech-war?utm_source=google-news&utm_medium=cf-syn#:~:text=*%20The%20new%20Chinese%20restrictions.%20Beijing%20says,robot%20body%20parts%20and%20their%20underlying%20technologies.",
+      "description": "* The new Chinese restrictions. Beijing says the new Chinese export \nrestrictions are “to safeguard national security.” Only relatively \nhigh-performing legged ro..."
+     }
+    ],
+    "citationPills": [
+     {
+      "label": "Humanoid robots drafted into escalating US-China tech war",
+      "url": "https://www.straitstimes.com/opinion/humanoid-robots-drafted-into-escalating-us-china-tech-war?utm_source=google-news&utm_medium=cf-syn#:~:text=The%20result%20was%20Washington%20agreed%20to%20a,restrictions%20will%20hurt%20Americans%20in%20two%20ways.",
+      "domain": "straitstimes.com",
+      "position": 1,
+      "description": "The result was Washington agreed to a trade-war truce, which is still in \neffect. China owns 95% of the global market share for humanoid robot sales. \nThat is a h...",
+      "citationPillId": 1
+     },
+     {
+      "label": "Chinese Humanoid Robots (2026): Makers, Prices, US Access",
+      "url": "https://humanoza.com/chinese-humanoid-robots#:~:text=Chinese%20humanoids%20fall%20into%20four%20rough%20groups%2C,do%20flips%3B%20they%20do%20not%20do%20housework.",
+      "domain": "humanoza.com",
+      "position": 2,
+      "description": " Chinese humanoids fall into four rough groups, and it helps to keep them \napart because they are bought by completely different people. * Low-cost \nresearch and ...",
+      "citationPillId": 2
+     },
+     {
+      "label": "Chinese Humanoid Robots (2026): Makers, Prices, US Access",
+      "url": "https://humanoza.com/chinese-humanoid-robots#:~:text=Chinese%20humanoid%20robots%20%E2%80%94%20FAQ.%20How%20much,at%20RMB%209%2C998%20(about%20%241%2C400)%20inside%20China.",
+      "domain": "humanoza.com",
+      "position": 3,
+      "description": " Chinese humanoid robots — FAQ. How much does a Chinese humanoid robot \ncost? As of 13 November 2026 the range is very wide. The cheapest walking \nhumanoid we tra...",
+      "citationPillId": 3
+     },
+     {
+      "label": "Humanoid Robot - Unitree Shop",
+      "url": "https://shop.unitree.com/collections/humanoid-robot#:~:text=From%20%244%2C900.00%20USD.%20From%20%2413%2C500.00%20USD.%20%24100%2C000.00,Humanoid%20Robot.%20From%20%244%2C290.00%20USD.%20%2429%2C900.00%20USD.",
+      "domain": "shop.unitree.com",
+      "position": 4,
+      "description": " From $4,900.00 USD. From $13,500.00 USD. $100,000.00 USD. Unitree \nR1-A/R1-A-D Dual-Arm Humanoid Robot. From $4,290.00 USD. $29,900.00 USD.",
+      "citationPillId": 4
+     },
+     {
+      "label": "Top 10 Humanoid Robot Manufacturers in China | Buyer's Guide",
+      "url": "https://www.starxrobot.com/humanoid-robot-manufacturers-china/#:~:text=How%20much%20does%20a%20humanoid%20robot%20from,sensors%2C%20and%20software%20rights%20affect%20the%20quote.",
+      "domain": "starxrobot.com",
+      "position": 5,
+      "description": " How much does a humanoid robot from China cost? Prices vary widely. Some \nentry-level platforms start at a few thousand US dollars, while advanced \nresearch conf...",
+      "citationPillId": 5
+     },
+     {
+      "label": "38 Best Humanoid Robots in 2026 (Evidence-Ranked) - Blog",
+      "url": "https://blog.robozaps.com/b/best-humanoid-robots#:~:text=Unitree%20G1%20is%20the%20best%2Dvalue%20entry%20hardware,the%20Unitree%20H2%20against%20the%20Kepler%20K2.",
+      "domain": "blog.robozaps.com",
+      "position": 6,
+      "description": " Unitree G1 is the best-value entry hardware at $13,500, but researchers \nneed the quote-only G1 EDU for secondary development. A home robot in 2026 \nmeans pre-or...",
+      "citationPillId": 6
+     },
+     {
+      "label": "AGIBOT Store | Humanoid Robots & Robotic Components",
+      "url": "https://store.agibot.com/#:~:text=Handling%2C%20interaction%20and%20robot%20learning.%20View%20product.,product.%20X2%20EDU.%20Robotics%20education%20and%20development.",
+      "domain": "store.agibot.com",
+      "position": 7,
+      "description": "Handling, interaction and robot learning. View product. G2 Max. Heavy-duty \nhandling and palletizing. View product. * AGIBOT X Series. Fully \nIntelligent & Agile ...",
+      "citationPillId": 7
+     },
+     {
+      "label": "Humanoid Robot for Sale | AI Service and Interactive Robots for",
+      "url": "https://china-robot.store/humanoid#:~:text=Sales%20price%3A%20%2417%2C520.00.%20*%20EngineAI%20SE%2001.,is%20a%20humanoid%20robot%20with%20natural%20human%2Dlike",
+      "domain": "china-robot.store",
+      "position": 8,
+      "description": " Sales price: $17,520.00. * EngineAI SE 01. EngineAI SE01 is a humanoid \nrobot with natural human-like ",
+      "citationPillId": 8
+     },
+     {
+      "label": "Chinese Humanoid Robots (2026): Makers, Prices, US Access",
+      "url": "https://humanoza.com/chinese-humanoid-robots#:~:text=%2443%2C900%E2%80%93%2473%2C900%20for%20EDU%20versions%20via%20US%20dealers,the%20US%20%7C%2013%20Nov%202026%20%7C",
+      "domain": "humanoza.com",
+      "position": 9,
+      "description": "$43,900–$73,900 for EDU versions via US dealers | 13 Nov 2026 (EDU: 30 Aug \n2026) | | Unitree H2 | Not compared here | $29,900 list on Unitree's store \n(sold out)...",
+      "citationPillId": 9
+     },
+     {
+      "label": "Softbank Robotics NAO V6 Humanoid Robot - Asia Satellite",
+      "url": "https://www.asiasatellite.co/Softbank-Robotics-NAO.htm",
+      "domain": "asiasatellite.co",
+      "position": 10,
+      "description": "MODEL: NAO. AVAILABILITY: SUBJECT TO AVAILABILITY. SKU: SoftBank-NAO. \n$19,999.00. Quantity. Add to Cart.",
+      "citationPillId": 10
+     },
+     {
+      "label": "Humanoid Robot - Unitree Shop",
+      "url": "https://shop.unitree.com/collections/humanoid-robot#:~:text=From%20%244%2C900.00%20USD.%20From%20%2413%2C500.00%20USD.%20%24100%2C000.00,Humanoid%20Robot.%20From%20%244%2C290.00%20USD.%20%2429%2C900.00%20USD.",
+      "domain": "shop.unitree.com",
+      "position": 4,
+      "description": " From $4,900.00 USD. From $13,500.00 USD. $100,000.00 USD. Unitree \nR1-A/R1-A-D Dual-Arm Humanoid Robot. From $4,290.00 USD. $29,900.00 USD.",
+      "citationPillId": 11
+     },
+     {
+      "label": "Humanoid robots drafted into escalating US-China tech war",
+      "url": "https://www.straitstimes.com/opinion/humanoid-robots-drafted-into-escalating-us-china-tech-war?utm_source=google-news&utm_medium=cf-syn#:~:text=*%20The%20new%20Chinese%20restrictions.%20Beijing%20says,robot%20body%20parts%20and%20their%20underlying%20technologies.",
+      "domain": "straitstimes.com",
+      "position": 11,
+      "description": "* The new Chinese restrictions. Beijing says the new Chinese export \nrestrictions are “to safeguard national security.” Only relatively \nhigh-performing legged ro...",
+      "citationPillId": 12
+     }
+    ],
+    "images": [
+     {
+      "url": "https://images.cdn.europe-west1.gcp.commercetools.com/e6e8fb78-82fb-4fc9-8ac7-7ac06b850514/unitree-g1-nwPABGQU.png",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQq4TozLWDS1ohlCkUF90aDKo_1w2U7gqVmndrAcE62HwgyhT0cLpTVoGA&s=10",
+      "link": "https://rbtx.de/de-DE/components/humanoid/unitree-g1-edu-humanoid-robot/edu-u9-professional-a",
+      "title": "Humanoider Roboter Unitree G1 EDU | RBTX Marktplatz",
+      "source": "RBTX",
+      "caption": "Unitree G1 commercial humanoid robot"
+     }
+    ],
+    "searchedPages": [
+     {
+      "position": 1,
+      "url": "https://shop.unitree.com/collections/humanoid-robot",
+      "label": "Humanoid Robot - Unitree Shop"
+     },
+     {
+      "position": 2,
+      "url": "https://www.straitstimes.com/opinion/humanoid-robots-drafted-into-escalating-us-china-tech-war?utm_source=google-news&utm_medium=cf-syn",
+      "label": "Humanoid robots drafted into escalating US-China tech war"
+     },
+     {
+      "position": 3,
+      "url": "https://china-robot.store/humanoid",
+      "label": "Humanoid Robot for Sale | AI Service and Interactive Robots for"
+     },
+     {
+      "position": 4,
+      "url": "https://www.robotseuropa.com/Asia.htm",
+      "label": "Robots Asia | Humanoid, Quadruped & Industrial Robotics Solutions"
+     },
+     {
+      "position": 5,
+      "url": "https://electronics.alibaba.com/supplier/humanoid-robot-manufacturers-china",
+      "label": "Best Humanoid Robot Manufacturers in China (2026)"
+     },
+     {
+      "position": 6,
+      "url": "https://www.starxrobot.com/humanoid-robot-manufacturers-china/",
+      "label": "Top 10 Humanoid Robot Manufacturers in China | Buyer's Guide"
+     },
+     {
+      "position": 7,
+      "url": "https://humanoza.com/chinese-humanoid-robots",
+      "label": "Chinese Humanoid Robots (2026): Makers, Prices, US Access"
+     },
+     {
+      "position": 8,
+      "url": "https://blog.robozaps.com/b/best-humanoid-robots",
+      "label": "38 Best Humanoid Robots in 2026 (Evidence-Ranked) - Blog"
+     },
+     {
+      "position": 9,
+      "url": "https://jp.robotshop.com/en/collections/humanoid-robots-entertainment-marketing",
+      "label": "Humanoid Robots for Entertainment & Marketing - RobotShop"
+     },
+     {
+      "position": 10,
+      "url": "https://www.therobotreport.com/aw-2026-features-korea-humanoid-debuts-industry-seeks-digital-transformation/",
+      "label": "AW 2026 features Korea humanoid debuts as industry seeks digital"
+     },
+     {
+      "position": 11,
+      "url": "https://store.agibot.com/",
+      "label": "AGIBOT Store | Humanoid Robots & Robotic Components"
+     },
+     {
+      "position": 12,
+      "url": "https://www.asiasatellite.co/Softbank-Robotics-NAO.htm",
+      "label": "Softbank Robotics NAO V6 Humanoid Robot - Asia Satellite"
+     },
+     {
+      "position": 13,
+      "url": "https://dijipedya.com/en/sophia-pepper-nao-robot-price/",
+      "label": "Sophia, Pepper and NAO Robot Prices (2026) - Dijipedya"
+     },
+     {
+      "position": 14,
+      "url": "https://www.robotsasia.com/Softbank-Robotics-Pepper.htm",
+      "label": "Softbank Pepper Wheeled Humanoid Robot - Robots Asia"
+     },
+     {
+      "position": 15,
+      "url": "https://www.actiontoaction.ai/product-page/softbank-robotics-pepper-robot",
+      "label": "SoftBank Robotics Pepper Robot | Action To Action"
+     },
+     {
+      "position": 16,
+      "url": "https://robozaps.com/products/nao",
+      "label": "Nao - Specifications & Price - RoboZaps"
+     }
+    ],
+    "markdown": "Asia leads global commercial availability for humanoid robots, with Chinese manufacturers supplying the overwhelming majority of models, alongside specialized research platforms from South Korea and legacy education models from Japan. [Humanoid robots drafted into escalating US-China tech war](https://www.straitstimes.com/opinion/humanoid-robots-drafted-into-escalating-us-china-tech-war?utm_source=google-news&utm_medium=cf-syn#:~:text=The%20result%20was%20Washington%20agreed%20to%20a,restrictions%20will%20hurt%20Americans%20in%20two%20ways.)\n\n### Budget & Entry-Level Platforms (Under $15,000)\n\nThese compact bipedal robots are sold directly online and through regional distributors for developers, universities, and hobbyists: [Chinese Humanoid Robots (2026): Makers, Prices, US Access](https://humanoza.com/chinese-humanoid-robots#:~:text=Chinese%20humanoids%20fall%20into%20four%20rough%20groups%2C,do%20flips%3B%20they%20do%20not%20do%20housework.)\n\n  * **Noetix Bumi:** One of the lowest-priced walking humanoids available in China, launching around ¥9,998 (~$1,400 USD). [Chinese Humanoid Robots (2026): Makers, Prices, US Access](https://humanoza.com/chinese-humanoid-robots#:~:text=Chinese%20humanoid%20robots%20%E2%80%94%20FAQ.%20How%20much,at%20RMB%209%2C998%20\\(about%20%241%2C400\\)%20inside%20China.)\n\n  * **Unitree R1 / R1 Air:** Compact bipedal models starting around ¥29,900 in China (~$4,900–$5,900 USD export list price). [Humanoid Robot - Unitree Shop](https://shop.unitree.com/collections/humanoid-robot#:~:text=From%20%244%2C900.00%20USD.%20From%20%2413%2C500.00%20USD.%20%24100%2C000.00,Humanoid%20Robot.%20From%20%244%2C290.00%20USD.%20%2429%2C900.00%20USD.)\n\n  * **Booster K1:** Entry-level educational and competition humanoid starting near $4,500–$12,000 depending on configuration. [Top 10 Humanoid Robot Manufacturers in China | Buyer's Guide](https://www.starxrobot.com/humanoid-robot-manufacturers-china/#:~:text=How%20much%20does%20a%20humanoid%20robot%20from,sensors%2C%20and%20software%20rights%20affect%20the%20quote.)\n\n  * **Unitree G1:** A widely adopted 1.3-meter research and developer platform starting at $13,500 for the base model (higher for open-SDK EDU editions). [38 Best Humanoid Robots in 2026 (Evidence-Ranked) - Blog](https://blog.robozaps.com/b/best-humanoid-robots#:~:text=Unitree%20G1%20is%20the%20best%2Dvalue%20entry%20hardware,the%20Unitree%20H2%20against%20the%20Kepler%20K2.)\n\n### Mid-Range Research, Education & Service Robots ($15,000–$40,000)\n\n  * **AGIBOT X1 & X2:** Agile, mid-sized platforms (around 1.3 m) designed for embodied AI research, guided tours, and live demonstrations, retailing between ~$20,000 and $26,000. [AGIBOT Store | Humanoid Robots & Robotic Components](https://store.agibot.com/#:~:text=Handling%2C%20interaction%20and%20robot%20learning.%20View%20product.,product.%20X2%20EDU.%20Robotics%20education%20and%20development.)\n\n  * **EngineAI PM01 & SE01:** Full-size and compact bipedal platforms built for natural gait research and AI integration, priced roughly between $17,500 and $20,000. [Humanoid Robot for Sale | AI Service and Interactive Robots for](https://china-robot.store/humanoid#:~:text=Sales%20price%3A%20%2417%2C520.00.%20*%20EngineAI%20SE%2001.,is%20a%20humanoid%20robot%20with%20natural%20human%2Dlike)\n\n  * **Booster T1 & T2:** Programmable bipedal robots widely used in university research and RoboCup competitions (~$23,000–$27,000).\n\n  * **Unitree H2:** Full-size bipedal humanoid listing around $29,900. [Chinese Humanoid Robots (2026): Makers, Prices, US Access](https://humanoza.com/chinese-humanoid-robots#:~:text=%2443%2C900%E2%80%93%2473%2C900%20for%20EDU%20versions%20via%20US%20dealers,the%20US%20%7C%2013%20Nov%202026%20%7C)\n\n  * **Dobot Atom & Leju Kuavo Series:** Precision manipulation and full-size research humanoids sold across Asian academic and commercial channels.\n\n  * **Aldebaran / SoftBank NAO V6:** Legacy 58 cm educational humanoid still available in limited quantities through regional resellers for ~$17,000–$20,000 (while the larger **Pepper** wheeled robot is no longer in new production). [Softbank Robotics NAO V6 Humanoid Robot - Asia Satellite](https://www.asiasatellite.co/Softbank-Robotics-NAO.htm)\n\n### Enterprise & Industrial Humanoids (Quote-Based / $40,000+)\n\nCompanies in China and South Korea also sell full-scale commercial models directly to factories, logistics centers, and labs:\n\n| Model | Manufacturer | Country | Primary Use Case |\n|-------------------------------|-------------------|-------------|----------------------------------------------------------------|\n| **Walker S1 / S2 / U1** |  UBTECH | China | Automotive assembly, factory logistics, and commercial service |\n| **AGIBOT A2 / A3 & G2** | AGIBOT | China | Material handling, palletizing, and commercial reception |\n| **Kepler Forerunner K2** |  Kepler | China | Heavy-payload industrial lifting (up to 30 kg dual-arm) |\n| **Fourier GR-3** |  Fourier | China | Healthcare, rehabilitation, and eldercare assistance |\n| **Rainbow Robotics RB-Y1** |  Rainbow Robotics | South Korea | Bimanual mobile manipulation research |\n| **DEEP Robotics DR01 / DR02** |  DEEP Robotics | China | Outdoor and harsh-environment industrial inspection |\n\n### Purchasing Channels in Asia\n\n  * **Direct Manufacturer Stores:** Brands like **Unitree** (`shop.unitree.com`) and **AGIBOT** (`store.agibot.com`) allow direct online ordering for standard models, while enterprise units require B2B sales inquiries. [Humanoid Robot - Unitree Shop](https://shop.unitree.com/collections/humanoid-robot#:~:text=From%20%244%2C900.00%20USD.%20From%20%2413%2C500.00%20USD.%20%24100%2C000.00,Humanoid%20Robot.%20From%20%244%2C290.00%20USD.%20%2429%2C900.00%20USD.)\n\n  * **Regional Distributors & Marketplaces:** Platforms such as **RobotShop Japan**, **Robots Asia**, and B2B portals like **Alibaba** supply both domestic buyers and regional importers across East and Southeast Asia. Note that high-performance models exported outside mainland China are subject to export licensing rules. [Humanoid robots drafted into escalating US-China tech war](https://www.straitstimes.com/opinion/humanoid-robots-drafted-into-escalating-us-china-tech-war?utm_source=google-news&utm_medium=cf-syn#:~:text=*%20The%20new%20Chinese%20restrictions.%20Beijing%20says,robot%20body%20parts%20and%20their%20underlying%20technologies.)"
+   }
+  },
+  "_treg": {
+   "http_status": 200,
+   "call_id": "01a26e426ef27a12bafb1e2162161a0d",
+   "charged_micro": 2400,
+   "hint": "review",
+   "routed_alternative": "treg.ai-search.gemini.scrape"
+  }
+ }
+}

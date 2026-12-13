@@ -1,0 +1,205 @@
+{
+ "observed_at": "2026-12-13T07:17:19+00:00",
+ "endpoint": "perplexity.web.answer.fast",
+ "request": {
+  "preset": "fast",
+  "input": "Which humanoid robots are suitable for research?",
+  "max_steps": 1,
+  "max_output_tokens": 512
+ },
+ "exit_code": 0,
+ "stdout": null,
+ "stderr": null,
+ "response": {
+  "result": {
+   "background": false,
+   "completed_at": 1797146239,
+   "created_at": 1797146239,
+   "effort": "fast@2026-11-11.0",
+   "error": null,
+   "frequency_penalty": 0,
+   "id": "resp_616282cc-404f-4837-9d8a-e88cefa6aacc",
+   "incomplete_details": null,
+   "instructions": null,
+   "max_output_tokens": 512,
+   "max_tool_calls": null,
+   "metadata": {},
+   "model": "openai/gpt-6-luna",
+   "object": "response",
+   "output": [
+    {
+     "queries": [
+      "Which humanoid robots are suitable for research?"
+     ],
+     "results": [
+      {
+       "date": "2026-10-30",
+       "id": 1,
+       "last_updated": "2026-11-09",
+       "snippet": "Best Humanoid Robots for Research and Education (2026) | Humanoid Arena\n...\n# Humanoid robots for research\nResearch platforms are the humanoids you can buy today.\n...\n|#|Robot|Company|Status|Price|Height|Rating|Evidence|\n|--|--|--|--|--|--|--|--|\n|01|Reachy Mini France · Research|Pollen Robotics (Hugging Face)|Purchasable|$399|28 cm|771|C|\n|02|Unitree R1 China · Research|Unitree Robotics|Purchasable|$4,900|123 cm|886|C|\n|03|Booster K1 China · Research|Booster Robotics|Purchasable|From $4,999|95 cm|1,000|B-|\n|04|Noetix N2 China · Research|Noetix Robotics|Purchasable|From CN¥39,000|118 cm|885|C|\n|05|K-Scale K-Bot United States · Research|K-Scale Labs|Discontinued|$10,999|140 cm|835|C|\n|06|EngineAI PM01 China · Research|EngineAI|Purchasable|CN¥88,000|138 cm|775|C-|\n|07|Unitree G1 China · Research|Unitree Robotics|Purchasable|$13,500|132 cm|1,268|B+|\n|08|NAO France · Research|Aldebaran|Purchasable|$16,990|58 cm|973|B-|\n|09|LimX Oli China · Research|LimX Dynamics|Purchasable|From CN¥158,000|165 cm|1,008|C|\n|10|Booster T2 China · Research|Booster Robotics|Purchasable|From €22,500|140 cm|978|C|\n|11|Booster T1 China · Research|Booster Robotics|Superseded|$30,000|118 cm|959|C|\n|12|Reachy 2 France · Research|Pollen Robotics (Hugging Face)|Purchasable|Reported $70,000|166 cm|957|C|\n|13|Rainbow Robotics RB-Y1 South Korea · Research|Rainbow Robotics|Purchasable|$80,000|140 cm|914|C|\n|14|Dexmate Vega United States · Research|Dexmate|Purchasable|$89,999|220 cm|976|B-|\n|15|Fourier GR-2 China · Research|Fourier|Purchasable|$125,000|175 cm|870|C-|\n|16|ergoCub Italy · Research|Italian Institute of Technology (IIT)|Prototype|Not for sale|150 cm|1,048|B-|\n|17|Honda ASIMO Japan · Research|Honda|Superseded|Not for sale|130 cm|1,120|C-|\n|18|PAL Robotics TALOS Spain · Research|PAL Robotics|Commercial deployment|Not public|175 cm|846|C-|\n|19|TI Tiangong China · Research|Beijing Humanoid Robot Innovation Center (X-Humanoid)|Superseded|Not for sale|163 cm|802|C|\n|20|TI Tiangong Ultra China · Research|Beijing Humanoid Robot Innovation Center (X-Humanoid)|Prototype|Not for sale|180 cm|1,008|C|\n|21|Unitree H1 China · Research|Unitree Robotics|Purchasable|Not public|180 cm|1,090|B-|\n...\n$80,000\n...\nRainbow Robotics RB-Y1 is a wheeled bimanual mobile manipulator (140 cm tall, 131 kg, two 7-DoF arms, ±0.05 mm repeatability, 20/26 DOF, 1.5 m/s) sold as a research platform for $80,000 (commercial $120,000).\n...\nDexmate Vega 1 Pro is a wheeled humanoid research/developer platform from Dexmate in Santa Clara.\n...\nergoCub is IIT and INAIL's research humanoid, standing 150 cm tall, weighing 55.7 kg, and designed to reduce physical strain on workers in industrial and hospital settings.",
+       "source": "web",
+       "title": "Best Humanoid Robots for Research and Education (2026)",
+       "url": "https://humanoidarena.ai/best/humanoid-robots-for-research"
+      },
+      {
+       "date": "2026-12-08",
+       "id": 2,
+       "last_updated": "2026-12-08",
+       "snippet": "Humanoid robots for research, AI and education\n...\nIn this category, you will find different approaches to humanoid robotics, with platforms developed by **Unitree Robotics**, **Booster Robotics**, as well as well-known references in education and research such as **NAO** and **Poppy**.\n...\nSome are intended for education and interaction, while others are used for advanced research in locomotion or perception.\nThe table below provides an overview of the main positioning of the best-known humanoid robots used in education and research.\n|Robot|Manufacturer|Positioning|Strengths|Common uses|\n|--|--|--|--|--|\n|**H1 / G1**|Unitree Robotics|advanced humanoid robotics|dynamic bipedal locomotion, balance, motion control|research, embedded AI, robotics experimentation|\n|**Booster T1**|Booster Robotics|humanoid technology platform|locomotion, perception, technology demonstration|R&D, demonstrators, innovation projects|\n|**NAO**|Maxtronics|education and human-robot interaction|educational ecosystem, onboard sensors, accessible programming|education, science outreach, HRI research|\n|**Poppy Humanoid**|Poppy Project|open-source platform|modularity, experimentation, mechanical customization|academic research, prototyping, educational projects|\n...\n**Unitree Robotics** develops a new generation of humanoid robots designed for advanced research.\nOriginally known for its quadruped robots, the brand also offers humanoid platforms intended for the study of bipedal locomotion, dynamic stabilization and real-time motion control.\n...\nThese platforms are suited to research projects where motor performance and motion control are central challenges.\n...\n**Poppy** is an open-source humanoid platform developed for research and education.\n...\n### Which humanoid robots are used today in education and research?\nSeveral platforms are used in education and research, notably robots developed by **Unitree Robotics**, **Booster Robotics**, as well as well-known references such as **NAO** and **Poppy**.\n...\nThe **Unitree G1+** is a compact 1.34 m humanoid robot designed for research, higher education and the development of robotics and Physical AI applications.\n...\nThe Unitree H2 Plus is a humanoid robot designed for research, algorithm development, advanced manipulation, multimodal perception, and the validation of robotic applications in real-world environments.\n...\nThe Unitree R1 Edu is an **R&D** and **education** humanoid platform focused on **locomotion**, **manipulation**, and **on-board AI**, with access to **high- and low-level programming** and **simulation** (e.g., **Isaac Sim**).",
+       "source": "web",
+       "title": "Humanoid robots for research, AI and education",
+       "url": "https://static.generation-robots.com/en/545-humanoid-robots"
+      },
+      {
+       "date": "2026-11-21",
+       "id": 3,
+       "last_updated": "2026-12-12",
+       "snippet": "Humanoid robot for research: how labs choose a platform\n...\n# Choosing a humanoid robot for research: a lab guide\n...\n- **Booster K1 Geek Edition**$5,999\n...\n- **PAL Robotics TALOS** On request\n- **Pollen Robotics Reachy 2** On request\n...\nChoosing a humanoid robot for research depends on your control stack and budget: entry-level small platforms start at $5,999, while mid-size humanoids with low-level joint access start at $43,900 through resellers.\n...\n|Primary research domain|Key hardware requirements|Recommended platform class|\n|--|--|--|\n|Bipedal locomotion, dynamic balance, whole-body control|High-frequency joint torque or position control, low-level SDK, verified URDF/MJCF files|Mid-size EDU humanoids or full-size research humanoids|\n|Bimanual manipulation, imitation learning, VLA models|7-DoF arms, consistent base stability, VR teleoperation support, gripper or hand options|Wheeled and upper-body manipulation platforms|\n|Undergraduate courses, HRI, basic embodied AI|Low unit cost, light weight for safe table or floor operation, Python API|Small education humanoids|\n...\n- **For reinforcement learning locomotion and Sim2Real on a mid-size budget:** Shortlist the Unitree G1 EDU ($43,900 reseller list price).\nIt gives you low-level control via ROS 2 Humble, official MuJoCo and Isaac Lab repositories, and a 35 kg (77 lb) frame.\nDo not buy the base $13,500 G1 for coding research.\n...\n- **For bimanual manipulation, imitation learning, and VLA datasets:** Skip bipedal legs and choose a wheeled upper-body platform.\nShortlist the Pollen Robotics Reachy 2 (on request; $70,000 announced in April 2025) or the ROBOTIS AI Worker FFW-SG2 (on request, shipping with an 8-week lead time in the US), which includes a Jetson AGX Orin 32GB and is supported by ROBOTIS Lab, an Isaac Lab repository with an imitation-learning task that exports to LeRobot format.\n- **For high-frequency torque control and full-scale adult bipedal research:** If your work requires physical joint torque sensors and 2 kHz to 5 kHz EtherCAT control loops, request a quote for the PAL Robotics TALOS.",
+       "source": "web",
+       "title": "Choosing a humanoid robot for research: a lab guide",
+       "url": "https://www.humanrobots.si/humanoid-robot-for-research/"
+      },
+      {
+       "date": "2026-10-18",
+       "id": 4,
+       "last_updated": "2026-12-12",
+       "snippet": "Try: OpenArm, Wuji Hand, Unitree G1, quadruped, gripper\n...\n# Humanoid Robots by Use Case: Research, Teaching, Data Collection and Events\nWhich humanoid robot fits research, teaching, teleoperated data collection, events or industrial work: what matters for each job, the models we sell for it with live US prices, and where to go next.\n...\n## Research\n**What matters:** open development access (an SDK, ROS 2 support, low-level joint control), a simulation model you can train against, onboard compute or room to add it, and a community whose code you can reuse.\nHumanoids fall, so a robot that survives falls and a way to suspend it for testing matter as much as any spec.\n|Model|Price|Why researchers pick it|\n|--|--|--|\n|Unitree G1 EDU-U1|$43,800.00 as of 2026 Dec 12|Entry EDU configuration of the G1. Only the EDU is open to secondary development and takes dexterous hands (Unitree)|\n|Booster T1|Request a Quote|≈1.2 m, open SDK and open-source RL training and deployment code; a RoboCup favourite|\n|Unitree H1|$99,800.00 as of 2026 Dec 12|Full-size (≈180 cm) locomotion platform with a user development PC, 3D LiDAR and depth camera (Unitree)|\n|Unitree H2 Edu Smart|$67,960.00 as of 2026 Dec 12|Full-size, 31-DoF H2 configured for secondary development|\n|EngineAI PM01|Request a Quote|138 cm open platform for research and education|\nOnly the EDU is open to secondary development and takes dexterous hands (Unitree)|\n...\nUnitree's open SDK, RL training code and XR teleoperation code mean the first months go on research rather than drivers.",
+       "source": "web",
+       "title": "Humanoid Robots by Use Case: Research, Teaching, Data Collection and Events",
+       "url": "https://www.roboticscenter.ai/guides/humanoids"
+      },
+      {
+       "date": "2026-07-28",
+       "id": 5,
+       "last_updated": "2026-10-28",
+       "snippet": "Humanoid Robots in Laboratories: Unitree G1 and H1\n# Humanoid robots in laboratories: feedback from LORIA and LAAS-CNRS using Unitree G1 and H1\n...\n**LORIA** and **LAAS-CNRS** respectively use the **Unitree G1** and **Unitree H1** humanoid robots to conduct research into **locomotion, learning and human-robot interaction**.\n...\n**LORIA, a computer science research laboratory**, selected the **Unitree G1** to work on **learning algorithms** and **human-robot interaction** projects.\n**LAAS-CNRS** uses a **Unitree H1** robot for research into **walking pattern generation**, **reinforcement learning**, **machine learning** and **model-based control methods**.\nThese two projects illustrate complementary approaches: the **G1** is used in particular as a platform for **learning and interaction**, while the **H1** is used to develop **dynamic locomotion policies** on a full-size humanoid robot.\n...\n- **Robot used**: Unitree G1\n...\n- **Robot used**: Unitree H1\n...\nThe **power and speed of humanoid robots** require a **suitable and clearly defined testing environment**.\n...\nThese future developments show that the **G1 and H1** can support several stages of a research programme, from **locomotion** to broader approaches involving **embodied artificial intelligence**.\n...\nThe experiences of **LORIA** and **LAAS-CNRS** show that the **Unitree G1 and H1** humanoid robots can be **quickly integrated into a research environment** for a wide range of projects.",
+       "source": "web",
+       "title": "Humanoid robots in laboratories: feedback from LORIA and LAAS-CNRS using Unitree G1 and H1",
+       "url": "https://www.generationrobots.com/blog/en/humanoid-robots-in-laboratories-unitree-g1-and-h1/"
+      },
+      {
+       "id": 6,
+       "last_updated": "2026-11-28",
+       "snippet": "Humanoid Robots for Research & Education — Catalog 2026 | HumanoidHub\n# Humanoid robots for research & education\nResearch-grade humanoid platforms are the entry point to the field — open SDKs, supported simulation environments, and price points compatible with university budgets.\nThis page lists every robot tagged for research or education use.\n...\nAgiBot X1 is a 130 cm, 33 kg open-source humanoid platform with 34 DOF for research and education.\n...\nAlbert HUBO is a KAIST HUBO-platform humanoid with an expressive Einstein-like animatronic head for HRI demos and research.\n...\n### Asimo\nASIMO is Honda’s bipedal humanoid research robot developed to demonstrate advanced walking/running, balance, and human interaction.\n...\nDOBOT ATOM is Dobot Robotics’ first full-size humanoid robot aimed at embodied AI research and cross-scenario industrial/commercial task automation.\n...\nCL-1 is a bipedal humanoid robot platform by LimX Dynamics intended for R&D and real-world automation trials.\n...\nFranka Research 3 (FR3) is a 7‑DoF, force-sensitive collaborative robot arm for robotics and AI research.\n...\nFourier Intelligence GR-2 is a bipedal humanoid robot platform in the GRx series intended for embodied AI research and application development.\n...\nUniversity research typically prioritizes open SDK access, simulation support, and price.\nSub-$20k research-grade bipedal platforms dominate this segment — see the price-filtered \"under $20k\" page for the affordable options.",
+       "source": "web",
+       "title": "Humanoid Robots for Research & Education — Catalog 2026",
+       "url": "https://www.humanoidhub.ai/humanoid-robots/for-research"
+      },
+      {
+       "date": "2026-01-20",
+       "id": 7,
+       "last_updated": "2026-12-02",
+       "snippet": "Models such as Unitree H1, H1/2, G1, and G1-Edu work autonomously, respond to their environment, and adapt flexibly to complex tasks, whether in industry, research, or development.\n...\n### Unitree H2\nHumanoid performance robot in human size for research, industry and impressive tech shows.\n...\n### Unitree G1+\nCompact EDU humanoid for research and education.\n...\n### Walker Tienkung DEX\nHumanoid research platform for physical AI and robotics development\n- Dexterous manipulation\n...\n### Dobot ATOM Max\nFull-scale humanoid with 41 degrees of freedom for advanced AI, robotics, and embodied AI research.\n...\n### Which humanoid robot is suitable for research and development?\nFor research and development, humanoid robots with an open SDK, good documentation, sensor access, teleoperation, simulation capabilities, and flexible programming are particularly suitable.\nModels such as the Unitree G1, Unitree G1-EDU, or Dobot ATOM Max are interesting for AI development, mobile manipulation, grasping research, human-robot interaction, embodied AI, and robotics education.\n...\nPurchasing is suitable for long-term research, development, and strategic robotics roadmaps.\n...\nIn research & education, platforms such as the *Unitree G1* and *G1-EDU* serve as a testbed for mobile manipulation, grasping under uncertainty, multimodal perception, and HRI studies.",
+       "source": "web",
+       "title": "Humanoid robots for industry | Terra Robotics",
+       "url": "https://terra-robotics.de/en/pages/humanoide-roboter"
+      },
+      {
+       "date": "2026-11-04",
+       "id": 8,
+       "last_updated": "2026-12-12",
+       "snippet": "Research humanoid robots (2026): developer & education platforms you can buy | HumanoidVS\n...\n# Research & education humanoids\nHumanoids sold to universities, labs and developers as platforms to build on.\n34 models tracked · updated 2026-11-04\n...\n*Honda ASIMO* *NASA Valkyrie* *Unitree G1*\n...\n### Agile ONE SN\n...\n### Robotera STAR1\n...\nA-SET Training & Research Institutes · India\n### A-SET Manav\n...\n### AIST HRP-5P\n...\nDRDO - Research & Development Establishment (Engineers) · India\n### DRDO R&DE(E) Military Humanoid\n...\n### NASA Valkyrie\n...\n|Model|Status|Price|Launch|Height|Weight|Degrees of freedom|Hands|\n|--|--|--|--|--|--|--|--|\n|Booster Robotics K1 Booster Robotics|Available|$4,200|2025|95 cm|About 19-20 kg|22|—|\n|Booster Robotics T1 Booster Robotics|Available|TBA|2024|About 118-120 cm|About 30 kg|23|—|\n|EngineAI PM01 EngineAI|Available|$12,400|Dec 2024|138 cm|About 40 kg|24|—|\n|Fauna Robotics Sprout Fauna Robotics|Available|$50,000|Jan 27, 2026|107 cm|22.7 kg|29 (including active eyebrows)|—|\n|Galaxea R1 Pro Galaxea Dynamics|Available|TBA|2025|170 cm standing; up to 200 cm reach height|96 kg|26|—|\n|LimX Oli LimX Dynamics|Available|$22,300|Jul 2025|165 cm|—|31 (excluding end effectors)|—|\n|MagicLab MagicBot Z1 MagicLab|Available|TBA|Jul 8, 2025|—|—|24, expandable to 50|—|\n|NAO (NAO6) Aldebaran (Maxvision)|Available|TBA|Mar 2008|58 cm|5.48 kg|25|—|\n|Noetix N2 Noetix Robotics|Available|$8,400|Mar 2025|120 cm|30 kg|—|—|\n|Rainbow Robotics RB-Y1 Rainbow Robotics|Available|TBA|2024|1,400 mm|131 kg|7 per arm, 6 in the torso|—|\n|Reachy 2 Pollen Robotics (Hugging Face)|Available|$70,000|Apr 2025|136-166 cm (adjustable)|Up to 50 kg|7 per arm|—|\n|TALOS PAL Robotics|Available|TBA|2017|175 cm|95 kg|32|—|\n|Unitree G1 Unitree Robotics|Available|$13,500|2024|132 cm|About 35 kg|23 (EDU: 23 to 43)|—|\n|Unitree H1 Unitree Robotics|Available|$90,000|2024|About 180 cm (H1-2: about 178 cm)|About 47 kg (H1-2: about 70 kg)|27 (H1-2)|—|\n|Unitree H2 Unitree Robotics|Available|$29,900|2025|182 cm|About 70 kg|31|—|\n|Unitree R1 Unitree Robotics|Available|$5,900|Apr 2026|121 cm|About 25 kg|26|—|\n|iCub Istituto Italiano di Tecnologia (IIT)|Available|TBA|2008|About 105 cm|33 kg with battery backpack (30 kg without)|53 (7 per arm, 9 per hand)|19 joints coupled into 9 DoF per hand|\n|Dexmate Vega Dexmate|Pre-order|$89,999|2025|Up to 220 cm (extended)|—|36|—|\n|UBTech Tiangong Walker UBTech Robotics|Pre-order|$41,300|2025|170 cm|—|20|—|\n|Agile ONE SN Agile Robots|Announced|TBA|2027|140 cm|43 kg|71|Dual WUJI tactile five-finger hands|\n|Fourier GR-2 Fourier|Announced|TBA|TBA|175 cm|About 63 kg|Up to 53|6 DOF standard; optional 12-DOF hands with tactile sensors, about 3 kg load each|\n|Robotera STAR1 Robotera|Announced|TBA|TBA|171 cm|About 65 kg|—|—|\n|A-SET Manav A-SET Training & Research Institutes|Prototype|TBA|2015|66 cm|—|—|—|\n|AIST HRP-5P National Institute of Advanced Industrial Science and Technology (AIST)|Prototype|TBA|TBA|182 cm|101 kg|37|—|\n|DRDO R&DE(E) Military Humanoid DRDO - Research & Development Establishment (Engineers)|Prototype|TBA|2027|—|—|24 in the upper body (7 per arm, 4 per gripper, 2 in the head)|—|\n|IHMC Nadia IHMC|Prototype|TBA|TBA|—|About 90 kg (excluding hydraulic pump and battery)|7 per arm, 3 pelvis, 2 torso, 5 per leg|—|\n|KIMM KAIROS Korea Institute of Machinery & Materials (KIMM)|Prototype|TBA|TBA|—|—|—|—|\n|NASA Valkyrie NASA|Prototype|TBA|TBA|188 cm|136 kg|44|—|\n|Tien Kung Ultra (Tiangong Ultra) X-Humanoid (Beijing Humanoid Robot Innovation Center)|Prototype|TBA|TBA|—|—|—|—|\n|Tokyo Robotics Torobo Tokyo Robotics (Yaskawa Electric)|Prototype|TBA|TBA|—|—|—|—|\n|Toyota Punyo Toyota Research Institute|Prototype|TBA|TBA|—|—|—|Soft hands with internal cameras|\n|Xiaomi CyberOne Xiaomi|Prototype|TBA|TBA|177 cm|52 kg|21|—|\n|ergoCub Istituto Italiano di Tecnologia (IIT)|Prototype|TBA|TBA|150 cm|55.7 kg|54|—|\n|Honda ASIMO Honda|Discontinued|TBA|TBA|—|—|—|—|\n...\nResearch & education humanoids · with our verdict",
+       "source": "web",
+       "title": "Research humanoid robots (2026): developer & education platforms you can buy | HumanoidVS",
+       "url": "https://humanoidvs.com/category/research"
+      },
+      {
+       "id": 9,
+       "last_updated": "2026-11-26",
+       "snippet": "Robots designed as platforms for studying new concepts, such as novel locomotion, advanced AI, and new materials.\n...\nSoft-bodied robots, Swarm robots, and Humanoids like the PAL Robotics REEM-C are used in university labs and R&D facilities.\n...\nA small, interactive, and programmable humanoid robot widely used in education, research, and healthcare.\n...\nA bipedal robot focused on high-dynamic mobility and terrain adaptation, designed for R&D and future service applications.\n...\nA compact version of the 4NE-1 platform, optimized for research, education, and lighter service tasks in indoor settings.\n...\nA compact, 95cm tall educational humanoid robot with 22 DOF, designed for research and robotics competitions.\n...\nA torque-controlled humanoid robot designed as a research platform for advanced manipulation and HRI.\n...\nA 167cm tall humanoid research platform with 41 DOF, designed for developers to test motion algorithms.\n...\nA compact, all-electric humanoid robot designed for agile locomotion, low-cost embodied AI research, and rapid iteration.\n...\nA bipedal humanoid robot platform for research and development.\n...\n## H7\nby\n...\nA successor to H6, this is a full-body, lightweight humanoid for research in real-world, dynamic interaction.",
+       "source": "web",
+       "title": "Research Humanoid Robot Category Explained - Definitions & Use Cases",
+       "url": "https://www.humanoid-robots.io/robot-category/research"
+      },
+      {
+       "date": "2012-10-19",
+       "id": 10,
+       "last_updated": "2026-11-02",
+       "snippet": "Humanoid Robots for Research and Universities: SDK & ROS 2\nHome›Lists›Research humanoid robots\nData-ranked list\n# Humanoid robots for research and universities\n89 robots carry a research or education tag and record a developer path: a public SDK, ROS 2, a simulator or an EDU edition.\n57 are commercial products; each row shows price kind, size and access.\n...\n## Research and education robots with developer access\n...\nSources and record dates- Hiwonder TonyPi Pro · Record updated Oct 24, 2026\n...\n- Unitree R1 · Record updated Oct 24, 2026\n...\n- EngineAI SA01 ·\n...\n- LimX TRON 2 · Record updated Oct 16, 2026\n...\n**Humanoid Robots for Research and Universities: SDK & ROS 2**\n...\n**Humanoid Robots for Research and Universities: SDK & ROS 2**\n...\nSourced research deployments on record: ISIR (Institute of Intelligent Systems and Robotics): Enchanted Tools Mirokaï (pilot); TU Wien (Technische Universitä\nt Wien): PAL Robotics Kangaroo (commercial).\nThis list shows which robots carry a research or education tag and a recorded developer path.",
+       "source": "web",
+       "title": "Humanoid Robots for Research and Universities: SDK & ROS 2",
+       "url": "https://humanoidversus.com/lists/humanoid-robots-for-research"
+      }
+     ],
+     "type": "search_results"
+    },
+    {
+     "content": [
+      {
+       "annotations": [],
+       "text": "Suitable research platforms depend on the research area, budget, and how much low-level hardware access you need. The strongest general-purpose shortlist is **Unitree G1 EDU, Booster T1, Reachy 2, and PAL Robotics TALOS**; **NAO** and **Poppy** fit education and human–robot interaction work particularly well.[2][3][4]\n\n- **Unitree G1 EDU** — A compact biped for locomotion, balance, motion control, and embodied-AI experiments. Verify the exact EDU configuration and SDK access: listings distinguish it from the less research-oriented base G1.[3][4]\n- **Booster T1** — A research platform aimed at locomotion and perception, with an open SDK and reported open-source reinforcement-learning tools; a good candidate for development and robotics competitions.[2][4]\n- **Reachy 2** — A better fit for bimanual manipulation, teleoperation, imitation learning, and human–robot interaction than for legged locomotion; it is a higher-cost platform.[1][3]\n- **PAL Robotics TALOS** — Consider it for full-size humanoid control and demanding locomotion research where high-frequency torque control is a requirement; request details and pricing from the vendor.[3]\n- **NAO or Poppy** — More accessible options for teaching, prototyping, and HRI. Poppy emphasizes open-source customization, while NAO has an established educational ecosystem.[2]\n\nBefore choosing, check that the specific configuration provides the control interfaces, simulation model, sensor access, documentation, and safety setup your project needs. These can differ substantially between versions of the same robot.[3][4]",
+       "type": "output_text"
+      }
+     ],
+     "id": "msg_f80235a2-55db-41bf-8b18-505261cb3305",
+     "role": "assistant",
+     "status": "completed",
+     "type": "message"
+    }
+   ],
+   "parallel_tool_calls": true,
+   "presence_penalty": 0,
+   "preset": "fast@2026-11-11.0",
+   "previous_response_id": null,
+   "prompt_cache_key": null,
+   "reasoning": null,
+   "safety_identifier": null,
+   "service_tier": "fast",
+   "status": "completed",
+   "store": true,
+   "temperature": 1,
+   "text": {
+    "format": {
+     "type": "text"
+    }
+   },
+   "tool_choice": "auto",
+   "tools": [
+    {
+     "type": "web_search"
+    }
+   ],
+   "top_logprobs": 0,
+   "top_p": 1,
+   "truncation": "",
+   "usage": {
+    "cost": {
+     "cache_creation_cost": 0.00073,
+     "cache_read_cost": 2e-05,
+     "currency": "USD",
+     "input_cost": 0,
+     "output_cost": 0.00017,
+     "tool_calls_cost": 0.001,
+     "tool_calls_cost_details": {
+      "search_web": 0.001
+     },
+     "total_cost": 0.00192
+    },
+    "input_tokens": 7649,
+    "input_tokens_details": {
+     "cache_creation_input_tokens": 5866,
+     "cache_read_input_tokens": 1780,
+     "cached_tokens": 1780
+    },
+    "output_tokens": 345,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "tool_calls_details": {
+     "search_web": {
+      "cost_usd": 0.001,
+      "invocation": 1
+     }
+    },
+    "total_tokens": 7994
+   },
+   "user": null
+  },
+  "_treg": {
+   "http_status": 200,
+   "call_id": "01a26e43623a7aa1b05a1d3f9bdb51bc",
+   "charged_micro": 1920,
+   "hint": "review"
+  }
+ }
+}

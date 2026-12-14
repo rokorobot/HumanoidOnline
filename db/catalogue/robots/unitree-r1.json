@@ -220,6 +220,36 @@
           "note": "RETRIEVAL: AGENT_ASSISTED_RESEARCH (docs/26) — retrieved 2026-10-24 by Claude Opus 5.5 (curl, browser UA; body sha256 7b124a43abde252b25596e6c137570e8b3801900ef59354ed4c080427fd98ec4) in a session initiated by Robert Konecny, under owner work order 'HO-RESEARCH-ASIA-01 — Asia Regional Research Resource' (2026-10-24). Not a MANUAL_BOOTSTRAP reading. Not human-verified. Manufacturer's own China page, spec table column 'R1', row '售价（含税）' (selling price, tax included). CNY, as published; not converted."
         }
       ]
+    },
+    {
+      "transaction_type": "RENTAL",
+      "price_type": "FROM",
+      "currency": "EUR",
+      "price": 1200,
+      "price_min": null,
+      "price_max": null,
+      "billing_period": "ONE_TIME",
+      "region_code": "IT",
+      "provider_slug": "dalebotics",
+      "variant_slug": null,
+      "price_basis": "Event rental from 1,200 EUR + VAT per half day in Milan, operator included",
+      "shipping_terms": "Transport excluded; transport, full days, trade fairs and multiple robots are quoted per event",
+      "edition_confirmed": null,
+      "edition_note": "The provider's page names 'R1' for the base event version without stating the hardware edition.",
+      "note": "Dalebotics published starting price for the base event version ('R1'): 'Da 1.200 € + IVA per mezza giornata a Milano con operatore, trasporto escluso.' Half-day rate, operator always included. Rental only; no purchase price recorded.",
+      "evidence": [
+        {
+          "source_url": "https://dalebotics.com/noleggio-robot-umanoide",
+          "source_type": "OTHER",
+          "source_title": "Noleggio robot umanoide per eventi e produzioni — Dalebotics (DALETECH S.R.L.)",
+          "excerpt": "Versione base, Unitree G1 o R1: cammina tra gli ospiti, saluta, stringe la mano, posa per foto e video. Da 1.200 € + IVA per mezza giornata a Milano con operatore, trasporto escluso. … Partiamo da Milano e portiamo i robot in tutta Italia.",
+          "published_at": null,
+          "observed_at": "2026-12-14",
+          "verified_at": null,
+          "confidence": "MEDIUM",
+          "note": "RETRIEVAL: AGENT_ASSISTED_RESEARCH (docs/26) — retrieved 2026-12-14 by Claude Opus 5.5 (curl, public GET, no login; raw HTML parsed locally; body sha256 d5e099b07f988c4f3420e5b284d15ed3e133ac9dc2f995596bb16e0247d4f2b3) in a session initiated by Robert Konecny, after Dalebotics submitted the RentHumanoid 'List your robots' form (2026-12-13). Not a MANUAL_BOOTSTRAP reading. Not human-verified. Third-party rental provider (DALETECH S.R.L., P.IVA 11086060966, Milan), not the manufacturer; Unitree authorization not asserted. The price is the 'base version' event rental (G1 or R1, operator included), quoted per half day in Milan; the catalogue has no half-day billing period, so it is recorded as a FROM price per booking with the half-day basis in price_basis. Edition: the page names 'Unitree G1' / 'R1' without the hardware edition; the programmable G1 EDU is a separate, quote-only 'su misura' offer and is NOT recorded here."
+        }
+      ]
     }
   ],
   "availability_offers": [
@@ -342,6 +372,29 @@
           "verified_at": null,
           "confidence": "MEDIUM",
           "note": "RETRIEVAL: AGENT_ASSISTED_RESEARCH (docs/26) — retrieved 2026-10-24 by Claude Opus 5.5 (curl, browser UA; body sha256 72d4e93208d2551186b864a0971edeec066cbc4506038b31409912095e268d23) in a session initiated by Robert Konecny, under owner work order 'HO-RESEARCH-ASIA-01 — Asia Regional Research Resource' (2026-10-24). Not a MANUAL_BOOTSTRAP reading. Not human-verified. Each configuration has 'カートに追加' (add to cart) and the cart leads to 'お見積もりへ' (to quotation); no price is shown. Mapped to ON_REQUEST (quote), not AVAILABLE. Edition match: R1 Basic: 26 DoF, stereo camera, no secondary development — the mid-tier R1 of this record (GMO's FAQ distinguishes it from the 20-DoF R1 AIR and the R1 Edu series). GMO AI & Robotics states on its shop ('GMO AIRは、Unitreeの国内正規代理店です') and in its 2026-10-13 release (https://ai-robotics.gmo/news/article/g1-plus/, sha256 df10d25949efec29f8893c786350aa72051f32bba15224637aea261035978ab4: '2026年6月19日（金）にUnitree Roboticsと国内正規代理店契約を締結') that it is Unitree's authorized distributor for Japan; that is SELF-DECLARED by the distributor and not confirmed on a Unitree first-party source. The release states prices and lead times are quoted individually."
+        }
+      ]
+    },
+    {
+      "transaction_type": "RENTAL",
+      "availability_status": "ON_REQUEST",
+      "region_code": "IT",
+      "provider_slug": "dalebotics",
+      "variant_slug": null,
+      "lead_time_days": null,
+      "seller_wording": "Ci racconti l'occasione … Ti mandiamo una proposta",
+      "note": "Event rental with the provider's own operator, booked through a proposal after a contact-form request (date, place, guests, role). Based in Milan, serving all of Italy ('in tutta Italia'). No lead time published.",
+      "evidence": [
+        {
+          "source_url": "https://dalebotics.com/noleggio-robot-umanoide",
+          "source_type": "OTHER",
+          "source_title": "Noleggio robot umanoide per eventi e produzioni — Dalebotics (DALETECH S.R.L.)",
+          "excerpt": "Versione base, Unitree G1 o R1: cammina tra gli ospiti, saluta, stringe la mano, posa per foto e video. Da 1.200 € + IVA per mezza giornata a Milano con operatore, trasporto escluso. … Partiamo da Milano e portiamo i robot in tutta Italia.",
+          "published_at": null,
+          "observed_at": "2026-12-14",
+          "verified_at": null,
+          "confidence": "MEDIUM",
+          "note": "RETRIEVAL: AGENT_ASSISTED_RESEARCH (docs/26) — retrieved 2026-12-14 by Claude Opus 5.5 (curl, public GET, no login; raw HTML parsed locally; body sha256 d5e099b07f988c4f3420e5b284d15ed3e133ac9dc2f995596bb16e0247d4f2b3) in a session initiated by Robert Konecny, after Dalebotics submitted the RentHumanoid 'List your robots' form (2026-12-13). Not a MANUAL_BOOTSTRAP reading. Not human-verified. Third-party rental provider (DALETECH S.R.L., P.IVA 11086060966, Milan), not the manufacturer; Unitree authorization not asserted. The price is the 'base version' event rental (G1 or R1, operator included), quoted per half day in Milan; the catalogue has no half-day billing period, so it is recorded as a FROM price per booking with the half-day basis in price_basis. Edition: the page names 'Unitree G1' / 'R1' without the hardware edition; the programmable G1 EDU is a separate, quote-only 'su misura' offer and is NOT recorded here."
         }
       ]
     }

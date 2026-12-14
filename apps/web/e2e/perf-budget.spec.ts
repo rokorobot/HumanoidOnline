@@ -75,7 +75,9 @@ const STATIC: Budget[] = [
   // DR-UI2 (#247, owner-approved 2026-11-05): 121 -> 141 (measured 139.0 in CI). The offer board: per offer row, the
   // availability status, the price with its terms, evidence for each record and the
   // Request action with its selected-offer stub; plus the ecosystem rail + font tags.
-  { path: "/robots/unitree-g1", docKB: 141, jsRawKB: 412 },
+  // Dalebotics IT rental (#270): 141 -> 150 (measured 148.2 in CI). Content, not code: one new
+  // rental offer row (price and availability) with its provider and evidence.
+  { path: "/robots/unitree-g1", docKB: 150, jsRawKB: 412 },
   // UX-01: 32 -> 33 (measured 32.06). The compare price cell now carries its configuration,
   // basis tag, order note and the shared summary line, plus data-enum traceability.
   // SOCIAL-01: 33 -> 37 (measured 35.4).
@@ -96,7 +98,9 @@ const STATIC: Budget[] = [
   // CID-04 (#217): 45 -> 46 (measured 45.2 in CI): the canonical link and the "<A> vs <B>" pair
   // title/description (repeated in og/twitter meta). Measured size plus ~0.8 kB headroom.
   // DR-UI2 (#247, owner-approved 2026-11-05): 46 -> 51 (measured 49.5 in CI). Site-wide ecosystem rail + font tags only.
-  { path: "/compare?ids=unitree-g1,agility-digit", docKB: 51, jsRawKB: 431 },
+  // Dalebotics IT rental (#270): 51 -> 52 (measured 51.2 in CI): the new offer reaches unitree-g1's
+  // compare column. Measured size plus ~0.8 kB headroom.
+  { path: "/compare?ids=unitree-g1,agility-digit", docKB: 52, jsRawKB: 431 },
   // DR-UI2 (#247, owner-approved 2026-11-05): 46 -> 49 (measured 47.2 in CI). Site-wide ecosystem rail + font tags only.
   { path: "/find-a-humanoid", docKB: 49, jsRawKB: 424 },
 ];

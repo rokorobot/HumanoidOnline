@@ -1,0 +1,12 @@
+{
+  "_comment": "Dalebotics IT rental listing (PR #270): 1 provider, RENTAL pricing + availability in IT for unitree-g1 and unitree-r1, one evidence row per offer. Nothing else.",
+  "only": ["unitree-g1", "unitree-r1"],
+  "expected": [
+    {"table": "provider", "kind": "ADDED", "match": {"slug": "dalebotics"}, "count": 1},
+    {"table": "pricing_offer", "kind": "ADDED", "match": {"robot": "unitree-g1", "provider": "dalebotics"}, "count": 1},
+    {"table": "pricing_offer", "kind": "ADDED", "match": {"robot": "unitree-r1", "provider": "dalebotics"}, "count": 1},
+    {"table": "availability_offer", "kind": "ADDED", "match": {"robot": "unitree-g1", "provider": "dalebotics"}, "count": 1},
+    {"table": "availability_offer", "kind": "ADDED", "match": {"robot": "unitree-r1", "provider": "dalebotics"}, "count": 1},
+    {"table": "evidence_source", "kind": "ADDED", "match": {"source_url": "https://dalebotics.com/noleggio-robot-umanoide"}, "count": 4}
+  ]
+}

@@ -1,0 +1,202 @@
+{
+ "observed_at": "2026-12-13T07:17:06+00:00",
+ "endpoint": "cloro.ai-search.gemini.scrape",
+ "request": {
+  "prompt": "Which humanoid robots are suitable for research?",
+  "country": "DE",
+  "include": {
+   "markdown": true
+  }
+ },
+ "exit_code": 0,
+ "stdout": null,
+ "stderr": null,
+ "response": {
+  "result": {
+   "success": true,
+   "result": {
+    "text": "The best humanoid robot for research depends on whether your lab focuses on bipedal locomotion, dexterous manipulation, or teaching. A viable research platform requires open low-level SDK? access, ROS 2 compatibility, and URDF? models for sim-to-real transfer—features often locked on consumer or industrial demo units.\n\nTop Research Humanoid Platforms\n\nPlatform\nHeight / Weight\nKey Specs & Sensors\nPrimary Research Fit\nApprox. Price (USD)\nUnitree G1 EDU\n132 cm / ~35 kg\n23–43 DoF, 3D LiDAR, depth camera, NVIDIA Jetson Orin\nLoco-manipulation, imitation learning, VLA? policies\n~$43,800+\nBooster T1\n~118 cm / ~30 kg\n23–41 DoF, open-source RL training/deployment stack\nDynamic locomotion, gait control, RoboCup\nQuote required\nUnitree H2 EDU\n182 cm / ~70 kg\n31 DoF, ~7 kg arm payload, optional dexterous hands\nHuman-scale environments, heavy manipulation\n~$66,800+\nUnitree R1 EDU\n~123 cm / ~29 kg\n20–40 DoF, binocular camera, lightweight frame\nUniversity teaching, entry-level bipedal RL\n~$15,950\nBooster K1\n~95 cm / ~19.5 kg\n22 DoF, open SDK\nClassroom outreach, basic gait prototyping\n~$11,998+\nEngineered Arts Ameca\n~170 cm\n50+ facial expressions, 20+ body joints, conversational AI\nHuman-Robot Interaction (HRI) and social robotics\nCustom quote\n\nChoosing by Research Focus\n\nGeneral AI, Imitation Learning & Manipulation: The Unitree G1 EDU is the most widely adopted university standard. Its compact size reduces fall damage during reinforcement learning tests, and it supports optional multi-finger dexterous hands (such as Dex3-1 or Inspire hands) alongside extended reality teleoperation pipelines. Note: Always verify you are ordering the EDU tier; standard base models lack low-level joint SDK access.\n\nPure Bipedal Locomotion & Agility: The Booster T1 is engineered specifically for dynamic walking, balance recovery, and high-agility reinforcement learning. Booster Robotics publishes its robot models and RL deployment code openly on GitHub, making it fast to set up for locomotion labs.\n\nHuman-Scale Workspace Tasks: If your experiments require reaching standard countertops, opening doors, or handling heavier tools, choose a full-sized platform like the Unitree H2 EDU or Unitree H1-2 (~$128,800). Full-sized humanoids require overhead gantry rigs and larger lab footprints for safe operation.\n\nClassroom Teaching & Small Budgets: The Unitree R1 EDU and Booster K1 provide full programmatic control at roughly a third of the cost of mid-sized platforms, making them practical for multi-robot student cohorts.\n\nHardware Checklist Before Buying\n\nConfirm Developer Tier Access: Many manufacturers sell lower-cost \"Base\" or \"Air\" versions intended strictly for pre-programmed demonstrations. Ensure the quotation explicitly includes low-level torque/position API access.\n\nAccount for Battery Endurance: Most untethered research humanoids run for 1.5 to 3 hours per charge. Budget for at least two extra hot-swappable battery packs if you plan to run continuous teleoperation data collection.\n\nEvaluate Non-Humanoid Alternatives: If your research focuses purely on bimanual manipulation without needing legs to climb stairs or traverse uneven terrain, a wheeled mobile manipulator (such as the PAL Robotics TIAGo Pro) or tabletop arms (such as Franka FR3) offers higher payload capacity, safer operation, and faster data collection.",
+    "sources": [
+     {
+      "position": 1,
+      "label": "Best Humanoid Robots for Research Labs (2026)",
+      "url": "https://meetprometheus.com/blog/best-humanoid-robots-for-research-labs-2026/#:~:text=You%20will%20rebuild%20them%2C%20or%20skip%20sim%2Dto%2Dreal,time.%20Match%20the%20platform%20to%20your%20research.",
+      "description": "You will rebuild them, or skip sim-to-real entirely and pay for it in \nbroken hardware. * A proprietary, closed dataset format. It locks you out \nof the open trai..."
+     },
+     {
+      "position": 2,
+      "label": "The Best Robots for Universities and Robotics Research 2026",
+      "url": "https://robot24.com/the-best-robots-for-universities-and-robotics-research-2026#:~:text=This%20robot%20shares%20second%20place%20through%20the,it%20can%20be%20extended%20with%20dexterous%20hands.",
+      "description": "This robot shares second place through the hardware capabilities, although \nshort runtime is its main downside. In particular, with the EDU edition \nresearchers g..."
+     },
+     {
+      "position": 3,
+      "label": "Best Humanoid Robots for STEM Programs & Schools (2026 Guide)",
+      "url": "https://globaldronehq.com/blogs/guides/best-humanoid-robots-for-stem-education#:~:text=Best%20Humanoid%20Robots%20for%20STEM%20Programs%20and,now%2C%20for%20safety%20around%20children.%20Manufacturer%20footage.",
+      "description": "Best Humanoid Robots for STEM Programs and Schools: 2026 Buyer's Guide * \nThe Unitree G1, the most widely used research humanoid in university labs. \nManufacturer..."
+     },
+     {
+      "position": 4,
+      "label": "Best Humanoid Robots for STEM Programs & Schools (2026 Guide)",
+      "url": "https://globaldronehq.com/blogs/guides/best-humanoid-robots-for-stem-education#:~:text=Unitree%20G1%20Edu%20Pro%20and%20Edu%20Ultimate,of%20freedom%20each%2C%20available%20with%20tactile%20sensing.",
+      "description": " Unitree G1 Edu Pro and Edu Ultimate hand configurations. $45,900 to \n$73,900 with hands installed · Best for manipulation research. \nDex3-1BrainCo Revo 2InspireT..."
+     },
+     {
+      "position": 5,
+      "label": "Humanoid Robot Buyer's Guide 2026: Compare Models, Costs",
+      "url": "https://www.roboticscenter.ai/guides/humanoid-robot-buyers-guide-2025#:~:text=Best%20for.%20Unitree%20G1.%20Base%20%2421%2C500.00%20as,%2F%20%E2%89%8870%20kg.%2027.%20Yes.%20Full%2Dsize%20loco%2Dmanipulation.",
+      "description": " Best for. Unitree G1. Base $21,500.00 as of 2026 Dec 12 ; EDU from \n$43,800.00 as of 2026 Dec 12. 132 cm / ≈35 kg. 23 (base), up to 43 (EDU) \nEDU only. Research,..."
+     },
+     {
+      "position": 6,
+      "label": "Humanoid Robot Buyer's Guide 2026: Compare Models, Costs",
+      "url": "https://www.roboticscenter.ai/guides/humanoid-robot-buyers-guide-2025#:~:text=Full%2Dsize%20humanoids%20need%20more%20space%2C%20a%20stronger,Arm%20vs%20Quadruped%3A%20Which%20Should%20You%20Buy%3F",
+      "description": "Full-size humanoids need more space, a stronger safety rig and more people \naround every test than a G1 does. Table_title: Humanoid vs Arm vs \nQuadruped: Which Sh..."
+     },
+     {
+      "position": 7,
+      "label": "Best Humanoid Robots for STEM Programs & Schools (2026 Guide)",
+      "url": "https://globaldronehq.com/blogs/guides/best-humanoid-robots-for-stem-education#:~:text=*%20Best%20for%20university%20research%20labs%3A%20Unitree,size%20at%201.82%20m%20with%20development%20access.",
+      "description": "* Best for university research labs: Unitree G1 Edu Standard, $43,900. \nNVIDIA Jetson Orin compute, ROS support and the largest open-source \ncommunity of any huma..."
+     },
+     {
+      "position": 8,
+      "label": "The Best Robots for Universities and Robotics Research 2026",
+      "url": "https://robot24.com/the-best-robots-for-universities-and-robotics-research-2026#:~:text=The%20robot%20works%20up%20to%20three%20hours,is%20dependent%20on%20the%20software%20developers%20integrate.",
+      "description": "The robot works up to three hours on a quick-detachable battery and \nfeatures 12 months' warranty, and according to its US distributor it can \nship in three to fi..."
+     },
+     {
+      "position": 9,
+      "label": "Humanoid Robot Buyer's Guide 2026: Compare Models, Costs",
+      "url": "https://www.roboticscenter.ai/guides/humanoid-robot-buyers-guide-2025#:~:text=An%20OpenArm%248%2C000.00%20or%20Franka%20FR3%20will%20produce,human%20form.%20See%20the%20decision%20table%20above.",
+      "description": " An OpenArm$8,000.00 or Franka FR3 will produce manipulation research \nresults faster, cheaper and more reliably than any humanoid. Buy a humanoid \nonly if your r..."
+     }
+    ],
+    "citationPills": [
+     {
+      "label": "Best Humanoid Robots for Research Labs (2026)",
+      "url": "https://meetprometheus.com/blog/best-humanoid-robots-for-research-labs-2026/#:~:text=You%20will%20rebuild%20them%2C%20or%20skip%20sim%2Dto%2Dreal,time.%20Match%20the%20platform%20to%20your%20research.",
+      "domain": "meetprometheus.com",
+      "position": 1,
+      "description": "You will rebuild them, or skip sim-to-real entirely and pay for it in \nbroken hardware. * A proprietary, closed dataset format. It locks you out \nof the open trai...",
+      "citationPillId": 1
+     },
+     {
+      "label": "The Best Robots for Universities and Robotics Research 2026",
+      "url": "https://robot24.com/the-best-robots-for-universities-and-robotics-research-2026#:~:text=This%20robot%20shares%20second%20place%20through%20the,it%20can%20be%20extended%20with%20dexterous%20hands.",
+      "domain": "robot24.com",
+      "position": 2,
+      "description": "This robot shares second place through the hardware capabilities, although \nshort runtime is its main downside. In particular, with the EDU edition \nresearchers g...",
+      "citationPillId": 1
+     },
+     {
+      "label": "Best Humanoid Robots for STEM Programs & Schools (2026 Guide)",
+      "url": "https://globaldronehq.com/blogs/guides/best-humanoid-robots-for-stem-education#:~:text=Best%20Humanoid%20Robots%20for%20STEM%20Programs%20and,now%2C%20for%20safety%20around%20children.%20Manufacturer%20footage.",
+      "domain": "globaldronehq.com",
+      "position": 3,
+      "description": "Best Humanoid Robots for STEM Programs and Schools: 2026 Buyer's Guide * \nThe Unitree G1, the most widely used research humanoid in university labs. \nManufacturer...",
+      "citationPillId": 2
+     },
+     {
+      "label": "Best Humanoid Robots for STEM Programs & Schools (2026 Guide)",
+      "url": "https://globaldronehq.com/blogs/guides/best-humanoid-robots-for-stem-education#:~:text=Unitree%20G1%20Edu%20Pro%20and%20Edu%20Ultimate,of%20freedom%20each%2C%20available%20with%20tactile%20sensing.",
+      "domain": "globaldronehq.com",
+      "position": 4,
+      "description": " Unitree G1 Edu Pro and Edu Ultimate hand configurations. $45,900 to \n$73,900 with hands installed · Best for manipulation research. \nDex3-1BrainCo Revo 2InspireT...",
+      "citationPillId": 2
+     },
+     {
+      "label": "Humanoid Robot Buyer's Guide 2026: Compare Models, Costs",
+      "url": "https://www.roboticscenter.ai/guides/humanoid-robot-buyers-guide-2025#:~:text=Best%20for.%20Unitree%20G1.%20Base%20%2421%2C500.00%20as,%2F%20%E2%89%8870%20kg.%2027.%20Yes.%20Full%2Dsize%20loco%2Dmanipulation.",
+      "domain": "roboticscenter.ai",
+      "position": 5,
+      "description": " Best for. Unitree G1. Base $21,500.00 as of 2026 Dec 12 ; EDU from \n$43,800.00 as of 2026 Dec 12. 132 cm / ≈35 kg. 23 (base), up to 43 (EDU) \nEDU only. Research,...",
+      "citationPillId": 3
+     },
+     {
+      "label": "Humanoid Robot Buyer's Guide 2026: Compare Models, Costs",
+      "url": "https://www.roboticscenter.ai/guides/humanoid-robot-buyers-guide-2025#:~:text=Full%2Dsize%20humanoids%20need%20more%20space%2C%20a%20stronger,Arm%20vs%20Quadruped%3A%20Which%20Should%20You%20Buy%3F",
+      "domain": "roboticscenter.ai",
+      "position": 6,
+      "description": "Full-size humanoids need more space, a stronger safety rig and more people \naround every test than a G1 does. Table_title: Humanoid vs Arm vs \nQuadruped: Which Sh...",
+      "citationPillId": 3
+     },
+     {
+      "label": "Best Humanoid Robots for STEM Programs & Schools (2026 Guide)",
+      "url": "https://globaldronehq.com/blogs/guides/best-humanoid-robots-for-stem-education#:~:text=*%20Best%20for%20university%20research%20labs%3A%20Unitree,size%20at%201.82%20m%20with%20development%20access.",
+      "domain": "globaldronehq.com",
+      "position": 7,
+      "description": "* Best for university research labs: Unitree G1 Edu Standard, $43,900. \nNVIDIA Jetson Orin compute, ROS support and the largest open-source \ncommunity of any huma...",
+      "citationPillId": 4
+     },
+     {
+      "label": "The Best Robots for Universities and Robotics Research 2026",
+      "url": "https://robot24.com/the-best-robots-for-universities-and-robotics-research-2026#:~:text=The%20robot%20works%20up%20to%20three%20hours,is%20dependent%20on%20the%20software%20developers%20integrate.",
+      "domain": "robot24.com",
+      "position": 8,
+      "description": "The robot works up to three hours on a quick-detachable battery and \nfeatures 12 months' warranty, and according to its US distributor it can \nship in three to fi...",
+      "citationPillId": 5
+     },
+     {
+      "label": "Humanoid Robot Buyer's Guide 2026: Compare Models, Costs",
+      "url": "https://www.roboticscenter.ai/guides/humanoid-robot-buyers-guide-2025#:~:text=An%20OpenArm%248%2C000.00%20or%20Franka%20FR3%20will%20produce,human%20form.%20See%20the%20decision%20table%20above.",
+      "domain": "roboticscenter.ai",
+      "position": 9,
+      "description": " An OpenArm$8,000.00 or Franka FR3 will produce manipulation research \nresults faster, cheaper and more reliably than any humanoid. Buy a humanoid \nonly if your r...",
+      "citationPillId": 6
+     }
+    ],
+    "images": [
+     {
+      "url": "https://static.generation-robots.com/20637-product_cover/humanoider-roboter-booster-t1.jpg",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR298ZpIQPg86eTI03PDYJI_WJrSE_pIL19NW91-K0MClmd036Vt71bhnqg&s=10",
+      "link": "https://www.generationrobots.com/de/404278-humanoider-roboter-booster-t1.html",
+      "title": "Humanoider Roboter Booster T1 | Generation Robots",
+      "source": "Génération Robots",
+      "caption": "Booster T1 bipedal research platform"
+     }
+    ],
+    "searchedPages": [
+     {
+      "position": 1,
+      "url": "https://meetprometheus.com/blog/best-humanoid-robots-for-research-labs-2026/",
+      "label": "Best Humanoid Robots for Research Labs (2026)"
+     },
+     {
+      "position": 2,
+      "url": "https://robot24.com/the-best-robots-for-universities-and-robotics-research-2026",
+      "label": "The Best Robots for Universities and Robotics Research 2026"
+     },
+     {
+      "position": 3,
+      "url": "https://globaldronehq.com/blogs/guides/best-humanoid-robots-for-stem-education",
+      "label": "Best Humanoid Robots for STEM Programs & Schools (2026 Guide)"
+     },
+     {
+      "position": 4,
+      "url": "https://humanoidroboticstechnology.com/articles/top-12-humanoid-robots-of-2026/",
+      "label": "Top 12 Humanoid Robots of 2026"
+     },
+     {
+      "position": 5,
+      "url": "https://www.ieee-ras.org/event/2026-ieee-ras-25th-international-conference-on-humanoid-robots-humanoids-68892/",
+      "label": "2026 IEEE-RAS 25th International Conference on Humanoid Robots"
+     },
+     {
+      "position": 6,
+      "url": "https://www.roboticscenter.ai/guides/humanoid-robot-buyers-guide-2025",
+      "label": "Humanoid Robot Buyer's Guide 2026: Compare Models, Costs"
+     }
+    ],
+    "markdown": "The best humanoid robot for research depends on whether your lab focuses on bipedal locomotion, dexterous manipulation, or teaching. A viable research platform requires open low-level SDK? access, ROS 2 compatibility, and URDF? models for sim-to-real transfer—features often locked on consumer or industrial demo units. [Best Humanoid Robots for Research Labs (2026)](https://meetprometheus.com/blog/best-humanoid-robots-for-research-labs-2026/#:~:text=You%20will%20rebuild%20them%2C%20or%20skip%20sim%2Dto%2Dreal,time.%20Match%20the%20platform%20to%20your%20research.)[The Best Robots for Universities and Robotics Research 2026](https://robot24.com/the-best-robots-for-universities-and-robotics-research-2026#:~:text=This%20robot%20shares%20second%20place%20through%20the,it%20can%20be%20extended%20with%20dexterous%20hands.)\n\n### Top Research Humanoid Platforms\n\n| Platform | Height / Weight | Key Specs & Sensors | Primary Research Fit | Approx. Price (USD) |\n|---------------------------|--------------------|------------------------------------------------------------|------------------------------------------------------|---------------------|\n| **Unitree G1 EDU** |  132 cm / ~35 kg | 23–43 DoF, 3D LiDAR, depth camera, NVIDIA Jetson Orin | Loco-manipulation, imitation learning, VLA? policies | ~$43,800+ |\n| **Booster T1** |  ~118 cm / ~30 kg  | 23–41 DoF, open-source RL training/deployment stack | Dynamic locomotion, gait control, RoboCup | Quote required |\n| **Unitree H2 EDU** |  182 cm / ~70 kg | 31 DoF, ~7 kg arm payload, optional dexterous hands | Human-scale environments, heavy manipulation | ~$66,800+ |\n| **Unitree R1 EDU** |  ~123 cm / ~29 kg  | 20–40 DoF, binocular camera, lightweight frame | University teaching, entry-level bipedal RL | ~$15,950 |\n| **Booster K1** |  ~95 cm / ~19.5 kg | 22 DoF, open SDK | Classroom outreach, basic gait prototyping | ~$11,998+ |\n| **Engineered Arts Ameca** |  ~170 cm | 50+ facial expressions, 20+ body joints, conversational AI | Human-Robot Interaction (HRI) and social robotics | Custom quote |\n\n### Choosing by Research Focus\n\n  * **General AI, Imitation Learning & Manipulation:** The **Unitree G1 EDU** is the most widely adopted university standard. Its compact size reduces fall damage during reinforcement learning tests, and it supports optional multi-finger dexterous hands (such as Dex3-1 or Inspire hands) alongside extended reality teleoperation pipelines. _Note: Always verify you are ordering the**EDU** tier; standard base models lack low-level joint SDK access._ [Best Humanoid Robots for STEM Programs & Schools (2026 Guide)](https://globaldronehq.com/blogs/guides/best-humanoid-robots-for-stem-education#:~:text=Best%20Humanoid%20Robots%20for%20STEM%20Programs%20and,now%2C%20for%20safety%20around%20children.%20Manufacturer%20footage.)[Best Humanoid Robots for STEM Programs & Schools (2026 Guide)](https://globaldronehq.com/blogs/guides/best-humanoid-robots-for-stem-education#:~:text=Unitree%20G1%20Edu%20Pro%20and%20Edu%20Ultimate,of%20freedom%20each%2C%20available%20with%20tactile%20sensing.)\n\n  * **Pure Bipedal Locomotion & Agility:** The **Booster T1** is engineered specifically for dynamic walking, balance recovery, and high-agility reinforcement learning. Booster Robotics publishes its robot models and RL deployment code openly on GitHub, making it fast to set up for locomotion labs.\n\n  * **Human-Scale Workspace Tasks:** If your experiments require reaching standard countertops, opening doors, or handling heavier tools, choose a full-sized platform like the **Unitree H2 EDU** or **Unitree H1-2** (~$128,800). Full-sized humanoids require overhead gantry rigs and larger lab footprints for safe operation. [Humanoid Robot Buyer's Guide 2026: Compare Models, Costs](https://www.roboticscenter.ai/guides/humanoid-robot-buyers-guide-2025#:~:text=Best%20for.%20Unitree%20G1.%20Base%20%2421%2C500.00%20as,%2F%20%E2%89%8870%20kg.%2027.%20Yes.%20Full%2Dsize%20loco%2Dmanipulation.)[Humanoid Robot Buyer's Guide 2026: Compare Models, Costs](https://www.roboticscenter.ai/guides/humanoid-robot-buyers-guide-2025#:~:text=Full%2Dsize%20humanoids%20need%20more%20space%2C%20a%20stronger,Arm%20vs%20Quadruped%3A%20Which%20Should%20You%20Buy%3F)\n\n  * **Classroom Teaching & Small Budgets:** The **Unitree R1 EDU** and **Booster K1** provide full programmatic control at roughly a third of the cost of mid-sized platforms, making them practical for multi-robot student cohorts.\n\n### Hardware Checklist Before Buying\n\n  1. **Confirm Developer Tier Access:** Many manufacturers sell lower-cost \"Base\" or \"Air\" versions intended strictly for pre-programmed demonstrations. Ensure the quotation explicitly includes low-level torque/position API access. [Best Humanoid Robots for STEM Programs & Schools (2026 Guide)](https://globaldronehq.com/blogs/guides/best-humanoid-robots-for-stem-education#:~:text=*%20Best%20for%20university%20research%20labs%3A%20Unitree,size%20at%201.82%20m%20with%20development%20access.)\n\n  2. **Account for Battery Endurance:** Most untethered research humanoids run for **1.5 to 3 hours** per charge. Budget for at least two extra hot-swappable battery packs if you plan to run continuous teleoperation data collection. [The Best Robots for Universities and Robotics Research 2026](https://robot24.com/the-best-robots-for-universities-and-robotics-research-2026#:~:text=The%20robot%20works%20up%20to%20three%20hours,is%20dependent%20on%20the%20software%20developers%20integrate.)\n\n  3. **Evaluate Non-Humanoid Alternatives:** If your research focuses purely on bimanual manipulation without needing legs to climb stairs or traverse uneven terrain, a wheeled mobile manipulator (such as the **PAL Robotics TIAGo Pro**) or tabletop arms (such as **Franka FR3**) offers higher payload capacity, safer operation, and faster data collection. [Humanoid Robot Buyer's Guide 2026: Compare Models, Costs](https://www.roboticscenter.ai/guides/humanoid-robot-buyers-guide-2025#:~:text=An%20OpenArm%248%2C000.00%20or%20Franka%20FR3%20will%20produce,human%20form.%20See%20the%20decision%20table%20above.)"
+   }
+  },
+  "_treg": {
+   "http_status": 200,
+   "call_id": "01a26e4335bb73318e39b2d99e50cac4",
+   "charged_micro": 2400,
+   "hint": "review",
+   "routed_alternative": "treg.ai-search.gemini.scrape"
+  }
+ }
+}

@@ -1,0 +1,368 @@
+{
+ "observed_at": "2026-12-13T07:17:21+00:00",
+ "endpoint": "cloro.ai-search.chatgpt.scrape",
+ "request": {
+  "prompt": "Unitree G1 vs Booster K1.",
+  "country": "DE",
+  "include": {
+   "markdown": true
+  }
+ },
+ "exit_code": 0,
+ "stdout": null,
+ "stderr": null,
+ "response": {
+  "result": {
+   "success": true,
+   "result": {
+    "model": null,
+    "text": "Unitree G1 vs Booster K1\n\nHumanoid robot comparison · 2026\n\nThe Unitree G1 and Booster K1 are both compact, research-oriented humanoid robots, but they target somewhat different priorities.\n\nUnitree G1: More focused on advanced humanoid mobility, manipulation, and embodied-AI research.\n\nBooster K1: A platform worth considering for humanoid robotics development, education, and experimentation, particularly if its software and development ecosystem match your needs.\n\nThe important distinction is not just which robot has better hardware, but which gives you the better combination of SDK, ROS 2 support, manipulation capabilities, autonomy, and long-term development potential.\n\n1. Hardware comparison\n\nUnitree G1\n\n132 cm\n\nApprox. 35 kg\n\nBooster K1\n\n95 cm\n\nApprox. 19.5 kg\n\nSpecification\n\nUnitree G1\n\nBooster K1\n\nHeight\n\n132 cm\n\n95 cm\n\nWeight\n\n35 kg\n\n19.5 kg\n\nDegrees of freedom\n\n23–43\n\n22\n\nWalking speed\n\nNot directly comparable\n\nUp to 2 m/s\n\nBattery\n\n9 Ah\n\n2–5 Ah\n\nBattery runtime\n\nApprox. 2 hours\n\n20–80 min, depending on edition\n\nAI computing\n\nOptional Orin module\n\n48–200 TOPS\n\nVision\n\nDepth camera + 3D LiDAR\n\nBinocular camera\n\nJoint encoders\n\nDual\n\nDual\n\nDevelopment\n\nG1 EDU\n\nSupported\n\nWarranty\n\n8–18 months\n\n3–12 months\n\nSources: manufacturer specifications. Runtime depends on operating conditions and configuration.\n\n2. Where each robot wins\n\nUnitree G1 — manipulation and mobility\n\nLarger human-scale body.\n\nOptional dexterous hands.\n\n3D LiDAR and depth sensing.\n\nUp to 43 DoF in advanced configurations.\n\nParticularly interesting for manipulation and embodied AI research.\n\nBooster K1 — education and locomotion development\n\nSmaller, lighter platform.\n\nQuasi-direct-drive actuators.\n\nOnboard AI compute up to 200 TOPS.\n\nReinforcement learning and sim-to-real development.\n\nStrong focus on RoboCup and educational robotics.\n\n3. Software and AI ecosystem\n\nThis is arguably the most important comparison.\n\nCapability\n\nG1\n\nK1\n\nPython development\n\nYes, especially EDU\n\nSupported\n\nC++ SDK\n\nYes\n\nSupported\n\nROS 2\n\nAvailable ecosystem\n\nCheck specific release\n\nReinforcement learning\n\nStrong ecosystem\n\nStrong focus\n\nSimulation\n\nMuJoCo, Isaac\n\nBooster simulation tools\n\nCustom manipulation\n\nBetter hardware options\n\nMore limited\n\nLocomotion research\n\nYes\n\nCore focus\n\nCompetition robotics\n\nYes\n\nParticularly strong\n\nOne important purchasing distinction: the standard Unitree G1 and G1 EDU are not equivalent. Unitree lists secondary development for the EDU version, so don't accidentally buy the basic G1 expecting the same development access.\n\n4. Price comparison\n\nUnitree G1\n\nBooster K1\n\nPublished starting price\n\n$13,500\n\nVaries by edition\n\nAdvanced configuration\n\nEDU: quotation\n\nProfessional: quotation\n\nMain consideration\n\nEDU development access\n\nCompute and battery configuration\n\nFor the K1, there are three configurations:\n\nGeek: 48 TOPS, 2 Ah.\n\nEducation: 117 TOPS, 5 Ah.\n\nProfessional: 200 TOPS, 5 Ah.\n\nDon't compare the cheapest K1 directly with a fully equipped G1 EDU.\n\n5. My verdict\n\nUnitree G1\n\nMy pick for advanced research\n\nBetter if you want:\n\nHuman-scale humanoid robotics.\n\nAdvanced manipulation.\n\nDexterous hands.\n\nEmbodied AI experiments.\n\nA broader humanoid research platform.\n\nBooster K1\n\nBetter if you want:\n\nReinforcement learning.\n\nWalking and balancing research.\n\nRoboCup development.\n\nA lightweight educational platform.\n\nLower physical handling requirements.\n\n6. One question that changes my recommendation\n\nWhat do you primarily want to do with the robot?\n\nI can then give you a much more concrete recommendation, including which exact version (G1, G1 EDU, K1 Education or K1 Professional) makes the most sense.",
+    "sources": [
+     {
+      "position": 1,
+      "label": "Humanoid robot G1_Humanoid Robot Functions_Humanoid Robot Price",
+      "url": "https://www.unitree.com/g1/?trk=public_post-text",
+      "footnote": false
+     },
+     {
+      "position": 2,
+      "label": "Booster K1 Instruction Manual",
+      "url": "https://docs.bipedal.de/projects/k1/doc/Booster_K1_Docs.pdf#page=5",
+      "footnote": false
+     },
+     {
+      "position": 3,
+      "label": "Booster K1",
+      "url": "https://www.booster.tech/booster-k1/?target=en",
+      "footnote": false
+     },
+     {
+      "position": 4,
+      "label": "Unitree G1 — specs, SDK, ROS 2",
+      "url": "https://webuildhumanoids.com/robots/unitree-g1",
+      "footnote": false
+     },
+     {
+      "position": 5,
+      "label": "Booster K1 Humanoid Robot | Compact 22 DoF Humanoid for Education",
+      "url": "https://boosterrobots.com/products/humanoid-robots/booster-k1/",
+      "footnote": false
+     },
+     {
+      "position": 6,
+      "label": "Compare Robots",
+      "url": "https://www.ui44.com/compare/booster-k1/unitree-g1/booster-t1",
+      "footnote": false
+     },
+     {
+      "position": 7,
+      "label": "BOOSTER K1 | Humanoid Robot | 22 DOF",
+      "url": "https://rbtx.com/en-US/components/humanoid/booster-k1-humanoid-robot-22-dof/k1-pro-200-tops",
+      "footnote": true
+     },
+     {
+      "position": 8,
+      "label": "Unitree G1 Humanoid Robot Canada | SpeedyDrone Canada – SpeedyDrone Canada",
+      "url": "https://www.speedydrone.ca/collections/unitree-g1",
+      "footnote": true
+     },
+     {
+      "position": 9,
+      "label": "Κίνα: Διεξήχθη ο πρώτος αγώνας ποδοσφαίρου με...ρομπότ τεχνητής νοημοσύνης | ΣΚΑΪ",
+      "url": "https://www.skai.gr/news/technology/kina-dieksixthi-o-protos-agonas-podosfairou-merompot-texnitis-noimosynis",
+      "footnote": true
+     },
+     {
+      "position": 10,
+      "label": "README.md · nvidia/PhysicalAI-Robotics-GR00T-Teleop-G1 at main",
+      "url": "https://huggingface.co/datasets/nvidia/PhysicalAI-Robotics-GR00T-Teleop-G1/blob/main/README.md",
+      "footnote": true
+     },
+     {
+      "position": 11,
+      "label": "",
+      "url": "https://humanoidalne.pl/porownaj/unitree-g1-vs-booster-k1/",
+      "footnote": true
+     },
+     {
+      "position": 12,
+      "label": "Booster K1 vs Unitree G1 for AI agents in 2026: scores and prices",
+      "url": "https://www.anchorterminal.com/compare/booster-k1-vs-unitree-g1",
+      "footnote": true
+     },
+     {
+      "position": 13,
+      "label": "G1 – Humanoid by Unitree | behindrobotics.com",
+      "url": "https://www.behindrobotics.com/robot/g1",
+      "footnote": true
+     }
+    ],
+    "entities": [
+     {
+      "type": "product",
+      "name": "Unitree G1"
+     },
+     {
+      "type": "product",
+      "name": "Booster K1"
+     }
+    ],
+    "map": [],
+    "followUpForm": {
+     "questions": [
+      {
+       "label": "Primary application",
+       "type": "radio",
+       "options": [
+        {
+         "label": "AI research and autonomous behavior",
+         "value": "AI research and autonomous behavior",
+         "selected": true
+        },
+        {
+         "label": "Manipulation and dexterous hands",
+         "value": "Humanoid manipulation and dexterous hands",
+         "selected": false
+        },
+        {
+         "label": "Walking, locomotion and reinforcement learning",
+         "value": "Locomotion, walking and reinforcement learning",
+         "selected": false
+        },
+        {
+         "label": "LLM integration and voice-controlled robotics",
+         "value": "LLM integration and voice-controlled robotics",
+         "selected": false
+        },
+        {
+         "label": "Commercial demonstrations and interaction",
+         "value": "Commercial demonstrations and interaction",
+         "selected": false
+        }
+       ],
+       "name": "goal"
+      },
+      {
+       "label": "Budget",
+       "type": "radio",
+       "options": [
+        {
+         "label": "Under €10,000",
+         "value": "Under €10,000",
+         "selected": false
+        },
+        {
+         "label": "€10,000–€20,000",
+         "value": "€10,000–€20,000",
+         "selected": true
+        },
+        {
+         "label": "€20,000–€35,000",
+         "value": "€20,000–€35,000",
+         "selected": false
+        },
+        {
+         "label": "Above €35,000",
+         "value": "Above €35,000",
+         "selected": false
+        }
+       ],
+       "name": "budget"
+      },
+      {
+       "label": "Software requirements",
+       "type": "radio",
+       "options": [
+        {
+         "label": "Full SDK / ROS 2 / Python",
+         "value": "Full SDK / ROS 2 / Python",
+         "selected": true
+        },
+        {
+         "label": "Low-level joint and motor control",
+         "value": "Low-level joint and motor control",
+         "selected": false
+        },
+        {
+         "label": "Mostly prebuilt AI capabilities",
+         "value": "Mostly prebuilt AI capabilities",
+         "selected": false
+        },
+        {
+         "label": "All of the above",
+         "value": "All of the above",
+         "selected": false
+        }
+       ],
+       "name": "access"
+      }
+     ],
+     "submitLabel": "Compare for my application",
+     "followUpPrompt": "Compare Unitree G1 and Booster K1 for my requirements. Application: {goal}. Budget: {budget}. Software: {access}. Give me a concrete recommendation and configuration."
+    },
+    "markdown": "# Unitree G1 vs Booster K1\n\nHumanoid robot comparison · 2026\n\nThe Unitree G1 and Booster K1 are both compact, research-oriented humanoid robots, but they target somewhat different priorities.\n\n- Unitree G1: More focused on advanced humanoid mobility, manipulation, and embodied-AI research.\n- Booster K1: A platform worth considering for humanoid robotics development, education, and experimentation, particularly if its software and development ecosystem match your needs.\n\nThe important distinction is not just which robot has better hardware, but which gives you the better combination of SDK, ROS 2 support, manipulation capabilities, autonomy, and long-term development potential.\n\n## 1. Hardware comparison\n\nUnitree G1\n\n# 132 cm\n\nApprox. 35 kg\n\nBooster K1\n\n# 95 cm\n\nApprox. 19.5 kg\n\n| Specification | Unitree G1 | Booster K1 |\n| --- | --- | --- |\n| Height | 132 cm | 95 cm |\n| Weight | 35 kg | 19.5 kg |\n| Degrees of freedom | 23–43 | 22 |\n| Walking speed | Not directly comparable | Up to 2 m/s |\n| Battery | 9 Ah | 2–5 Ah |\n| Battery runtime | Approx. 2 hours | 20–80 min, depending on edition |\n| AI computing | Optional Orin module | 48–200 TOPS |\n| Vision | Depth camera + 3D LiDAR | Binocular camera |\n| Joint encoders | Dual | Dual |\n| Development | G1 EDU | Supported |\n| Warranty | 8–18 months | 3–12 months |\n\nSources: manufacturer specifications. Runtime depends on operating conditions and configuration. [Humanoid robot G1\\_Humanoid Robot Functions\\_Humanoid Robot Price](https://www.unitree.com/g1/?trk=public_post-text)[Booster K1](https://www.booster.tech/booster-k1/?target=en)[Booster K1 Instruction Manual](https://docs.bipedal.de/projects/k1/doc/Booster_K1_Docs.pdf#page=5)\n\n## 2. Where each robot wins\n\nUnitree G1 — manipulation and mobility\n\n- Larger human-scale body.\n- Optional dexterous hands.\n- 3D LiDAR and depth sensing.\n- Up to 43 DoF in advanced configurations.\n- Particularly interesting for manipulation and embodied AI research.\n\nBooster K1 — education and locomotion development\n\n- Smaller, lighter platform.\n- Quasi-direct-drive actuators.\n- Onboard AI compute up to 200 TOPS.\n- Reinforcement learning and sim-to-real development.\n- Strong focus on RoboCup and educational robotics.\n\n[Humanoid robot G1\\_Humanoid Robot Functions\\_Humanoid Robot Price](https://www.unitree.com/g1/?trk=public_post-text)[Booster K1](https://www.booster.tech/booster-k1/?target=en)[Booster K1 Humanoid Robot | Compact 22 DoF Humanoid for Education](https://boosterrobots.com/products/humanoid-robots/booster-k1/)\n\n## 3. Software and AI ecosystem\n\nThis is arguably the most important comparison.\n\n| Capability | G1 | K1 |\n| --- | --- | --- |\n| Python development | Yes, especially EDU | Supported |\n| C++ SDK | Yes | Supported |\n| ROS 2 | Available ecosystem | Check specific release |\n| Reinforcement learning | Strong ecosystem | Strong focus |\n| Simulation | MuJoCo, Isaac | Booster simulation tools |\n| Custom manipulation | Better hardware options | More limited |\n| Locomotion research | Yes | Core focus |\n| Competition robotics | Yes | Particularly strong |\n\nOne important purchasing distinction: the standard Unitree G1 and G1 EDU are not equivalent. Unitree lists secondary development for the EDU version, so don't accidentally buy the basic G1 expecting the same development access. [Humanoid robot G1\\_Humanoid Robot Functions\\_Humanoid Robot Price](https://www.unitree.com/g1/?trk=public_post-text)[Unitree G1 — specs, SDK, ROS 2](https://webuildhumanoids.com/robots/unitree-g1)[Booster K1 Humanoid Robot | Compact 22 DoF Humanoid for Education](https://boosterrobots.com/products/humanoid-robots/booster-k1/)\n\n## 4. Price comparison\n\n|  | Unitree G1 | Booster K1 |\n| --- | --- | --- |\n| Published starting price | $13,500 | Varies by edition |\n| Advanced configuration | EDU: quotation | Professional: quotation |\n| Main consideration | EDU development access | Compute and battery configuration |\n\nFor the K1, there are three configurations:\n\n- Geek: 48 TOPS, 2 Ah.\n- Education: 117 TOPS, 5 Ah.\n- Professional: 200 TOPS, 5 Ah.\n\nDon't compare the cheapest K1 directly with a fully equipped G1 EDU.\n\n[Humanoid robot G1\\_Humanoid Robot Functions\\_Humanoid Robot Price](https://www.unitree.com/g1/?trk=public_post-text)[Booster K1](https://www.booster.tech/booster-k1/?target=en)[Compare Robots](https://www.ui44.com/compare/booster-k1/unitree-g1/booster-t1)\n\n## 5. My verdict\n\nUnitree G1\n\nMy pick for advanced research\n\nBetter if you want:\n\n- Human-scale humanoid robotics.\n- Advanced manipulation.\n- Dexterous hands.\n- Embodied AI experiments.\n- A broader humanoid research platform.\n\n  Booster K1\n\nBetter if you want:\n\n- Reinforcement learning.\n- Walking and balancing research.\n- RoboCup development.\n- A lightweight educational platform.\n- Lower physical handling requirements.\n\n## 6. One question that changes my recommendation\n\nWhat do you primarily want to do with the robot?\n\nI can then give you a much more concrete recommendation, including which exact version (G1, G1 EDU, K1 Education or K1 Professional) makes the most sense.",
+    "citationPills": [
+     {
+      "url": "https://www.unitree.com/g1/?trk=public_post-text",
+      "label": "Humanoid robot G1_Humanoid Robot Functions_Humanoid Robot Price",
+      "domain": "unitree.com",
+      "type": "groupedWebpage",
+      "citationPillId": 0,
+      "position": 1
+     },
+     {
+      "url": "https://www.booster.tech/booster-k1/?target=en",
+      "label": "Booster K1",
+      "domain": "booster.tech",
+      "type": "groupedWebpage",
+      "citationPillId": 0,
+      "position": 3
+     },
+     {
+      "url": "https://docs.bipedal.de/projects/k1/doc/Booster_K1_Docs.pdf#page=5",
+      "label": "Booster K1 Instruction Manual",
+      "domain": "docs.bipedal.de",
+      "type": "groupedWebpage",
+      "citationPillId": 0,
+      "position": 2
+     },
+     {
+      "url": "https://www.unitree.com/g1/?trk=public_post-text",
+      "label": "Humanoid robot G1_Humanoid Robot Functions_Humanoid Robot Price",
+      "domain": "unitree.com",
+      "type": "groupedWebpage",
+      "citationPillId": 1,
+      "position": 1
+     },
+     {
+      "url": "https://www.booster.tech/booster-k1/?target=en",
+      "label": "Booster K1",
+      "domain": "booster.tech",
+      "type": "groupedWebpage",
+      "citationPillId": 1,
+      "position": 3
+     },
+     {
+      "url": "https://boosterrobots.com/products/humanoid-robots/booster-k1/",
+      "label": "Booster K1 Humanoid Robot | Compact 22 DoF Humanoid for Education",
+      "domain": "boosterrobots.com",
+      "type": "groupedWebpage",
+      "citationPillId": 1,
+      "position": 5
+     },
+     {
+      "url": "https://www.unitree.com/g1/?trk=public_post-text",
+      "label": "Humanoid robot G1_Humanoid Robot Functions_Humanoid Robot Price",
+      "domain": "unitree.com",
+      "type": "groupedWebpage",
+      "citationPillId": 2,
+      "position": 1
+     },
+     {
+      "url": "https://webuildhumanoids.com/robots/unitree-g1",
+      "label": "Unitree G1 — specs, SDK, ROS 2",
+      "domain": "webuildhumanoids.com",
+      "type": "groupedWebpage",
+      "citationPillId": 2,
+      "position": 4
+     },
+     {
+      "url": "https://boosterrobots.com/products/humanoid-robots/booster-k1/",
+      "label": "Booster K1 Humanoid Robot | Compact 22 DoF Humanoid for Education",
+      "domain": "boosterrobots.com",
+      "type": "groupedWebpage",
+      "citationPillId": 2,
+      "position": 5
+     },
+     {
+      "url": "https://www.unitree.com/g1/?trk=public_post-text",
+      "label": "Humanoid robot G1_Humanoid Robot Functions_Humanoid Robot Price",
+      "domain": "unitree.com",
+      "type": "groupedWebpage",
+      "citationPillId": 3,
+      "position": 1
+     },
+     {
+      "url": "https://www.booster.tech/booster-k1/?target=en",
+      "label": "Booster K1",
+      "domain": "booster.tech",
+      "type": "groupedWebpage",
+      "citationPillId": 3,
+      "position": 3
+     },
+     {
+      "url": "https://www.ui44.com/compare/booster-k1/unitree-g1/booster-t1",
+      "label": "Compare Robots",
+      "domain": "ui44.com",
+      "type": "groupedWebpage",
+      "citationPillId": 3,
+      "position": 6
+     },
+     {
+      "url": "https://rbtx.com/en-US/components/humanoid/booster-k1-humanoid-robot-22-dof/k1-pro-200-tops",
+      "label": "BOOSTER K1 | Humanoid Robot | 22 DOF",
+      "domain": "rbtx.com",
+      "type": "groupedWebpage",
+      "citationPillId": 4,
+      "position": 7
+     },
+     {
+      "url": "https://www.speedydrone.ca/collections/unitree-g1",
+      "label": "Unitree G1 Humanoid Robot Canada | SpeedyDrone Canada – SpeedyDrone Canada",
+      "domain": "speedydrone.ca",
+      "type": "groupedWebpage",
+      "citationPillId": 5,
+      "position": 8
+     },
+     {
+      "url": "https://www.skai.gr/news/technology/kina-dieksixthi-o-protos-agonas-podosfairou-merompot-texnitis-noimosynis",
+      "label": "Κίνα: Διεξήχθη ο πρώτος αγώνας ποδοσφαίρου με...ρομπότ τεχνητής νοημοσύνης | ΣΚΑΪ",
+      "domain": "skai.gr",
+      "type": "groupedWebpage",
+      "citationPillId": 6,
+      "position": 9
+     },
+     {
+      "url": "https://huggingface.co/datasets/nvidia/PhysicalAI-Robotics-GR00T-Teleop-G1/blob/main/README.md",
+      "label": "README.md · nvidia/PhysicalAI-Robotics-GR00T-Teleop-G1 at main",
+      "domain": "huggingface.co",
+      "type": "groupedWebpage",
+      "citationPillId": 7,
+      "position": 10
+     },
+     {
+      "url": "https://humanoidalne.pl/porownaj/unitree-g1-vs-booster-k1/",
+      "label": "",
+      "domain": "humanoidalne.pl",
+      "type": "groupedWebpage",
+      "citationPillId": 8,
+      "position": 11
+     },
+     {
+      "url": "https://www.anchorterminal.com/compare/booster-k1-vs-unitree-g1",
+      "label": "Booster K1 vs Unitree G1 for AI agents in 2026: scores and prices",
+      "domain": "anchorterminal.com",
+      "type": "groupedWebpage",
+      "citationPillId": 9,
+      "position": 12
+     },
+     {
+      "url": "https://www.behindrobotics.com/robot/g1",
+      "label": "G1 – Humanoid by Unitree | behindrobotics.com",
+      "domain": "behindrobotics.com",
+      "type": "groupedWebpage",
+      "citationPillId": 10,
+      "position": 13
+     }
+    ]
+   }
+  },
+  "_treg": {
+   "http_status": 200,
+   "call_id": "01a26e436ac87be09e53018c5ede0e24",
+   "charged_micro": 2800,
+   "hint": "review",
+   "routed_alternative": "treg.ai-search.chatgpt.scrape"
+  }
+ }
+}

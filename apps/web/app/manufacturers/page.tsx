@@ -10,6 +10,8 @@ import { SystemHeader } from "@/components/SystemHeader";
 import { SystemLabel } from "@/components/SystemLabel";
 import { buildCollectionJsonLd } from "@/lib/jsonld";
 import { absoluteUrl } from "@/lib/site";
+import { ContextLinks } from "@/components/ContextLinks";
+import { AVAILABILITY_PATH, contextualLinks } from "@/lib/seo-context";
 
 export const dynamic = "force-dynamic";
 
@@ -43,6 +45,9 @@ export default async function ManufacturersPage() {
           <div>
             <SectionIndex>MANUFACTURERS — WHO BUILDS THEM</SectionIndex>
             <h1>Manufacturers</h1>
+            <ContextLinks
+              links={contextualLinks("/manufacturers", new Set(["/manufacturers", AVAILABILITY_PATH]), undefined, undefined, "intro")}
+            />
           </div>
           <span className="meta">{page.total} TRACKED</span>
         </div>

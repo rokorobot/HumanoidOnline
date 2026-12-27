@@ -57,9 +57,26 @@ export function alternativesFor<T extends Candidate>(robot: Candidate, all: T[],
     .map((x) => x.o);
 }
 
+// SEO-05: a bounded list of explicitly reviewed pairs that the similarity ranking does
+// not select but buyers already reach (exact editions confirmed: Unitree G1 Basic and the
+// electric Atlas). Each joins the curated set only while BOTH robots are published, so an
+// unpublished model never gains a sitemap URL. Not a change to alternativesFor or ranking.
+export const EXPLICIT_PAIRS: readonly (readonly [string, string])[] = [
+  ["boston-dynamics-atlas-electric", "unitree-g1"],
+];
+
+/** True when both slugs of a pair path are in the published catalogue. */
+export function pairPublished(path: string, publishedSlugs: ReadonlySet<string>): boolean {
+  if (!path.startsWith("/compare/")) return false;
+  const pair = parsePair(path.slice("/compare/".length));
+  return !!pair && pairPath(...pair) === path && pair.every((s) => publishedSlugs.has(s));
+}
+
 /** Every curated pair path across the catalogue, de-duplicated and sorted (sitemap order). */
 export function curatedPairPaths(all: Candidate[]): string[] {
   const paths = new Set<string>();
   for (const r of all) for (const o of alternativesFor(r, all)) paths.add(pairPath(r.slug, o.slug));
+  const slugs = new Set(all.map((r) => r.slug));
+  for (const [a, b] of EXPLICIT_PAIRS) if (slugs.has(a) && slugs.has(b)) paths.add(pairPath(a, b));
   return [...paths].sort();
 }

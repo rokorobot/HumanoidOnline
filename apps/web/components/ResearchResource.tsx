@@ -12,12 +12,15 @@
 // FAQ, citation. "What changed" is omitted: no reproducible delta exists yet.
 import Link from "next/link";
 
+import { ContextLinks } from "@/components/ContextLinks";
 import { editorialSourceLabel, editorialState } from "@/lib/research-editorial";
+import { AVAILABILITY_PATH, contextualLinks } from "@/lib/seo-context";
 import {
   type ResearchOffer,
   type ResearchProjection,
   type ResearchRegion,
   formatPriceState,
+  researchPath,
   statusLabel,
   transactionLabel,
 } from "@/lib/research";
@@ -121,6 +124,11 @@ function OfferTable({
     </table>
     </div>
   );
+}
+
+function regionalLinks(slug: string) {
+  const source = researchPath(slug as ResearchRegion);
+  return contextualLinks(source, new Set([source, AVAILABILITY_PATH]), undefined, undefined, "regional");
 }
 
 export function ResearchResource({
@@ -253,6 +261,9 @@ export function ResearchResource({
           />
         )}
       </section>
+
+      {/* SEO-05: rendered only inside a resource the publication gate already opened. */}
+      <ContextLinks links={regionalLinks(data.region.slug)} />
 
       {globalOnly && (
         <section aria-labelledby="global" data-testid="global-only">

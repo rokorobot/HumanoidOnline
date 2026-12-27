@@ -46,28 +46,28 @@ Tiers: 1 = model, wizard, availability page; 2 = hubs and regional reports; 3 = 
 | 16 | /lines/unitree-g1 → /robots/unitree-g1 | Keep | Present (smoke). |
 | 17 | /compare/1x-neo-vs-unitree-h2 → /compare | Add | Below the matrix. |
 | 18 | /compare/atlas-electric-vs-unitree-g1 → /compare | Add | Below the matrix. Pair added to the curated set (both editions published: G1 Basic, Atlas (Electric)). |
-| 19 | 4NE1 Mini vs Apollo 2 → vs UBTECH Walker | Hold | Apollo 2 and Walker are unpublished: both pages 404. |
-| 20 | vs Atlas electric → vs Apollo 2 | Hold | Target model (Apollo 2) unpublished. |
-| 21 | vs Figure 02 → vs Walker | Hold | Target model (Walker) unpublished. |
+| 19 | 4NE1 Mini vs Apollo 2 → vs UBTECH Walker | Hold | Both live in production (§10). Walker has no specs, offers or status on record and only a retail-service fit. Apollo 2 fits manufacturing and warehouse. No shared task, and nothing comparable with 4NE1 Mini. |
+| 20 | vs Atlas electric → vs Apollo 2 | Hold | Live in production. The shared task (manufacturing) is Atlas ↔ Apollo 2, not 4NE1 Mini, which has no use-case fit. The target matrix is all UNKNOWN for Apollo 2. The right page would be Apollo 2 vs Atlas (follow-up). |
+| 21 | vs Figure 02 → vs Walker | Hold | Live in production. Figure 02 is discontinued, and Walker has no facts beyond a retail-service fit. No buyer task. |
 | 22 | vs ASIMO → vs Figure 02 | Hold | Both published, but the only link is the shared 4NE1 Mini. Figure 02 is discontinued with no height, payload or offer on record, so a buyer gets no task from it. |
-| 23 | vs LimX Luna → vs LimX Oli | Hold | Both models unpublished. |
-| 24 | vs LimX Oli → vs LimX Luna | Hold | Both models unpublished. |
+| 23 | vs LimX Luna → vs LimX Oli | Hold | Live in production. The link is the LimX sibling relation (score 0.987 from shared templates). Luna fits events and retail, Oli research and manufacturing: different tasks. Neither has status, price, payload or an offer. |
+| 24 | vs LimX Oli → vs LimX Luna | Hold | As 23. |
 | 25 | vs PAL REEM-C → vs PAL TALOS | Hold | The relevance is REEM-C ↔ TALOS (same maker, both research bipeds), not 4NE1 Mini. 4NE1 Mini has no use-case fit on record, and sizes and payloads differ. A REEM-C vs TALOS pair would be the right target (follow-up). |
 | 26 | vs PAL TALOS → vs Figure 02 | Hold | As 22. |
 | 27 | vs Rainbow HUBO → vs Figure 02 | Hold | As 22. HUBO has no mobility, size or offer on record. |
 | 28 | vs SoftBank NAO → vs Figure 02 | Hold | As 22. NAO (57 cm, offers on record) has no comparable dimension with Figure 02. |
 | 29 | vs SoftBank Pepper → vs Figure 02 | Hold | As 22. Pepper is wheeled. |
-| 30 | vs Walker → vs Walker C | Hold | Both models unpublished. |
-| 31 | vs Walker C → vs Walker | Hold | Both models unpublished. |
-| 32 | vs Walker C1 → vs Walker | Hold | Both models unpublished. |
-| 33 | vs Walker S → vs Walker | Hold | Both models unpublished. |
-| 34 | vs Walker X → vs Walker | Hold | Both models unpublished. |
+| 30 | vs Walker → vs Walker C | Hold | Live in production. Walker and Walker C share a retail-service fit, but that relation is Walker ↔ Walker C, not 4NE1 Mini. Both are all UNKNOWN on size, payload, mobility, status and offers, so the target matrix answers nothing. Same-family score (1.0). |
+| 31 | vs Walker C → vs Walker | Hold | As 30. |
+| 32 | vs Walker C1 → vs Walker | Hold | As 30 (C1 is also retail-service, also no facts). |
+| 33 | vs Walker S → vs Walker | Hold | Live in production. Walker S fits manufacturing, Walker fits retail-service. Same family name only. |
+| 34 | vs Walker X → vs Walker | Hold | Live in production. Walker X fits research, Walker fits retail-service. Same family name only. |
 | 35 | vs G1 EDU Plus (U2) → vs Figure 02 | Hold | As 22. A buyer of a 132 cm purchasable research biped gets nothing from a discontinued full-size model. |
-| 36 | vs XPENG IRON → vs Walker | Hold | Target model (Walker) unpublished. |
+| 36 | vs XPENG IRON → vs Walker | Hold | Live in production. IRON is announced with no use-case fit, and Walker has no facts. No shared dimension or task. |
 | 37 | /compare/unitree-g1-vs-unitree-r1 → /compare/atlas-electric-vs-unitree-g1 | Add | Both pairs published. The target gains its curated sitemap entry. |
 | 38 | /compare/1x-neo-vs-figure-03 → /compare/1x-neo-vs-unitree-h2 | Add | Both curated pairs published. |
 
-Totals: 7 Add, 6 Add (launch), 7 Keep, 18 Hold. The scores were advisory: the 4NE1 Mini rows scored 0.68–1.0 because the pages share one template, not because their content matches. "4NE1 Mini" is never used for the full-size 4NE1, which is unpublished.
+Totals: 7 Add, 6 Add (launch), 7 Keep, 18 Hold. **Revised after the production parity audit (§10):** all 18 4NE1 Mini pairs are live in production, so no row is held for publication any more. Every one was re-judged on use case, physical data, market position and buyer intent against the production facts. All 18 stay held, now for relevance. In each case the relevance runs between the two non-4NE1 robots (same maker or a shared task), not with 4NE1 Mini, or the target matrix is almost entirely UNKNOWN. Better targets for those relations are listed in §9. The scores were advisory: the 4NE1 Mini rows scored 0.68–1.0 because the pages share one template, not because their content matches. "4NE1 Mini" is never used for the full-size 4NE1, which is unpublished.
 
 The machine-readable record is `MANIFEST` in `apps/web/__tests__/seo-context.test.ts`. It asserts that the table holds exactly the 13 shipped edges and none of the held ones.
 
@@ -80,6 +80,7 @@ The machine-readable record is `MANIFEST` in `apps/web/__tests__/seo-context.tes
 - **States:** an empty valid response shows an honest empty state. An API failure throws to the error boundary (verified: HTTP 500, no empty-state text). A valid response held in the 5-minute Data Cache may be served briefly during an outage; that is existing catalogue behaviour, never a fabricated zero.
 - **SEO:** a distinct title and description, one H1, an absolute self-canonical via `absoluteUrl`, indexable, and one sitemap entry. `/robots` stays the full catalogue with its canonical. robots.txt, `/compare?` and other canonicals are unchanged. CDN caching applies through the existing `/robots/:slug` rule.
 - **Not added:** no schema, provider, scrape, checkout, booking, matching logic or JSON-LD.
+- **Feature switch:** `AVAILABILITY_LIVE` in `lib/seo-context.ts` controls the whole feature. Off, the route answers 404 with `noindex, nofollow` and no canonical, makes no API read, has no sitemap entry, and none of the six links render (`robots-available-disabled.test.tsx`).
 
 ## 4. Reviewed, no change
 
@@ -88,15 +89,19 @@ The machine-readable record is `MANIFEST` in `apps/web/__tests__/seo-context.tes
 
 ## 5. Release sequence
 
-1. Merge change set 1 and change set 2 together. The six launch links must not ship without the route. To ship change set 1 alone, set `AVAILABILITY_LIVE = false` in `lib/seo-context.ts`.
-2. After deploy, run the kit's `smoke.py --availability` against production (read-only), and check that `/sitemap.xml` lists `/robots/available` once.
+1. Open one PR with all three commits and merge it after review. The six launch links must not ship without the route.
+2. After deploy, run the SEO-05 spec read-only against production: `WEB_BASE_URL=https://humanoidonline.com npx playwright test e2e/seo-contextual-links.spec.ts --grep-invert @zeromatch`. It only issues GETs and opens, never submits, the lead dialog; any lead or requirement POST fails the test. It checks the sitemap entries, canonical and every marked link. The kit's `smoke.py` connects to 127.0.0.1 only, so it cannot target production.
 3. Record the deployment date here, only after release.
 
 ## 6. Rollback
 
-- **Availability (route, sitemap entry and six links together):** revert the change-set-2 commit. For a faster hold, set `AVAILABILITY_LIVE = false`. That removes the six links and the sitemap entry, and leaves the page unlinked.
-- **Existing-content links:** revert the change-set-1 commit. It is independent of change set 2 except for `ContextLinks` and `lib/seo-context.ts`, which change set 2 also imports, so revert change set 2 first.
-- No data, schema or environment change to undo.
+| Option | Route | Canonical / indexing | Sitemap | Six incoming links | How |
+|---|---|---|---|---|---|
+| **A. Feature switch (complete)** | 404 | noindex, nofollow, no canonical | removed | removed | Set `AVAILABILITY_LIVE = false`, deploy. One line, no revert. |
+| **B. Revert** | route deleted (404) | gone with the route | removed | removed | `git revert` the change-set-2 commits (newest first). |
+| Change set 1 | unaffected | unchanged | the Atlas vs G1 pair removed | the 7 Add links removed | Revert change set 1 after change set 2 (it shares `lib/seo-context.ts` and `ContextLinks`). |
+
+Before this audit, option A left the page reachable, self-canonical and indexable, only unlinked and out of the sitemap: a partial rollback. It now matches a revert. Search engines that already crawled the page drop it on the 404. There is no data, schema or environment change to undo.
 
 ## 7. Measurement handoff (14-day review)
 
@@ -109,8 +114,83 @@ The machine-readable record is `MANIFEST` in `apps/web/__tests__/seo-context.tes
 
 The three regional availability reports are the only Tier 2 citation candidates. Before proposing any outreach, confirm for each that it is published, shows a current snapshot and latest-evidence date, and has methodology, sources and exclusions on the page. Choosing publications is an owner decision. This change sends nothing.
 
-## 9. Open decisions
+## 9. Open decisions and follow-ups (owner decisions recorded 27 December 2026)
 
-- REEM-C vs TALOS as a related pair (row 25 follow-up).
-- Whether to publish UBTECH Walker, Apollo 2, LimX Luna or Oli. Rows 19–24 and 30–36 stay held until then, and need a fresh review even after publication.
-- A sourced comparison section for /manufacturers/unitree.
+- REEM-C vs TALOS as a related pair: **hold**, pending a separate relevance evaluation.
+- Unitree comparison section: **deferred** until sourced evidence exists.
+- Backlink outreach: **after deployment and baseline verification**.
+- robots.txt: **unchanged** in this release.
+- Candidate pair targets the review surfaced, outside the manifest and not implemented: Apollo 2 vs Atlas (manufacturing); Walker vs Walker C vs Walker C1 (retail-service); 4NE1 Mini vs G1 EDU Plus (U2), the only robot matching 4NE1 Mini on height and payload with a purchase offer.
+
+## 10. Production parity audit (27 December 2026)
+
+Method: read-only HTTPS GETs of the public site (`/sitemap.xml`, `/robots?view=board`, robot, pair and research pages, `/robots.txt`), compared with the local stack. No production write, no API or database access.
+
+| Dimension | Production | Local (fresh bootstrap) | Difference |
+|---|---|---|---|
+| Published robots | 52 | 46 | +8 live only in production: Apollo 2, LimX Luna, LimX Oli, Walker, Walker C, C1, S, X. −2 local only: LimX TRON 2, RobotEra L7 (404 in production). |
+| Manufacturers | 31 | 32 | Only the local e2e fixture maker. |
+| Product lines / use cases / insights | 5 / 8 / 2 | 5 / 8 / 2 | None. |
+| Commercially accessible robots | 19 | 19 | None (same slugs). |
+| Curated pair pages | 160 | 141 | Follows from the published set. All 18 4NE1 Mini pairs are live and in the production sitemap. |
+| Regional research | 3 published + hub | gated by env | Production publishes all three. |
+| robots.txt | `Disallow: /compare?` | same | None. |
+
+**Root cause:** expected behaviour, not a defect. `is_published` is editorial state held in the production database. The importer writes it only when a row is first created and preserves it on every later import (`db/import_catalogue.py`, `db/catalogue/README.md` §6, pinned by `apps/api/tests/test_catalogue_publication_state.py`). A fresh bootstrap therefore shows the JSON authoring defaults, and the README forbids "fixing" this by editing the JSON. The first report's statement that 11 targets "404" was true of the local database only. It was wrong for production.
+
+**Parity re-run:** the local database's publication flags were set to match production (local only), the data cache was cleared, and the branch build was served. The local sitemap then equalled the production sitemap plus exactly the intended additions (`/robots/available` and the Atlas vs G1 pair) and the local fixture maker. In that state, the kit smoke check reported 21 routes and 0 issues, the SEO-05 e2e spec passed 11/11, and the held 4NE1 Mini pages returned 200 with no marked link. The local flags were then reset to the CI state.
+
+**Code impact:** none. Every publication check in this change reads the live catalogue (`pairPublished` against `listAllRobots`, research gates, the record rendering). None reads the JSON, so production publication decides at runtime.
+
+## 11. Review of the `agent-truth.test.ts` change
+
+The two AGENT-01.7 assertions counted every sitemap URL containing `/robots/` as a robot record. The first version excluded URLs ending in `/robots/available`. It is now stricter than the original:
+
+- The static page is excluded by exact pathname (`new URL(u).pathname === "/robots/available"`), never by prefix or suffix.
+- The remaining robot URLs must **equal** the governed read (`[…/robots/published-bot]`), not just match it in count.
+- The static page must appear exactly once.
+- The empty-read case still proves zero robot records with no fallback.
+- A robot can never take the slug `available`: `robots-available.test.tsx` fails on any collision between a catalogue slug and a static segment under `app/robots`.
+
+So a withheld robot still cannot reach the sitemap, and the guarantee is not weakened.
+
+## 12. Final test results (branch head)
+
+- Typecheck, ESLint (`--max-warnings=0`), `git diff --check`: clean.
+- Vitest: 836/836 passed.
+- `next build`: passed.
+- Playwright desktop, CI catalogue state: 242/242 passed.
+- Playwright mobile, CI state: 83/84 passed. The one failure, `ux02.spec.ts:156` ("Region help", Space key), is a **pre-existing flaky test**. On a clean build of the baseline commit `54aa4d6` it failed 3 of 5 runs; on this branch, 2 of 5. It does not touch any changed file; CI's one retry normally absorbs it.
+- `@zeromatch` (all robots unpublished): 2/2 passed, including the availability empty state. This was run before the audit; the audit only adds the switch gate.
+- Outage (API unreachable, no cached response): HTTP 500 through the error boundary, no empty-state text.
+- Kit checks: `build.py`, `test_manifest.py`, `test_preview.py`, `test.mjs` passed. `smoke.py --availability`: 0 issues in both the CI state and the production-parity state.
+- Not run: the switch-off state in a real build (covered by Vitest using Next's real `notFound`), and the post-deploy production check (§5).
+
+## 13. Remaining deployment risks
+
+- The production curated pair set differs from CI's, because the published sets differ. Pages render from production data, so this is expected, not a risk to this change.
+- Data Cache (5 minutes): during a short outage a page may serve the last real catalogue response. This is existing behaviour site-wide.
+- The 500 page keeps the page's static title, as on other static-metadata routes.
+- `ux02.spec.ts:156` remains flaky on mobile, pre-existing (follow-up).
+- `/robots/available` is a new indexable URL. Its performance should be judged only after the §7 windows.
+
+## 14. Proposed PR
+
+**Title:** `SEO-05: reviewed contextual links and /robots/available`
+
+**Description:**
+
+> Adds a reviewed, static internal-linking table (`lib/seo-context.ts`) and the `/robots/available` page.
+>
+> - **Change set 1:** wizard links on NEO, Ameca and Digit; related comparisons on four pair pages; G1 Basic vs Atlas (electric) as one explicit curated pair, offered only while both are published.
+> - **Change set 2:** `/robots/available` (published robots with a current offer, sorted by name; honest empty state; errors reach the error boundary), one sitemap entry, and six incoming links. `AVAILABILITY_LIVE` disables all of it at once.
+> - 18 candidate 4NE1 Mini links held on relevance after a production parity audit. Dispositions, rollback and measurement plan: `docs/reviews/SEO-05_CONTEXTUAL_LINKS_AND_AVAILABILITY.md`.
+> - No schema, API, catalogue, robots.txt or analytics change.
+>
+> Tests: Vitest 836/836, Playwright desktop 242/242, mobile 83/84 (one pre-existing flaky test, `ux02.spec.ts:156`), zero-match 2/2, kit smoke 0 issues.
+>
+> Built with [Cloudroom](https://cloudroom.dev)
+
+## 15. Recommendation
+
+**GO** for opening the PR and merging after review. The audit found a data discrepancy that is by design and changes no code path. All 18 held links were re-judged on production facts and stay held for stated relevance reasons. The rollback switch is now complete, and the regression suites pass except for one pre-existing flaky mobile test. Release still needs the owner's separate push, merge and deploy instruction, followed by the §5 post-deploy smoke check.

@@ -16,9 +16,10 @@ export const AVAILABILITY_PATH = "/robots/available";
 export const WIZARD_PATH = "/find-a-humanoid";
 
 /**
- * Release switch for the six incoming "After launch" links. They ship in the same change
- * as the tested /robots/available route; setting this to false holds all six together
- * (see docs/reviews/SEO-05_CONTEXTUAL_LINKS_AND_AVAILABILITY.md §6).
+ * Complete feature switch for SEO-05 change set 2. On: /robots/available renders, it has
+ * one sitemap entry and the six "After launch" links render. Off: the route answers 404
+ * with noindex and no canonical, the sitemap entry and all six links are gone, and the
+ * page makes no API read. See docs/reviews/SEO-05_CONTEXTUAL_LINKS_AND_AVAILABILITY.md §6.
  */
 export const AVAILABILITY_LIVE = true;
 

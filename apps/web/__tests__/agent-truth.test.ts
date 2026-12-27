@@ -118,6 +118,8 @@ describe("AGENT-01.7 — the projection cannot resurrect a withheld entity", () 
     updated_at: "2026-01-01T00:00:00Z",
   };
   const SUPPRESSED = "UNPUBLISHED-SENTINEL-9f3c";
+  // The one static page under /robots/ (SEO-05): exact path match, never a prefix.
+  const isListingPage = (url: string) => new URL(url).pathname === "/robots/available";
 
   beforeEach(() => {
     // The governed read withholds unpublished entities, so the projection only
@@ -141,9 +143,12 @@ describe("AGENT-01.7 — the projection cannot resurrect a withheld entity", () 
     expect(urls).toContain("/robots/published-bot");
     expect(urls).not.toContain(SUPPRESSED);
     // Every robot URL corresponds to a returned item — no extras.
-    // (/robots/available is a static listing page, not a robot record — SEO-05.)
-    const robotUrls = entries.filter((e) => e.url.includes("/robots/") && !e.url.endsWith("/robots/available"));
-    expect(robotUrls).toHaveLength(1);
+    // /robots/available (SEO-05) is a static listing page, not a robot record. It is
+    // excluded by its exact URL only, so any other /robots/ entry still has to be a
+    // returned record, and the record set must equal the governed read exactly.
+    const robotUrls = entries.map((e) => e.url).filter((u) => u.includes("/robots/") && !isListingPage(u));
+    expect(robotUrls).toEqual([expect.stringMatching(/\/robots\/published-bot$/)]);
+    expect(entries.filter((e) => isListingPage(e.url))).toHaveLength(1);
   });
 
   it("llms.txt lists only what the governed read returned", async () => {
@@ -169,6 +174,6 @@ describe("AGENT-01.7 — the projection cannot resurrect a withheld entity", () 
 
     const { default: sitemap } = await import("@/app/sitemap");
     const entries = await sitemap();
-    expect(entries.filter((e) => e.url.includes("/robots/") && !e.url.endsWith("/robots/available"))).toHaveLength(0);
+    expect(entries.filter((e) => e.url.includes("/robots/") && !isListingPage(e.url))).toHaveLength(0);
   });
 });

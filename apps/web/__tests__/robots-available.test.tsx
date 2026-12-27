@@ -10,6 +10,9 @@ import { cleanup, render, screen, within } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 
 import AvailablePage, { generateMetadata } from "../app/robots/available/page";
+import ManufacturersPage from "../app/manufacturers/page";
+import { ResearchResource } from "../components/ResearchResource";
+import { projection } from "./research-fixture";
 import sitemap from "../app/sitemap";
 import { AVAILABILITY_PATH } from "../lib/seo-context";
 import type { RobotListItem } from "../lib/types";
@@ -152,6 +155,16 @@ describe("metadata and sitemap", () => {
     const urls = (await sitemap()).map((e) => e.url);
     expect(urls.filter((u) => u === `${ORIGIN}${AVAILABILITY_PATH}`)).toHaveLength(1);
     expect(urls.filter((u) => u === `${ORIGIN}/robots`)).toHaveLength(1);
+  });
+});
+
+describe("incoming links while live (counterpart of robots-available-disabled.test.tsx)", () => {
+  it("the directory and a regional report each render one marked link to the page", async () => {
+    const { container } = render(await ManufacturersPage());
+    expect(container.querySelectorAll('a[data-seo-context="1"][href="/robots/available"]')).toHaveLength(1);
+    cleanup();
+    const report = render(<ResearchResource data={projection()} preview={false} canonicalUrl={`${ORIGIN}/r`} />);
+    expect(report.container.querySelectorAll('a[data-seo-context="1"][href="/robots/available"]')).toHaveLength(1);
   });
 });
 

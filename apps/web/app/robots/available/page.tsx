@@ -9,13 +9,15 @@
 // A static segment takes precedence over /robots/[slug], so `available` is a reserved
 // robot slug (guarded by __tests__/robots-available.test.tsx). /robots stays the full
 // catalogue. An API failure throws to the error boundary; it is never shown as zero supply.
+// With AVAILABILITY_LIVE off the route answers 404, exactly as if it had never shipped.
 import type { Metadata } from "next";
 import Link from "next/link";
+import { notFound } from "next/navigation";
 
 import { getMarketSnapshot } from "@/lib/api-client";
 import { formatObservedDate, modeLabel } from "@/lib/format";
 import { listAllRobots } from "@/lib/seo";
-import { AVAILABILITY_PATH, WIZARD_PATH, offerRows } from "@/lib/seo-context";
+import { AVAILABILITY_LIVE, AVAILABILITY_PATH, WIZARD_PATH, offerRows } from "@/lib/seo-context";
 import { absoluteUrl } from "@/lib/site";
 import type { RobotListItem } from "@/lib/types";
 import { PriceStateCard } from "@/components/PricingState";
@@ -28,7 +30,10 @@ import { SystemLabel } from "@/components/SystemLabel";
 
 export const dynamic = "force-dynamic";
 
+// AVAILABILITY_LIVE is the complete feature switch: off, this route is a 404 (noindex, no
+// canonical), the sitemap entry and the six incoming links disappear, and no API read runs.
 export function generateMetadata(): Metadata {
+  if (!AVAILABILITY_LIVE) return { title: "Not found", robots: { index: false, follow: false } };
   return {
     title: "Humanoid Robots Currently Available",
     description:
@@ -38,6 +43,7 @@ export function generateMetadata(): Metadata {
 }
 
 export default async function AvailableRobotsPage() {
+  if (!AVAILABILITY_LIVE) notFound();
   const [robots, snapshot] = await Promise.all([listAllRobots(), getMarketSnapshot()]);
   const rows = offerRows(robots);
   // The database's own record of the last public catalogue change; omitted when unknown.

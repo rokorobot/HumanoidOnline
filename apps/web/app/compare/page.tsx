@@ -29,6 +29,8 @@ import { isUnitSystem, type UnitSystem } from "@/lib/units";
 import { SectionIndex } from "@/components/SectionIndex";
 import { SiteNav } from "@/components/SiteNav";
 import { SystemHeader } from "@/components/SystemHeader";
+import { ContextLinks } from "@/components/ContextLinks";
+import { AVAILABILITY_PATH, contextualLinks } from "@/lib/seo-context";
 import { CompareView } from "./CompareView";
 import { slimForClient } from "./slim";
 import "./compare.css";
@@ -155,6 +157,13 @@ export default async function ComparePage({
             ids={data.robots.map((r) => r.slug)}
             state={{ ref, units, view, region: context.region, market: context.market }}
             context={context}
+          />
+        )}
+
+        {/* SEO-05: only on the bare, canonical /compare; every ?ids= state is unchanged. */}
+        {Object.keys(sp).length === 0 && (
+          <ContextLinks
+            links={contextualLinks("/compare", new Set(["/compare", AVAILABILITY_PATH]), undefined, undefined, "after-tool")}
           />
         )}
       </div>

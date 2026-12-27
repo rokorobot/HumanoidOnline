@@ -30,6 +30,8 @@ import { CompareBar } from "@/components/CompareBar";
 import { FilterPanel } from "@/components/FilterPanel";
 import { RobotCard } from "@/components/RobotCard";
 import Link from "next/link";
+import { ContextLinks } from "@/components/ContextLinks";
+import { AVAILABILITY_PATH, contextualLinks } from "@/lib/seo-context";
 
 import { InterpretationBar } from "@/components/InterpretationBar";
 import { SearchBox } from "@/components/SearchBox";
@@ -239,6 +241,9 @@ export default async function RobotsPage({
                 ))}
               </ul>
             </div>
+            <ContextLinks
+              links={contextualLinks("/robots", new Set(["/robots", AVAILABILITY_PATH]), undefined, undefined, "filters")}
+            />
 
             {page.items.length > 0 && view === "board" ? (
               <CatalogueBoard robots={page.items} compareHref={compareHref} compareSlugs={compareSlugs} />

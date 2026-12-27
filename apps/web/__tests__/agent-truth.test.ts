@@ -141,7 +141,8 @@ describe("AGENT-01.7 — the projection cannot resurrect a withheld entity", () 
     expect(urls).toContain("/robots/published-bot");
     expect(urls).not.toContain(SUPPRESSED);
     // Every robot URL corresponds to a returned item — no extras.
-    const robotUrls = entries.filter((e) => e.url.includes("/robots/"));
+    // (/robots/available is a static listing page, not a robot record — SEO-05.)
+    const robotUrls = entries.filter((e) => e.url.includes("/robots/") && !e.url.endsWith("/robots/available"));
     expect(robotUrls).toHaveLength(1);
   });
 
@@ -168,6 +169,6 @@ describe("AGENT-01.7 — the projection cannot resurrect a withheld entity", () 
 
     const { default: sitemap } = await import("@/app/sitemap");
     const entries = await sitemap();
-    expect(entries.filter((e) => e.url.includes("/robots/"))).toHaveLength(0);
+    expect(entries.filter((e) => e.url.includes("/robots/") && !e.url.endsWith("/robots/available"))).toHaveLength(0);
   });
 });

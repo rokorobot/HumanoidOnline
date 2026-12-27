@@ -20,7 +20,7 @@ export const WIZARD_PATH = "/find-a-humanoid";
  * as the tested /robots/available route; setting this to false holds all six together
  * (see docs/reviews/SEO-05_CONTEXTUAL_LINKS_AND_AVAILABILITY.md §6).
  */
-export const AVAILABILITY_LIVE = false;
+export const AVAILABILITY_LIVE = true;
 
 export type Tier = 1 | 2 | 3;
 

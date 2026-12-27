@@ -3,6 +3,7 @@ import type { MetadataRoute } from "next";
 import { fetchResearchProjection, researchSitemapEntries } from "@/lib/research";
 import { insightPath, publishedInsights } from "@/lib/insights";
 import { curatedPairPaths } from "@/lib/compare-pairs";
+import { AVAILABILITY_LIVE, AVAILABILITY_PATH } from "@/lib/seo-context";
 import { siteUrl } from "@/lib/site";
 import {
   lastMod,
@@ -46,6 +47,11 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const core: MetadataRoute.Sitemap = [
     { url: `${origin}/`, changeFrequency: "daily", priority: 1 },
     { url: `${origin}/robots`, changeFrequency: "daily", priority: 0.9 },
+    // SEO-05: the current-offers page, released with its six incoming links. No
+    // lastModified: it is a projection of the list read, never a build date.
+    ...(AVAILABILITY_LIVE
+      ? [{ url: `${origin}${AVAILABILITY_PATH}`, changeFrequency: "daily" as const, priority: 0.8 }]
+      : []),
     { url: `${origin}/manufacturers`, changeFrequency: "weekly", priority: 0.7 },
     { url: `${origin}/use-cases`, changeFrequency: "weekly", priority: 0.7 },
     { url: `${origin}/about`, changeFrequency: "monthly", priority: 0.6 },

@@ -22,7 +22,7 @@ that informed this review stay outside the repository. Nothing here cites their 
 
 - `app/robots/available/page.tsx`: the new page (section 3).
 - `app/sitemap.ts`: one entry, gated by `AVAILABILITY_LIVE`.
-- The six "After launch" links: `/manufacturers` (after the intro), `/robots` (below the mode tabs), bare `/compare` only (below the tool), and the regional report component after its confirmed-offer sections. The regional links render only inside a resource the publication gate already opened.
+- The six "After launch" links: `/manufacturers` (after the intro), bare `/robots` only (below the mode tabs), bare `/compare` only (below the tool); every query state of either page, all noindex, gains no link (`robots-catalogue-context-link.test.tsx`), and the regional report component after its confirmed-offer sections. The regional links render only inside a resource the publication gate already opened.
 
 ## 2. Disposition of the 38 baseline edges
 
@@ -157,7 +157,7 @@ So a withheld robot still cannot reach the sitemap, and the guarantee is not wea
 ## 12. Final test results (branch head)
 
 - Typecheck, ESLint (`--max-warnings=0`), `git diff --check`: clean.
-- Vitest: 836/836 passed.
+- Vitest: 841/841 passed (after the PR review fix restricting the `/robots` link to the bare page).
 - `next build`: passed.
 - Playwright desktop, CI catalogue state: 242/242 passed.
 - Playwright mobile, CI state: 83/84 passed. The one failure, `ux02.spec.ts:156` ("Region help", Space key), is a **pre-existing flaky test**. On a clean build of the baseline commit `54aa4d6` it failed 3 of 5 runs; on this branch, 2 of 5. It does not touch any changed file; CI's one retry normally absorbs it.

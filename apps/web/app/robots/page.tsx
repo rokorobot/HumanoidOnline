@@ -241,9 +241,13 @@ export default async function RobotsPage({
                 ))}
               </ul>
             </div>
-            <ContextLinks
-              links={contextualLinks("/robots", new Set(["/robots", AVAILABILITY_PATH]), undefined, undefined, "filters")}
-            />
+            {/* SEO-05: only on the bare, canonical /robots; every filtered, sorted, view or
+                compare-tray state (all noindex) is unchanged. */}
+            {Object.keys(sp).length === 0 && (
+              <ContextLinks
+                links={contextualLinks("/robots", new Set(["/robots", AVAILABILITY_PATH]), undefined, undefined, "filters")}
+              />
+            )}
 
             {page.items.length > 0 && view === "board" ? (
               <CatalogueBoard robots={page.items} compareHref={compareHref} compareSlugs={compareSlugs} />

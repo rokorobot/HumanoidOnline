@@ -155,6 +155,11 @@ test("SSR: each marked link renders once and resolves to a 200 page", async ({ r
   for (const t of targets) await ssr(request, t);
   // Query-state compare is unchanged; held 4NE1 Mini pairs gain nothing.
   expect(markedHrefs(await ssr(request, "/compare?ids=1x-neo,unitree-h2"))).toEqual([]);
+  for (const q of ["view=board", "transaction_type=PURCHASE", "compare=1x-neo,unitree-h2"]) {
+    const html = await ssr(request, `/robots?${q}`);
+    expect(markedHrefs(html), `/robots?${q}`).toEqual([]);
+    expect(html, `/robots?${q}`).toMatch(/<meta name="robots" content="noindex, follow"/);
+  }
   expect(markedHrefs(await ssr(request, "/compare/4ne1-mini-vs-pal-reem-c"))).toEqual([]);
   // The existing record links on a pair page stay (Keep rows).
   const pair = await ssr(request, "/compare/1x-neo-vs-unitree-h2");

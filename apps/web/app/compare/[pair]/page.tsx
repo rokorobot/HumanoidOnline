@@ -9,7 +9,10 @@ import { notFound, permanentRedirect } from "next/navigation";
 import { cache } from "react";
 
 import { compareRobots } from "@/lib/api-client";
-import { pairPath, parsePair } from "@/lib/compare-pairs";
+import { pairPath, pairPublished, parsePair } from "@/lib/compare-pairs";
+import { contextTable, contextualLinks } from "@/lib/seo-context";
+import { listAllRobots } from "@/lib/seo";
+import { ContextLinks } from "@/components/ContextLinks";
 import { fitDescription, fitTitle } from "@/lib/meta-text";
 import { absoluteUrl } from "@/lib/site";
 import { SectionIndex } from "@/components/SectionIndex";
@@ -60,6 +63,7 @@ export default async function PairComparePage({ params }: { params: Promise<{ pa
   const data = await loadPair(pair);
   if (!data) notFound();
   const [a, b] = data.robots.map(label);
+  const related = await relatedComparisons(canonical, data.robots.map((r) => r.slug));
 
   return (
     <>
@@ -93,7 +97,35 @@ export default async function PairComparePage({ params }: { params: Promise<{ pa
           state={{ ref: null, units: "metric", view: "matrix", region: null, market: null }}
           context={{ region: null, market: null, applicable: null, marketCodes: null }}
         />
+
+        {related.length > 0 && (
+          <section className="blk" aria-labelledby="related-comparisons" data-testid="related-comparisons">
+            <SectionIndex>RELATED COMPARISONS</SectionIndex>
+            <h2 id="related-comparisons">Related comparisons</h2>
+            <ContextLinks links={related} />
+          </section>
+        )}
       </div>
     </>
   );
+}
+
+// SEO-05: reviewed related comparisons for this pair (lib/seo-context.ts). A pair target
+// is offered only while both of its robots are published, checked against the cached
+// catalogue read the robot pages and sitemap already share (one read, never one request
+// per candidate). The catalogue is read only for pages that have a pair target; if that
+// read fails, pair targets are suppressed and the page still renders.
+async function relatedComparisons(source: string, slugs: string[]) {
+  const entries = contextTable()[source] ?? [];
+  if (entries.length === 0) return [];
+  const published = new Set([source, "/compare"]);
+  const pairTargets = entries.map((e) => e.href).filter((h) => h.startsWith("/compare/"));
+  if (pairTargets.length > 0) {
+    const catalogue = await listAllRobots().catch(() => null);
+    const live = new Set((catalogue ?? []).map((r) => r.slug));
+    for (const href of pairTargets) if (pairPublished(href, live)) published.add(href);
+  }
+  // The intro already links both robot records; never repeat an equivalent content link.
+  const existing = new Set(slugs.map((s) => `/robots/${s}`));
+  return contextualLinks(source, published, existing);
 }

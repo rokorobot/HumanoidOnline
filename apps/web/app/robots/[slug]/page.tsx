@@ -61,6 +61,8 @@ import type { ResolvedFact } from "@/lib/types";
 import { SectionIndex } from "@/components/SectionIndex";
 import { SystemHeader } from "@/components/SystemHeader";
 import { SystemLabel } from "@/components/SystemLabel";
+import { ContextLinks } from "@/components/ContextLinks";
+import { WIZARD_PATH, contextualLinks } from "@/lib/seo-context";
 
 export const dynamic = "force-dynamic";
 
@@ -213,6 +215,12 @@ export default async function RobotDetailPage({
   // AGENT-01: machine projection of the SAME governed read (Product + Organization
   // JSON-LD). Semantic parity with the HTML below; UNKNOWN specs omitted, not faked.
   const jsonLd = buildRobotJsonLd(robot);
+
+  // SEO-05: reviewed links to the general buyer wizard (lib/seo-context.ts). The record
+  // rendered, so its path is published; the wizard is a fixed route.
+  const recordPath = `/robots/${robot.slug}`;
+  const contextFor = (placement: "offers" | "deployments") =>
+    contextualLinks(recordPath, new Set([recordPath, WIZARD_PATH]), new Set(), undefined, placement);
 
   return (
     <>
@@ -500,6 +508,7 @@ export default async function RobotDetailPage({
               </div>
             </article>
           </div>
+          <ContextLinks links={contextFor("deployments")} className="stamp" />
         </section>
 
         {/* OFFER BOARD (DR-UI2) — one row per offer: availability + price + evidence.
@@ -527,6 +536,7 @@ export default async function RobotDetailPage({
             A price and an availability share a row only when they describe the same
             offer. No row for a region or seller means unknown, not ruled out.
           </p>
+          <ContextLinks links={contextFor("offers")} className="stamp" />
         </section>
 
         {/* SPECIFICATIONS */}

@@ -1,6 +1,6 @@
 # SEO-05 — Reviewed contextual links and the availability page
 
-> **Status:** implemented on a local branch, not released. Reference revision
+> **Status:** released 27 December 2026 (PR #272, merge commit `33edc26`, 11:10 UTC). Reference revision
 > `54aa4d673b13174ab5519fdfa8b97602ebdb0893` (27 December 2026).
 > **Scope:** web only (`apps/web`). No schema, API, catalogue, robots.txt or analytics change.
 
@@ -91,7 +91,13 @@ The machine-readable record is `MANIFEST` in `apps/web/__tests__/seo-context.tes
 
 1. Open one PR with all three commits and merge it after review. The six launch links must not ship without the route.
 2. After deploy, run the SEO-05 spec read-only against production: `WEB_BASE_URL=https://humanoidonline.com npx playwright test e2e/seo-contextual-links.spec.ts --grep-invert @zeromatch`. It only issues GETs and opens, never submits, the lead dialog; any lead or requirement POST fails the test. It checks the sitemap entries, canonical and every marked link. The kit's `smoke.py` connects to 127.0.0.1 only, so it cannot target production.
-3. Record the deployment date here, only after release.
+3. **Released 27 December 2026.** PR #272 was merged at 11:10 UTC (merge commit `33edc26`). The production verification the same day passed:
+   - `/robots/available` returns 200 with its self-canonical, one H1, indexable, and lists 19 robots.
+   - The sitemap lists `/robots/available` and Atlas vs G1 once each.
+   - The six launch links render once each, including the three regional reports (published in production).
+   - The three wizard links and four related-comparison links render.
+   - `/robots?view=board`, `/robots?transaction_type=PURCHASE` and `/compare?ids=…` carry no new link.
+   - A held 4NE1 Mini pair returns 200 with no new link.
 
 ## 6. Rollback
 
@@ -105,6 +111,7 @@ Before this audit, option A left the page reachable, self-canonical and indexabl
 
 ## 7. Measurement handoff (14-day review)
 
+- **Windows (fixed at release):** after = 28 December 2026 – 10 January 2027; before = 13 – 26 December 2026. The release day, 27 December, is a partial day and is excluded from both windows. Search Console data lags by about two days, so run the review on or after 13 January 2027. Both windows fall in the holiday season, and Christmas is in the before window, so treat differences as indicative only.
 - Compare equal, complete 14-day windows before and after the release date, with the same weekday mix. Use a control group of model pages this change does not touch (for example the Booster and R1 EDU records).
 - **Changed URLs:** /robots/available, /manufacturers, /robots, /compare, the three regional reports, the three model pages, and the four pair pages in rows 17, 18, 37 and 38.
 - Track impressions, clicks, CTR and position (Search Console) separately from verified accepted catalogue enquiries (`commercial_lead`; a requirement-linked lead is one per buyer requirement and a repeat submission extends it, per `services/leads/service.py`, but direct Request Availability leads must be checked for repeats before counting) and completed buyer requirements. Missing attribution stays unknown.

@@ -1,0 +1,605 @@
+{
+ "observed_at": "2026-12-13T07:15:49+00:00",
+ "endpoint": "cloro.ai-search.chatgpt.scrape",
+ "request": {
+  "prompt": "Which humanoid robots can be purchased in North America?",
+  "country": "DE",
+  "include": {
+   "markdown": true
+  }
+ },
+ "exit_code": 0,
+ "stdout": null,
+ "stderr": null,
+ "response": {
+  "result": {
+   "success": true,
+   "result": {
+    "model": null,
+    "text": "As of December 2026, there are several humanoid robots that can be purchased in North America, but the market is divided into three categories:\n\nCommercial and industrial humanoids – designed for factories, warehouses, logistics and repetitive work.\n\nResearch and development humanoids – available to universities, robotics labs and developers.\n\nPersonal and entertainment humanoids – designed for interaction, education, companionship and programming.\n\nAn important distinction is that some manufacturers accept orders from North American customers, while others offer demonstrations, pilot programs or waitlists rather than unrestricted sales.\n\n1. Humanoid robots you can order\n\nThese are among the more accessible options for North American buyers.\n\nUnitree R1\n\n$4,900–$5,900\n\nPublic ordering\n\nApproximately 1.2 m tall.\n\nWalking, running and basic interaction.\n\nEntry-level developer and research platform.\n\nEDU versions offer more development capabilities.\n\nSource:\n\nUnitree G1\n\n$13,500+\n\nApproximately 1.3 m tall.\n\nMore capable research and AI development platform.\n\nMultiple configurations, including advanced hands.\n\nParticularly interesting for robotics experimentation.\n\nSource:\n\nUnitree H2\n\n$29,900+\n\nFull-size humanoid platform.\n\nMore human-like proportions.\n\nHigher-end mobility and manipulation research.\n\nAvailability depends on configuration.\n\nSource:\n\n1X NEO\n\n$20,000\n\nPre-order\n\nDesigned for home environments.\n\nIntended for household assistance.\n\nHuman interaction and manipulation.\n\nNot equivalent to a fully autonomous household worker today.\n\nSource:\n\n2. Other commercially available humanoid platforms\n\nThese are worth investigating, particularly for commercial, research or specialized applications.\n\nAgiBot X2 Neo\n\nApproximately $25,600.\n\nInteraction, entertainment and service applications.\n\nOrder path available; confirm North American delivery.\n\nAgiBot A2 Lite\n\nApproximately $44,560.\n\nService and interaction applications.\n\nDelivery timing requires confirmation.\n\nBooster Robotics K1\n\nDeveloper and educational platform.\n\nSmall humanoid form factor.\n\nSold through robotics distributors.\n\nEngineered Arts Ameca\n\nAvailable by quotation.\n\nExceptional facial expressions and human interaction.\n\nPrimarily entertainment, research and public-facing applications.\n\nLimX Oli\n\nResearch and development platform.\n\nEDU configurations available through specialist sales channels.\n\nPricing and North American shipping require confirmation.\n\n3. Famous humanoid robots that aren't generally available for purchase\n\nRobot\n\nManufacturer\n\nCommercial status\n\nOptimus\n\nTesla\n\nNot publicly orderable\n\nAtlas\n\nBoston Dynamics\n\nEnterprise development\n\nFigure 03\n\nFigure AI\n\nBusiness deployment\n\nDigit\n\nAgility Robotics\n\nEnterprise contracts\n\nApollo\n\nApptronik\n\nCommercial partnerships\n\nThese companies primarily pursue enterprise deployments rather than conventional individual sales.\n\n4. Where I would start\n\nMy initial shortlist would be:\n\nObjective\n\nRobot to investigate\n\nLowest-cost full humanoid\n\nUnitree R1\n\nAdvanced robotics development\n\nUnitree G1\n\nLarger humanoid platform\n\nUnitree H2\n\nHome assistance\n\n1X NEO\n\nHuman interaction\n\nAmeca\n\nCommercial service applications\n\nAgiBot\n\nImportant North American purchasing consideration: Check import eligibility, radio-frequency certification, warranty coverage, replacement parts, software licensing and local technical support before ordering. Import restrictions affecting certain foreign-produced robotics equipment can also change the availability of individual models.\n\n5. One question that would help narrow this down\n\nWhat is your intended application?\n\nI can then narrow this down to actual purchasable models, including manufacturers and North American distributors, rather than robots that are merely prototypes or demonstration machines.",
+    "sources": [
+     {
+      "position": 1,
+      "label": "Humanoid robots for sale in the US (2026), with prices",
+      "url": "https://www.thehumanoid.report/buy/usa/",
+      "footnote": false
+     },
+     {
+      "position": 2,
+      "label": "Humanoid Robot Prices 2026: Every Model, Sourced",
+      "url": "https://thetechlantis.com/humanoid-robot-prices",
+      "footnote": false
+     },
+     {
+      "position": 3,
+      "label": "Buy a Humanoid Robot in 2026: Where, How and the Real Cost",
+      "url": "https://thetechlantis.com/how-to-buy-a-humanoid-robot",
+      "footnote": false
+     },
+     {
+      "position": 4,
+      "label": "Humanoid Robots You Can Buy Today: Prices (2026)",
+      "url": "https://theroboticlife.com/humanoid-robots-you-can-buy/",
+      "footnote": false
+     },
+     {
+      "position": 5,
+      "label": "Humanoid Robot Prices 2026: What You Can Actually Buy",
+      "url": "https://roboticaguide.com/humanoid-robot-prices-2026/",
+      "footnote": false
+     },
+     {
+      "position": 6,
+      "label": "The Tracker: every humanoid and companion robot you can actually buy. Offbrand Human",
+      "url": "https://offbrandhuman.com/tracker",
+      "footnote": false
+     },
+     {
+      "position": 7,
+      "label": "Humanoid Robots for Sale: Prices and Who Sells (2026)",
+      "url": "https://www.hardwaremap.com/blog/humanoid-robots-for-sale",
+      "footnote": false
+     },
+     {
+      "position": 8,
+      "label": "Humanoid Robots — Buy from OEMs (China, USA, UK, AU) 2026",
+      "url": "https://www.botsales.com/humanoids",
+      "footnote": false
+     },
+     {
+      "position": 9,
+      "label": "Humanoid Robots: Specs, Prices & Availability (2026)",
+      "url": "https://www.humanrobots.si/",
+      "footnote": false
+     },
+     {
+      "position": 10,
+      "label": "Which Humanoid Robots Can You Legally Buy in the US? (October 2026)",
+      "url": "https://botinfo.ai/articles/which-humanoid-robots-can-you-legally-buy-us",
+      "footnote": false
+     },
+     {
+      "position": 11,
+      "label": "Can I buy a humanoid robot? What’s on sale in the US",
+      "url": "https://www.robohousehold.com/can-i-buy-a-humanoid-robot",
+      "footnote": false
+     },
+     {
+      "position": 12,
+      "label": "Unitree R1 Basic Humanoid Robot | RoboStore",
+      "url": "https://robostore.com/products/unitree-r1-basic-humanoid-robot",
+      "footnote": true
+     },
+     {
+      "position": 13,
+      "label": "Unitree G1 Humanoid Robot Canada | SpeedyDrone Canada – SpeedyDrone Canada",
+      "url": "https://www.speedydrone.ca/collections/unitree-g1",
+      "footnote": true
+     },
+     {
+      "position": 14,
+      "label": "Unitree H2 Destiny Awakening Humanoid Robot Platform | RoboStore",
+      "url": "https://robostore.com/products/unitree-h2-destiny-awakening-humanoid",
+      "footnote": true
+     },
+     {
+      "position": 15,
+      "label": "월 71만원에 설거지·청소 뚝딱 '로봇 이모'…\"주문 완료\" vs \"해킹 불안\" - 머니투데이",
+      "url": "https://www.mt.co.kr/world/2025/11/03/2025110307440659699",
+      "footnote": true
+     },
+     {
+      "position": 16,
+      "label": "AGIBOT X2 Neo",
+      "url": "https://store.agibot.com/products/x2",
+      "footnote": true
+     },
+     {
+      "position": 17,
+      "label": "AgiBot A2 Lite Humanoid Robot - RobotShop",
+      "url": "https://ca.robotshop.com/products/agibot-a2-lite-humanoid-robot",
+      "footnote": true
+     },
+     {
+      "position": 18,
+      "label": "BOOSTER K1 - Robot Umanoide di Uso Generale per Principianti",
+      "url": "https://www.muzix.eu/it/Booster-Robotics/Robotic/BST-K1-PRO/BOOSTER-K1-Entry-level-General-Purpose-Humanoid-Robot",
+      "footnote": true
+     },
+     {
+      "position": 19,
+      "label": "Ameca: Exploring the Cutting-Edge of Humanoid Robotics and AI | Australia Satellite",
+      "url": "https://www.australiasatellite.com/Engineered-Arts-Ameca.htm",
+      "footnote": true
+     },
+     {
+      "position": 20,
+      "label": "LIMX DYNAMICS OLI - Generalzweck-Humanoidroboter in voller Größe",
+      "url": "https://www.mzxrobotics.com/de/LimX-Dynamics/Robotic/LIMX-OLI-EDU/LIMX-DYNAMICS-OLI-Full-Size-General-Purpose-Humanoid-Robot",
+      "footnote": true
+     },
+     {
+      "position": 21,
+      "label": "The Tracker: every humanoid and companion robot you can actually buy. Offbrand Human",
+      "url": "https://www.offbrandhuman.com/tracker",
+      "footnote": true
+     }
+    ],
+    "entities": [
+     {
+      "type": "product",
+      "name": "Unitree R1"
+     },
+     {
+      "type": "product",
+      "name": "Unitree G1"
+     },
+     {
+      "type": "product",
+      "name": "Unitree H2"
+     },
+     {
+      "type": "product",
+      "name": "1X NEO"
+     },
+     {
+      "type": "product",
+      "name": "AgiBot X2 Neo"
+     },
+     {
+      "type": "product",
+      "name": "AgiBot A2 Lite"
+     },
+     {
+      "type": "product",
+      "name": "Booster Robotics K1"
+     },
+     {
+      "type": "product",
+      "name": "Engineered Arts Ameca"
+     },
+     {
+      "type": "product",
+      "name": "LimX Oli"
+     },
+     {
+      "type": "product",
+      "name": "Optimus"
+     },
+     {
+      "type": "product",
+      "name": "Atlas"
+     },
+     {
+      "type": "product",
+      "name": "Figure 03"
+     },
+     {
+      "type": "product",
+      "name": "Digit"
+     },
+     {
+      "type": "product",
+      "name": "Apollo"
+     }
+    ],
+    "map": [],
+    "followUpForm": {
+     "questions": [
+      {
+       "label": "1. Intended application",
+       "type": "radio",
+       "options": [
+        {
+         "label": "Personal home assistant",
+         "value": "Personal home assistant",
+         "selected": true
+        },
+        {
+         "label": "Commercial / industrial work",
+         "value": "Commercial / industrial work",
+         "selected": false
+        },
+        {
+         "label": "Research and AI development",
+         "value": "Research and AI development",
+         "selected": false
+        },
+        {
+         "label": "Education and experimentation",
+         "value": "Education and experimentation",
+         "selected": false
+        },
+        {
+         "label": "Entertainment and human interaction",
+         "value": "Entertainment and human interaction",
+         "selected": false
+        }
+       ],
+       "name": "purpose"
+      },
+      {
+       "label": "2. Approximate budget (USD)",
+       "type": "radio",
+       "options": [
+        {
+         "label": "Under $15,000",
+         "value": "Under $15,000",
+         "selected": true
+        },
+        {
+         "label": "$15,000–$30,000",
+         "value": "$15,000–$30,000",
+         "selected": false
+        },
+        {
+         "label": "$30,000–$75,000",
+         "value": "$30,000–$75,000",
+         "selected": false
+        },
+        {
+         "label": "$75,000–$150,000",
+         "value": "$75,000–$150,000",
+         "selected": false
+        },
+        {
+         "label": "Over $150,000",
+         "value": "Over $150,000",
+         "selected": false
+        }
+       ],
+       "name": "budget"
+      },
+      {
+       "label": "3. Where would you purchase it?",
+       "type": "radio",
+       "options": [
+        {
+         "label": "United States",
+         "value": "United States",
+         "selected": true
+        },
+        {
+         "label": "Canada",
+         "value": "Canada",
+         "selected": false
+        },
+        {
+         "label": "Mexico",
+         "value": "Mexico",
+         "selected": false
+        },
+        {
+         "label": "Anywhere in North America",
+         "value": "Anywhere in North America",
+         "selected": false
+        }
+       ],
+       "name": "country"
+      },
+      {
+       "label": "4. What capabilities matter most?",
+       "type": "radio",
+       "options": [
+        {
+         "label": "Walking, talking and manipulating objects",
+         "value": "Walking, talking and manipulating objects",
+         "selected": true
+        },
+        {
+         "label": "Autonomous household chores",
+         "value": "Autonomous household chores",
+         "selected": false
+        },
+        {
+         "label": "Industrial lifting and material handling",
+         "value": "Industrial lifting and material handling",
+         "selected": false
+        },
+        {
+         "label": "Human-like interaction and conversation",
+         "value": "Human-like interaction and conversation",
+         "selected": false
+        },
+        {
+         "label": "Programmable AI and robotics development",
+         "value": "Programmable AI and robotics development",
+         "selected": false
+        }
+       ],
+       "name": "capability"
+      }
+     ],
+     "submitLabel": "Find suitable robots",
+     "followUpPrompt": "Please narrow down purchasable humanoid robots based on these requirements: Application: {purpose}. Budget: {budget} USD. Country: {country}. Desired capabilities: {capability}. Include actual sellers, pricing, availability and purchase links."
+    },
+    "markdown": "As of December 2026, there are several humanoid robots that can be purchased in North America, but the market is divided into three categories:\n\n1. Commercial and industrial humanoids – designed for factories, warehouses, logistics and repetitive work.\n2. Research and development humanoids – available to universities, robotics labs and developers.\n3. Personal and entertainment humanoids – designed for interaction, education, companionship and programming.\n\nAn important distinction is that some manufacturers accept orders from North American customers, while others offer demonstrations, pilot programs or waitlists rather than unrestricted sales.\n\n## 1. Humanoid robots you can order\n\nThese are among the more accessible options for North American buyers.\n\nUnitree R1\n\n## $4,900–$5,900\n\nPublic ordering\n\n- Approximately 1.2 m tall.\n- Walking, running and basic interaction.\n- Entry-level developer and research platform.\n- EDU versions offer more development capabilities.\n\n  Source: [Humanoid robots for sale in the US (2026), with prices](https://www.thehumanoid.report/buy/usa/)[Buy a Humanoid Robot in 2026: Where, How and the Real Cost](https://thetechlantis.com/how-to-buy-a-humanoid-robot)[Humanoid Robot Prices 2026: Every Model, Sourced](https://thetechlantis.com/humanoid-robot-prices)\n\nUnitree G1\n\n## $13,500+\n\n- Approximately 1.3 m tall.\n- More capable research and AI development platform.\n- Multiple configurations, including advanced hands.\n- Particularly interesting for robotics experimentation.\n\n  Source: [Buy a Humanoid Robot in 2026: Where, How and the Real Cost](https://thetechlantis.com/how-to-buy-a-humanoid-robot)[Humanoid Robots You Can Buy Today: Prices (2026)](https://theroboticlife.com/humanoid-robots-you-can-buy/)\n\nUnitree H2\n\n## $29,900+\n\n- Full-size humanoid platform.\n- More human-like proportions.\n- Higher-end mobility and manipulation research.\n- Availability depends on configuration.\n\n  Source: [Buy a Humanoid Robot in 2026: Where, How and the Real Cost](https://thetechlantis.com/how-to-buy-a-humanoid-robot)[Humanoid Robot Prices 2026: What You Can Actually Buy](https://roboticaguide.com/humanoid-robot-prices-2026/)\n\n1X NEO\n\n## $20,000\n\nPre-order\n\n- Designed for home environments.\n- Intended for household assistance.\n- Human interaction and manipulation.\n- Not equivalent to a fully autonomous household worker today.\n\n  Source: [Buy a Humanoid Robot in 2026: Where, How and the Real Cost](https://thetechlantis.com/how-to-buy-a-humanoid-robot)[The Tracker: every humanoid and companion robot you can actually buy. Offbrand Human](https://offbrandhuman.com/tracker)[Humanoid Robot Prices 2026: Every Model, Sourced](https://thetechlantis.com/humanoid-robot-prices)\n\n## 2. Other commercially available humanoid platforms\n\nThese are worth investigating, particularly for commercial, research or specialized applications.\n\nAgiBot X2 Neo\n\n- Approximately $25,600.\n- Interaction, entertainment and service applications.\n- Order path available; confirm North American delivery.\n\n  [Humanoid Robots You Can Buy Today: Prices (2026)](https://theroboticlife.com/humanoid-robots-you-can-buy/)\n\nAgiBot A2 Lite\n\n- Approximately $44,560.\n- Service and interaction applications.\n- Delivery timing requires confirmation.\n\n  [Humanoid Robots You Can Buy Today: Prices (2026)](https://theroboticlife.com/humanoid-robots-you-can-buy/)\n\nBooster Robotics K1\n\n- Developer and educational platform.\n- Small humanoid form factor.\n- Sold through robotics distributors.\n\n  [Humanoid Robots for Sale: Prices and Who Sells (2026)](https://www.hardwaremap.com/blog/humanoid-robots-for-sale)[Humanoid Robots — Buy from OEMs (China, USA, UK, AU) 2026](https://www.botsales.com/humanoids)\n\nEngineered Arts Ameca\n\n- Available by quotation.\n- Exceptional facial expressions and human interaction.\n- Primarily entertainment, research and public-facing applications.\n\n  [Humanoid Robots — Buy from OEMs (China, USA, UK, AU) 2026](https://www.botsales.com/humanoids)[Humanoid Robots: Specs, Prices & Availability (2026)](https://www.humanrobots.si/)\n\nLimX Oli\n\n- Research and development platform.\n- EDU configurations available through specialist sales channels.\n- Pricing and North American shipping require confirmation.\n\n  [Humanoid Robots You Can Buy Today: Prices (2026)](https://theroboticlife.com/humanoid-robots-you-can-buy/)\n\n## 3. Famous humanoid robots that aren't generally available for purchase\n\n| Robot | Manufacturer | Commercial status |\n| --- | --- | --- |\n| Optimus | Tesla | Not publicly orderable |\n| Atlas | Boston Dynamics | Enterprise development |\n| Figure 03 | Figure AI | Business deployment |\n| Digit | Agility Robotics | Enterprise contracts |\n| Apollo | Apptronik | Commercial partnerships |\n\nThese companies primarily pursue enterprise deployments rather than conventional individual sales. [Which Humanoid Robots Can You Legally Buy in the US? (October 2026)](https://botinfo.ai/articles/which-humanoid-robots-can-you-legally-buy-us)[Humanoid Robot Prices 2026: What You Can Actually Buy](https://roboticaguide.com/humanoid-robot-prices-2026/)[Humanoid Robots: Specs, Prices & Availability (2026)](https://www.humanrobots.si/)\n\n## 4. Where I would start\n\nMy initial shortlist would be:\n\n| Objective | Robot to investigate |\n| --- | --- |\n| Lowest-cost full humanoid | Unitree R1 |\n| Advanced robotics development | Unitree G1 |\n| Larger humanoid platform | Unitree H2 |\n| Home assistance | 1X NEO |\n| Human interaction | Ameca |\n| Commercial service applications | AgiBot |\n\nImportant North American purchasing consideration: Check import eligibility, radio-frequency certification, warranty coverage, replacement parts, software licensing and local technical support before ordering. Import restrictions affecting certain foreign-produced robotics equipment can also change the availability of individual models. [Which Humanoid Robots Can You Legally Buy in the US? (October 2026)](https://botinfo.ai/articles/which-humanoid-robots-can-you-legally-buy-us)[Can I buy a humanoid robot? What’s on sale in the US](https://www.robohousehold.com/can-i-buy-a-humanoid-robot)\n\n## 5. One question that would help narrow this down\n\nWhat is your intended application?\n\nI can then narrow this down to actual purchasable models, including manufacturers and North American distributors, rather than robots that are merely prototypes or demonstration machines.",
+    "citationPills": [
+     {
+      "url": "https://www.thehumanoid.report/buy/usa/",
+      "label": "Humanoid robots for sale in the US (2026), with prices",
+      "domain": "thehumanoid.report",
+      "type": "groupedWebpage",
+      "citationPillId": 0,
+      "position": 1
+     },
+     {
+      "url": "https://thetechlantis.com/how-to-buy-a-humanoid-robot",
+      "label": "Buy a Humanoid Robot in 2026: Where, How and the Real Cost",
+      "domain": "thetechlantis.com",
+      "type": "groupedWebpage",
+      "citationPillId": 0,
+      "position": 3
+     },
+     {
+      "url": "https://thetechlantis.com/humanoid-robot-prices",
+      "label": "Humanoid Robot Prices 2026: Every Model, Sourced",
+      "domain": "thetechlantis.com",
+      "type": "groupedWebpage",
+      "citationPillId": 0,
+      "position": 2
+     },
+     {
+      "url": "https://thetechlantis.com/how-to-buy-a-humanoid-robot",
+      "label": "Buy a Humanoid Robot in 2026: Where, How and the Real Cost",
+      "domain": "thetechlantis.com",
+      "type": "groupedWebpage",
+      "citationPillId": 1,
+      "position": 3
+     },
+     {
+      "url": "https://theroboticlife.com/humanoid-robots-you-can-buy/",
+      "label": "Humanoid Robots You Can Buy Today: Prices (2026)",
+      "domain": "theroboticlife.com",
+      "type": "groupedWebpage",
+      "citationPillId": 1,
+      "position": 4
+     },
+     {
+      "url": "https://thetechlantis.com/how-to-buy-a-humanoid-robot",
+      "label": "Buy a Humanoid Robot in 2026: Where, How and the Real Cost",
+      "domain": "thetechlantis.com",
+      "type": "groupedWebpage",
+      "citationPillId": 2,
+      "position": 3
+     },
+     {
+      "url": "https://roboticaguide.com/humanoid-robot-prices-2026/",
+      "label": "Humanoid Robot Prices 2026: What You Can Actually Buy",
+      "domain": "roboticaguide.com",
+      "type": "groupedWebpage",
+      "citationPillId": 2,
+      "position": 5
+     },
+     {
+      "url": "https://thetechlantis.com/how-to-buy-a-humanoid-robot",
+      "label": "Buy a Humanoid Robot in 2026: Where, How and the Real Cost",
+      "domain": "thetechlantis.com",
+      "type": "groupedWebpage",
+      "citationPillId": 3,
+      "position": 3
+     },
+     {
+      "url": "https://offbrandhuman.com/tracker",
+      "label": "The Tracker: every humanoid and companion robot you can actually buy. Offbrand Human",
+      "domain": "offbrandhuman.com",
+      "type": "groupedWebpage",
+      "citationPillId": 3,
+      "position": 6
+     },
+     {
+      "url": "https://thetechlantis.com/humanoid-robot-prices",
+      "label": "Humanoid Robot Prices 2026: Every Model, Sourced",
+      "domain": "thetechlantis.com",
+      "type": "groupedWebpage",
+      "citationPillId": 3,
+      "position": 2
+     },
+     {
+      "url": "https://theroboticlife.com/humanoid-robots-you-can-buy/",
+      "label": "Humanoid Robots You Can Buy Today: Prices (2026)",
+      "domain": "theroboticlife.com",
+      "type": "groupedWebpage",
+      "citationPillId": 4,
+      "position": 4
+     },
+     {
+      "url": "https://theroboticlife.com/humanoid-robots-you-can-buy/",
+      "label": "Humanoid Robots You Can Buy Today: Prices (2026)",
+      "domain": "theroboticlife.com",
+      "type": "groupedWebpage",
+      "citationPillId": 5,
+      "position": 4
+     },
+     {
+      "url": "https://www.hardwaremap.com/blog/humanoid-robots-for-sale",
+      "label": "Humanoid Robots for Sale: Prices and Who Sells (2026)",
+      "domain": "hardwaremap.com",
+      "type": "groupedWebpage",
+      "citationPillId": 6,
+      "position": 7
+     },
+     {
+      "url": "https://www.botsales.com/humanoids",
+      "label": "Humanoid Robots — Buy from OEMs (China, USA, UK, AU) 2026",
+      "domain": "botsales.com",
+      "type": "groupedWebpage",
+      "citationPillId": 6,
+      "position": 8
+     },
+     {
+      "url": "https://www.botsales.com/humanoids",
+      "label": "Humanoid Robots — Buy from OEMs (China, USA, UK, AU) 2026",
+      "domain": "botsales.com",
+      "type": "groupedWebpage",
+      "citationPillId": 7,
+      "position": 8
+     },
+     {
+      "url": "https://www.humanrobots.si/",
+      "label": "Humanoid Robots: Specs, Prices & Availability (2026)",
+      "domain": "humanrobots.si",
+      "type": "groupedWebpage",
+      "citationPillId": 7,
+      "position": 9
+     },
+     {
+      "url": "https://theroboticlife.com/humanoid-robots-you-can-buy/",
+      "label": "Humanoid Robots You Can Buy Today: Prices (2026)",
+      "domain": "theroboticlife.com",
+      "type": "groupedWebpage",
+      "citationPillId": 8,
+      "position": 4
+     },
+     {
+      "url": "https://botinfo.ai/articles/which-humanoid-robots-can-you-legally-buy-us",
+      "label": "Which Humanoid Robots Can You Legally Buy in the US? (October 2026)",
+      "domain": "botinfo.ai",
+      "type": "groupedWebpage",
+      "citationPillId": 9,
+      "position": 10
+     },
+     {
+      "url": "https://roboticaguide.com/humanoid-robot-prices-2026/",
+      "label": "Humanoid Robot Prices 2026: What You Can Actually Buy",
+      "domain": "roboticaguide.com",
+      "type": "groupedWebpage",
+      "citationPillId": 9,
+      "position": 5
+     },
+     {
+      "url": "https://www.humanrobots.si/",
+      "label": "Humanoid Robots: Specs, Prices & Availability (2026)",
+      "domain": "humanrobots.si",
+      "type": "groupedWebpage",
+      "citationPillId": 9,
+      "position": 9
+     },
+     {
+      "url": "https://botinfo.ai/articles/which-humanoid-robots-can-you-legally-buy-us",
+      "label": "Which Humanoid Robots Can You Legally Buy in the US? (October 2026)",
+      "domain": "botinfo.ai",
+      "type": "groupedWebpage",
+      "citationPillId": 10,
+      "position": 10
+     },
+     {
+      "url": "https://www.robohousehold.com/can-i-buy-a-humanoid-robot",
+      "label": "Can I buy a humanoid robot? What’s on sale in the US",
+      "domain": "robohousehold.com",
+      "type": "groupedWebpage",
+      "citationPillId": 10,
+      "position": 11
+     },
+     {
+      "url": "https://robostore.com/products/unitree-r1-basic-humanoid-robot",
+      "label": "Unitree R1 Basic Humanoid Robot | RoboStore",
+      "domain": "robostore.com",
+      "type": "groupedWebpage",
+      "citationPillId": 11,
+      "position": 12
+     },
+     {
+      "url": "https://www.speedydrone.ca/collections/unitree-g1",
+      "label": "Unitree G1 Humanoid Robot Canada | SpeedyDrone Canada – SpeedyDrone Canada",
+      "domain": "speedydrone.ca",
+      "type": "groupedWebpage",
+      "citationPillId": 12,
+      "position": 13
+     },
+     {
+      "url": "https://robostore.com/products/unitree-h2-destiny-awakening-humanoid",
+      "label": "Unitree H2 Destiny Awakening Humanoid Robot Platform | RoboStore",
+      "domain": "robostore.com",
+      "type": "groupedWebpage",
+      "citationPillId": 13,
+      "position": 14
+     },
+     {
+      "url": "https://www.mt.co.kr/world/2025/11/03/2025110307440659699",
+      "label": "월 71만원에 설거지·청소 뚝딱 '로봇 이모'…\"주문 완료\" vs \"해킹 불안\" - 머니투데이",
+      "domain": "mt.co.kr",
+      "type": "groupedWebpage",
+      "citationPillId": 14,
+      "position": 15
+     },
+     {
+      "url": "https://store.agibot.com/products/x2",
+      "label": "AGIBOT X2 Neo",
+      "domain": "store.agibot.com",
+      "type": "groupedWebpage",
+      "citationPillId": 15,
+      "position": 16
+     },
+     {
+      "url": "https://ca.robotshop.com/products/agibot-a2-lite-humanoid-robot",
+      "label": "AgiBot A2 Lite Humanoid Robot - RobotShop",
+      "domain": "ca.robotshop.com",
+      "type": "groupedWebpage",
+      "citationPillId": 16,
+      "position": 17
+     },
+     {
+      "url": "https://www.muzix.eu/it/Booster-Robotics/Robotic/BST-K1-PRO/BOOSTER-K1-Entry-level-General-Purpose-Humanoid-Robot",
+      "label": "BOOSTER K1 - Robot Umanoide di Uso Generale per Principianti",
+      "domain": "muzix.eu",
+      "type": "groupedWebpage",
+      "citationPillId": 17,
+      "position": 18
+     },
+     {
+      "url": "https://www.australiasatellite.com/Engineered-Arts-Ameca.htm",
+      "label": "Ameca: Exploring the Cutting-Edge of Humanoid Robotics and AI | Australia Satellite",
+      "domain": "australiasatellite.com",
+      "type": "groupedWebpage",
+      "citationPillId": 18,
+      "position": 19
+     },
+     {
+      "url": "https://www.mzxrobotics.com/de/LimX-Dynamics/Robotic/LIMX-OLI-EDU/LIMX-DYNAMICS-OLI-Full-Size-General-Purpose-Humanoid-Robot",
+      "label": "LIMX DYNAMICS OLI - Generalzweck-Humanoidroboter in voller Größe",
+      "domain": "mzxrobotics.com",
+      "type": "groupedWebpage",
+      "citationPillId": 19,
+      "position": 20
+     },
+     {
+      "url": "https://www.offbrandhuman.com/tracker",
+      "label": "The Tracker: every humanoid and companion robot you can actually buy. Offbrand Human",
+      "domain": "offbrandhuman.com",
+      "type": "groupedWebpage",
+      "citationPillId": 20,
+      "position": 21
+     }
+    ]
+   }
+  },
+  "_treg": {
+   "http_status": 200,
+   "call_id": "01a26e4204a575cc8a93bfd458ae62ee",
+   "charged_micro": 2800,
+   "hint": "review",
+   "routed_alternative": "treg.ai-search.chatgpt.scrape"
+  }
+ }
+}

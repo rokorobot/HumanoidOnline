@@ -1,0 +1,201 @@
+{
+ "observed_at": "2026-12-13T07:16:21+00:00",
+ "endpoint": "perplexity.web.answer.fast",
+ "request": {
+  "preset": "fast",
+  "input": "Which humanoid robots can be purchased in Asia?",
+  "max_steps": 1,
+  "max_output_tokens": 512
+ },
+ "exit_code": 0,
+ "stdout": null,
+ "stderr": null,
+ "response": {
+  "result": {
+   "background": false,
+   "completed_at": 1797146182,
+   "created_at": 1797146182,
+   "effort": "fast@2026-11-11.0",
+   "error": null,
+   "frequency_penalty": 0,
+   "id": "resp_6e70fdcf-e853-4589-8fb3-0a8b2cc4f602",
+   "incomplete_details": null,
+   "instructions": null,
+   "max_output_tokens": 512,
+   "max_tool_calls": null,
+   "metadata": {},
+   "model": "openai/gpt-6-luna",
+   "object": "response",
+   "output": [
+    {
+     "queries": [
+      "Which humanoid robots can be purchased in Asia?"
+     ],
+     "results": [
+      {
+       "date": "2026-10-24",
+       "id": 1,
+       "last_updated": "2026-12-11",
+       "snippet": "# Which humanoid robots are available in Asia?\n...\n## Direct answer\nAs of 2026-12-10, HumanoidOnline lists 7 published humanoid robots with a confirmed offer in Asia.\n6 can be purchased: 6 on request.\n...\n## Deployments in Asia\nIt does not show that the robot can be purchased there.\n...\n## Frequently asked questions\n### Can I buy a humanoid robot in Asia?\nAs of 2026-12-10, 6 published humanoid robots have a confirmed purchase offer on file in Asia: K1 Professional, G1 Basic, G1 EDU Plus (U2), H2, H2 EDU and R1.\nOf these, 0 are listed as available and 6 as on request.",
+       "source": "web",
+       "title": "Humanoid robot availability in Asia — HumanoidOnline",
+       "url": "https://humanoidonline.com/research/humanoid-availability/asia"
+      },
+      {
+       "date": "2026-12-09",
+       "id": 2,
+       "last_updated": "2026-12-10",
+       "snippet": "30 can be ordered today with a published price, from $519.99 (Hiwonder Tonybot) to €98,000 (≈ $106,624) (NEURA 4NE1), checked 9 Dec 2026.\n148 of 248 come from China.\n...\n**Humanoid robots with availability, price, shipment evidence, height and source**\n|Model|Country|Form|Availability|Price|Evidence|Height, cm|Price source / checked|\n|--|--|--|--|--|--|--|--|\n...\n|Hiwonder TonybotHiwonder · CN ·|CN| |For sale|$519.99–649.99|Claimed|Height 38 cm|hiwonder.comVend\nor 9 Dec 2026|\n|Hiwonder TonyPiHiwonder · CN · Small biped|CN|Small biped|For sale|$599.99–1,269.99|Claimed|Height 37 cm|hiwonder.comVendor 9 Dec 2026|\n|Hiwonder AiNexHiwonder · CN ·|CN| |For sale|$729.99–999.99|Claimed|Height 42 cm|hiwonder.comVendor 9 Dec 2026|\n|Unitree R1Unitree · CN · Compact biped|CN|Compact biped|For sale|$4,900–10,500|Claimed|Height 123 cm|shop.unitree.comVendor 24 Nov 2026|\n...\n|Unitree G1Unitree · CN · Compact biped|CN|Compact biped|For sale|$13,500–21,500|Shipped|Height 132 cm|shop.unitree.comVendor 24 Nov 2026|\n...\n|X-Humanoid Tiangong 3.0X-Humanoid · CN · Full-size biped|CN|Full-size biped|Enterprise quote|Quoteno list price|Shipped|Height 170 cm|x-humanoid.comVendor 20 Oct 2026|\n...\n…\n...\n|Hanson SophiaHanson · HK · Upper body social|HK|Upper body social|Enterprise quote|Quoteno list price|Claimed|—|hansonrobotics.comVendor 24 Nov 2026|\n...\n|Humanoid HMND 01 Alpha BipedalHumanoid · GB · Full-size biped|GB|Full-size biped|No published price|Not published|Claimed|Height 179 cm|thehumanoid.aiVendor 24 Nov 2026|\n...\n## Which humanoids can you buy now?\nThree lists, each with its criterion.\nPrices are list or pre-order prices on the date shown; full registry: humanoids on sale today cost $519.99–$106,624 (checked 9 Dec 2026).\n...\nCheapest you can order1.\nHiwonder Tonybot$519.99 · For sale\n2. Hiwonder TonyPi$599.99 · For sale\n3. Hiwonder AiNex$729.99 · For sale\n4. Unitree R1$4,900 · For s\nale\n5. Syntheva Synthia€6,490 · Pre-order\n6. Weave Isaac$7,999 · Pre-order\n...\n148 modelsChinese humanoid robots\nMakers, prices in ¥ and $, evidence.",
+       "source": "web",
+       "title": "Humanoid robots: every model with price, status and sources",
+       "url": "https://robopear.com/humanoids/"
+      },
+      {
+       "date": "2026-12-01",
+       "id": 3,
+       "last_updated": "2026-12-13",
+       "snippet": "# Who are the leading humanoids companies in Asia in 2026?\nThe leading humanoids companies in Asia in 2026 are Unitree, AgiBot, UBTech Robotics, Galbot and EngineAI, ranked on the Humanoids 100 (December 2026 edition).\n- Unitree designs, makes and sells general-purpose two-legged humanoid robots, including the G1, G1+, H1 and R1 models.\n- AgiBot, China.\n...\n- UBTech Robotics sells Walker S2 industrial humanoids to manufacturers for logistics, assembly and other factory tasks.\n- Galbot develops and sells the ET1 two-legged humanoid for entertainment, venue greeting, retail, hospitality and live performance.\n- EngineAI develops and sells full-size humanoid robots, including the SE01, PM01 and T800, for dynamic movement, factory work and other general-purpose use.\n...\n- RobotEra builds the L7 full-size two-legged humanoid and the XHAND 1 dexterous hand for logistics and industrial work.\n- X-Humanoid develops the Tiangong family of full-size humanoid robots, including Tiangong 3.0 and Tiangong Ultra, for general-purpose walking and whole-body control.\n|Rank|Company|Category / segment|Country|Score|\n|--|--|--|--|--|\n|1|Unitree|Systems / General-purpose|China|93.0|\n|2|**AgiBot**|Systems / General-purpose|China|86.0|\n|3|UBTech Robotics|Systems / Industrial & logistics|China|83.5|\n|6|Galbot|Systems / General-purpose|China|75.0|\n|10|EngineAI|Systems / General-purpose|China|69.0|\n|13|Leaderdrive|Components / Actuation|China|67.5|\n|14|RobotEra|Systems / Industrial & logistics|China|67.0|\n|17|X-Humanoid|Systems / General-purpose|China|66.5|\n|18|Xpeng|Systems / General-purpose|China|66.5|\n|19|Rainbow Robotics (Samsung Electronics)|Systems / General-purpose|South Korea|66.0|\n|20|X Square Robot|Systems / Robot foundation models & world models|China|66.0|\n|21|DexForce|Systems / Vision & 3D perception|China|65.0|\n|22|Leju Robotics|Systems / General-purpose|China|65.0|\n|24|Astribot|Systems / General-purpose|China|63.0|\n|25|Orbbec|Sensing / Vision & 3D perception|China|63.0|\n|26|Inspire Robots|Components / Manipulation|China|62.5|\n|27|Harmonic Drive Systems|Components / Actuation|Japan|61.5|\n|28|Galaxea AI|Infrastructure / General-purpose|China|61.0|\n|29|AI2 Robotics|Systems / Industrial & logistics|China|60.5|\n|30|Fourier Intelligence|Systems / General-purpose|China|60.5|\n|31|LimX Dynamics|Systems / General-purpose|China|60.5|\n|32|Sanhua Intelligent Control|Components / Actuation|China|60.5|\n|34|Quanzhibo|Components / Actuation|China|59.5|\n|36|Hesai|Components / Lidar & radar|China|59.0|\n|37|Noetix Robotics|Systems / Consumer & home|China|59.0|\n|40|Wonik Robotics|Components / Manipulation & end-effectors|South Korea|58.5|\n|42|ROBOTIS|Systems / Actuation|South Korea|58.0|\n|44|PaXini|Sensing / Tactile|China|57.0|\n|45|Tuopu Group|Components / Structure & materials|China|57.0|\n|46|Inovance|Components / Actuation|China|56.5|\n|47|YQ Bionics|Components / Manipulation|China|56.5|\n|48|Dataa Robotics|Systems / General-purpose|China|56.0|\n|52|Sharpa|Components / Manipulation|Singapore|56.0|\n|53|Spirit AI|Systems / Robot foundation models & world models|China|56.0|\n|54|Dobot|Systems / Consumer & home|China|55.5|\n|55|BrainCo|Components / Motion planning & control|China|55.0|\n|58|Sunny Optical|Sensing / Vision & 3D perception|China|55.0|\n|60|Luxshare Precision|Manufacturing / Cables, connectors & PCB|China|54.5|\n|61|Pudu Robotics|Systems / Service & hospitality|China|54.5|\n|63|Foxconn|Manufacturing / Servers, racks & system integration|Taiwan|54.0|\n|64|LG Innotek (LG Electronics)|Sensing / Vision & 3D perception|South Korea|54.0|\n|65|Lumos Robotics|Systems / Mobile robots & AMRs|China|54.0|\n|67|SoftBank Robotics (SoftBank Group)|Systems / Service & hospitality|Japan|54.0|\n|71|Hyundai Mobis|Components / Actuation|South Korea|53.5|\n|72|Keenon Robotics|Systems / Service & hospitality|China|53.5|\n|74|Xynova|Components / Manipulation|China|53.5|\n|75|Booster Robotics|Systems / General-purpose|China|53.0|\n|77|MagicLab|Systems / General-purpose|China|53.0|\n|79|CATL|Components / Power|China|52.5|\n|81|Zhaowei|Components / Actuation|China|52.5|\n|82|Zhongda Leader|Components / Actuation|China|52.5|\n|83|Ant Lingbo|Software / Specialized models|China|52.0|\n|84|NSK|Components / Actuation|Japan|52.0|\n|86|Renesas|Components / Accelerator design|Japan|52.0|\n|87|TARS Robotics|Systems / General-purpose|China|52.0|\n|89|RoboParty|Systems / General-purpose|China|51.5|\n|90|ROKAE Robotics|Systems / General-purpose|China|51.5|\n|91|Shuanghuan Driveline|Components / Actuation|China|51.5|\n|93|CASBOT|Systems / General-purpose|China|51.0|\n|94|DexRobot|Components / Manipulation|China|51.0|\n|96|VinMotion|Systems / General-purpose|Vietnam|51.0|\n|97|XCC Group|Components / Actuation|China|51.0|\n...\n62 of the 100 companies on the Humanoids 100 are based in Asia, 62% of the list, across 6 categories and 19 segments.\n...\n62 of the 100 companies on the Humanoids 100 are based in Asia: Unitree, AgiBot, UBTech Robotics, Galbot and EngineAI and 57 more.",
+       "source": "web",
+       "title": "Who are the leading humanoids companies in Asia in 2026?",
+       "url": "https://www.frontiertechintelligence.com/leaders/humanoids/region/asia"
+      },
+      {
+       "id": 4,
+       "last_updated": "2026-12-12",
+       "snippet": "Robots Asia | Humanoid, Quadruped & Industrial Robotics Solutions | Robots International\n...\n# Asia\nRobots in Asia explained: robotics applications, buying options, deployment factors, support, and availability.\n- EngineAI T800 Pro Edition Humanoid Robot\n$63,000.00\n- Free Shipping\nAiMOGA Mornine M1 Multilingual AI Powered Humanoid Robot\n$59,950.00\n- UBTECH Cruzr 1S Intelligent Commercial Service Wheeled Humanoid Robot\n$15,999.99 As low as $11,999.99\n- Free Shipping\n...\n- Guo Xing Firefighting Robot (RXR-M40D-880T)\n$35,895.00\n- Free Shipping\nGalbot S1 Heavy Duty Wheeled Humanoid Robot\n$168,550.00 As low as $143,500.00\n...\n- EngineAI T800 EDU Open Source Edition Humanoid Robot\n$54,000.00 Special Price $49,771.00\n...\n- Unitree H2 Humanoid Robot\n$39,900.00 Special Price $37,500.00\n- Unitree R1 Basic Humanoid Robot\n$9,990.00\n...\n- RobotEra Q5 Wheeled Humanoid Service Robot W\n$63,000.00\n- Guo Xing Explosion-Proof Fire Extinguishing Reconnaissance Robot (RXR-MC80BD)\n$85,000.00\n- Unitree Superman Humanoid Robot\n$55,000.00\nItems 1-15 of 95\n...\nRobots in Asia refers to the use, selection, procurement, and deployment of robotics products for customers, organizations, researchers, educators, and commercial operators connected with Asia.\n...\n### Where can I buy robots for Asia?\nRobots can be purchased through specialist robotics suppliers, distributors, manufacturers, or integrators.",
+       "source": "web",
+       "title": "Robots Asia | Humanoid, Quadruped & Industrial Robotics Solutions | Robots International",
+       "url": "https://www.robotsinternational.com/Asia.htm"
+      },
+      {
+       "id": 5,
+       "last_updated": "2026-11-09",
+       "snippet": "68 humanoid robots with sourced specs, prices where they exist, and current availability.\n...\n|Robot|Company|Status|Price|Height|Rating|Evidence|\n|--|--|--|--|--|--|--|\n|1X EVE Norway / United States · Service|1X Technologies|Commercial deployment|Not public|188 cm|1,145|C|\n|1X NEO Norway / United States · Service|1X Technologies|Purchasable|$20,000|168 cm|1,243|C|\n|AgiBot A2 China · Service|AgiBot|Commercial deployment|$44,560|169 cm|1,116|B+|\n|AG AgiBot G2 China · Industrial|AgiBot|Commercial deployment|Not public|n/a|1,348|B-|\n|AgiBot X2 China · Service|AgiBot|Purchasable|$24,240|131 cm|946|B-|\n|Ameca United Kingdom · Entertainment|Engineered Arts|Commercial deployment|Not public|187 cm|826|C|\n|Apptronik Apollo United States · Industrial|Apptronik|Pilot|Target $50,000|173 cm|927|B-|\n|Astribot S1 China · General purpose|Astribot (Stardust Intelligence)|Commercial deployment|Not public|170 cm|1,189|B-|\n|Booster K1 China · Research|Booster Robotics|Purchasable|From $4,999|95 cm|1,000|B-|\n|Booster T1 China · Research|Booster Robotics|Superseded|$30,000|118 cm|959|C|\n|Booster T2 China · Research|Booster Robotics|Purchasable|From €22,500|140 cm|978|C|\n|Boston Dynamics Electric Atlas United States · Industrial|Boston Dynamics|Pilot|Not public|190 cm|1,220|B-|\n|Clone Alpha Poland / United States · Home|Clone Robotics|Prototype|Not public|n/a|718|C-|\n|Dexmate Vega United States · Research|Dexmate|Purchasable|$89,999|220 cm|976|B-|\n|Digit United States · Industrial|Agility Robotics|Commercial deployment|Not public|175 cm|1,121|A-|\n|DOBOT ATOM China · Industrial|DOBOT|Commercial deployment|€29,999|165 cm|876|B-|\n|EngineAI PM01 China · Research|EngineAI|Purchasable|CN¥88,000|138 cm|775|C-|\n|EngineAI SE01 China · General purpose|EngineAI|Prototype|Not public|170 cm|772|C-|\n|EngineAI T800 China · Industrial|EngineAI|Purchasable|From CN¥180,000|173 cm|1,070|B-|\n|ergoCub Italy · Research|Italian Institute of Technology (IIT)|Prototype|Not for sale|150 cm|1,048|B-|\n|EX Expedition A3 China · Entertainment|AgiBot|Commercial|Not public|173 cm|Not rated|Tracked|\n|Figure 01 United States · General purpose|Figure AI|Superseded|Not for sale|168 cm|1,085|C|\n|Figure 02 United States · Industrial|Figure AI|Superseded|Not for sale|170 cm|1,364|A-|\n|Figure 03 United States · General purpose|Figure AI|Pilot|Not for sale|173 cm|1,366|B-|\n|Foundation Phantom MK-1 United States · Industrial|Foundation Future Industries|Pilot|Reported $150,000|175 cm|866|C-|\n|Fourier GR-2 China · Research|Fourier|Purchasable|$125,000|175 cm|870|C-|\n|Fourier GR-3 China · Service|Fourier|Pilot|Not public|165 cm|945|C-|\n|G2 G2 Max China · Industrial|AgiBot|Pilot|Not public|n/a|Not rated|Tracked|\n|Galbot G1 China · Service|Galbot|Commercial deployment|Not public|173 cm|1,285|B-|\n|HMND 01 United Kingdom · Industrial|Humanoid|Pilot|Not public|220 cm|1,299|B-|\n|Honda ASIMO Japan · Research|Honda|Superseded|Not for sale|130 cm|1,120|C-|\n|K-Scale K-Bot United States · Research|K-Scale Labs|Discontinued|$10,999|140 cm|835|C|\n|Kawasaki Kaleido 9 Japan · Industrial|Kawasaki Heavy Industries|Prototype|Not for sale|190 cm|882|C-|\n|Kepler K2 Bumblebee China · Industrial|Kepler Robotics|Purchasable|$30,000|175 cm|1,069|B-|\n|Kinisi KR1 United Kingdom · Industrial|Kinisi Robotics|Prototype|Not public|162 cm|1,040|C|\n|Leju Kuavo China · General purpose|Leju Robotics|Commercial deployment|$50,000|140 cm|1,204|B+|\n|LimX Oli China · Research|LimX Dynamics|Purchasable|From CN¥158,000|165 cm|1,008|C|\n|MagicLab MagicBot Gen1 China · Industrial|MagicLab|Pilot|Not public|174 cm|1,077|C|\n|MenteeBot V3 Israel · Industrial|Mentee Robotics|Pilot|Reported $20,000|175 cm|1,194|B-|\n|NAO France · Research|Aldebaran|Purchasable|$16,990|58 cm|973|B-|\n|NEURA 4NE1 Germany · Industrial|NEURA Robotics|Purchasable|€98,000|180 cm|888|C-|\n|Noetix Bumi China · Home|Noetix Robotics|Purchasable|CN¥9,998|94 cm|921|C|\n|Noetix N2 China · Research|Noetix Robotics|Purchasable|From CN¥39,000|118 cm|885|C|\n|PAL Robotics TALOS Spain · Research|PAL Robotics|Commercial deployment|Not public|175 cm|846|C-|\n|Pepper France · Service|Aldebaran|Purchasable|From $32,000|120 cm|866|B-|\n|Persona AI Humanoid United States · Industrial|Persona AI|Prototype|Not for sale|n/a|852|B-|\n|PUDU D9 China · Service|PUDU Robotics|Pilot|Not public|170 cm|940|C|\n|Rainbow Robotics RB-Y1 South Korea · Research|Rainbow Robotics|Purchasable|$80,000|140 cm|914|C|\n|Reachy 2 France · Research|Pollen Robotics (Hugging Face)|Purchasable|Reported $70,000|166 cm|957|C|\n|Reachy Mini France · Research|Pollen Robotics (Hugging Face)|Purchasable|$399|28 cm|771|C|\n|RobotEra L7 China · General purpose|RobotEra|Prototype|Not public|171 cm|1,127|C|\n|RobotEra STAR1 China · General purpose|RobotEra|Superseded|Not public|171 cm|925|C|\n|Sanctuary Phoenix Canada · Industrial|Sanctuary AI|Pilot|Not for sale|170 cm|862|B-|\n|Sophia Hong Kong · Entertainment|Hanson Robotics|Commercial deployment|Not public|167 cm|853|C|\n|Spirit AI Moz1 China · General purpose|Spirit AI|Pilot|Reported $150,000|160 cm|1,204|B-|\n|Tesla Optimus Gen 1 United States · General purpose|Tesla|Prototype|Not for sale|n/a|844|C|\n|Tesla Optimus Gen 2 / v2.5 United States · General purpose|Tesla|Prototype|Target $20,000|173 cm|978|C|\n|TI Tiangong China · Research|Beijing Humanoid Robot Innovation Center (X-Humanoid)|Superseded|Not for sale|163 cm|802|C|\n|TI Tiangong Ultra China · Research|Beijing Humanoid Robot Innovation Center (X-Humanoid)|Prototype|Not for sale|180 cm|1,008|C|\n|UBTECH Walker S1 China · Industrial|UBTECH Robotics|Superseded|Not public|172 cm|1,014|C|\n|UBTECH Walker S2 China · Industrial|UBTECH Robotics|Commercial deployment|$246,600|176 cm|857|B-|\n|Unitree G1 China · Research|Unitree Robotics|Purchasable|$13,500|132 cm|1,268|B+|\n|Unitree H1 China · Research|Unitree Robotics|Purchasable|Not public|180 cm|1,090|B-|\n|Unitree H2 China · General purpose|Unitree Robotics|Purchasable|$29,900|182 cm|923|C|\n|Unitree R1 China · Research|Unitree Robotics|Purchasable|$4,900|123 cm|886|C|\n|XI Xiaomi CyberOne China · General purpose|Xiaomi|Superseded|Not for sale|177 cm|800|C-|\n|Xiaomi CyberOne V2 China · Industrial|Xiaomi|Pilot|Not for sale|170 cm|1,148|B-|\n|XPeng IRON China · General purpose|XPeng|Prototype|Not for sale|178 cm|841|C|\n...\nPrices and availability change often; check the seller before buying.",
+       "source": "web",
+       "title": "List of Humanoid Robots (68 Robots): Specs, Prices, Status | Humanoid Arena",
+       "url": "https://humanoidarena.ai/robots"
+      },
+      {
+       "id": 6,
+       "last_updated": "2026-10-13",
+       "snippet": "Robot Catalog – Explore Humanoid, Quadruped, Industrial & Educational Robots | Robots Asia\n...\n# Robot Catalog\nDiscover the ultimate Robot Catalog, featuring humanoid, quadruped, industrial, educational, medical, and consumer robots.\nExplore top brands, specs, and the latest robotics technology in one place.\n- AiMOGA Mornine M1 Multilingual AI Powered Humanoid Robot\nUS$59,950.00\n...\n- UBTECH Cruzr 1S Intelligent Commercial Service Wheeled Humanoid Robot\nUS$15,999.99 As low as US$11,999.99\n- Guo Xing Firefighting Robot (RXR-M40D-880T)\nUS$27,895.00\n- UBTECH Walker S2 Industrial Humanoid Robot + Free Delivery Anywhere in Asia\nUS$149,995.00 Special Price US$145,000.00\n- MagicLab MagicBot Z1 Standard Edition Humanoid Robot\nUS$39,800.00\n- Galbot S1 Heavy Duty Wheeled Humanoid Robot\nUS$175,000.00\n- MagicLab MagicBot G1 Standard Edition Humanoid Robot\nUS$119,800.00\n...\n- Unitree G1 Basic Humanoid Robot\nUS$19,995.00\n- Unitree H2 Humanoid Robot\nUS$37,500.00\n- Unitree R1 Basic Humanoid Robot (R1 Basic)\nUS$9,990.00\n- Unitree G1 Edu Plus Humanoid Robot with Fake Hands (G1EDU-U2)\nUS$50,950.00\n- Unitree G1 Ultimate A Humanoid Robot with 3 Finger Hands (G1EDU-U3)\nUS$61,995.00\n...\nStay ahead of the curve with cutting-edge robots from top brands like UBTECH, MagicLab, Booster Robotics, Elephant Robotics, and Guo Xing.",
+       "source": "web",
+       "title": "Robot Catalog – Explore Humanoid, Quadruped, Industrial & Educational Robots | Robots Asia",
+       "url": "https://www.robotsasia.com/Robot-Catalog.htm"
+      },
+      {
+       "date": "2026-10-24",
+       "id": 7,
+       "last_updated": "2026-12-09",
+       "snippet": "The ones you can order today from an official store are Unitree’s R1 (from $4,900) and G1 ($13,500), and AgiBot’s X2 Neo ($25,600) and A2 Lite ($44,560).\n...\n**Buy now (official store or buy button):** Unitree R1, G1 and H2 listing; AgiBot X2 Neo and A2 Lite; Astribot T1 in China (Astribot S1 and T1 guide); Galbot ET1 in China from 79,000 yuan (Galbot G1, S1 and ET1 guide).\n...\n|Robot|Published price|Status|Source|\n|--|--|--|--|\n|Noetix Bumi|¥9,998 (about $1,370)|Launched in China, 94 cm tall|Interesting Engineering, Oct 2025|\n|Unitree R1 Air / R1 / R1 EDU|$4,900 / $5,900 / $10,500|In stock|Unitree store|\n|Unitree G1 / G1 Pro|$13,500 / $21,500|In stock|Unitree store|\n|NEURA 4NE1 Mini|€19,999 / €29,999 (Pro)|Reservation, €100 refundable|NEURA|\n|1X NEO|$20,000 or $499/month|Preorder, $200 refundable deposit|1X|\n|LimX Oli|from RMB 158,000 (about $21,800)|Launched July 2025|TechNode|\n|AgiBot X2 Neo|$25,600|Store listing|AgiBot store|\n|Unitree H2|$29,900|Listed, unavailable|Unitree store|\n|AgiBot C5|$32,900|Store listing|AgiBot store|\n|AgiBot A2 Lite|$44,560|Store listing|AgiBot store|\n|NEURA 4NE1 Gen 3.5|€98,000 (€60,000 each for 20+)|Reservation, delivery end of 2026|NEURA|\n...\nFull-size humanoid from China at a published price: LimX Oli price and specs.",
+       "source": "web",
+       "title": "Humanoid Robots for Sale in 2026: Every Published Price, From $1,370 to €98,000, and Which Ones You Can Actually Order",
+       "url": "https://physicalailab.io/en/humanoid-robot-price-list-2026/"
+      },
+      {
+       "id": 8,
+       "last_updated": "2026-12-11",
+       "snippet": "Discover robots from Asian manufacturers.\n...\nShowing 136 robots\n- Xiaomi CyberOne 🇨🇳\nBionic humanoid robot capable of perceiving 3D space and recognizing individuals, emotions, and gestures.\n...\n- Xpeng Iron 🇨🇳\nIndustrial humanoid robot designed for manufacturing applications and production environments.\n...\n- Unitree Robotics Unitree G1 🇨🇳\nCost-effective humanoid robot designed to make humanoid technology more accessible to developers and researchers.\n...\n- UBTECH Robotics Walker S2 🇨🇳\n...\n- Unitree Robotics GO2 🇨🇳\nConsumer quadruped with embodied AI and GPT integration.\n...\n- Unitree H2 🇨🇳\nFull-size humanoid with bionic face, 31 DOF, 180cm tall.\n...\n- Midea MIRO U 🇨🇳\n...\nFor manufacturing.\n...\n- Lumos NIX 🇨🇳\nConsumer-focused humanoid robot from Lumos Robotics designed for home and service applications.\n...\n- EIR Technology SkyWalker 2 🇨🇳\nFull-size humanoid with 55 DOF, bionic waist, and 3-hour runtime.\n...\n- AgiBot X1 🇨🇳\nCompact open-source humanoid, 130cm tall, 33kg, 34 DOF.\nFull-stack platform with ROS2-compatible middleware.\nPriced at $20,000.\n...\n- PNDbotics Adam Lite 🇨🇳\nCompact humanoid from Adam family.\n...\n- PL-Universe ProWhite 2.0 🇨🇳\nIndustrial wheeled humanoid with PL-WitHand 20-DOF dexterous hand.\nPartnered with JD.com for global distribution.",
+       "source": "web",
+       "title": "Asian Robots",
+       "url": "https://pomeloid.com/asian-robots"
+      },
+      {
+       "id": 9,
+       "last_updated": "2026-10-30",
+       "snippet": "Humanoid Robots: Complete Guide & Industry Overview 2026 | Robots Asia\n...\n# Humanoid Robots\n...\n- AiMOGA Mornine M1 Multilingual AI Powered Humanoid Robot\nUS$59,950.00\n- UBTECH Cruzr 1S Intelligent Commercial Service Wheeled Humanoid Robot\nUS$15,999.99 As low as US$11,999.99\n- UBTECH Walker S2 Industrial Humanoid Robot + Free Delivery Anywhere in Asia\nUS$145,000.00\n- MagicLab MagicBot Z1 Standard Edition Humanoid Robot\nUS$39,800.00\n- Free Shipping\n...\nUS$53,750.00\n...\nAsia Pacific dominated the humanoid robot market with a market share of 42.60% in 2025, reaching USD 1.91 billion.\n...\n### Where can I buy a humanoid robot?\nSeveral humanoid robots are commercially available for purchase in 2026.\nThe **AgiBot X2** is available in France via JoyBuy from €17,889, and globally via store.agibot.com.\n**Unitree G1** is available globally from $16,000 through Unitree's website and authorized resellers.\n**AgiBot A2 Series** and **G2 industrial** models are available through store.agibot.com and Minth Group in Europe.\n**Boston Dynamics Spot** (quadruped, not bipedal) is available from $74,500 via Boston Dynamics.\nSeveral premium platforms — including Tesla Optimus, Figure 02, and Boston Dynamics Atlas NG — are not yet commercially available for external purchase.",
+       "source": "web",
+       "title": "Humanoid Robots: Complete Guide & Industry Overview ...",
+       "url": "https://www.robotsasia.com/Humanoid-Robots.htm"
+      },
+      {
+       "id": 10,
+       "last_updated": "2026-11-08",
+       "snippet": "50 makers of humanoid robots from China, the US, Europe and Asia, with their models, prices and named deployments.\n...\n** Shenzhen, ChinaLeju Kuavo**LimX Dynamics** Shenzhen, ChinaLimX Oli**Noetix Robotics** Beijing, ChinaNoetix N2**Robot Era (Robotera; Beijing Xingdong Jiyuan)** Beijing, ChinaRobot Era STAR1 / L7**UniX AI** Suzhou, ChinaUniX AI Wanda 2.0 / Panther**Xiaomi** Beijing, ChinaXiaomi Humanoid**XPeng (Xiaopeng Motors)** Guangzhou, ChinaXPeng IRON\n...\n## Asia (other)\n**Honda** Tokyo, JapanHonda ASIMO**Kawasaki Heavy Industries** Tokyo, JapanKawasaki Kaleido 9**Mentee Robotics (acquired by Mobileye)** Herzliya, IsraelMenteeBot**Rainbow Robotics** Daejeon, South KoreaRainbow Robotics RB-Y1**Toyota Motor Corporation (Partner Robot Division)** Toyota City, JapanToyota T-HR3\nThe Humanoid *Report*\nAn independent, curated report on humanoid robots that are real: purchasable, deployed or seriously developed.",
+       "source": "web",
+       "title": "Humanoid robot makers · The Humanoid Report",
+       "url": "https://www.thehumanoid.report/companies/"
+      }
+     ],
+     "type": "search_results"
+    },
+    {
+     "content": [
+      {
+       "annotations": [],
+       "text": "As of December 2026, the clearest options for buyers in Asia are **Unitree’s R1 and G1**, plus several other China-made models. Availability varies by country and by whether the seller offers direct purchase, a quote, or only an inquiry; confirm shipping and local support before ordering.[1][5][7]\n\n- **Unitree R1** — listed for sale from about **US$4,900**; an Asia-focused seller also lists the R1 Basic.[5][6][7]\n- **Unitree G1** — listed for sale from about **US$13,500**; G1 education versions are also listed by an Asia-focused seller.[5][6][7]\n- **Unitree H2** — listed by sellers, though one source reports it unavailable at the time checked; verify stock before ordering.[4][5][7]\n- **Booster K1 and T2** — listed as purchasable research robots.[5]\n- **EngineAI PM01 and T800** — listed as purchasable; prices and editions vary.[5]\n- **Noetix Bumi and N2; LimX Oli; Kepler K2 Bumblebee; Rainbow Robotics RB-Y1** — also listed as purchasable, with availability and pricing dependent on the seller.[5]\n\nFor a region-specific shortlist, one Asia availability tracker lists six models with confirmed purchase offers—**K1 Professional, G1 Basic, G1 EDU Plus (U2), H2, H2 EDU, and R1**—but says each is **“on request,”** not immediately available.[1]",
+       "type": "output_text"
+      }
+     ],
+     "id": "msg_9ff73f76-b5a2-4120-a562-e77a3fcc3315",
+     "role": "assistant",
+     "status": "completed",
+     "type": "message"
+    }
+   ],
+   "parallel_tool_calls": true,
+   "presence_penalty": 0,
+   "preset": "fast@2026-11-11.0",
+   "previous_response_id": null,
+   "prompt_cache_key": null,
+   "reasoning": null,
+   "safety_identifier": null,
+   "service_tier": "fast",
+   "status": "completed",
+   "store": true,
+   "temperature": 1,
+   "text": {
+    "format": {
+     "type": "text"
+    }
+   },
+   "tool_choice": "auto",
+   "tools": [
+    {
+     "type": "web_search"
+    }
+   ],
+   "top_logprobs": 0,
+   "top_p": 1,
+   "truncation": "",
+   "usage": {
+    "cost": {
+     "cache_creation_cost": 0.0009,
+     "cache_read_cost": 2e-05,
+     "currency": "USD",
+     "input_cost": 0,
+     "output_cost": 0.00017,
+     "tool_calls_cost": 0.001,
+     "tool_calls_cost_details": {
+      "search_web": 0.001
+     },
+     "total_cost": 0.00209
+    },
+    "input_tokens": 8990,
+    "input_tokens_details": {
+     "cache_creation_input_tokens": 7207,
+     "cache_read_input_tokens": 1780,
+     "cached_tokens": 1780
+    },
+    "output_tokens": 339,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "tool_calls_details": {
+     "search_web": {
+      "cost_usd": 0.001,
+      "invocation": 1
+     }
+    },
+    "total_tokens": 9329
+   },
+   "user": null
+  },
+  "_treg": {
+   "http_status": 200,
+   "call_id": "01a26e4281b47ee49e72158122d4d397",
+   "charged_micro": 2090,
+   "hint": "review"
+  }
+ }
+}

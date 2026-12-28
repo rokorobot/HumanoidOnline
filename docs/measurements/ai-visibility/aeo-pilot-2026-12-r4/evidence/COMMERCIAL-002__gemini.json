@@ -1,0 +1,308 @@
+{
+ "observed_at": "2026-12-13T07:16:27+00:00",
+ "endpoint": "cloro.ai-search.gemini.scrape",
+ "request": {
+  "prompt": "Which humanoid robots are commercially available?",
+  "country": "DE",
+  "include": {
+   "markdown": true
+  }
+ },
+ "exit_code": 0,
+ "stdout": null,
+ "stderr": null,
+ "response": {
+  "result": {
+   "success": true,
+   "result": {
+    "text": "Commercially available humanoid robots fall into three tiers: open-purchase platforms that individuals, universities, and companies can order directly, enterprise B2B fleets sold through commercial contracts or Robotics-as-a-Service (RaaS), and early consumer pre-orders.\n\n1. Direct-Purchase & Developer Platforms\n\nYou can buy these models outright via online stores or distributors without needing an enterprise fleet agreement. They are primarily used for AI training, university research, and prototyping.\n\nModel\nManufacturer\nHeight / Weight\nStarting Price\nPrimary Use Case\nUnitree R1\nUnitree Robotics\n123 cm / ~29 kg\n~$4,900 – $6,270\nEntry-level education, hobbyists, outreach\nUnitree G1\nUnitree Robotics\n132 cm / 35 kg\n~$13,500 – $21,500\nAI research, manipulation, prototyping\nUnitree H2\nUnitree Robotics\n~180 cm / ~70 kg\n~$29,900 – $40,800\nFull-scale commercial & academic R&D\nBooster K1 / T1\nBooster Robotics\n95–118 cm / ~30 kg\n~$11,998 (K1)\nRoboCup competitions, teaching, light research\nAGIBOT X2\nAgiBot\n131 cm / 35 kg\n~$29,999\nMultimodal interaction, demos, service R&D\nLimX Oli\nLimX Dynamics\n165 cm / ≤55 kg\n~$21,800\nLocomotion & general robotics research\nEngineAI SE01\nEngineAI\n170 cm / ~55 kg\n~$12,000 (¥88K)\nResearch and light commercial tasks\n\nNote: Smaller desktop or STEM humanoids—such as the SoftBank NAO (~€18,600), Elephant Robotics Mercury series (€4,650–€14,900), and Noetix Bumi (~$1,400)—are also widely available for classrooms and developer desks.\n\n2. Enterprise & Industrial Fleet Deployments\n\nThese full-size humanoids are not sold at retail. Manufacturers supply them directly to logistics, automotive, and service companies via multi-unit contracts, pilot programs, or Robotics-as-a-Service (RaaS) subscriptions:\n\nAgility Robotics Digit: Deployed in commercial warehouses (such as GXO Logistics) for tote handling and material movement. Digit 4 is actively operating in fleets, with Digit 5 scheduled for broader availability in 2027.\n\nBoston Dynamics Atlas (Electric): Currently in commercial production. Initial 2026 allocations are committed to Hyundai and Google DeepMind, with wider industrial customer deployments opening in 2027.\n\nApptronik Apollo: Designed for heavy lifting and line-side logistics, with active commercial pilot programs at Mercedes-Benz and GXO.\n\nFigure 03: Built in Figure's BotQ manufacturing facility and deployed in commercial automotive sequencing pilots with BMW.\n\nUBTECH Walker S2 & AgiBot A2: Both are in mass production in China for 24/7 factory floor shifts (Walker S2) and commercial reception/service work (AgiBot A2).\n\nFourier GR-3 & PAL ARI: Shipping to B2B healthcare, rehabilitation, and human-robot interaction institutions (~$27,500–$36,000).\n\nEngineered Arts Ameca & Promobot V.4: Available via quote (starting around $25,000 for Promobot) for customer service, concierge roles, and public exhibitions.\n\n3. Home & Consumer Market\n\nGeneral-purpose home humanoids remain at the early-adopter stage:\n\n1X NEO: Marketed specifically for household chores, NEO is open for consumer pre-orders at $20,000 outright or $499/month. Initial US deliveries began rolling out in 2026, with international markets slated for 2027.\n\nTesla Optimus (Gen 2 / 3) & XPENG IRON: Neither is open to public orders. Both are currently restricted to internal factory production and testing, with external commercial availability targeted for 2027 or later.",
+    "sources": [
+     {
+      "position": 1,
+      "label": "Humanoid Robots in 2026: What Is Actually Available, Piloting, or",
+      "url": "https://physicalaiguide.com/guides/humanoid-robots-2026-availability/#:~:text=no%20public%20retail%20offer%20%7C%20Demonstrated%3B%20commercial,G1%20%7C%20Unitree%20%7C%20Introduced%20in%202024%3B",
+      "description": "no public retail offer | Demonstrated; commercial programs disclosed | | \nNEO | 1X | Consumer NEO launched October 28, 2025 (source) | Orders \naccepted; expert as..."
+     },
+     {
+      "position": 2,
+      "label": "38 Best Humanoid Robots in 2026 (Evidence-Ranked) - Blog",
+      "url": "https://blog.robozaps.com/b/best-humanoid-robots#:~:text=no%20confirmed%20deliveries%20%7C%20%7C%2025%20%7C,%C2%A59%2C998%20(~%241%2C400)%20%7C%20STEM%20education%20%7C%20Presale%3B",
+      "description": "no confirmed deliveries | | 25 | MagicBot Z1 | 137 cm | ~40 kg | Not \npublished | Consumer, entertainment | Sold out at launch (China) | | 26 | \nHexagon AEON | ~1..."
+     },
+     {
+      "position": 3,
+      "label": "Humanoid Robots in 2026: What Is Actually Available, Piloting, or",
+      "url": "https://physicalaiguide.com/guides/humanoid-robots-2026-availability/#:~:text=Table_title%3A%20Capability%20and%20operating%2Dmodel%20comparison%20Table_content%3A%20%7C,%7C%20Agility%20autonomy%20stack%20plus%20Agility%20Arc%3B",
+      "description": "Table_title: Capability and operating-model comparison Table_content: | \nRobot | Target use cases | Public autonomy evidence | Teleoperation or \nhuman involvement..."
+     },
+     {
+      "position": 4,
+      "label": "Humanoid Robots in 2026: What Is Actually Available, Piloting, or",
+      "url": "https://physicalaiguide.com/guides/humanoid-robots-2026-availability/#:~:text=Digit%205%20has%20launch%20specifications%20and%20a,tablet%2Dline%20deployment%20and%20an%20eight%2Dhour%20no%2Dintervention%20test%3B",
+      "description": "Digit 5 has launch specifications and a 2027 access schedule, but no \ngeneration-specific customer operating result (Digit 4, Digit 5) | Digit 4 \nenterprise contr..."
+     },
+     {
+      "position": 5,
+      "label": "38 Best Humanoid Robots in 2026 (Evidence-Ranked) - Blog",
+      "url": "https://blog.robozaps.com/b/best-humanoid-robots#:~:text=none%20confirmed%20%7C%20%7C%207%20%7C%20AgiBot,future%20home%20%7C%20Early%20production%20at%20Fremont%3B",
+      "description": "none confirmed | | 7 | AgiBot A2 | 169 cm | 69 kg | Contact sales | \nService, reception | Mass production | | 8 | Unitree H2 | ~180 cm | ~70 kg \n| $29,900 | Comme..."
+     },
+     {
+      "position": 6,
+      "label": "Humanoid Robots in 2026: What Is Actually Available, Piloting, or",
+      "url": "https://physicalaiguide.com/guides/humanoid-robots-2026-availability/#:~:text=product%20version%20January%205%2C%202026%20(source)%20%7C,customers%20planned%20for%202027%20%7C%20Commercially%20allocated%3B",
+      "description": "product version January 5, 2026 (source) | Manufacturing announced; 2026 \nfleets scheduled for Hyundai and Google DeepMind | 2026 allocation \ncommitted to selecte..."
+     },
+     {
+      "position": 7,
+      "label": "Humanoid Robots in 2026: The Complete Market Overview",
+      "url": "https://www.roboticscenter.ai/blog/humanoid-robot-2026#:~:text=Good%20fit%20for%3A%20warehouse%20and%20logistics%20operations,partners%20include%20Google%20DeepMind%2C%20NVIDIA%20and%20Jabil.",
+      "description": "Good fit for: warehouse and logistics operations that want a humanoid with \na long production track record, delivered with fleet software and support. \nApptronik ..."
+     },
+     {
+      "position": 8,
+      "label": "Humanoid Robots in 2026: What Is Actually Available, Piloting, or",
+      "url": "https://physicalaiguide.com/guides/humanoid-robots-2026-availability/#:~:text=no%20public%20price%20or%20open%20order%20path,(production%2C%20Figure%2C%20BMW)%20%7C%20Selected%20commercial%20programs%3B",
+      "description": "no public price or open order path in reviewed sources | Manufacturing line \ncommissioned; mass production scheduled | | Figure 03 | Figure | October 9, \n2025 (so..."
+     },
+     {
+      "position": 9,
+      "label": "38 Best Humanoid Robots in 2026 (Evidence-Ranked) - Blog",
+      "url": "https://blog.robozaps.com/b/best-humanoid-robots#:~:text=customer%20delivery%20unconfirmed%20%7C%20%7C%2030%20%7C,%7C%20~%2450%2C000%20%7C%20Developer%20platform%20%7C%20Amazon%2Downed%3B",
+      "description": "customer delivery unconfirmed | | 30 | Rainbow RB-Y1 | Variable | 131 kg | \n$80K-$120K (2024 pre-order) | Research | Available | | 31 | AgiBot X1 | 130 \ncm | 33 k..."
+     },
+     {
+      "position": 10,
+      "label": "Humanoid Robots in 2026: The Complete Market Overview",
+      "url": "https://www.roboticscenter.ai/blog/humanoid-robot-2026#:~:text=1X%20builds%20NEO%20as%20a%20home%20robot,safety%20and%20everyday%20tasks%20in%20the%20home.",
+      "description": " 1X builds NEO as a home robot for everyday household tasks. 1X lists it at \n5'6\" and 66 lb. 10. Pre-orders opened in October 2025 at $20,000 to buy or \n$499 per ..."
+     },
+     {
+      "position": 11,
+      "label": "38 Best Humanoid Robots in 2026 (Evidence-Ranked) - Blog",
+      "url": "https://blog.robozaps.com/b/best-humanoid-robots#:~:text=Apollo%203%20commercial%20product%20next%20%7C%20%7C,35%20kg%20%7C%20%2413%2C500%20%7C%20Entry%20hardware%3B",
+      "description": "Apollo 3 commercial product next | | 6 | 1X NEO | 168 cm | 30 kg | $20,000 \nor $499/mo | Home | Preorder; US deliveries promised in 2026; none \nconfirmed | | 7 | ..."
+     },
+     {
+      "position": 12,
+      "label": "Humanoid Robots in 2026: What Is Actually Available, Piloting, or",
+      "url": "https://physicalaiguide.com/guides/humanoid-robots-2026-availability/#:~:text=AGIBOT%20reports%2064%2B%20cumulative%20hours%2C%20about%203%2C000,current%20platform%20(source)%20%7C%20Partner%2Dled%20commercial%20engagement%3B",
+      "description": "AGIBOT reports 64+ cumulative hours, about 3,000 units per shift, and \ndowntime loss below 4% (customer, vendor) | Enterprise deployment; no \nstandard public pric..."
+     }
+    ],
+    "citationPills": [
+     {
+      "label": "Humanoid Robots in 2026: What Is Actually Available, Piloting, or",
+      "url": "https://physicalaiguide.com/guides/humanoid-robots-2026-availability/#:~:text=no%20public%20retail%20offer%20%7C%20Demonstrated%3B%20commercial,G1%20%7C%20Unitree%20%7C%20Introduced%20in%202024%3B",
+      "domain": "physicalaiguide.com",
+      "position": 1,
+      "description": "no public retail offer | Demonstrated; commercial programs disclosed | | \nNEO | 1X | Consumer NEO launched October 28, 2025 (source) | Orders \naccepted; expert as...",
+      "citationPillId": 1
+     },
+     {
+      "label": "38 Best Humanoid Robots in 2026 (Evidence-Ranked) - Blog",
+      "url": "https://blog.robozaps.com/b/best-humanoid-robots#:~:text=no%20confirmed%20deliveries%20%7C%20%7C%2025%20%7C,%C2%A59%2C998%20(~%241%2C400)%20%7C%20STEM%20education%20%7C%20Presale%3B",
+      "domain": "blog.robozaps.com",
+      "position": 2,
+      "description": "no confirmed deliveries | | 25 | MagicBot Z1 | 137 cm | ~40 kg | Not \npublished | Consumer, entertainment | Sold out at launch (China) | | 26 | \nHexagon AEON | ~1...",
+      "citationPillId": 2
+     },
+     {
+      "label": "Humanoid Robots in 2026: What Is Actually Available, Piloting, or",
+      "url": "https://physicalaiguide.com/guides/humanoid-robots-2026-availability/#:~:text=no%20public%20retail%20offer%20%7C%20Demonstrated%3B%20commercial,G1%20%7C%20Unitree%20%7C%20Introduced%20in%202024%3B",
+      "domain": "physicalaiguide.com",
+      "position": 1,
+      "description": "no public retail offer | Demonstrated; commercial programs disclosed | | \nNEO | 1X | Consumer NEO launched October 28, 2025 (source) | Orders \naccepted; expert as...",
+      "citationPillId": 3
+     },
+     {
+      "label": "Humanoid Robots in 2026: What Is Actually Available, Piloting, or",
+      "url": "https://physicalaiguide.com/guides/humanoid-robots-2026-availability/#:~:text=Table_title%3A%20Capability%20and%20operating%2Dmodel%20comparison%20Table_content%3A%20%7C,%7C%20Agility%20autonomy%20stack%20plus%20Agility%20Arc%3B",
+      "domain": "physicalaiguide.com",
+      "position": 3,
+      "description": "Table_title: Capability and operating-model comparison Table_content: | \nRobot | Target use cases | Public autonomy evidence | Teleoperation or \nhuman involvement...",
+      "citationPillId": 4
+     },
+     {
+      "label": "Humanoid Robots in 2026: What Is Actually Available, Piloting, or",
+      "url": "https://physicalaiguide.com/guides/humanoid-robots-2026-availability/#:~:text=Digit%205%20has%20launch%20specifications%20and%20a,tablet%2Dline%20deployment%20and%20an%20eight%2Dhour%20no%2Dintervention%20test%3B",
+      "domain": "physicalaiguide.com",
+      "position": 4,
+      "description": "Digit 5 has launch specifications and a 2027 access schedule, but no \ngeneration-specific customer operating result (Digit 4, Digit 5) | Digit 4 \nenterprise contr...",
+      "citationPillId": 4
+     },
+     {
+      "label": "38 Best Humanoid Robots in 2026 (Evidence-Ranked) - Blog",
+      "url": "https://blog.robozaps.com/b/best-humanoid-robots#:~:text=none%20confirmed%20%7C%20%7C%207%20%7C%20AgiBot,future%20home%20%7C%20Early%20production%20at%20Fremont%3B",
+      "domain": "blog.robozaps.com",
+      "position": 5,
+      "description": "none confirmed | | 7 | AgiBot A2 | 169 cm | 69 kg | Contact sales | \nService, reception | Mass production | | 8 | Unitree H2 | ~180 cm | ~70 kg \n| $29,900 | Comme...",
+      "citationPillId": 5
+     },
+     {
+      "label": "Humanoid Robots in 2026: What Is Actually Available, Piloting, or",
+      "url": "https://physicalaiguide.com/guides/humanoid-robots-2026-availability/#:~:text=product%20version%20January%205%2C%202026%20(source)%20%7C,customers%20planned%20for%202027%20%7C%20Commercially%20allocated%3B",
+      "domain": "physicalaiguide.com",
+      "position": 6,
+      "description": "product version January 5, 2026 (source) | Manufacturing announced; 2026 \nfleets scheduled for Hyundai and Google DeepMind | 2026 allocation \ncommitted to selecte...",
+      "citationPillId": 5
+     },
+     {
+      "label": "Humanoid Robots in 2026: The Complete Market Overview",
+      "url": "https://www.roboticscenter.ai/blog/humanoid-robot-2026#:~:text=Good%20fit%20for%3A%20warehouse%20and%20logistics%20operations,partners%20include%20Google%20DeepMind%2C%20NVIDIA%20and%20Jabil.",
+      "domain": "roboticscenter.ai",
+      "position": 7,
+      "description": "Good fit for: warehouse and logistics operations that want a humanoid with \na long production track record, delivered with fleet software and support. \nApptronik ...",
+      "citationPillId": 6
+     },
+     {
+      "label": "Humanoid Robots in 2026: What Is Actually Available, Piloting, or",
+      "url": "https://physicalaiguide.com/guides/humanoid-robots-2026-availability/#:~:text=no%20public%20price%20or%20open%20order%20path,(production%2C%20Figure%2C%20BMW)%20%7C%20Selected%20commercial%20programs%3B",
+      "domain": "physicalaiguide.com",
+      "position": 8,
+      "description": "no public price or open order path in reviewed sources | Manufacturing line \ncommissioned; mass production scheduled | | Figure 03 | Figure | October 9, \n2025 (so...",
+      "citationPillId": 7
+     },
+     {
+      "label": "38 Best Humanoid Robots in 2026 (Evidence-Ranked) - Blog",
+      "url": "https://blog.robozaps.com/b/best-humanoid-robots#:~:text=none%20confirmed%20%7C%20%7C%207%20%7C%20AgiBot,future%20home%20%7C%20Early%20production%20at%20Fremont%3B",
+      "domain": "blog.robozaps.com",
+      "position": 5,
+      "description": "none confirmed | | 7 | AgiBot A2 | 169 cm | 69 kg | Contact sales | \nService, reception | Mass production | | 8 | Unitree H2 | ~180 cm | ~70 kg \n| $29,900 | Comme...",
+      "citationPillId": 8
+     },
+     {
+      "label": "38 Best Humanoid Robots in 2026 (Evidence-Ranked) - Blog",
+      "url": "https://blog.robozaps.com/b/best-humanoid-robots#:~:text=none%20confirmed%20%7C%20%7C%207%20%7C%20AgiBot,future%20home%20%7C%20Early%20production%20at%20Fremont%3B",
+      "domain": "blog.robozaps.com",
+      "position": 5,
+      "description": "none confirmed | | 7 | AgiBot A2 | 169 cm | 69 kg | Contact sales | \nService, reception | Mass production | | 8 | Unitree H2 | ~180 cm | ~70 kg \n| $29,900 | Comme...",
+      "citationPillId": 9
+     },
+     {
+      "label": "38 Best Humanoid Robots in 2026 (Evidence-Ranked) - Blog",
+      "url": "https://blog.robozaps.com/b/best-humanoid-robots#:~:text=customer%20delivery%20unconfirmed%20%7C%20%7C%2030%20%7C,%7C%20~%2450%2C000%20%7C%20Developer%20platform%20%7C%20Amazon%2Downed%3B",
+      "domain": "blog.robozaps.com",
+      "position": 9,
+      "description": "customer delivery unconfirmed | | 30 | Rainbow RB-Y1 | Variable | 131 kg | \n$80K-$120K (2024 pre-order) | Research | Available | | 31 | AgiBot X1 | 130 \ncm | 33 k...",
+      "citationPillId": 10
+     },
+     {
+      "label": "Humanoid Robots in 2026: The Complete Market Overview",
+      "url": "https://www.roboticscenter.ai/blog/humanoid-robot-2026#:~:text=1X%20builds%20NEO%20as%20a%20home%20robot,safety%20and%20everyday%20tasks%20in%20the%20home.",
+      "domain": "roboticscenter.ai",
+      "position": 10,
+      "description": " 1X builds NEO as a home robot for everyday household tasks. 1X lists it at \n5'6\" and 66 lb. 10. Pre-orders opened in October 2025 at $20,000 to buy or \n$499 per ...",
+      "citationPillId": 11
+     },
+     {
+      "label": "38 Best Humanoid Robots in 2026 (Evidence-Ranked) - Blog",
+      "url": "https://blog.robozaps.com/b/best-humanoid-robots#:~:text=Apollo%203%20commercial%20product%20next%20%7C%20%7C,35%20kg%20%7C%20%2413%2C500%20%7C%20Entry%20hardware%3B",
+      "domain": "blog.robozaps.com",
+      "position": 11,
+      "description": "Apollo 3 commercial product next | | 6 | 1X NEO | 168 cm | 30 kg | $20,000 \nor $499/mo | Home | Preorder; US deliveries promised in 2026; none \nconfirmed | | 7 | ...",
+      "citationPillId": 12
+     },
+     {
+      "label": "Humanoid Robots in 2026: What Is Actually Available, Piloting, or",
+      "url": "https://physicalaiguide.com/guides/humanoid-robots-2026-availability/#:~:text=product%20version%20January%205%2C%202026%20(source)%20%7C,customers%20planned%20for%202027%20%7C%20Commercially%20allocated%3B",
+      "domain": "physicalaiguide.com",
+      "position": 6,
+      "description": "product version January 5, 2026 (source) | Manufacturing announced; 2026 \nfleets scheduled for Hyundai and Google DeepMind | 2026 allocation \ncommitted to selecte...",
+      "citationPillId": 12
+     },
+     {
+      "label": "Humanoid Robots in 2026: What Is Actually Available, Piloting, or",
+      "url": "https://physicalaiguide.com/guides/humanoid-robots-2026-availability/#:~:text=AGIBOT%20reports%2064%2B%20cumulative%20hours%2C%20about%203%2C000,current%20platform%20(source)%20%7C%20Partner%2Dled%20commercial%20engagement%3B",
+      "domain": "physicalaiguide.com",
+      "position": 12,
+      "description": "AGIBOT reports 64+ cumulative hours, about 3,000 units per shift, and \ndowntime loss below 4% (customer, vendor) | Enterprise deployment; no \nstandard public pric...",
+      "citationPillId": 13
+     },
+     {
+      "label": "Humanoid Robots in 2026: What Is Actually Available, Piloting, or",
+      "url": "https://physicalaiguide.com/guides/humanoid-robots-2026-availability/#:~:text=product%20version%20January%205%2C%202026%20(source)%20%7C,customers%20planned%20for%202027%20%7C%20Commercially%20allocated%3B",
+      "domain": "physicalaiguide.com",
+      "position": 6,
+      "description": "product version January 5, 2026 (source) | Manufacturing announced; 2026 \nfleets scheduled for Hyundai and Google DeepMind | 2026 allocation \ncommitted to selecte...",
+      "citationPillId": 13
+     }
+    ],
+    "images": [
+     {
+      "url": "https://images.cdn.europe-west1.gcp.commercetools.com/e6e8fb78-82fb-4fc9-8ac7-7ac06b850514/unitree-g1-nwPABGQU.png",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQq4TozLWDS1ohlCkUF90aDKo_1w2U7gqVmndrAcE62HwgyhT0cLpTVoGA&s=10",
+      "link": "https://rbtx.de/de-DE/components/humanoid/unitree-g1-edu-humanoid-robot/edu-u9-professional-a",
+      "title": "Humanoider Roboter Unitree G1 EDU | RBTX Marktplatz",
+      "source": "RBTX",
+      "caption": "Unitree G1 (Open-purchase)"
+     },
+     {
+      "url": "https://cdn.prod.website-files.com/6980c63561bbbeb67b4b7ab5/698e37032f70483f27893df7_698e0487856e0b11de500592_68475b5a9a7c7f26b8aab814_Digit-Alpha-Studio.jpeg",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRGEf6QXu5k6LU6kOb0NXQd3h_TYb7hPoS-K9e2-5Dt152TGUyCW9QXOE&s=10",
+      "link": "https://www.agilityrobotics.com/content/agility-robotics-launches-next-generation-of-digit-worlds-first-human-centric-multi-purpose-robot-made-for-logistics-work",
+      "title": "Agility Robotics Launches Next Generation of Digit: World's First ...",
+      "source": "Agility Robotics",
+      "caption": "Agility Digit (Enterprise RaaS)"
+     },
+     {
+      "url": "https://bostondynamics.com/wp-content/uploads/2024/04/atlas-yellow.jpg",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYxuAnPebgb5OHeY2nvmoYEJbEGbkZ9HjjhPCzNfMZsBWcgYt5FGp2qyo&s=10",
+      "link": "https://bostondynamics.com/blog/electric-new-era-for-atlas/",
+      "title": "An Electric New Era for Atlas | Boston Dynamics",
+      "source": "Boston Dynamics",
+      "caption": "Boston Dynamics Atlas (Enterprise)"
+     },
+     {
+      "url": "https://cdn.sanity.io/images/qka6yvsc/production/1054db069547b8a970273c62fa96fb6ae1818e8a-3665x2062.webp",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRnluaGb0x_7UCvHkQvl_cPEPSulgy1qYIsxcwDbAt08kH_61HUe1KCqE&s=10",
+      "link": "https://www.1x.tech/order",
+      "title": "Order NEO",
+      "source": "1X Tech",
+      "caption": "1X NEO (Home pre-order)"
+     }
+    ],
+    "searchedPages": [
+     {
+      "position": 1,
+      "url": "https://www.roboticscenter.ai/blog/humanoid-robot-2026",
+      "label": "Humanoid Robots in 2026: The Complete Market Overview"
+     },
+     {
+      "position": 2,
+      "url": "https://blog.robozaps.com/b/best-humanoid-robots",
+      "label": "38 Best Humanoid Robots in 2026 (Evidence-Ranked) - Blog"
+     },
+     {
+      "position": 3,
+      "url": "https://www.therobotgroup.co.uk/post/10-great-humanoid-robots",
+      "label": "10 Great Humanoid Robots to Watch in 2026"
+     },
+     {
+      "position": 4,
+      "url": "https://humanoidroboticstechnology.com/articles/top-12-humanoid-robots-of-2026/",
+      "label": "Top 12 Humanoid Robots of 2026"
+     },
+     {
+      "position": 5,
+      "url": "https://physicalaiguide.com/guides/humanoid-robots-2026-availability/",
+      "label": "Humanoid Robots in 2026: What Is Actually Available, Piloting, or"
+     },
+     {
+      "position": 6,
+      "url": "https://robotixmarket.de/collections/consumer-personal-robots",
+      "label": "Consumer- & Privatroboter in Deutschland kaufen - Robotix Market"
+     }
+    ],
+    "markdown": "Commercially available humanoid robots fall into three tiers: **open-purchase platforms** that individuals, universities, and companies can order directly, **enterprise B2B fleets** sold through commercial contracts or Robotics-as-a-Service (RaaS), and **early consumer pre-orders**. [Humanoid Robots in 2026: What Is Actually Available, Piloting, or](https://physicalaiguide.com/guides/humanoid-robots-2026-availability/#:~:text=no%20public%20retail%20offer%20%7C%20Demonstrated%3B%20commercial,G1%20%7C%20Unitree%20%7C%20Introduced%20in%202024%3B)\n\n### 1\\. Direct-Purchase & Developer Platforms\n\nYou can buy these models outright via online stores or distributors without needing an enterprise fleet agreement. They are primarily used for AI training, university research, and prototyping.\n\n| Model | Manufacturer | Height / Weight | Starting Price | Primary Use Case |\n|---------------------|-------------------|--------------------|--------------------|------------------------------------------------|\n| **Unitree R1** |  Unitree Robotics | 123 cm / ~29 kg | ~$4,900 – $6,270 | Entry-level education, hobbyists, outreach |\n| **Unitree G1** |  Unitree Robotics | 132 cm / 35 kg | ~$13,500 – $21,500 | AI research, manipulation, prototyping |\n| **Unitree H2** |  Unitree Robotics | ~180 cm / ~70 kg | ~$29,900 – $40,800 | Full-scale commercial & academic R&D |\n| **Booster K1 / T1** |  Booster Robotics | 95–118 cm / ~30 kg | ~$11,998 (K1) | RoboCup competitions, teaching, light research |\n| **AGIBOT X2** |  AgiBot | 131 cm / 35 kg | ~$29,999 | Multimodal interaction, demos, service R&D |\n| **LimX Oli** |  LimX Dynamics | 165 cm / ≤55 kg | ~$21,800 | Locomotion & general robotics research |\n| **EngineAI SE01** |  EngineAI | 170 cm / ~55 kg | ~$12,000 (¥88K) | Research and light commercial tasks |\n\n _Note: Smaller desktop or STEM humanoids—such as the**SoftBank NAO** (~€18,600), **Elephant Robotics Mercury** series (€4,650–€14,900), and **Noetix Bumi** (~$1,400)—are also widely available for classrooms and developer desks._ [38 Best Humanoid Robots in 2026 (Evidence-Ranked) - Blog](https://blog.robozaps.com/b/best-humanoid-robots#:~:text=no%20confirmed%20deliveries%20%7C%20%7C%2025%20%7C,%C2%A59%2C998%20\\(~%241%2C400\\)%20%7C%20STEM%20education%20%7C%20Presale%3B)\n\n### 2\\. Enterprise & Industrial Fleet Deployments\n\nThese full-size humanoids are not sold at retail. Manufacturers supply them directly to logistics, automotive, and service companies via multi-unit contracts, pilot programs, or **Robotics-as-a-Service (RaaS)** subscriptions: [Humanoid Robots in 2026: What Is Actually Available, Piloting, or](https://physicalaiguide.com/guides/humanoid-robots-2026-availability/#:~:text=no%20public%20retail%20offer%20%7C%20Demonstrated%3B%20commercial,G1%20%7C%20Unitree%20%7C%20Introduced%20in%202024%3B)\n\n  * **Agility Robotics Digit:** Deployed in commercial warehouses (such as GXO Logistics) for tote handling and material movement. Digit 4 is actively operating in fleets, with Digit 5 scheduled for broader availability in 2027. [Humanoid Robots in 2026: What Is Actually Available, Piloting, or](https://physicalaiguide.com/guides/humanoid-robots-2026-availability/#:~:text=Table_title%3A%20Capability%20and%20operating%2Dmodel%20comparison%20Table_content%3A%20%7C,%7C%20Agility%20autonomy%20stack%20plus%20Agility%20Arc%3B)[Humanoid Robots in 2026: What Is Actually Available, Piloting, or](https://physicalaiguide.com/guides/humanoid-robots-2026-availability/#:~:text=Digit%205%20has%20launch%20specifications%20and%20a,tablet%2Dline%20deployment%20and%20an%20eight%2Dhour%20no%2Dintervention%20test%3B)\n\n  * **Boston Dynamics Atlas (Electric):** Currently in commercial production. Initial 2026 allocations are committed to Hyundai and Google DeepMind, with wider industrial customer deployments opening in 2027. [38 Best Humanoid Robots in 2026 (Evidence-Ranked) - Blog](https://blog.robozaps.com/b/best-humanoid-robots#:~:text=none%20confirmed%20%7C%20%7C%207%20%7C%20AgiBot,future%20home%20%7C%20Early%20production%20at%20Fremont%3B)[Humanoid Robots in 2026: What Is Actually Available, Piloting, or](https://physicalaiguide.com/guides/humanoid-robots-2026-availability/#:~:text=product%20version%20January%205%2C%202026%20\\(source\\)%20%7C,customers%20planned%20for%202027%20%7C%20Commercially%20allocated%3B)\n\n  * **Apptronik Apollo:** Designed for heavy lifting and line-side logistics, with active commercial pilot programs at Mercedes-Benz and GXO. [Humanoid Robots in 2026: The Complete Market Overview](https://www.roboticscenter.ai/blog/humanoid-robot-2026#:~:text=Good%20fit%20for%3A%20warehouse%20and%20logistics%20operations,partners%20include%20Google%20DeepMind%2C%20NVIDIA%20and%20Jabil.)\n\n  * **Figure 03:** Built in Figure's BotQ manufacturing facility and deployed in commercial automotive sequencing pilots with BMW. [Humanoid Robots in 2026: What Is Actually Available, Piloting, or](https://physicalaiguide.com/guides/humanoid-robots-2026-availability/#:~:text=no%20public%20price%20or%20open%20order%20path,\\(production%2C%20Figure%2C%20BMW\\)%20%7C%20Selected%20commercial%20programs%3B)\n\n  * **UBTECH Walker S2 & AgiBot A2:** Both are in mass production in China for 24/7 factory floor shifts (Walker S2) and commercial reception/service work (AgiBot A2). [38 Best Humanoid Robots in 2026 (Evidence-Ranked) - Blog](https://blog.robozaps.com/b/best-humanoid-robots#:~:text=none%20confirmed%20%7C%20%7C%207%20%7C%20AgiBot,future%20home%20%7C%20Early%20production%20at%20Fremont%3B)\n\n  * **Fourier GR-3 & PAL ARI:** Shipping to B2B healthcare, rehabilitation, and human-robot interaction institutions (~$27,500–$36,000). [38 Best Humanoid Robots in 2026 (Evidence-Ranked) - Blog](https://blog.robozaps.com/b/best-humanoid-robots#:~:text=none%20confirmed%20%7C%20%7C%207%20%7C%20AgiBot,future%20home%20%7C%20Early%20production%20at%20Fremont%3B)\n\n  * **Engineered Arts Ameca & Promobot V.4:** Available via quote (starting around $25,000 for Promobot) for customer service, concierge roles, and public exhibitions. [38 Best Humanoid Robots in 2026 (Evidence-Ranked) - Blog](https://blog.robozaps.com/b/best-humanoid-robots#:~:text=customer%20delivery%20unconfirmed%20%7C%20%7C%2030%20%7C,%7C%20~%2450%2C000%20%7C%20Developer%20platform%20%7C%20Amazon%2Downed%3B)\n\n### 3\\. Home & Consumer Market\n\nGeneral-purpose home humanoids remain at the early-adopter stage: [Humanoid Robots in 2026: The Complete Market Overview](https://www.roboticscenter.ai/blog/humanoid-robot-2026#:~:text=1X%20builds%20NEO%20as%20a%20home%20robot,safety%20and%20everyday%20tasks%20in%20the%20home.)\n\n  * **1X NEO:** Marketed specifically for household chores, NEO is open for consumer pre-orders at **$20,000** outright or **$499/month**. Initial US deliveries began rolling out in 2026, with international markets slated for 2027. [38 Best Humanoid Robots in 2026 (Evidence-Ranked) - Blog](https://blog.robozaps.com/b/best-humanoid-robots#:~:text=Apollo%203%20commercial%20product%20next%20%7C%20%7C,35%20kg%20%7C%20%2413%2C500%20%7C%20Entry%20hardware%3B)[Humanoid Robots in 2026: What Is Actually Available, Piloting, or](https://physicalaiguide.com/guides/humanoid-robots-2026-availability/#:~:text=product%20version%20January%205%2C%202026%20\\(source\\)%20%7C,customers%20planned%20for%202027%20%7C%20Commercially%20allocated%3B)\n\n  * **Tesla Optimus (Gen 2 / 3) & XPENG IRON:** Neither is open to public orders. Both are currently restricted to internal factory production and testing, with external commercial availability targeted for 2027 or later. [Humanoid Robots in 2026: What Is Actually Available, Piloting, or](https://physicalaiguide.com/guides/humanoid-robots-2026-availability/#:~:text=AGIBOT%20reports%2064%2B%20cumulative%20hours%2C%20about%203%2C000,current%20platform%20\\(source\\)%20%7C%20Partner%2Dled%20commercial%20engagement%3B)[Humanoid Robots in 2026: What Is Actually Available, Piloting, or](https://physicalaiguide.com/guides/humanoid-robots-2026-availability/#:~:text=product%20version%20January%205%2C%202026%20\\(source\\)%20%7C,customers%20planned%20for%202027%20%7C%20Commercially%20allocated%3B)"
+   }
+  },
+  "_treg": {
+   "http_status": 200,
+   "call_id": "01a26e42985878038f8125c568800afa",
+   "charged_micro": 2400,
+   "hint": "review",
+   "routed_alternative": "treg.ai-search.gemini.scrape"
+  }
+ }
+}

@@ -1,0 +1,336 @@
+{
+ "observed_at": "2026-12-13T07:17:45+00:00",
+ "endpoint": "cloro.google.serp.ai_mode",
+ "request": {
+  "prompt": "How many commercial humanoid robots exist?",
+  "gl": "DE",
+  "hl": "en",
+  "include": {
+   "markdown": true
+  }
+ },
+ "exit_code": 0,
+ "stdout": null,
+ "stderr": null,
+ "response": {
+  "result": {
+   "success": true,
+   "result": {
+    "text": "Depending on whether you count distinct models or total physical units shipped, there are roughly 12 to 15 commercially orderable humanoid robot models on the market, with over 50,000 total physical units operating globally.\n\nWhile hundreds of prototypes exist in labs, only a fraction are available for commercial purchase or structured enterprise lease.\n\nCommercial Models vs. Prototypes\n\nCommercially Orderable Models (12–15 platforms). According to industry trackers like the\n\nChicago Robotics Center\n\nand\n\nRobozaps\n\n, roughly a dozen platforms are actively available for commercial purchase, pre-order, or Robotics-as-a-Service (RaaS) leases. Prominent commercial models include Unitree (G1, H2, R1), Agility Robotics (Digit), UBTECH (Walker S2), AGIBOT (A2, G-series), Booster Robotics (T1, K1), Kepler (K2 Bumblebee), and 1X (NEO, EVE).\n\nPilot & Pre-Commercial Models (~20–25 platforms). Several high-profile robots—such as Figure 03, Boston Dynamics' electric Atlas, Apptronik Apollo, Tesla Optimus, and Germany's NEURA Robotics 4NE1—are in active factory pilot deployments or booked out for select enterprise partners rather than open general sale.\n\nTotal Global Prototypes (700+ models). Over 140 companies worldwide are developing humanoid robots. China's Ministry of Industry and Information Technology notes that over 400 complete humanoid models have been developed in China alone, representing more than half of the world's total experimental and early-stage designs.\n\nTotal Physical Units Deployed\n\nGlobal Fleet Size (~50,000+ units). Following roughly 7,000 to 17,000 shipments in 2025 (depending on whether research and entertainment units are included alongside industrial ones), global shipments surged past 38,000 units in the first three quarters of 2026, putting the active global fleet at around 50,000 robots.\n\nMarket Leaders by Volume. Chinese manufacturers account for over 95% of unit shipments, led by AGIBOT, Unitree, and UBTECH.\n\nWhere They Work. Roughly 60% of shipped units are used in service, entertainment, retail guidance, data collection, and university research rather than full-scale autonomous factory labor.\n\nAre you looking for (for research, retail, or industrial use), or would you like a across the top commercial platforms?",
+    "sources": [
+     {
+      "position": 1,
+      "label": "Five million robots now work in factories as humanoid hype is ...",
+      "url": "https://www.euronews.com/2026/09/29/five-million-robots-now-work-in-factories-as-humanoid-hype-faces-reality-check",
+      "description": "... showing a widening gap between practical machines and the humanoids capturing headlines. The global operational stock of indus...",
+      "redirectLink": "https://www.google.com/goto?url=CAESqgEBxCJF1yzlF3pA4-ineO5lwIQYL_c0PGIFGvgT5yy9yVf_ndhg5kn_veYWyzaQ6X1d0lH3qLGo9H2UjYU2NVNkb4a_jOf2yRr_f7aYE9xb05kEdj2VM0fbkvRZL1PQwmHkDq_t2o1c0Tmxz7xx1wAu0tzhnWhCu5P5z1EENjvC26r9eO31ukQUSIj0aGTXETHnvL-1HJV0Dq72iA4x8M3cRmc96rIlAODWYA"
+     },
+     {
+      "position": 2,
+      "label": "38 Best Humanoid Robots in 2026 (Evidence-Ranked)",
+      "url": "https://blog.robozaps.com/b/best-humanoid-robots",
+      "description": "Key takeaways * November 2026 Updates * Quick-Glance: Best Humanoid Robots of 2026 * Our Ranking Methodology * AI Platforms Powe...",
+      "redirectLink": "https://www.google.com/goto?url=CAESaAHEIkXXDl6Opn0G-eDE6xMHLDFRVjZKBxU1xQXySaY3PIWT3fVYvqHrUONPgSS3Dv05GaKw551_8EIh5p02T_NkdKfKuAEXKvqsPquKSlBT-cxP6l__hz8PKr7gaJJIil5S4xsN4xjb"
+     },
+     {
+      "position": 3,
+      "label": "State of Robotics 2026 Report: Key Numbers and Trends",
+      "url": "https://www.roboticscenter.ai/state-of-robotics-2026",
+      "description": "$38 billion in 2026, Twelve commercial humanoid platforms are now available for purchase or structured lease, up from just 3 in 20...",
+      "redirectLink": "https://www.google.com/goto?url=CAESbAHEIkXXVlETD5230u2trYgyC2CUdwE_aJQ3J8EXR4Jl5OdWIcN9hK-qO8j8e-OOYwLxN9dd-sv_-u7T_5IeY71fjMbBuqgrRPzEoxrKzRCNbnz7rhjdpTixO1DF_Uok_OZ3_PAiQ2XEzJB7Ug"
+     },
+     {
+      "position": 4,
+      "label": "Humanoid Robot Industry Report 2026: Prices, Funding & Market Data",
+      "url": "https://blog.robozaps.com/b/humanoid-robot-industry-report-2026",
+      "description": "Consumer prices range from $4,900 to $25,000. Average robot price: $94,359 across all categories (skewed by industrial units)",
+      "redirectLink": "https://www.google.com/goto?url=CAESdwHEIkXXKtFnG84P6qN7uVV6qIQQB6jbqfwSDQnj81Z-2YZy8816ZCfl2EUS4T2GXwd7l3hiRZSaX1uM0BIoPbwHW7G1b9FfAPxF6k4KJO3j8U03_2Su03pLZoeAijit8xOfIYZSTxxbnEzGXIq2OczzVTGW4iSh"
+     },
+     {
+      "position": 5,
+      "label": "What Are Humanoid Robots? The State of Robotics in 2026 - Vicon",
+      "url": "https://www.vicon.com/resources/blog/the-rise-of-humanoid-robots-where-are-we-in-2026/",
+      "description": "Humanoid shipments jumped from roughly 3,000 units in 2024 to about 13,000 in 2025, estimates more than 50,000 humanoids will be o...",
+      "redirectLink": "https://www.google.com/goto?url=CAESjgEBxCJF14UyViC6yoS9nqjQmKz6DEA6Yi1afecAaLKsToRKwYtLfK7pcSoQrALCZw6fURlo8VI1FILwQjkeMTyhjK6W9NUOZ83fn8Qf1yQsyWFqv-3GXXTuW0pf1GB5r17qjRfILjzUYqWqHucXSTeOJvE-lwlgWBo5UimiS3FsGe32SN0kd3AFH6q2F3Cj"
+     },
+     {
+      "position": 6,
+      "label": "Humanoid Robot in China: Complete 2026 Production Picture",
+      "url": "https://theresarobotforthat.com/blog/humanoid-robot-in-china/",
+      "description": "Chinese manufacturers shipped 97% of the roughly 19,100 humanoid robots shipped worldwide in the first half of 2026, 400 complete ...",
+      "redirectLink": "https://www.google.com/goto?url=CAESdQHEIkXXrc_QQDX8dEXb_rgjhTqpQrfvqPPuyjKPywQqOsoQwq-p5I-jrkowJXUExMAR3hJGQvFJYWzKXIzRftRtg5hayjt__2igm3sN7a8HxBgEUPyS3TMvPTmHCXxGJtsXyvCqIMJKDjcStmTU3YxhKWQ_1Q"
+     },
+     {
+      "position": 7,
+      "label": "All Humanoid Robot Companies 2026",
+      "url": "https://humanoidindex.org/companies",
+      "description": "Commercial AlphaBot series humanoid scaling from 1K to 10K units in 2026. building autonomous mobile robots and sortation systems.",
+      "redirectLink": "https://www.google.com/goto?url=CAESWwHEIkXXN4aiIj7GuVISSfZXz4R3CduMv2b6wkGRbL3cGbfGxMaEXUPP3PQFe2S13SHeKa67hozUimTv2hcaEzjBSoe4fznIo4lK9GOGH5qpo5uqHb_UH7pWiE4"
+     },
+     {
+      "position": 8,
+      "label": "16000 humanoid robots sold in Q3 - Electronics Weekly",
+      "url": "https://www.electronicsweekly.com/news/business/16000-humanoid-robots-sold-in-q3-2026-12/",
+      "description": "Unitree ranked second with a 26.1% share. Unitree G1 series remained its primary shipment driver, and the company held a notable f...",
+      "redirectLink": "https://www.google.com/goto?url=CAESkQEBxCJF112Lo9875vSVvytgb41VDr-cEckGwB9K5tB2pazPpywlSqe46T0zG1wra0wgOkZldtPENj6OwH3gjTF5RtNF0kp_eKUX8peUYPTocl40ZMrHTgiVQ4pEaWKdIdjcp9YfyYtBH04cFLEPCwRKPwoyReF15F7FmPeyTEBmzFbYQf4tmrk9uGCSvn4A7chE"
+     },
+     {
+      "position": 9,
+      "label": "14 Types of Humanoid Robots in 2026: Real Examples & Companies",
+      "url": "https://www.3genrobotics.com/types-of-humanoid-robots",
+      "description": "The G2 pairs a full humanoid torso and dual 7-degree-of-freedom. G2 became the first humanoid robot to operate at scale on a live ...",
+      "redirectLink": "https://www.google.com/goto?url=CAESbQHEIkXXu9PIPMKJN3pDEYX9LsLaK77HsI1x1AR4m82CSe8iaIafkAV2OKdXnvnDvahJmpOgyhCXaFAQkxUD08ExJ7jMqTthH8Had5s1Efoop6tHNoy8SSIXziidVbrgbMvMh6ynf_c6I22u6OQ"
+     },
+     {
+      "position": 10,
+      "label": "Humanoid Robot Companies 2026: Specs, Prices, Deployments",
+      "url": "https://theresarobotforthat.com/blog/humanoid-robot-companies-2026-complete-guide/",
+      "description": "More than 140 humanoid robot companies operate globally in 2026. China accounted for more than 80% of global installations in 2025",
+      "redirectLink": "https://www.google.com/goto?url=CAESigEBxCJF1wkR-Uk7I_SMsDAsQTaZipxUmt52-o2Uli55oaMOFuAhcoeD5w4SDnt7iSlmISunXh5MlV40-RCxbmwZPQWe10R2qPKug3X479oBWbB4ew6egUld6Odv6zfeMyQ4av8GSdRj91xUwrHnMa8ssADHD3FwAlD5wXI-1QNLJ6WEDyhjfCt6ZoQ"
+     },
+     {
+      "position": 11,
+      "label": "Humanoid Robots 2026: Full Guide to Figure, Optimus, Atlas, Digit",
+      "url": "https://www.insidedeeptech.com/humanoid-robots-2026-full-guide/",
+      "description": "The IFR's World Robotics 2026 release counted about 603,000 installs in 2025, a global stock of 5.079 million units. industry data...",
+      "redirectLink": "https://www.google.com/goto?url=CAESdwHEIkXXmyYAZsmQwql2HxbqRmONKmdIYHSwjkHveLFL0ywTwTU_7QjhAl4m1Wc3vGQC7KXU8z9s9-Yyr64wBnVSX8_BsxTTFJNjiiOJeyr6M4x8xpV8x-P3HzaY03AnP502azd6K82WIT6ZY5eUm856u5P0QOtU"
+     },
+     {
+      "position": 12,
+      "label": "Around 7,000 humanoid robots were sold worldwide last year ...",
+      "url": "https://www.facebook.com/ariananews/posts/around-7000-humanoid-robots-were-sold-worldwide-last-year-for-industrial-and-pro/1399987838920989/",
+      "description": "Around 7,000 humanoid robots were sold globally in 2025 for industrial and professional service applications, 542,000 industrial r...",
+      "redirectLink": "https://www.google.com/goto?url=CAESxQEBxCJF1yCc2o3rjxA3zJ03WDWugxLKtSowIHFQPnG7X_oIrPKSbbOGCl_tXHq-ZvI22CUXi6MaanipzpgcNRkVTr5qVvYg4KKYCqZE7OqzoPoBQ-id6_0-voOCwKRggqjsc6sEGzfw9B5J4lwMvW-wmujJCRZD_X38FXF4uiR8vemAsqCX7IwszU2AHdeuXiqJ7XgWVYdduQZrustk8JTPS6CzRgga3tfP6Dnk2mW1ULLe1FVYQWeJVJ9WRwko7mYCnynmQQ"
+     },
+     {
+      "position": 13,
+      "label": "Humanoid robot shipments top 38,000, with service driving growth",
+      "url": "https://www.techtarget.com/news/humanoid-robot-shipments-top-38000-with-service-driving-growth/876695/",
+      "description": "Global humanoid shipments exceeded 16,000 units in the third quarter of 2026, raising this year's total to more than 38,000.",
+      "redirectLink": "https://www.google.com/goto?url=CAESngEBxCJF1021uqpef9r1JT_J6GSAawoIFBzYql-0Oeu5bhf-1wW2JNuUktKltmbQZ8oynpH08lFWYZtbW2yDbPX0724B8mlS0x0Cf_J4SvRXrzjF7lwUjc0AX5WMV0ylLbjiuCpsW_U8kfoJQ7h3AxcIBXu1NRi-ZhlZckV3y3A6NIqHzsJ-8xpSdnmHiq-VHBkoWywlcAben37F70miuQ"
+     },
+     {
+      "position": 14,
+      "label": "Techniahqrobot | humanoid robots on X",
+      "url": "https://x.com/techniahqrobot/status/2131192210418991410",
+      "description": "China shipped over 23,000 humanoid robots in the first half of 2026, accounting for over 95% of global production.",
+      "redirectLink": "https://www.google.com/goto?url=CAESbwHEIkXXNoAlLjO-wPa6oECCseyJLpYKY9oXBIew-sjciiXDH_XLMexBjHmJIYMQsUoN8HjNOWxpyQxVufHw7HHgnu-8b8Fuk4eH4gXQvJAAJhxKvtlnsUK0-GbsCOXJSTtXr96MaE4GleB-IQb7hA"
+     },
+     {
+      "position": 15,
+      "label": "Humanoid robots are coming—sooner than you think - The Economist",
+      "url": "https://www.economist.com/briefing/2026/11/26/humanoid-robots-are-coming-sooner-than-you-think",
+      "description": "Counterpoint, a research firm, says more than 60% of robot shipments in the first half of 2026 were for entertainment, data collec...",
+      "redirectLink": "https://www.google.com/goto?url=CAESlgEBxCJF1-RzeHe0pnShW3jteax4awZUiyuq0XpV1kQSR2vRBlBWlXBFaFH3BFYYDhs3-JtUBW80k4lMO0YryFuaJvubLq7pWaBHkjvGi8anUIFq7-JZqf23WFXkYFX-rDhhiZEHqkHYHjBTqpK6tuXbYxqvZeCD4p0VLWFg_UyY5KiTmq2pnCA9rQXwEh_jx4jaCxpI0mQ"
+     }
+    ],
+    "citationPills": [
+     {
+      "label": "Humanoid Robot Industry Report 2026: Prices, Funding & Market Data",
+      "citationPillId": 1,
+      "url": "https://blog.robozaps.com/b/humanoid-robot-industry-report-2026",
+      "domain": "blog.robozaps.com",
+      "description": "Consumer prices range from $4,900 to $25,000. Average robot price: $94,359 across all categories (skewed by industrial units)",
+      "position": 4,
+      "redirectLink": "https://www.google.com/goto?url=CAESdwHEIkXXKtFnG84P6qN7uVV6qIQQB6jbqfwSDQnj81Z-2YZy8816ZCfl2EUS4T2GXwd7l3hiRZSaX1uM0BIoPbwHW7G1b9FfAPxF6k4KJO3j8U03_2Su03pLZoeAijit8xOfIYZSTxxbnEzGXIq2OczzVTGW4iSh"
+     },
+     {
+      "label": "State of Robotics 2026 Report: Key Numbers and Trends",
+      "citationPillId": 1,
+      "url": "https://www.roboticscenter.ai/state-of-robotics-2026",
+      "domain": "roboticscenter.ai",
+      "description": "$38 billion in 2026, Twelve commercial humanoid platforms are now available for purchase or structured lease, up from just 3 in 20...",
+      "position": 3,
+      "redirectLink": "https://www.google.com/goto?url=CAESbAHEIkXXVlETD5230u2trYgyC2CUdwE_aJQ3J8EXR4Jl5OdWIcN9hK-qO8j8e-OOYwLxN9dd-sv_-u7T_5IeY71fjMbBuqgrRPzEoxrKzRCNbnz7rhjdpTixO1DF_Uok_OZ3_PAiQ2XEzJB7Ug"
+     },
+     {
+      "label": "What Are Humanoid Robots? The State of Robotics in 2026 - Vicon",
+      "citationPillId": 1,
+      "url": "https://www.vicon.com/resources/blog/the-rise-of-humanoid-robots-where-are-we-in-2026/",
+      "domain": "vicon.com",
+      "description": "Humanoid shipments jumped from roughly 3,000 units in 2024 to about 13,000 in 2025, estimates more than 50,000 humanoids will be o...",
+      "position": 5,
+      "redirectLink": "https://www.google.com/goto?url=CAESjgEBxCJF14UyViC6yoS9nqjQmKz6DEA6Yi1afecAaLKsToRKwYtLfK7pcSoQrALCZw6fURlo8VI1FILwQjkeMTyhjK6W9NUOZ83fn8Qf1yQsyWFqv-3GXXTuW0pf1GB5r17qjRfILjzUYqWqHucXSTeOJvE-lwlgWBo5UimiS3FsGe32SN0kd3AFH6q2F3Cj"
+     },
+     {
+      "label": "Humanoid Robot in China: Complete 2026 Production Picture",
+      "citationPillId": 2,
+      "url": "https://theresarobotforthat.com/blog/humanoid-robot-in-china/",
+      "domain": "theresarobotforthat.com",
+      "description": "Chinese manufacturers shipped 97% of the roughly 19,100 humanoid robots shipped worldwide in the first half of 2026, 400 complete ...",
+      "position": 6,
+      "redirectLink": "https://www.google.com/goto?url=CAESdQHEIkXXrc_QQDX8dEXb_rgjhTqpQrfvqPPuyjKPywQqOsoQwq-p5I-jrkowJXUExMAR3hJGQvFJYWzKXIzRftRtg5hayjt__2igm3sN7a8HxBgEUPyS3TMvPTmHCXxGJtsXyvCqIMJKDjcStmTU3YxhKWQ_1Q"
+     },
+     {
+      "label": "State of Robotics 2026 Report: Key Numbers and Trends",
+      "citationPillId": 2,
+      "url": "https://www.roboticscenter.ai/state-of-robotics-2026",
+      "domain": "roboticscenter.ai",
+      "description": "$38 billion in 2026, Twelve commercial humanoid platforms are now available for purchase or structured lease, up from just 3 in 20...",
+      "position": 3,
+      "redirectLink": "https://www.google.com/goto?url=CAESbAHEIkXXVlETD5230u2trYgyC2CUdwE_aJQ3J8EXR4Jl5OdWIcN9hK-qO8j8e-OOYwLxN9dd-sv_-u7T_5IeY71fjMbBuqgrRPzEoxrKzRCNbnz7rhjdpTixO1DF_Uok_OZ3_PAiQ2XEzJB7Ug"
+     },
+     {
+      "label": "38 Best Humanoid Robots in 2026 (Evidence-Ranked)",
+      "citationPillId": 3,
+      "url": "https://blog.robozaps.com/b/best-humanoid-robots",
+      "domain": "blog.robozaps.com",
+      "description": "Key takeaways * November 2026 Updates * Quick-Glance: Best Humanoid Robots of 2026 * Our Ranking Methodology * AI Platforms Powe...",
+      "position": 2,
+      "redirectLink": "https://www.google.com/goto?url=CAESaAHEIkXXDl6Opn0G-eDE6xMHLDFRVjZKBxU1xQXySaY3PIWT3fVYvqHrUONPgSS3Dv05GaKw551_8EIh5p02T_NkdKfKuAEXKvqsPquKSlBT-cxP6l__hz8PKr7gaJJIil5S4xsN4xjb"
+     },
+     {
+      "label": "Humanoid Robot Industry Report 2026: Prices, Funding & Market Data",
+      "citationPillId": 3,
+      "url": "https://blog.robozaps.com/b/humanoid-robot-industry-report-2026",
+      "domain": "blog.robozaps.com",
+      "description": "Consumer prices range from $4,900 to $25,000. Average robot price: $94,359 across all categories (skewed by industrial units)",
+      "position": 4,
+      "redirectLink": "https://www.google.com/goto?url=CAESdwHEIkXXKtFnG84P6qN7uVV6qIQQB6jbqfwSDQnj81Z-2YZy8816ZCfl2EUS4T2GXwd7l3hiRZSaX1uM0BIoPbwHW7G1b9FfAPxF6k4KJO3j8U03_2Su03pLZoeAijit8xOfIYZSTxxbnEzGXIq2OczzVTGW4iSh"
+     },
+     {
+      "label": "State of Robotics 2026 Report: Key Numbers and Trends",
+      "citationPillId": 3,
+      "url": "https://www.roboticscenter.ai/state-of-robotics-2026",
+      "domain": "roboticscenter.ai",
+      "description": "$38 billion in 2026, Twelve commercial humanoid platforms are now available for purchase or structured lease, up from just 3 in 20...",
+      "position": 3,
+      "redirectLink": "https://www.google.com/goto?url=CAESbAHEIkXXVlETD5230u2trYgyC2CUdwE_aJQ3J8EXR4Jl5OdWIcN9hK-qO8j8e-OOYwLxN9dd-sv_-u7T_5IeY71fjMbBuqgrRPzEoxrKzRCNbnz7rhjdpTixO1DF_Uok_OZ3_PAiQ2XEzJB7Ug"
+     },
+     {
+      "label": "All Humanoid Robot Companies 2026",
+      "citationPillId": 3,
+      "url": "https://humanoidindex.org/companies",
+      "domain": "humanoidindex.org",
+      "description": "Commercial AlphaBot series humanoid scaling from 1K to 10K units in 2026. building autonomous mobile robots and sortation systems.",
+      "position": 7,
+      "redirectLink": "https://www.google.com/goto?url=CAESWwHEIkXXN4aiIj7GuVISSfZXz4R3CduMv2b6wkGRbL3cGbfGxMaEXUPP3PQFe2S13SHeKa67hozUimTv2hcaEzjBSoe4fznIo4lK9GOGH5qpo5uqHb_UH7pWiE4"
+     },
+     {
+      "label": "16000 humanoid robots sold in Q3 - Electronics Weekly",
+      "citationPillId": 3,
+      "url": "https://www.electronicsweekly.com/news/business/16000-humanoid-robots-sold-in-q3-2026-12/",
+      "domain": "electronicsweekly.com",
+      "description": "Unitree ranked second with a 26.1% share. Unitree G1 series remained its primary shipment driver, and the company held a notable f...",
+      "position": 8,
+      "redirectLink": "https://www.google.com/goto?url=CAESkQEBxCJF112Lo9875vSVvytgb41VDr-cEckGwB9K5tB2pazPpywlSqe46T0zG1wra0wgOkZldtPENj6OwH3gjTF5RtNF0kp_eKUX8peUYPTocl40ZMrHTgiVQ4pEaWKdIdjcp9YfyYtBH04cFLEPCwRKPwoyReF15F7FmPeyTEBmzFbYQf4tmrk9uGCSvn4A7chE"
+     },
+     {
+      "label": "14 Types of Humanoid Robots in 2026: Real Examples & Companies",
+      "citationPillId": 3,
+      "url": "https://www.3genrobotics.com/types-of-humanoid-robots",
+      "domain": "3genrobotics.com",
+      "description": "The G2 pairs a full humanoid torso and dual 7-degree-of-freedom. G2 became the first humanoid robot to operate at scale on a live ...",
+      "position": 9,
+      "redirectLink": "https://www.google.com/goto?url=CAESbQHEIkXXu9PIPMKJN3pDEYX9LsLaK77HsI1x1AR4m82CSe8iaIafkAV2OKdXnvnDvahJmpOgyhCXaFAQkxUD08ExJ7jMqTthH8Had5s1Efoop6tHNoy8SSIXziidVbrgbMvMh6ynf_c6I22u6OQ"
+     },
+     {
+      "label": "38 Best Humanoid Robots in 2026 (Evidence-Ranked)",
+      "citationPillId": 4,
+      "url": "https://blog.robozaps.com/b/best-humanoid-robots",
+      "domain": "blog.robozaps.com",
+      "description": "Key takeaways * November 2026 Updates * Quick-Glance: Best Humanoid Robots of 2026 * Our Ranking Methodology * AI Platforms Powe...",
+      "position": 2,
+      "redirectLink": "https://www.google.com/goto?url=CAESaAHEIkXXDl6Opn0G-eDE6xMHLDFRVjZKBxU1xQXySaY3PIWT3fVYvqHrUONPgSS3Dv05GaKw551_8EIh5p02T_NkdKfKuAEXKvqsPquKSlBT-cxP6l__hz8PKr7gaJJIil5S4xsN4xjb"
+     },
+     {
+      "label": "Humanoid Robot in China: Complete 2026 Production Picture",
+      "citationPillId": 5,
+      "url": "https://theresarobotforthat.com/blog/humanoid-robot-in-china/",
+      "domain": "theresarobotforthat.com",
+      "description": "Chinese manufacturers shipped 97% of the roughly 19,100 humanoid robots shipped worldwide in the first half of 2026, 400 complete ...",
+      "position": 6,
+      "redirectLink": "https://www.google.com/goto?url=CAESdQHEIkXXrc_QQDX8dEXb_rgjhTqpQrfvqPPuyjKPywQqOsoQwq-p5I-jrkowJXUExMAR3hJGQvFJYWzKXIzRftRtg5hayjt__2igm3sN7a8HxBgEUPyS3TMvPTmHCXxGJtsXyvCqIMJKDjcStmTU3YxhKWQ_1Q"
+     },
+     {
+      "label": "Humanoid Robot Companies 2026: Specs, Prices, Deployments",
+      "citationPillId": 5,
+      "url": "https://theresarobotforthat.com/blog/humanoid-robot-companies-2026-complete-guide/",
+      "domain": "theresarobotforthat.com",
+      "description": "More than 140 humanoid robot companies operate globally in 2026. China accounted for more than 80% of global installations in 2025",
+      "position": 10,
+      "redirectLink": "https://www.google.com/goto?url=CAESigEBxCJF1wkR-Uk7I_SMsDAsQTaZipxUmt52-o2Uli55oaMOFuAhcoeD5w4SDnt7iSlmISunXh5MlV40-RCxbmwZPQWe10R2qPKug3X479oBWbB4ew6egUld6Odv6zfeMyQ4av8GSdRj91xUwrHnMa8ssADHD3FwAlD5wXI-1QNLJ6WEDyhjfCt6ZoQ"
+     },
+     {
+      "label": "What Are Humanoid Robots? The State of Robotics in 2026 - Vicon",
+      "citationPillId": 6,
+      "url": "https://www.vicon.com/resources/blog/the-rise-of-humanoid-robots-where-are-we-in-2026/",
+      "domain": "vicon.com",
+      "description": "Humanoid shipments jumped from roughly 3,000 units in 2024 to about 13,000 in 2025, estimates more than 50,000 humanoids will be o...",
+      "position": 5,
+      "redirectLink": "https://www.google.com/goto?url=CAESjgEBxCJF14UyViC6yoS9nqjQmKz6DEA6Yi1afecAaLKsToRKwYtLfK7pcSoQrALCZw6fURlo8VI1FILwQjkeMTyhjK6W9NUOZ83fn8Qf1yQsyWFqv-3GXXTuW0pf1GB5r17qjRfILjzUYqWqHucXSTeOJvE-lwlgWBo5UimiS3FsGe32SN0kd3AFH6q2F3Cj"
+     },
+     {
+      "label": "Humanoid Robots 2026: Full Guide to Figure, Optimus, Atlas, Digit",
+      "citationPillId": 6,
+      "url": "https://www.insidedeeptech.com/humanoid-robots-2026-full-guide/",
+      "domain": "insidedeeptech.com",
+      "description": "The IFR's World Robotics 2026 release counted about 603,000 installs in 2025, a global stock of 5.079 million units. industry data...",
+      "position": 11,
+      "redirectLink": "https://www.google.com/goto?url=CAESdwHEIkXXmyYAZsmQwql2HxbqRmONKmdIYHSwjkHveLFL0ywTwTU_7QjhAl4m1Wc3vGQC7KXU8z9s9-Yyr64wBnVSX8_BsxTTFJNjiiOJeyr6M4x8xpV8x-P3HzaY03AnP502azd6K82WIT6ZY5eUm856u5P0QOtU"
+     },
+     {
+      "label": "Around 7,000 humanoid robots were sold worldwide last year ...",
+      "citationPillId": 6,
+      "url": "https://www.facebook.com/ariananews/posts/around-7000-humanoid-robots-were-sold-worldwide-last-year-for-industrial-and-pro/1399987838920989/",
+      "domain": "facebook.com",
+      "description": "Around 7,000 humanoid robots were sold globally in 2025 for industrial and professional service applications, 542,000 industrial r...",
+      "position": 12,
+      "redirectLink": "https://www.google.com/goto?url=CAESxQEBxCJF1yCc2o3rjxA3zJ03WDWugxLKtSowIHFQPnG7X_oIrPKSbbOGCl_tXHq-ZvI22CUXi6MaanipzpgcNRkVTr5qVvYg4KKYCqZE7OqzoPoBQ-id6_0-voOCwKRggqjsc6sEGzfw9B5J4lwMvW-wmujJCRZD_X38FXF4uiR8vemAsqCX7IwszU2AHdeuXiqJ7XgWVYdduQZrustk8JTPS6CzRgga3tfP6Dnk2mW1ULLe1FVYQWeJVJ9WRwko7mYCnynmQQ"
+     },
+     {
+      "label": "Humanoid robot shipments top 38,000, with service driving growth",
+      "citationPillId": 6,
+      "url": "https://www.techtarget.com/news/humanoid-robot-shipments-top-38000-with-service-driving-growth/876695/",
+      "domain": "techtarget.com",
+      "description": "Global humanoid shipments exceeded 16,000 units in the third quarter of 2026, raising this year's total to more than 38,000.",
+      "position": 13,
+      "redirectLink": "https://www.google.com/goto?url=CAESngEBxCJF1021uqpef9r1JT_J6GSAawoIFBzYql-0Oeu5bhf-1wW2JNuUktKltmbQZ8oynpH08lFWYZtbW2yDbPX0724B8mlS0x0Cf_J4SvRXrzjF7lwUjc0AX5WMV0ylLbjiuCpsW_U8kfoJQ7h3AxcIBXu1NRi-ZhlZckV3y3A6NIqHzsJ-8xpSdnmHiq-VHBkoWywlcAben37F70miuQ"
+     },
+     {
+      "label": "Humanoid robot shipments top 38,000, with service driving growth",
+      "citationPillId": 7,
+      "url": "https://www.techtarget.com/news/humanoid-robot-shipments-top-38000-with-service-driving-growth/876695/",
+      "domain": "techtarget.com",
+      "description": "Global humanoid shipments exceeded 16,000 units in the third quarter of 2026, raising this year's total to more than 38,000.",
+      "position": 13,
+      "redirectLink": "https://www.google.com/goto?url=CAESngEBxCJF1021uqpef9r1JT_J6GSAawoIFBzYql-0Oeu5bhf-1wW2JNuUktKltmbQZ8oynpH08lFWYZtbW2yDbPX0724B8mlS0x0Cf_J4SvRXrzjF7lwUjc0AX5WMV0ylLbjiuCpsW_U8kfoJQ7h3AxcIBXu1NRi-ZhlZckV3y3A6NIqHzsJ-8xpSdnmHiq-VHBkoWywlcAben37F70miuQ"
+     },
+     {
+      "label": "Techniahqrobot | humanoid robots on X",
+      "citationPillId": 7,
+      "url": "https://x.com/techniahqrobot/status/2131192210418991410",
+      "domain": "x.com",
+      "description": "China shipped over 23,000 humanoid robots in the first half of 2026, accounting for over 95% of global production.",
+      "position": 14,
+      "redirectLink": "https://www.google.com/goto?url=CAESbwHEIkXXNoAlLjO-wPa6oECCseyJLpYKY9oXBIew-sjciiXDH_XLMexBjHmJIYMQsUoN8HjNOWxpyQxVufHw7HHgnu-8b8Fuk4eH4gXQvJAAJhxKvtlnsUK0-GbsCOXJSTtXr96MaE4GleB-IQb7hA"
+     },
+     {
+      "label": "Humanoid robots are coming—sooner than you think - The Economist",
+      "citationPillId": 8,
+      "url": "https://www.economist.com/briefing/2026/11/26/humanoid-robots-are-coming-sooner-than-you-think",
+      "domain": "economist.com",
+      "description": "Counterpoint, a research firm, says more than 60% of robot shipments in the first half of 2026 were for entertainment, data collec...",
+      "position": 15,
+      "redirectLink": "https://www.google.com/goto?url=CAESlgEBxCJF1-RzeHe0pnShW3jteax4awZUiyuq0XpV1kQSR2vRBlBWlXBFaFH3BFYYDhs3-JtUBW80k4lMO0YryFuaJvubLq7pWaBHkjvGi8anUIFq7-JZqf23WFXkYFX-rDhhiZEHqkHYHjBTqpK6tuXbYxqvZeCD4p0VLWFg_UyY5KiTmq2pnCA9rQXwEh_jx4jaCxpI0mQ"
+     },
+     {
+      "label": "16000 humanoid robots sold in Q3 - Electronics Weekly",
+      "citationPillId": 8,
+      "url": "https://www.electronicsweekly.com/news/business/16000-humanoid-robots-sold-in-q3-2026-12/",
+      "domain": "electronicsweekly.com",
+      "description": "Unitree ranked second with a 26.1% share. Unitree G1 series remained its primary shipment driver, and the company held a notable f...",
+      "position": 8,
+      "redirectLink": "https://www.google.com/goto?url=CAESkQEBxCJF112Lo9875vSVvytgb41VDr-cEckGwB9K5tB2pazPpywlSqe46T0zG1wra0wgOkZldtPENj6OwH3gjTF5RtNF0kp_eKUX8peUYPTocl40ZMrHTgiVQ4pEaWKdIdjcp9YfyYtBH04cFLEPCwRKPwoyReF15F7FmPeyTEBmzFbYQf4tmrk9uGCSvn4A7chE"
+     }
+    ],
+    "markdown": "Depending on whether you count **distinct models** or **total physical units shipped**, there are roughly **12 to 15 commercially orderable humanoid robot models** on the market, with **over 50,000 total physical units** operating globally. [Humanoid Robot Industry Report 2026: Prices, Funding & Market Data](https://blog.robozaps.com/b/humanoid-robot-industry-report-2026)[State of Robotics 2026 Report: Key Numbers and Trends](https://www.roboticscenter.ai/state-of-robotics-2026)[What Are Humanoid Robots? The State of Robotics in 2026 - Vicon](https://www.vicon.com/resources/blog/the-rise-of-humanoid-robots-where-are-we-in-2026/)\n\nWhile hundreds of prototypes exist in labs, only a fraction are available for commercial purchase or structured enterprise lease. [Humanoid Robot in China: Complete 2026 Production Picture](https://theresarobotforthat.com/blog/humanoid-robot-in-china/)[State of Robotics 2026 Report: Key Numbers and Trends](https://www.roboticscenter.ai/state-of-robotics-2026)\n\nCommercial Models vs. Prototypes\n\n  * **Commercially Orderable Models (12–15 platforms).** According to industry trackers like the \n\nChicago Robotics Center\n\nand \n\n[Robozaps](https://blog.robozaps.com/b/humanoid-robot-industry-report-2026)\n\n, roughly a dozen platforms are actively available for commercial purchase, pre-order, or Robotics-as-a-Service (RaaS) leases. Prominent commercial models include **Unitree** (G1, H2, R1), **Agility Robotics** (Digit), **UBTECH** (Walker S2), **AGIBOT** (A2, G-series), **Booster Robotics** (T1, K1), **Kepler** (K2 Bumblebee), and **1X** (NEO, EVE). [38 Best Humanoid Robots in 2026 (Evidence-Ranked)](https://blog.robozaps.com/b/best-humanoid-robots)[Humanoid Robot Industry Report 2026: Prices, Funding & Market Data](https://blog.robozaps.com/b/humanoid-robot-industry-report-2026)[State of Robotics 2026 Report: Key Numbers and Trends](https://www.roboticscenter.ai/state-of-robotics-2026)[All Humanoid Robot Companies 2026](https://humanoidindex.org/companies)[16000 humanoid robots sold in Q3 - Electronics Weekly](https://www.electronicsweekly.com/news/business/16000-humanoid-robots-sold-in-q3-2026-12/)[14 Types of Humanoid Robots in 2026: Real Examples & Companies](https://www.3genrobotics.com/types-of-humanoid-robots)\n\n  * **Pilot & Pre-Commercial Models (~20–25 platforms).** Several high-profile robots—such as **Figure 03**, **Boston Dynamics' electric Atlas**, **Apptronik Apollo**, **Tesla Optimus**, and Germany's **NEURA Robotics 4NE1**—are in active factory pilot deployments or booked out for select enterprise partners rather than open general sale. [38 Best Humanoid Robots in 2026 (Evidence-Ranked)](https://blog.robozaps.com/b/best-humanoid-robots)\n\n  * **Total Global Prototypes (700+ models).** Over 140 companies worldwide are developing humanoid robots. China's Ministry of Industry and Information Technology notes that over 400 complete humanoid models have been developed in China alone, representing more than half of the world's total experimental and early-stage designs. [Humanoid Robot in China: Complete 2026 Production Picture](https://theresarobotforthat.com/blog/humanoid-robot-in-china/)[Humanoid Robot Companies 2026: Specs, Prices, Deployments](https://theresarobotforthat.com/blog/humanoid-robot-companies-2026-complete-guide/)\n\nTotal Physical Units Deployed\n\n  * **Global Fleet Size (~50,000+ units).** Following roughly 7,000 to 17,000 shipments in 2025 (depending on whether research and entertainment units are included alongside industrial ones), global shipments surged past **38,000 units in the first three quarters of 2026**, putting the active global fleet at around 50,000 robots. [What Are Humanoid Robots? The State of Robotics in 2026 - Vicon](https://www.vicon.com/resources/blog/the-rise-of-humanoid-robots-where-are-we-in-2026/)[Humanoid Robots 2026: Full Guide to Figure, Optimus, Atlas, Digit](https://www.insidedeeptech.com/humanoid-robots-2026-full-guide/)[Around 7,000 humanoid robots were sold worldwide last year](https://www.facebook.com/ariananews/posts/around-7000-humanoid-robots-were-sold-worldwide-last-year-for-industrial-and-pro/1399987838920989/)[Humanoid robot shipments top 38,000, with service driving growth](https://www.techtarget.com/news/humanoid-robot-shipments-top-38000-with-service-driving-growth/876695/)\n\n  * **Market Leaders by Volume.** Chinese manufacturers account for over 95% of unit shipments, led by **AGIBOT**, **Unitree**, and **UBTECH**. [Humanoid robot shipments top 38,000, with service driving growth](https://www.techtarget.com/news/humanoid-robot-shipments-top-38000-with-service-driving-growth/876695/)[Techniahqrobot | humanoid robots on X](https://x.com/techniahqrobot/status/2131192210418991410)\n\n  * **Where They Work.** Roughly 60% of shipped units are used in service, entertainment, retail guidance, data collection, and university research rather than full-scale autonomous factory labor. [Humanoid robots are coming—sooner than you think - The Economist](https://www.economist.com/briefing/2026/11/26/humanoid-robots-are-coming-sooner-than-you-think)[16000 humanoid robots sold in Q3 - Electronics Weekly](https://www.electronicsweekly.com/news/business/16000-humanoid-robots-sold-in-q3-2026-12/)\n\nAre you looking for  (for research, retail, or industrial use), or would you like a  across the top commercial platforms?"
+   }
+  },
+  "_treg": {
+   "http_status": 200,
+   "call_id": "01a26e43c86b734381ca19a9c0e47173",
+   "charged_micro": 2400
+  }
+ }
+}

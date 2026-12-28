@@ -1,0 +1,204 @@
+{
+ "observed_at": "2026-12-13T07:17:29+00:00",
+ "endpoint": "perplexity.web.answer.fast",
+ "request": {
+  "preset": "fast",
+  "input": "Unitree G1 vs Booster K1.",
+  "max_steps": 1,
+  "max_output_tokens": 512
+ },
+ "exit_code": 0,
+ "stdout": null,
+ "stderr": "treg: this answer is 33 KB; to keep it whole send it to a file (> a.json 2> a.err) and read the parts you need with jq (start with jq 'keys' a.json)\n",
+ "response": {
+  "result": {
+   "background": false,
+   "completed_at": 1797146250,
+   "created_at": 1797146250,
+   "effort": "fast@2026-11-11.0",
+   "error": null,
+   "frequency_penalty": 0,
+   "id": "resp_40c4fb1d-5b3b-481a-9eba-4c623f3466ca",
+   "incomplete_details": null,
+   "instructions": null,
+   "max_output_tokens": 512,
+   "max_tool_calls": null,
+   "metadata": {},
+   "model": "openai/gpt-6-luna",
+   "object": "response",
+   "output": [
+    {
+     "queries": [
+      "Unitree G1 vs Booster K1."
+     ],
+     "results": [
+      {
+       "date": "2026-11-17",
+       "id": 1,
+       "last_updated": "2026-11-29",
+       "snippet": "Unitree G1 vs Booster K1 vs Unitree R1 compared\nImages: Unitree Robotics, Booster Robotics\nComparison\n# Unitree G1 vs Booster K1 vs Unitree R1, the affordable humanoids compared\nThe three most affordable walking humanoids you can actually buy, compared on price, size, battery, programming and warranty, and who each one is really for.\nBy Joel Hyrland·November 17, 2026·4 min read\nOn this page1.\nSide by side\n2. Unitree R1, the cheapest way in\n3. Booster K1, the classroom and soccer robot\n4. Unitree G1, the step up\n5. How I would choose\n6. What none of them will do\n7. Which one to pick\nIf you want to own a walking humanoid robot today, without waiting for a preorder, these three are where most people end up.\nThey are real, shipping products from two Chinese makers, Unitree and Booster Robotics, with prices in the thousands rather than tens of thousands.\nThey are also not household helpers.\nAll three are platforms for learning, coding, demos and play.\nWith that settled, here is how they compare.\n## Key facts\n- **Unitree R1:** from $4,900, 1.23 m, about 1 hour of battery\n- **Booster K1:** launched at $5,999, about 95 cm, 20 minutes to 1 h 10 min of walking depending on edition\n- **Unitree G1:** from $13,500, 1.32 m, about 2 hours of battery\n- **Programming:** on Unitree, only the EDU versions; on Booster K1, Python and C++ SDKs are provided\n- **None of the three** does household chores out of the box\n## Side by side\n| |Unitree R1|Booster K1|Unitree G1|\n|--|--|--|--|\n|Price|$4,900 (Air), $5,900, $10,500 (EDU)|$5,999 at launch (Geek), quote on request now|$13,500, $21,500 (Pro), EDU on request|\n|Height|1.23 m|About 95 cm|1.32 m|\n|Weight|About 27 to 29 kg|About 19.5 kg|About 35 kg|\n|Degrees of freedom|20 (Air), 26, 26 to 40 (EDU)|22|23, EDU 23 to 43|\n|Battery|About 1 h, swappable|About 20 min (Geek) or 1 h 10 min (Edu/Pro) walking|About 2 h, quick-release|\n|Warranty|6 to 12 months by version|3 months on Geek edition|8 months, EDU 18 months|\n|Owner programming|EDU only|SDKs for Python and C++|EDU only|\n|Where to buy|Unitree store, resellers|Booster quote, EU resellers|Unitree store, resellers|\nPrices from Unitree's store and Booster, checked on 17 November 2026.\nUnitree adds $300 to $1,200 for shipping, and the buyer pays import duties and taxes.\n## Unitree R1, the cheapest way in\nR1 is the lowest-priced walking humanoid on a major maker's own store.\nIt is small, quick and agile, and Unitree's videos show cartwheels and kicks.\nIt has cameras and a microphone array for voice and image recognition.\nThe weak points are battery life, about an hour, and the fact that the cheaper versions cannot be programmed by the owner.\nIf you want to write your own code, you need the $10,500 R1 EDU, which costs more than twice the R1 Air.\n**Best for:** someone who wants a real humanoid for demos and fun at the lowest price.\n## Booster K1, the classroom and soccer robot\nK1 is the smallest and lightest of the three, at about 95 cm and 19.5 kg, which makes it easy to carry and less intimidating in a classroom.\nIt is used a lot in RoboCup soccer.\nIt comes with built-in modes for chat, soccer and dance, voice commands in Chinese and English, and Python and C++ SDKs plus simulation tools.\nThe catch is the battery on the cheapest Geek edition, about 20 minutes of walking.\nThe Education and Professional editions have a bigger battery and more computing power.\nBooster's own store now asks for a quote, but European buyers can order through resellers.\nGénération Robots in France lists it from €7,500 excluding VAT with a 3 to 4 week delivery time.\n**Best for:** schools, robotics clubs and developers who want an open, compact platform with a clear programming route.\n## Unitree G1, the step up\nG1 is the most capable of the three, with more joints, about two hours of battery and options for dexterous hands.\nIt folds down for storage.\nIt is also the most expensive, from $13,500, and like the R1 the standard version does not support owner programming.\nUnitree's store notes that the G1 is sometimes backordered.\n**Best for:** labs, universities and serious hobbyists with a budget, who need longer runtime and more freedom of movement.\n## How I would choose\nWhen I compare these three, the deciding questions are simple.\n1. **Do you want to program it?** If yes, budget for the R1 EDU or a G1 EDU, or look at the K1, which ships with SDKs.\n2. **How long do you need it to run?** Two hours on the G1 is a big difference from 20 minutes on the cheapest K1.\n3. **Where do you live?** In Europe, an EU reseller means VAT is included at checkout, no customs step, and EU consumer rights such as the two-year legal guarantee for private buyers.\n4. **Who will be around it?** Unitree advises buyers to keep a safe distance during use.\nThese are fast, strong machines, not toys for small children.\n## What none of them will do\nNone of these robots will tidy your home, fold laundry or load a dishwasher on their own.\nThey walk, balance, dance, play and run code.\nIf chores are the goal, look at Weave Isaac 1 or 1X NEO instead, both US preorders.\n## Which one to pick\nFor the lowest price, the Unitree R1 at $4,900 is the entry point.\nFor education and programming out of the box, the Booster K1 is the most practical, and easy to buy in the EU.\nFor longer runtime and more capability, the Unitree G1 is the step up at $13,500.\nWhichever you pick, add shipping, VAT and a spare battery to the budget, and read the warranty, which is short on all three.\nRead what is a developer humanoid?\nbefore you order.\nOn this page\n1. 01Side by side\n2. 02Unitree R1, the cheapest way in\n3. 03Booster K1, the classroom and soccer robot\n4. 04Unitree G1, the step up\n5. 05How I would choose\n6. 06What none of them will do\n7. 07Which one to pick\nRobots in this article\nBooster K1Booster RoboticsUnitree R1Unitree RoboticsUnitree G1Unitree Robotics\nJoel Hyrland\nI built Everyboti to keep track of which home robots are real, what they cost and when they ship.\nI have worked with digital marketing since 2003 and teach and speak about practical AI.\nAbout Everybotijoelhyrland.com\nRobots in this story\n- Booster K1 →\n- Unitree R1 →\n- Unitree G1 →\nSources (4)- Unitree shop, G1\n- Unitree shop, R1shop.unitree.com · Nov 17, 2026\n- Booster Robotics, K1 product pagebooster.tech · Nov 17, 2026\n- Génération Robots, Booster K1 listing\n## More in Comparison\nComparison\n### Home companion robots compared, what they do and what they cost\nUBTech UWORLD U1, PrimeBOT Q1, AiMOGA Mobo and Realbotix Echo are built to talk and keep you company, not to do chores.\nHere is what each one costs, where you can get it and what is still unknown.\nNovember 23, 2026 · 5 min\nGuide\n### Can you buy a humanoid robot in Germany?\nYou can order developer humanoids to Germany today, and a German maker takes reservations in euros, but no chore robot has a German launch.\nWhat is available, what it costs and what to check.\nNovember 17, 2026 · 3 min\nGuide\n### Can you buy a humanoid robot in the UK?\nUK retailers sell Unitree and Booster humanoids today, but no household chore robot has a UK launch.\nWhat is available, what import VAT and duty add, and what to check first.",
+       "source": "web",
+       "title": "Unitree G1 vs Booster K1 vs Unitree R1 compared",
+       "url": "https://everyboti.com/news/unitree-g1-vs-booster-k1-vs-unitree-r1"
+      },
+      {
+       "date": "2026-10-26",
+       "id": 2,
+       "last_updated": "2026-12-09",
+       "snippet": "Unitree G1 EDU vs. Booster K1\n...\n# Unitree G1 EDU vs. Booster K1\nThe Unitree G1 EDU and Booster K1 bring different strengths to humanoid robotics.\nWhile the G1 EDU emphasizes configurable hardware, manipulation research and embodied AI, the K1 focuses on compact design, programmable locomotion and accessible development tools.\nThis comparison examines their capabilities, computing, runtime and research applications to help identify the right platform for each project.\n...\nThe Booster K1 pairs a small size with programmable mobility, intelligent sensing, and a broad range of pre-installed applications.\n...\n### At a Glance\n|Metric|Unitree G1 EDU|Booster K1|\n|--|--|--|\n|Robot type|Programmable humanoid research platform|Compact humanoid robotics development platform|\n|Best-fit use cases|Humanoid locomotion, embodied AI, manipulation research and reinforcement learning|Education, soccer robotics, locomotion research and interactive development|\n|Dimensions|1,320 × 450 × 200 mm (standing; H × W × D)|Approx. 950 mm standing height|\n|Weight|Approx. 35 kg+ with battery|Approx. 19.5 kg|\n|Degrees of freedom (DoF)|23–43, depending on configuration|22 across the head, arms and legs|\n|Arm load capacity|Approx. 3 kg maximum for the EDU arm, depending on extension and posture|No directly comparable arm payload figure established in the cited specification|\n|Runtime / charging|Approx. 2 h stated battery life; varies by operation and configuration|Geek: 20 min; Education/Professional: up to 70 min at the specified test speed of 1.1 m/s; charging up to 2 h|\n|Navigation / sensing|Depth camera, 3D LiDAR and microphone array|Stereo/depth camera, 9-axis IMU and microphone array; perception configuration varies by edition|\n|Computing|8-core CPU; optional high-compute modules, including Orin-based options|Geek: 48 TOPS; Education: 117 TOPS; Professional: 200 TOPS|\n|Locomotion|Humanoid movement with configurable joint architecture and developer control|Forward/backward and lateral walking, turning, balance recovery and compound gaits|\n|Software / development|Secondary development supported; configuration-dependent hardware and computing options|Python/C++ SDK support, Agent framework, Booster Studio and simulation-to-robot development workflows|\n|Distinctive capabilities|Optional three-finger force-controlled dexterous hands, additional wrist and waist axes, and extensive joint configuration|Lightweight design, built-in interactive Agents, autonomous get-up capability and an accessible development ecosystem|\n|Key limitation / caveat|Confirm the exact EDU configuration, optional hands, waist joints and computing module before comparing specifications|Battery life, computing performance and warranty vary by edition; published walking-speed figures differ by test conditions|\n...\nThe Booster K1 is a robot built for embodied AI education, research in locomotion, and interactive applications with its embedded Agents supporting soccer, dance, and dialogue.\n...\nSelect the Unitree G1 EDU if robotics research emphasizes customizable humanoid chassis, advanced manipulation testbeds and optional dexterous Hand development.\nSelect the Booster K1 if a lightweight platform, built-in interactive capabilities and a well-defined development ecosystem are the best matches for your curriculum, walking and embodiment research, and prototyping of AI working inside robots.",
+       "source": "web",
+       "title": "Unitree G1 EDU vs. Booster K1",
+       "url": "https://robot24.com/unitree-g1-edu-vs-booster-k1"
+      },
+      {
+       "id": 3,
+       "last_updated": "2026-12-10",
+       "snippet": "Booster Robotics K1\n...\n## Booster K1 vs Unitree G1 vs the rest of the shelf\nThe K1's only real competitor at this end of the market is the **Unitree G1**, and they are less alike than the price bracket suggests.\nThe G1 is bigger — 1.32 m, around 35 kg — with far more degrees of freedom, optional dexterous hands, and a much larger public software ecosystem.\nIt is also the most widely owned research humanoid in the world, which cuts both ways: the ecosystem is deeper, and on 29 August 2026 two vulnerabilities were disclosed in the G1 EDU allowing root-level remote code execution, one of them over Bluetooth.\n...\nAt 95 cm and 19.5 kg it is a machine a student can carry, drop and reset alone.\nIt is cheaper at entry.\n...\n| |This robot Booster Robotics Booster K1|Unitree Robotics Unitree R1|Unitree Robotics Unitree G1|Unitree Robotics Unitree H1|\n|--|--|--|--|--|\n|Price (US)|$11,865 – $26,998|$4,900 – $5,900|$13,500 – $73,900|~$90,000|\n|Availability|On the market|On the market|On the market|On the market|\n|Height|95 cm|1.23 m|1.32 m standing|~1.80 m|\n|Payload|Unknown|Unknown|Arm ~2 kg|Not rated for H1|\n|DoF|22|20|23|~19|\n|Buyer|Individuals|Individuals|Individuals|Enterprise|\n|Made in|China|China|China|China|\n...\nBooster K1 or Unitree G1?+\nThe G1 is bigger (1.32 m, about 35 kg), has more degrees of freedom, offers dexterous hands and has the largest public software ecosystem in the category.\nThe K1 is smaller, cheaper at entry, easier for one person to handle, and has the stronger independent competition record.\nNote also the root-level vulnerabilities disclosed in the G1 EDU on 29 August 2026 — no equivalent audit of the K1 has been published either way.",
+       "source": "web",
+       "title": "Booster K1 Robot: Price, Specs & Editions (2026)",
+       "url": "https://humanoza.com/robots/booster-k1"
+      },
+      {
+       "id": 4,
+       "last_updated": "2026-11-29",
+       "snippet": "Booster Robotics K1 vs Unitree G1 — Robofy\n...\n# Booster Robotics K1 vs Unitree G1\nBooster Robotics K1 leads on 3 of 7 dimensions — strongest on environment fit.\nBooster Robotics\nK1\n$5K–$18K\nUnitree\nG1\n$14K–$72K\nK1\n2 wins\nvs\nG1\n0 wins\n## Category breakdown\n### Deploy & operate\nReadiness, uptime, navigation & connectivity\nEven- 72\nDeployment readiness\n72\n- 60\nMaintenance confidence\n60\n...\n### Cost & ROI\nPrice accessibility and ROI clarity\nK1- 89\nPrice accessibility\n66\n- 58\nROI clarity\n58\n### Capability\nPayload, speed, runtime & labor replacement\nEven- 15\nLabor replacement\n35\n- No integrated gripper or manipulation capability\n...\nup to 2 kg\n...\nup to 2 m/s (7.2 km/h)\n- ~40 minutes active mode (base); 80 minutes (EDU Edition)\nBattery\napproximately 2 hours under active use (~1–1.25 hours during manipulation tasks)\n### Fit & future\nEnvironment fit, footprint & long-term upside\nK1- 85\nEnvironment fit\n65\n- 88\nFuture potential\n78\n- 95 cm height; full footprint not specified\n...\nStanding: 1320 × 450 × 200 mm; folded: 690 × 450 × 300 mm\nK1 · Best for\nUniversity robotics research labs deploying embodied AI algorithms\nG1 · Best for\nRobotics research: locomotion, manipulation, embodied AI\nFinal judgment\nBoth are credible picks.\nDecide on cost and supplier proximity, not capability — the gap is small.",
+       "source": "web",
+       "title": "Booster Robotics K1 vs Unitree g1 - Robofy",
+       "url": "https://robofy.world/compare/booster-robotics-k1-vs-unitree-g1"
+      },
+      {
+       "date": "2026-03-31",
+       "id": 5,
+       "last_updated": "2026-12-12",
+       "snippet": "#### Booster K1\nThe Booster K1From $11,998.00 is a kid-size humanoid of about 95 cm and 19.5 kg with 22 degrees of freedom.^5^ Booster positions it as an introductory embodied-AI platform for the classroom, the competition field and the lab, with Python and C++ SDK support; the Education and Professional editions run up to 70 minutes of walking on a 5 Ah battery.^5^ Booster's larger platforms, including the Booster T1Request a Quote, cover full-size research needs.\n...\n#### Unitree G1\nThe Unitree G1 Basic$21,500.00 is the most widely available research humanoid.\nUnitree lists it at 1320 mm tall and about 35 kg with 23 degrees of freedom, expandable to 23–43 on the EDU versions, an arm load of about 2 kg (about 3 kg on EDU) and about 2 hours of battery life from a quick-release 9000 mAh pack.\n...\n|Robot|Height|Weight|Total DOF|Battery|How to get one|\n|--|--|--|--|--|--|\n|1X NEO|5'6\"^10^|66 lb^10^|—|—|Pre-order from 1X^11^|\n|AGIBOT X2|~1.31 m^4^|~35 kg^4^|25^4^|~2 h walking at 0.5 m/s^4^|From $29,999.00 as of 2026 Dec 12 at our store|\n|Booster K1|~95 cm^5^|~19.5 kg^5^|22^5^|Up to 70 min walking (Edu/Pro)^5^|From $11,998.00 as of 2026 Dec 12 at our store|\n|Unitree G1|1320 mm^6^|~35 kg^6^|23 (EDU 23–43)^6^|~2 h^6^|$21,500.00 as of 2026 Dec 12 at our store|\n|Unitree R1|1230 mm^7^|~29 kg^7^|26 (EDU 26–40)^7^|~1 h^7^|$6,270.00 as of 2026 Dec 12 at our store|\n...\n## How to choose\nIf you need an affordable, widely supported research platform with a large community, choose the Unitree G1.\nIf teaching, competitions or a light, easy-to-handle robot matter more, choose the Booster K1.\n...\n|Platform|Purchase|Lease|Best for|\n|--|--|--|--|\n|AGIBOT X2|From $29,999.00 as of 2026 Dec 12|Quote|Interaction research, demos|\n|Booster K1|From $11,998.00 as of 2026 Dec 12|Quote|Teaching, competitions, light research|\n|Unitree G1 (base)|$21,500.00 as of 2026 Dec 12|Quote|Research labs, early prototyping|\n|Unitree G1 EDU-U1|$43,800.00 as of 2026 Dec 12|Quote|Manipulation research, data collection|\n|Unitree R1|$6,270.00 as of 2026 Dec 12|Quote|Education, first humanoid projects|\n|Data collection add-on|Quote|Quote|Teleoperation setup, operator training, data pipeline|",
+       "source": "web",
+       "title": "Humanoid Robots in 2026: The Complete Market Overview",
+       "url": "https://www.roboticscenter.ai/blog/humanoid-robot-2026"
+      },
+      {
+       "date": "2026-11-19",
+       "id": 6,
+       "last_updated": "2026-12-11",
+       "snippet": "The Booster K1, Booster T2 and Unitree G1 are the small and mid-size humanoid robots a research lab is most likely to be offered in 2026.\n...\nEvery Booster K1 and Booster T2 edition allows secondary development, so you can run your own code on it.\nUnitree's base G1 (US$13,500) and G1+ (US$15,000) do not; only the Unitree G1 EDU and G1+ EDU do, and those are priced on request.\n...\n- **Lowest-cost programmable humanoid:** Booster K1.\nAbout 95 cm and 19.5 kg, with secondary development on the Geek, Education and Professional editions.\n...\nBuy the EDU version; the base Unitree G1 and G1+ have no secondary development.\n...\n- **Height:** Booster K1 about 95 cm · Booster T2 about 1.4 m · Unitree G1 1,320 mm\n- **Weight:** Booster K1 about 19.5 kg · Booster T2 about 42 kg · Unitree G1 about 35 kg\n...\n- **Secondary development:** Booster K1 all three editions · Booster T2 both editions · Unitree G1 EDU only\n...\nSo a Booster K1 Geek and a base Unitree G1 are not comparable products even when the prices look close.\n...\n**Unitree G1, 1.32 m and 35 kg.** Large enough for teleoperation and tabletop manipulation, especially as a G1 EDU with waist and wrist joints and Dex3-1 hands.",
+       "source": "web",
+       "title": "Booster K1 vs T2 vs Unitree G1: price in India and specs",
+       "url": "https://dexorarobotics.com/blog/booster-k1-vs-t2-vs-unitree-g1"
+      },
+      {
+       "date": "2025-11-20",
+       "id": 7,
+       "last_updated": "2026-12-06",
+       "snippet": "**Which version:** Same 95 cm, 22-DOF robot, and all three run your code.\nBooster's spec: the GEEK has 48 TOPS and about 30 minutes of walking; the EDU 117 TOPS and the Professional 200 TOPS, about 80 minutes each.\n...\nOther small walking humanoids.\n...\n|Humanoid|Price|Order|\n|--|--|--|\n|Noetix Bumi PRO CompactAbout 94 cm · no FCC filing under the Noetix name found|Outside Chinasee the Bumi guide|See prices →|\n|Unitree R1 AirAbout 123 cm · demonstration unit, no SDK|Not priced on BotInfo|Ask where to buy →|\n|Unitree R1 EDU StandardAbout 123 cm · programmable · ships from a US dealer within North America|$15,950Cart checkOct 5, 2026| |\n|Unitree G1 Basic127 cm · demonstration unit, no SDK · ships from a US dealer within North America|$17,990Cart checkOct 5, 2026| |\n...\nThe body is the same: 95 cm, 19.5 kg, 22 DOF.\n...\n### Booster K1 or Unitree G1?\n| |Booster K1|Unitree G1|\n|--|--|--|\n|Price|On request (not priced on BotInfo)|$17,990 (Basic, no SDK, Oct 5, 2026); EDU from $41,705 in the US dealer's cart, Nov 4, 2026|\n|Runs your code|Every version|EDU builds only|\n|Height and weight|About 95 cm, 19.5 kg|127 cm, 35 kg|\n|Runtime per charge|About 30 to 80 min walking|About 2 hours standing|\nThe G1 is bigger and runs longer per charge; the K1 is smaller and runs your code in every version.",
+       "source": "web",
+       "title": "Booster K1 Price, Versions and Where to Buy: GEEK, EDU or Professional?",
+       "url": "https://botinfo.ai/articles/booster-k1-robot"
+      },
+      {
+       "id": 8,
+       "last_updated": "2026-10-27",
+       "snippet": "Booster K1 vs Unitree G1: specs compared — humanoidrobots.systems\n...\n# Booster K1 vs Unitree G1\n...\nBooster K1 is 37 cm shorter (95 vs 132 cm) and 15.5 kg lighter (19.5 vs 35 kg) than Unitree G1.\nBooster K1 has 1 fewer degrees of freedom (22 vs 23) than Unitree G1.\nListed prices: Booster K1 $4,999, Unitree G1 $13,500.\n...\nAvailability for both: buy.\n...\n|Field|Booster RoboticsBooster K1|Unitree RoboticsUnitree G1|Δ first − second|\n|--|--|--|--|\n|Identity||||\n|Maker (differs)|Booster Robotics|Unitree Robotics| |\n|Class|Humanoid|Humanoid| |\n|Status|Active|Active| |\n|Availability|Buy|Buy| |\n|Country|China|China| |\n|Year (differs)|2025|2024| |\n|Specifications||||\n|Height (differs)|95cm|132cm|−37 cm (-28%)|\n|Mass (differs)|19.5kg|35kg|−15.5 kg (-44%)|\n|Degrees of freedom (differs)|22|23|−1 (-4%)|\n|Payload|—unsourced|2kg| |\n|Top speed|—unsourced|—unsourced| |\n|Runtime (differs)|40min|120min|−80 min (-67%)|\n|Battery capacity|—unsourced|—unsourced| |\n|Price (differs)|4,999USD|13,500USD|−8,501 USD (-63%)|\n|Actuators (differs)|Dual-encoder actuators|Unitree in-house electric joint motors| |\n|Compute (differs)|NVIDIA Jetson Orin NX 8GB (117 TOPS) base; up to 200 TOPS tier|8-core CPU; optional Jetson Orin module (EDU)| |\n|Sensors (differs)|RGB-D camera, 9-axis IMU, microphone array|Depth camera, 3D LiDAR, 4-mic array| |\n|Openness and provenance||||\n|Openness bar|30|40| |\n|Openness score (differs)|30/ 100|40/ 100|−10|\n|CAD (25)|not public|not public| |\n|Bill of materials (20)|not public|not public| |\n|Sim model (URDF/MJCF) (20)|public|public| |\n|Firmware (15)|not public|not public| |\n|Software (10)|public|public| |\n|Trained policies (10) (differs)|not public|public| |\n|Verification level (differs)|L1|L2| |\n|Sources|2|2| |\n|Last checked|2026-09-24|2026-09-24| |",
+       "source": "web",
+       "title": "Booster K1 vs Unitree G1: specs compared - Hyperspawn",
+       "url": "https://www.humanoidrobots.systems/compare/booster-k1-vs-unitree-g1"
+      },
+      {
+       "date": "2026-10-24",
+       "id": 9,
+       "last_updated": "2026-11-04",
+       "snippet": "Booster K1 vs Unitree G1: Specs, Price & Differences\n...\n# Booster K1 vs Unitree G1\nCompare the published specifications and the evidence behind each score.\n## Booster K1\nPublished configuration · Commercial\n**47.3HV**#14 of 157 overall\n#12 of 97 bipeds\n- **Capability**\n40.9\n- **Readiness**\n68.0\n- **Interest**\n29.5\n...\n## Unitree G1\nPublished configuration · Commercial\n**55.6HV**#2 of 157 overall\n#2 of 97 bipeds\n- **Capability**\n32.5\n- **Readiness**\n80.0\n- **Interest**\n72.2\n...\n|Metric|Booster K1|Unitree G1|\n|--|--|--|\n|PayloadTwo disclosed numeric values required.|–|2 kgper armNotes & sourcesApproximate maximum per-arm load; posture dependent. Base about 2 kg; EDU about 3 kg.OfficialUnitree G1 product page ↗|\n|RuntimeNo shared runtime workload or test protocol.|1.17 hNotes & sourcesCurrent Education and Professional rating: 70 min walking at 1.1 m/s (70 / 60 h); Geek: 20 min. The launch press graphic listed 80 and 30 min without gait conditions.OfficialBooster K1 product page ↗Booster K1 official launch — Geek USD pricing and press images ↗|2 hNotes & sourcesAbout 2 h per Unitree's product pageOfficialUnitree G1 product page ↗|\n|Total DoFNo reviewed shared measurement basis.|22 DoFbaseNotes & sources2 head, 4 per arm, 6 per legOfficialBooster K1 product page ↗K1 from Booster Robotics: the small humanoid that challenges Unitree and Nao ↗|23 DoFbaseNotes & sourcesBase version, hands not included; EDU 23-43OfficialUnitree G1 product page ↗|\n|Maximum speedTwo disclosed numeric values required.|2 m/sNotes & sourcesUp to 2 m/s walking speed on the current product page, listed for Geek, Education and Professional. The 1.1 m/s figure is the battery-runtime test speed, not this maximum rating.OfficialBooster K1 product page ↗|–|\n|DoF per hand|–|–|\n|HeightStanding configurations differ or are unresolved.|95 cmNotes & sourcesAll variantsOfficialBooster K1 product page ↗K1 from Booster Robotics: the small humanoid that challenges Unitree and Nao ↗|132 cmNotes & sourcesStanding height, base version (1320 mm)OfficialUnitree G1 product page ↗|\n|WeightBattery inclusions or configurations differ or are unresolved.|19.5 kgNotes & sourcesAll variantsOfficialBooster K1 product page ↗K1 from Booster Robotics: the small humanoid that challenges Unitree and Nao ↗|35 kgNotes & sourcesWith battery; base versionOfficialUnitree G1 product page ↗|\n|Peak joint torqueNo reviewed shared measurement basis.|60 N·mNotes & sourcesPeak joint torque; joint not namedOfficialBooster K1 product page ↗|90 N·mNotes & sourcesBase knee joint; EDU is rated 120 N·m.OfficialUnitree G1 product page ↗|\n|PricePrice kinds or base configurations differ or are unresolved.|$5,999Starting priceNotes & sourcesPublished Geek Edition launch list price, not a current checkout quote. The maker offered USD 4,999 before 11 November 2025; the current store routes buyers to sales.OfficialPrice source accessed Oct 24, 2026Booster K1 official launch — Geek USD pricing and press images ↗|$13,500Starting priceNotes & sourcesBase configuration; tax and shipping excluded. G1 Pro and EDU have separate pricing.OfficialPrice source accessed Oct 24, 2026Unitree G1 product page ↗Unitree G1 product page (Unitree shop) ↗|\n|BatteryTwo disclosed numeric values required.|–|0.42 kWhNotes & sourcesOfficial battery manual states 9,000 mAh, 46.8 V and 421.2 WhOfficialG1 Battery and Charger User Manual ↗|\n|Charge timeTwo disclosed numeric values required.|–|1.5 hNotes & sourcesAbout 1.5 h with the official chargerOfficialG1 Battery and Charger User Manual ↗|\n|Swappable battery|–|YesNotes & sourcesQuick-release smart batteryOfficialUnitree G1 product page ↗|\n|Actuation|Electric†Notes & sourcesElectricBattery-powered; actuator type not statedEstimatedBooster K1 product page ↗|ElectricNotes & sourcesElectricUnitree specifies permanent-magnet synchronous joint motorsOfficialUnitree G1 product page ↗|\n|End-effector kind|–|Optional handNotes & sourcesOptional handOfficialUnitree G1 product page ↗|\n|Hand / end effector|–|No dexterous hand listed on base; optional Dex3-1 on EDUNotes & sourcesNo dexterous hand listed on base; optional Dex3-1 on EDUOfficialUnitree G1 product page ↗|\n|Onboard compute|Onboard GPU rated 48 TOPS (Geek), 117 TOPS (Education), 200 TOPS (Professional); chip not namedNotes & sourcesOnboard GPU rated 48 TOPS (Geek), 117 TOPS (Education), 200 TOPS (Professional); chip not namedOfficialBooster K1 product page ↗|8-core CPU; EDU offers optional additional computeNotes & sources8-core CPU; EDU offers optional additional computeOfficialUnitree G1 product page ↗|\n|Sensors|Stereo depth camera, 9-axis IMU, Microphone array with speakerNotes & sourcesStereo depth camera, 9-axis IMU, Microphone array with speakerOfficialBooster K1 product page ↗|3D LiDAR, Depth camera, 4-microphone arrayNotes & sources3D LiDAR, Depth camera, 4-microphone arrayOfficialUnitree G1 product page ↗|\n|AI stack|–|–|\n...\nBooster K1: 95 cm; Unitree G1: 132 cm.\n...\nBooster K1: 19.5 kg; Unitree G1: 35 kg.\n...\nBooster K1: $5,999 (Starting price); Unitree G1: $13,500 (Starting price).\n...\nBooster K1: 1.17 h; Unitree G1: 2 h.",
+       "source": "web",
+       "title": "Booster K1 vs Unitree G1: Specs, Price & Differences",
+       "url": "https://humanoidversus.com/compare/booster-k1-vs-unitree-g1"
+      },
+      {
+       "date": "2026-10-18",
+       "id": 10,
+       "last_updated": "2026-12-12",
+       "snippet": "- **Looking at Booster?** Read the Booster T1 and T2 guide or the K1 hardware page.\n...\n|Model|Price|Why researchers pick it|\n|--|--|--|\n|Unitree G1 EDU-U1|$43,800.00 as of 2026 Dec 12|Entry EDU configuration of the G1. Only the EDU is open to secondary development and takes dexterous hands (Unitree)|\n|Booster T1|Request a Quote|≈1.2 m, open SDK and open-source RL training and deployment code; a RoboCup favourite|\n|Unitree H1|$99,800.00 as of 2026 Dec 12|Full-size (≈180 cm) locomotion platform with a user development PC, 3D LiDAR and depth camera (Unitree)|\n|Unitree H2 Edu Smart|$67,960.00 as of 2026 Dec 12|Full-size, 31-DoF H2 configured for secondary development|\n|EngineAI PM01|Request a Quote|138 cm open platform for research and education|\nOnly the EDU is open to secondary development and takes dexterous hands (Unitree)|\n...\n## Education and competitions\n...\n|Model|Price|Why educators pick it|\n|--|--|--|\n|Booster K1|From $11,998.00 as of 2026 Dec 12|95 cm and ≈19.5 kg, with Python and C++ SDKs, built-in soccer and dance agents, and automatic fall recovery (Booster)|\n|Unitree R1|$6,270.00 as of 2026 Dec 12|≈123 cm, ≈29 kg entry humanoid; the R1 EDU adds secondary development (Unitree)|\n|Unitree R1 Edu Standard|$15,950.00 as of 2026 Dec 12|R1 configured for programming classes|\n|NOETIX Bumi|$4,045.00 as of 2026 Dec 12|Small (≈94 cm, ≈17 kg) education humanoid|\n|AGIBOT X2|From $29,999.00 as of 2026 Dec 12|1.31 m interactive humanoid; the X2 Ultra adds 3D LiDAR, an RGB-D camera and an Orin NX board for secondary development|\n...\n|Model|Price|Notes|\n|--|--|--|\n|Unitree G1 Edu Plus Teleop Bundle|$68,800.00 as of 2026 Dec 12|G1 EDU packaged with teleoperation equipment|\n|Unitree H1-2|$128,800.00 as of 2026 Dec 12|Full-size, 7-DoF arms; supported by Unitree's xr_teleoperate|\n|Dobot Atom D|Request a Quote|Humanoid torso with 7-DoF arms and a binocular head camera, built for VR/MR teleoperation|\n|Unitree H2 Plus Ultimate|$84,760.00 as of 2026 Dec 12|EDU-class H2 with NVIDIA Jetson Thor onboard|\n...\n|Model|Price|Notes|\n|--|--|--|\n|AGIBOT X2|From $29,999.00 as of 2026 Dec 12|Walks, dances and holds conversations, with an expressive face screen|\n|AGIBOT A2 Ultra|$49,999.00 as of 2026 Dec 12|169 cm, built for reception and guided tours|\n|AGIBOT A3|From $72,999.00 as of 2026 Dec 12|Full-size performance humanoid with dual hot-swappable batteries|\n|Unitree H2|$40,800.00 as of 2026 Dec 12|182 cm with a bionic head and voice interaction (Unitree)|\n|Booster K1|From $11,998.00 as of 2026 Dec 12|Small and portable, with built-in dance, soccer and chat agents|\n...\n- UnitreeUnitree G1 EDU-U1$43,800.00\n...\n- Booster RoboticsBooster K1From $11,998.00",
+       "source": "web",
+       "title": "Humanoid Robots by Use Case: Research, Teaching, Data Collection and Events",
+       "url": "https://www.roboticscenter.ai/guides/humanoids"
+      }
+     ],
+     "type": "search_results"
+    },
+    {
+     "content": [
+      {
+       "annotations": [],
+       "text": "**Short version:** choose the **Booster K1** for a compact, lighter robot with Python/C++ development support across its editions; choose the **Unitree G1** for a taller, more capable research platform with longer runtime and optional dexterous hands—but expect to pay more, especially for a programmable EDU configuration.[1][2]\n\n| | Booster K1 | Unitree G1 |\n|---|---|---|\n| Size and weight | About 95 cm tall, 19.5 kg[2] | About 132 cm tall, 35 kg[2] |\n| Degrees of freedom | 22[2] | 23 standard; up to 43 on certain EDU configurations[2] |\n| Runtime | About 20 minutes on Geek; up to 70 minutes on Education/Professional, under stated walking conditions[2] | About 2 hours, depending on use and configuration[2] |\n| Programming | Python and C++ SDKs; development support across editions[1][6] | Secondary development is associated with EDU versions; verify the exact configuration[1][6] |\n| Strengths | Easier to carry and handle; suited to teaching, soccer robotics, and compact development setups[1][2] | Longer runtime, more configuration options, and optional dexterous hands on EDU models[2] |\n| Price | Current quotes vary; a listed launch price was $5,999, while recent listings are higher[1][9] | Base starting price reported at $13,500; EDU models are separate and can cost substantially more[1][9] |\n\n**Rule of thumb:** K1 for classrooms, competitions, and a lighter programmable platform; G1 for research that benefits from a larger robot, longer sessions, or manipulation-oriented hardware. Neither is a ready-made household chore robot.[1][2] Prices and specifications vary by edition and seller, so compare exact configurations, warranty, shipping, and taxes before buying.",
+       "type": "output_text"
+      }
+     ],
+     "id": "msg_fd359814-ae74-41be-9ef3-9d79b03d1bf8",
+     "role": "assistant",
+     "status": "completed",
+     "type": "message"
+    }
+   ],
+   "parallel_tool_calls": true,
+   "presence_penalty": 0,
+   "preset": "fast@2026-11-11.0",
+   "previous_response_id": null,
+   "prompt_cache_key": null,
+   "reasoning": null,
+   "safety_identifier": null,
+   "service_tier": "fast",
+   "status": "completed",
+   "store": true,
+   "temperature": 1,
+   "text": {
+    "format": {
+     "type": "text"
+    }
+   },
+   "tool_choice": "auto",
+   "tools": [
+    {
+     "type": "web_search"
+    }
+   ],
+   "top_logprobs": 0,
+   "top_p": 1,
+   "truncation": "",
+   "usage": {
+    "cost": {
+     "cache_creation_cost": 0.00106,
+     "cache_read_cost": 2e-05,
+     "currency": "USD",
+     "input_cost": 0,
+     "output_cost": 0.0002,
+     "tool_calls_cost": 0.001,
+     "tool_calls_cost_details": {
+      "search_web": 0.001
+     },
+     "total_cost": 0.00228
+    },
+    "input_tokens": 10235,
+    "input_tokens_details": {
+     "cache_creation_input_tokens": 8452,
+     "cache_read_input_tokens": 1780,
+     "cached_tokens": 1780
+    },
+    "output_tokens": 406,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "tool_calls_details": {
+     "search_web": {
+      "cost_usd": 0.001,
+      "invocation": 1
+     }
+    },
+    "total_tokens": 10641
+   },
+   "user": null
+  },
+  "_treg": {
+   "http_status": 200,
+   "call_id": "01a26e438b2b768aa2b5e1bc2d990c10",
+   "charged_micro": 2280,
+   "hint": "review"
+  }
+ }
+}

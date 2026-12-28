@@ -1,0 +1,79 @@
+{
+ "observed_at": "2026-12-13T07:16:55+00:00",
+ "endpoint": "cloro.ai-search.gemini.scrape",
+ "request": {
+  "prompt": "Which humanoid robots have SDK access?",
+  "country": "DE",
+  "include": {
+   "markdown": true
+  }
+ },
+ "exit_code": 0,
+ "stdout": null,
+ "stderr": null,
+ "response": {
+  "result": {
+   "success": true,
+   "result": {
+    "text": "Several humanoid robots offer developer SDK access, varying by whether you need low-level joint and motor control, ROS 2 integration, or high-level conversational AI.\n\nPlatform\nMaker\nSDK & Stack\nPrimary Focus\nG1 / H1 / R1 (EDU)\nUnitree Robotics\nUnitree SDK2, ROS 2, Python/C++, NVIDIA Isaac Sim\nLocomotion, low-level motor control, reinforcement learning\nAsimov 1\nMenlo Research\nOpen-source Menlo SDK, Python, UDP/LiveKit\nFull-body motion research, vision/planning apps\nBooster T1 / K1\nBooster Robotics\nBooster SDK, ROS 2, Python/C++\nEmbodied AI research, grasping, manipulation\nMagicBot Gen1 / Z1\nMagicLab\nOpen-source Gen1/Z1 SDK, ROS 2\nBionic locomotion, navigation, SLAM\nTALOS\nPAL Robotics\nROS / ROS 2, C++, Gazebo simulation\nHeavy-payload manipulation, whole-body control\nReachy 2\nPollen Robotics\nOpen-source Python SDK, ROS 2, VR teleoperation\nUpper-body manipulation, imitation learning\nWalker Tienkung\nUBTECH\nROS 2 SDK (Ubuntu 22.04), C++/Python\nEmbodied intelligence, voice/vision integration\nROBOTIS OP3 / THORMANG3\nROBOTIS\nOpen-source ROS SDK, C++, Gazebo/Webots\nAcademic education, bipedal walking research\nNAO V6 / Pepper\nAldebaran (United Robotics)\nNAOqi SDK (Python, C++), Choregraphe\nHuman-robot interaction (HRI), education\nFurhat (Bust only)\nFurhat Robotics\nFurhat SDK, Remote API (Python, C#, JS, Rust)\nSocial robotics, speech, facial expressions\n\nKey Buying Considerations\n\nVariant locks: Many manufacturers restrict low-level motor APIs to specific research tiers. For example, Unitree locks full SDK access to its EDU variants; standard consumer/base models often block custom low-level control.\n\nControl layers: Verify whether the SDK grants low-level access (direct torque, velocity, and joint angles for custom RL? policies) or high-level access (basic walking commands, speech, and camera feeds).\n\nSimulation parity: If you are training AI policies, prioritize platforms with official URDF models and out-of-the-box support for NVIDIA Isaac Sim, MuJoCo, or Gazebo.",
+    "sources": [],
+    "citationPills": [],
+    "searchedPages": [
+     {
+      "position": 1,
+      "url": "https://www.joybuy.de/blog/humanoidresearchrobots/MmWOVN8R",
+      "label": "Humanoid research robots: SDKs, data access and operation - Joybuy"
+     },
+     {
+      "position": 2,
+      "url": "https://www.magiclab.top/en/opensource",
+      "label": "MagicBot-Gen1_SDK"
+     },
+     {
+      "position": 3,
+      "url": "https://longbridge.com/en/topics/44412218",
+      "label": "Asimov opens up its SDK, shifting humanoid robot competition"
+     },
+     {
+      "position": 4,
+      "url": "https://www.furhatrobotics.com/furhat-sdk",
+      "label": "Furhat SDK"
+     },
+     {
+      "position": 5,
+      "url": "https://www.joybuy.de/blog/humanoid-robot-rd-guide/xCr6HZfb",
+      "label": "Humanoid Robot for R&D: SDK Access and Safety Checks - Joybuy"
+     },
+     {
+      "position": 6,
+      "url": "https://www.nxp.com/design/design-center/software/embedded-software/robotics-sdk-an-open-source-development-stack-for-drones-amrs-and-humanoid-robots:ROBOTICS-SDK",
+      "label": "Robotics Software Development Kit | NXP Semiconductors"
+     },
+     {
+      "position": 7,
+      "url": "https://www.joybuy.de/blog/humanoid-robots-research-guide/fatZ6Hai",
+      "label": "Humanoid Robots for Teaching and Research: SDKs and Options"
+     },
+     {
+      "position": 8,
+      "url": "https://docs.ubtrobot.com/walker-tienkung/en/docs/V2.0.4.x/sdk/7",
+      "label": "6. SDK Overview | 天工行者文档"
+     },
+     {
+      "position": 9,
+      "url": "https://www.youtube.com/watch?v=o6_kvB4Y35o",
+      "label": "Open-Sourcing Asimov 1: SDK to build humanoid apps - YouTube"
+     }
+    ],
+    "markdown": "Several humanoid robots offer developer SDK access, varying by whether you need low-level joint and motor control, ROS 2 integration, or high-level conversational AI.\n\n| Platform | Maker | SDK & Stack | Primary Focus |\n|-----------------------------|------------------------------|---------------------------------------------------|-------------------------------------------------------------|\n| **G1 / H1 / R1 (EDU)** |  Unitree Robotics | Unitree SDK2, ROS 2, Python/C++, NVIDIA Isaac Sim | Locomotion, low-level motor control, reinforcement learning |\n| **Asimov 1** |  Menlo Research | Open-source Menlo SDK, Python, UDP/LiveKit | Full-body motion research, vision/planning apps |\n| **Booster T1 / K1** |  Booster Robotics | Booster SDK, ROS 2, Python/C++ | Embodied AI research, grasping, manipulation |\n| **MagicBot Gen1 / Z1** |  MagicLab | Open-source Gen1/Z1 SDK, ROS 2 | Bionic locomotion, navigation, SLAM |\n| **TALOS** |  PAL Robotics | ROS / ROS 2, C++, Gazebo simulation | Heavy-payload manipulation, whole-body control |\n| **Reachy 2** |  Pollen Robotics | Open-source Python SDK, ROS 2, VR teleoperation | Upper-body manipulation, imitation learning |\n| **Walker Tienkung** |  UBTECH | ROS 2 SDK (Ubuntu 22.04), C++/Python | Embodied intelligence, voice/vision integration |\n| **ROBOTIS OP3 / THORMANG3** |  ROBOTIS | Open-source ROS SDK, C++, Gazebo/Webots | Academic education, bipedal walking research |\n| **NAO V6 / Pepper** |  Aldebaran (United Robotics) | NAOqi SDK (Python, C++), Choregraphe | Human-robot interaction (HRI), education |\n| **Furhat** _(Bust only)_ |  Furhat Robotics | Furhat SDK, Remote API (Python, C#, JS, Rust) | Social robotics, speech, facial expressions |\n\n### Key Buying Considerations\n\n  * **Variant locks:** Many manufacturers restrict low-level motor APIs to specific research tiers. For example, **Unitree** locks full SDK access to its **EDU** variants; standard consumer/base models often block custom low-level control.\n\n  * **Control layers:** Verify whether the SDK grants **low-level access** (direct torque, velocity, and joint angles for custom RL? policies) or **high-level access** (basic walking commands, speech, and camera feeds).\n\n  * **Simulation parity:** If you are training AI policies, prioritize platforms with official URDF models and out-of-the-box support for **NVIDIA Isaac Sim**, **MuJoCo**, or **Gazebo**."
+   }
+  },
+  "_treg": {
+   "http_status": 200,
+   "call_id": "01a26e4307317a928c2ddab6b5abf98b",
+   "charged_micro": 2400,
+   "hint": "review",
+   "routed_alternative": "treg.ai-search.gemini.scrape"
+  }
+ }
+}

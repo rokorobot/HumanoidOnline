@@ -1,0 +1,90 @@
+{
+ "observed_at": "2026-12-13T07:17:42+00:00",
+ "endpoint": "cloro.google.serp.ai_mode",
+ "request": {
+  "prompt": "How tall is the Unitree G1?",
+  "gl": "DE",
+  "hl": "en",
+  "include": {
+   "markdown": true
+  }
+ },
+ "exit_code": 0,
+ "stdout": null,
+ "stderr": null,
+ "response": {
+  "result": {
+   "success": true,
+   "result": {
+    "text": "The\n\nUnitree G1\n\nstands 132 cm (1.32 m / 4 ft 4 in) tall when fully extended, according to\n\nUnitree Robotics\n\n.\n\nStanding Dimensions: 1320 × 450 × 200 mm (132 cm × 45 cm × 20 cm).\n\nFolded Dimensions: 690 × 450 × 300 mm (69 cm × 45 cm × 30 cm) for transport and storage.\n\nVariant Note: Some early prototype specs and regional resellers like\n\nFunduino\n\nlist a standing height range starting at 127 cm (4 ft 2 in) depending on stance and specific EDU configurations.\n\nIf you are evaluating the Unitree G1 for a specific project, let me know:\n\nYour primary use case (research, education, entertainment, or commercial deployment)\nRequired hand dexterity (standard grippers vs. multi-fingered hands)\n\nI can break down the differences between the Basic, Pro, and EDU configurations.",
+    "sources": [
+     {
+      "position": 1,
+      "label": "Humanoid agent AI avatar - Unitree Robotics",
+      "url": "https://www.unitree.com/g1",
+      "description": "Mechanical Dimensions - Height, Width and Thickness(Stand) 1320x450x200mm - Height, Width and Thickness(Fold)",
+      "redirectLink": "https://www.google.com/goto?url=CAESUgHEIkXX3iK5ZKY8DnvUrr-qO4JvdKbYgbCfZ6CoCl4B1vKE1uWv9lxxJxkJmnv-zeFfhhltsafcogko9hK2F3QeMl8yFiHIoRCK5aZpvXRnGtU"
+     },
+     {
+      "position": 2,
+      "label": "Unitree G1 - ROBOTS: Your Guide to the World of Robotics",
+      "url": "https://robotsguide.com/robots/unitree-g1",
+      "description": "Measuring approximately 127 centimeters tall and weighing 35 kilograms, the G1 features articulated limbs with 23 to 43 degrees of...",
+      "redirectLink": "https://www.google.com/goto?url=CAESYQHEIkXXy9992XdldGUo8mKHsZvzsAY9lE9U7NVLHh05deyq0znVihLMeW5lKk1MWbZ1iHo0NmPy9lsRBorn4exRZTHqdYqw7f9DVbwT1cBJ0xgpktD7CpF1qb11ySmVIe0"
+     },
+     {
+      "position": 3,
+      "label": "Unitree G1 Humanoid Robot - Funduino",
+      "url": "https://funduino.com/en/products/unitree-g1-humanoid-robot?srsltid=AY6E960ZH0UQW6PzSSQJkESzgP8Me3L7iTIpe4wJgFt0VnK3FpJoLr_4",
+      "description": "8-core CPU; optional NVIDIA Orin NX 16GB. Sensors. RGB camera; 6-axis IMU; microphone array; depth camera; 3D LiDAR; foot force se...",
+      "redirectLink": "https://www.google.com/goto?url=CAESswEBxCJF1zn78yzn24_JwYmheI5rSN5jCZRqbOUMKkEkwlb9REksReaGLWsB8oSk_Zo62VPSvwPq9nsCsAGXQJIdQ3lOhMKrEOv3LVK1qNg-APogRuWxn8V5-LKv1-9mjL1sx2IirzlyoaUcDGn1WQi1d3azLboRFZQ1Ype3MSsb999wokjzH18d0ahK9qGiDc2sOIdiujzbD5rMG9gySDpTNAsUBx5aLdbQkUbXFZAwQgwa6g"
+     }
+    ],
+    "citationPills": [
+     {
+      "label": "Humanoid agent AI avatar - Unitree Robotics",
+      "citationPillId": 1,
+      "url": "https://www.unitree.com/g1",
+      "domain": "unitree.com",
+      "description": "Mechanical Dimensions - Height, Width and Thickness(Stand) 1320x450x200mm - Height, Width and Thickness(Fold)",
+      "position": 1,
+      "redirectLink": "https://www.google.com/goto?url=CAESUgHEIkXX3iK5ZKY8DnvUrr-qO4JvdKbYgbCfZ6CoCl4B1vKE1uWv9lxxJxkJmnv-zeFfhhltsafcogko9hK2F3QeMl8yFiHIoRCK5aZpvXRnGtU"
+     },
+     {
+      "label": "Unitree G1 - ROBOTS: Your Guide to the World of Robotics",
+      "citationPillId": 2,
+      "url": "https://robotsguide.com/robots/unitree-g1",
+      "domain": "robotsguide.com",
+      "description": "Measuring approximately 127 centimeters tall and weighing 35 kilograms, the G1 features articulated limbs with 23 to 43 degrees of...",
+      "position": 2,
+      "redirectLink": "https://www.google.com/goto?url=CAESYQHEIkXXy9992XdldGUo8mKHsZvzsAY9lE9U7NVLHh05deyq0znVihLMeW5lKk1MWbZ1iHo0NmPy9lsRBorn4exRZTHqdYqw7f9DVbwT1cBJ0xgpktD7CpF1qb11ySmVIe0"
+     },
+     {
+      "label": "Humanoid agent AI avatar - Unitree Robotics",
+      "citationPillId": 2,
+      "url": "https://www.unitree.com/g1",
+      "domain": "unitree.com",
+      "description": "Mechanical Dimensions - Height, Width and Thickness(Stand) 1320x450x200mm - Height, Width and Thickness(Fold)",
+      "position": 1,
+      "redirectLink": "https://www.google.com/goto?url=CAESUgHEIkXX3iK5ZKY8DnvUrr-qO4JvdKbYgbCfZ6CoCl4B1vKE1uWv9lxxJxkJmnv-zeFfhhltsafcogko9hK2F3QeMl8yFiHIoRCK5aZpvXRnGtU"
+     },
+     {
+      "label": "Unitree G1 Humanoid Robot - Funduino",
+      "citationPillId": 2,
+      "url": "https://funduino.com/en/products/unitree-g1-humanoid-robot?srsltid=AY6E960ZH0UQW6PzSSQJkESzgP8Me3L7iTIpe4wJgFt0VnK3FpJoLr_4",
+      "domain": "funduino.com",
+      "description": "8-core CPU; optional NVIDIA Orin NX 16GB. Sensors. RGB camera; 6-axis IMU; microphone array; depth camera; 3D LiDAR; foot force se...",
+      "position": 3,
+      "redirectLink": "https://www.google.com/goto?url=CAESswEBxCJF1zn78yzn24_JwYmheI5rSN5jCZRqbOUMKkEkwlb9REksReaGLWsB8oSk_Zo62VPSvwPq9nsCsAGXQJIdQ3lOhMKrEOv3LVK1qNg-APogRuWxn8V5-LKv1-9mjL1sx2IirzlyoaUcDGn1WQi1d3azLboRFZQ1Ype3MSsb999wokjzH18d0ahK9qGiDc2sOIdiujzbD5rMG9gySDpTNAsUBx5aLdbQkUbXFZAwQgwa6g"
+     }
+    ],
+    "markdown": "The \n\nUnitree G1\n\nstands **132 cm (1.32 m / 4 ft 4 in)** tall when fully extended, according to \n\n[Unitree Robotics](https://www.unitree.com/g1)\n\n. [Humanoid agent AI avatar - Unitree Robotics](https://www.unitree.com/g1)\n\n  * **Standing Dimensions:** 1320 × 450 × 200 mm (132 cm × 45 cm × 20 cm).\n\n  * **Folded Dimensions:** 690 × 450 × 300 mm (69 cm × 45 cm × 30 cm) for transport and storage.\n\n  * **Variant Note:** Some early prototype specs and regional resellers like \n\n[Funduino](https://funduino.com/en/products/unitree-g1-humanoid-robot?srsltid=AY6E960ZH0UQW6PzSSQJkESzgP8Me3L7iTIpe4wJgFt0VnK3FpJoLr_4)\n\nlist a standing height range starting at **127 cm (4 ft 2 in)** depending on stance and specific EDU configurations. [Unitree G1 - ROBOTS: Your Guide to the World of Robotics](https://robotsguide.com/robots/unitree-g1)[Humanoid agent AI avatar - Unitree Robotics](https://www.unitree.com/g1)[Unitree G1 Humanoid Robot - Funduino](https://funduino.com/en/products/unitree-g1-humanoid-robot?srsltid=AY6E960ZH0UQW6PzSSQJkESzgP8Me3L7iTIpe4wJgFt0VnK3FpJoLr_4)\n\nIf you are evaluating the Unitree G1 for a specific project, let me know:\n\n  * Your **primary use case** (research, education, entertainment, or commercial deployment)\n  * Required **hand dexterity** (standard grippers vs. multi-fingered hands)\n\nI can break down the differences between the **Basic, Pro, and EDU** configurations."
+   }
+  },
+  "_treg": {
+   "http_status": 200,
+   "call_id": "01a26e43bc54773bad3fcbac8e62b80b",
+   "charged_micro": 2400
+  }
+ }
+}

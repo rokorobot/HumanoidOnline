@@ -1,0 +1,281 @@
+{
+ "observed_at": "2026-12-13T07:16:16+00:00",
+ "endpoint": "cloro.ai-search.chatgpt.scrape",
+ "request": {
+  "prompt": "Which humanoid robots can be purchased in Asia?",
+  "country": "DE",
+  "include": {
+   "markdown": true
+  }
+ },
+ "exit_code": 0,
+ "stdout": null,
+ "stderr": null,
+ "response": {
+  "result": {
+   "success": true,
+   "result": {
+    "model": null,
+    "text": "As of December 2026, there are several humanoid robots that can be purchased in Asia, particularly from Chinese manufacturers. China currently has the widest selection, with distributors and sales channels also operating in Japan, South Korea, Singapore, India, Indonesia, Malaysia and other Asian markets.\n\nThe important distinction is between robots available for direct purchase and advanced industrial robots available only through commercial quotations.\n\n1. Humanoid robots available for purchase\n\nThese are some of the most interesting models to investigate.\n\n1. Unitree G1\n\nDirect purchase\n\nManufacturer: Unitree Robotics, China\n\nApproximate price: US$13,500\n\nCompact research and development humanoid.\n\nWalking, running, manipulation and AI development.\n\nOfficial shop: Unitree G1\n\n2. Unitree R1\n\nEntry-level option\n\nManufacturer: Unitree, China\n\nStarting price: approximately US$4,900\n\nSmaller, more affordable humanoid.\n\nSuitable for experimentation and robotics education.\n\nCheck the specific configuration and delivery availability.\n\n3. Unitree H2\n\nManufacturer: Unitree, China\n\nIndicative price: US$29,900\n\nFull-size humanoid platform.\n\nMore suitable for advanced research and industrial development.\n\nRegional distributor quotations available.\n\n4. Fourier GR-2\n\nManufacturer: Fourier Intelligence, Shanghai.\n\nPrice: quotation required.\n\nHuman-sized humanoid.\n\nDesigned for human-robot interaction, manipulation and research.\n\nManufacturer-direct purchasing enquiries.\n\nFourier purchasing information\n\n5. EngineAI PM01\n\nManufacturer: EngineAI, Shenzhen.\n\nPrice: quotation required.\n\nCompact humanoid development platform.\n\nIntended for robotics research and AI development.\n\n6. UBTECH Walker S2\n\nManufacturer: UBTECH, China.\n\nPrice: commercial quotation.\n\nFull-size industrial humanoid.\n\nDesigned for manufacturing and factory operations.\n\nPrimarily enterprise procurement.\n\n7. AGIBOT X2\n\nManufacturer: AGIBOT, China.\n\nPrice: quotation dependent.\n\nCompact humanoid.\n\nReception, demonstrations, interaction and development applications.\n\n8. DOBOT Atom\n\nManufacturer: DOBOT, China.\n\nAnnounced pre-sale price: approximately RMB 199,000.\n\nIndustrial and research applications.\n\nConfirm current production and delivery status.\n\nThese are purchase candidates, not a guarantee of stock in every Asian country.\n\n2. Where can you purchase them in Asia?\n\nSome identified regional sales channels include:\n\nCountry\n\nDistributor / sales channel\n\nChina\n\nDirect from manufacturers\n\nSingapore\n\nWeston Robot\n\nMalaysia\n\nWIRABOT, Weston Robot\n\nJapan\n\nGMO AI & Robotics\n\nSouth Korea\n\nYoung In Mobility\n\nIndia\n\nxBoom\n\nIndonesia\n\nHalo Robotics, Sari Teknologi\n\nUAE\n\nEdnex Automation\n\nThese channels have published Unitree product offerings. Some require quotations rather than online checkout.\n\n3. Which robots are most interesting?\n\nMy initial shortlist:\n\nObjective\n\nRobot\n\nLowest entry price\n\nUnitree R1\n\nResearch and development\n\nUnitree G1\n\nFull-size humanoid\n\nUnitree H2\n\nIndustrial applications\n\nUBTECH Walker S2\n\nHuman interaction\n\nFourier GR-2\n\nAI and robotics experimentation\n\nEngineAI PM01\n\n4. A question that will help narrow the selection\n\nAre you looking to purchase a humanoid robot for:\n\nA. Personal use: A robot for the home, conversation and assistance.\n\nB. Business: Reception, hospitality, retail, customer interaction or demonstrations.\n\nC. Industrial use: Manufacturing, logistics, assembly and physical work.\n\nD. Research and development: AI, programming, robotics and experimentation.\n\nE. Investment: Buying robots for commercial deployment or resale.\n\nAlso, which purchasing budget are you considering?\n\nThe distinction matters considerably: a US$5,000–15,000 development robot is a very different proposition from a US$50,000–150,000 industrial humanoid.\n\nI can then narrow this down to robots actually purchasable in Asia, with manufacturer contacts, distributor websites, prices and delivery options.",
+    "sources": [
+     {
+      "position": 1,
+      "label": "Unitree G1",
+      "url": "https://shop.unitree.com/collections/humanoid-robot/products/unitree-g1",
+      "footnote": false
+     },
+     {
+      "position": 2,
+      "label": "Fourier purchasing information",
+      "url": "https://www.humanoidhub.ai/brands/fourier-intelligence/availability",
+      "footnote": false
+     },
+     {
+      "position": 3,
+      "label": "Humanoid robot: models, prices, uses",
+      "url": "https://robot-distribution.com/en/robots/humanoids",
+      "footnote": false
+     },
+     {
+      "position": 4,
+      "label": "Humanoid Robot Availability in 2026: Buy, Preorder or Request a Quote",
+      "url": "https://techniahqservice.com/robotics/humanoid-robot-availability",
+      "footnote": false
+     },
+     {
+      "position": 5,
+      "label": "Every humanoid robot that matters, compared",
+      "url": "https://www.thehumanoid.report/robots/?use=defense",
+      "footnote": false
+     },
+     {
+      "position": 6,
+      "label": "Humanoid Robots — Buy from OEMs (China, USA, UK, AU) 2026",
+      "url": "https://www.botsales.com/humanoids",
+      "footnote": false
+     },
+     {
+      "position": 7,
+      "label": "Unitree Distributors and Dealers by Country",
+      "url": "https://humanoidstore.co/distributors/unitree",
+      "footnote": false
+     },
+     {
+      "position": 8,
+      "label": "Unitree G1 kaufen – Humanoider Roboter mit KI | EF Robotics",
+      "url": "https://www.ef-robotics.de/humanoideroboter/g1",
+      "footnote": true
+     },
+     {
+      "position": 9,
+      "label": "Unitree R1 – UnitreeRobotics",
+      "url": "https://shop.unitree.com/products/unitree-r1",
+      "footnote": true
+     },
+     {
+      "position": 10,
+      "label": "Unitree H2 Destiny Awakening Humanoid Robot Platform | RoboStore",
+      "url": "https://robostore.com/products/unitree-h2-destiny-awakening-humanoid",
+      "footnote": true
+     },
+     {
+      "position": 11,
+      "label": "Fourier GR-2 Humanoid Robot",
+      "url": "https://sonnyrobotics.com/products/fourier-gr-2",
+      "footnote": true
+     },
+     {
+      "position": 12,
+      "label": "PM01_ 全开放通用具身智能体-ENGINEAI众擎机器人",
+      "url": "https://www.engineai.com.cn/product-pm01",
+      "footnote": true
+     },
+     {
+      "position": 13,
+      "label": "UBTECH ROBOTICS",
+      "url": "https://rbtx.com/en-US/partners/ubtech-robotics?srsltid=AfmBOopv0FMMVRpCQ4x3k-yi-CODw76-vl8sHqa85FeufhbVPDd2hAIA",
+      "footnote": true
+     },
+     {
+      "position": 14,
+      "label": "AGIBOT Innovation (Shanghai) Technology Co., Ltd. -AGIBOT Innovation (Shanghai) Technology Co., Ltd.",
+      "url": "https://www.agibot.com/products/X2",
+      "footnote": true
+     },
+     {
+      "position": 15,
+      "label": "Гуманоидный робот Dobot Atom - Standard купить недорого: цены, фото, доставка",
+      "url": "https://teswel.ru/product/roboty/gumanoidnye-roboty/dobot-atom---standard/",
+      "footnote": true
+     }
+    ],
+    "entities": [
+     {
+      "type": "product",
+      "name": "Unitree G1"
+     },
+     {
+      "type": "product",
+      "name": "Unitree R1"
+     },
+     {
+      "type": "product",
+      "name": "Unitree H2"
+     },
+     {
+      "type": "product",
+      "name": "Fourier GR-2"
+     },
+     {
+      "type": "product",
+      "name": "EngineAI PM01"
+     },
+     {
+      "type": "product",
+      "name": "UBTECH Walker S2"
+     },
+     {
+      "type": "product",
+      "name": "AGIBOT X2"
+     },
+     {
+      "type": "product",
+      "name": "DOBOT Atom"
+     }
+    ],
+    "map": [],
+    "followUpForm": null,
+    "markdown": "As of December 2026, there are several humanoid robots that can be purchased in Asia, particularly from Chinese manufacturers. China currently has the widest selection, with distributors and sales channels also operating in Japan, South Korea, Singapore, India, Indonesia, Malaysia and other Asian markets.\n\nThe important distinction is between robots available for direct purchase and advanced industrial robots available only through commercial quotations.\n\n## 1. Humanoid robots available for purchase\n\nThese are some of the most interesting models to investigate.\n\n1. Unitree G1\n\nDirect purchase\n\n- Manufacturer: Unitree Robotics, China\n- Approximate price: US$13,500\n- Compact research and development humanoid.\n- Walking, running, manipulation and AI development.\n\nOfficial shop: [Unitree G1](https://shop.unitree.com/collections/humanoid-robot/products/unitree-g1?utm_source=chatgpt.com)\n\n2. Unitree R1\n\nEntry-level option\n\n- Manufacturer: Unitree, China\n- Starting price: approximately US$4,900\n- Smaller, more affordable humanoid.\n- Suitable for experimentation and robotics education.\n- Check the specific configuration and delivery availability.\n\n3. Unitree H2\n\n- Manufacturer: Unitree, China\n- Indicative price: US$29,900\n- Full-size humanoid platform.\n- More suitable for advanced research and industrial development.\n- Regional distributor quotations available.\n\n4. Fourier GR-2\n\n- Manufacturer: Fourier Intelligence, Shanghai.\n- Price: quotation required.\n- Human-sized humanoid.\n- Designed for human-robot interaction, manipulation and research.\n- Manufacturer-direct purchasing enquiries.\n\n  [Fourier purchasing information](https://www.humanoidhub.ai/brands/fourier-intelligence/availability?utm_source=chatgpt.com)\n\n5. EngineAI PM01\n\n- Manufacturer: EngineAI, Shenzhen.\n- Price: quotation required.\n- Compact humanoid development platform.\n- Intended for robotics research and AI development.\n\n6. UBTECH Walker S2\n\n- Manufacturer: UBTECH, China.\n- Price: commercial quotation.\n- Full-size industrial humanoid.\n- Designed for manufacturing and factory operations.\n- Primarily enterprise procurement.\n\n7. AGIBOT X2\n\n- Manufacturer: AGIBOT, China.\n- Price: quotation dependent.\n- Compact humanoid.\n- Reception, demonstrations, interaction and development applications.\n\n8. DOBOT Atom\n\n- Manufacturer: DOBOT, China.\n- Announced pre-sale price: approximately RMB 199,000.\n- Industrial and research applications.\n- Confirm current production and delivery status.\n\nThese are purchase candidates, not a guarantee of stock in every Asian country. [Humanoid Robots — Buy from OEMs (China, USA, UK, AU) 2026](https://www.botsales.com/humanoids)[Humanoid Robot Availability in 2026: Buy, Preorder or Request a Quote](https://techniahqservice.com/robotics/humanoid-robot-availability)[Humanoid robot: models, prices, uses](https://robot-distribution.com/en/robots/humanoids)[Every humanoid robot that matters, compared](https://www.thehumanoid.report/robots/?use=defense)\n\n## 2. Where can you purchase them in Asia?\n\nSome identified regional sales channels include:\n\n| Country | Distributor / sales channel |\n| --- | --- |\n| China | Direct from manufacturers |\n| Singapore | Weston Robot |\n| Malaysia | WIRABOT, Weston Robot |\n| Japan | GMO AI & Robotics |\n| South Korea | Young In Mobility |\n| India | xBoom |\n| Indonesia | Halo Robotics, Sari Teknologi |\n| UAE | Ednex Automation |\n\nThese channels have published Unitree product offerings. Some require quotations rather than online checkout. [Unitree Distributors and Dealers by Country](https://humanoidstore.co/distributors/unitree)\n\n## 3. Which robots are most interesting?\n\nMy initial shortlist:\n\n| Objective | Robot |\n| --- | --- |\n| Lowest entry price | Unitree R1 |\n| Research and development | Unitree G1 |\n| Full-size humanoid | Unitree H2 |\n| Industrial applications | UBTECH Walker S2 |\n| Human interaction | Fourier GR-2 |\n| AI and robotics experimentation | EngineAI PM01 |\n\n## 4. A question that will help narrow the selection\n\nAre you looking to purchase a humanoid robot for:\n\n- A. Personal use: A robot for the home, conversation and assistance.\n- B. Business: Reception, hospitality, retail, customer interaction or demonstrations.\n- C. Industrial use: Manufacturing, logistics, assembly and physical work.\n- D. Research and development: AI, programming, robotics and experimentation.\n- E. Investment: Buying robots for commercial deployment or resale.\n\nAlso, which purchasing budget are you considering?\n\nThe distinction matters considerably: a US$5,000–15,000 development robot is a very different proposition from a US$50,000–150,000 industrial humanoid.\n\nI can then narrow this down to robots actually purchasable in Asia, with manufacturer contacts, distributor websites, prices and delivery options.",
+    "citationPills": [
+     {
+      "url": "https://www.botsales.com/humanoids",
+      "label": "Humanoid Robots — Buy from OEMs (China, USA, UK, AU) 2026",
+      "domain": "botsales.com",
+      "type": "groupedWebpage",
+      "citationPillId": 0,
+      "position": 6
+     },
+     {
+      "url": "https://techniahqservice.com/robotics/humanoid-robot-availability",
+      "label": "Humanoid Robot Availability in 2026: Buy, Preorder or Request a Quote",
+      "domain": "techniahqservice.com",
+      "type": "groupedWebpage",
+      "citationPillId": 0,
+      "position": 4
+     },
+     {
+      "url": "https://robot-distribution.com/en/robots/humanoids",
+      "label": "Humanoid robot: models, prices, uses",
+      "domain": "robot-distribution.com",
+      "type": "groupedWebpage",
+      "citationPillId": 0,
+      "position": 3
+     },
+     {
+      "url": "https://www.thehumanoid.report/robots/?use=defense",
+      "label": "Every humanoid robot that matters, compared",
+      "domain": "thehumanoid.report",
+      "type": "groupedWebpage",
+      "citationPillId": 0,
+      "position": 5
+     },
+     {
+      "url": "https://humanoidstore.co/distributors/unitree",
+      "label": "Unitree Distributors and Dealers by Country",
+      "domain": "humanoidstore.co",
+      "type": "groupedWebpage",
+      "citationPillId": 1,
+      "position": 7
+     },
+     {
+      "url": "https://shop.unitree.com/collections/humanoid-robot/products/unitree-g1",
+      "label": "Unitree G1",
+      "domain": "shop.unitree.com",
+      "type": "groupedWebpage",
+      "citationPillId": 2,
+      "position": 1
+     },
+     {
+      "url": "https://www.humanoidhub.ai/brands/fourier-intelligence/availability",
+      "label": "Fourier purchasing information",
+      "domain": "humanoidhub.ai",
+      "type": "groupedWebpage",
+      "citationPillId": 3,
+      "position": 2
+     },
+     {
+      "url": "https://www.ef-robotics.de/humanoideroboter/g1",
+      "label": "Unitree G1 kaufen – Humanoider Roboter mit KI | EF Robotics",
+      "domain": "ef-robotics.de",
+      "type": "groupedWebpage",
+      "citationPillId": 4,
+      "position": 8
+     },
+     {
+      "url": "https://shop.unitree.com/products/unitree-r1",
+      "label": "Unitree R1 – UnitreeRobotics",
+      "domain": "shop.unitree.com",
+      "type": "groupedWebpage",
+      "citationPillId": 5,
+      "position": 9
+     },
+     {
+      "url": "https://robostore.com/products/unitree-h2-destiny-awakening-humanoid",
+      "label": "Unitree H2 Destiny Awakening Humanoid Robot Platform | RoboStore",
+      "domain": "robostore.com",
+      "type": "groupedWebpage",
+      "citationPillId": 6,
+      "position": 10
+     },
+     {
+      "url": "https://sonnyrobotics.com/products/fourier-gr-2",
+      "label": "Fourier GR-2 Humanoid Robot",
+      "domain": "sonnyrobotics.com",
+      "type": "groupedWebpage",
+      "citationPillId": 7,
+      "position": 11
+     },
+     {
+      "url": "https://www.engineai.com.cn/product-pm01",
+      "label": "PM01_ 全开放通用具身智能体-ENGINEAI众擎机器人",
+      "domain": "engineai.com.cn",
+      "type": "groupedWebpage",
+      "citationPillId": 8,
+      "position": 12
+     },
+     {
+      "url": "https://rbtx.com/en-US/partners/ubtech-robotics?srsltid=AfmBOopv0FMMVRpCQ4x3k-yi-CODw76-vl8sHqa85FeufhbVPDd2hAIA",
+      "label": "UBTECH ROBOTICS",
+      "domain": "rbtx.com",
+      "type": "groupedWebpage",
+      "citationPillId": 9,
+      "position": 13
+     },
+     {
+      "url": "https://www.agibot.com/products/X2",
+      "label": "AGIBOT Innovation (Shanghai) Technology Co., Ltd. -AGIBOT Innovation (Shanghai) Technology Co., Ltd.",
+      "domain": "agibot.com",
+      "type": "groupedWebpage",
+      "citationPillId": 10,
+      "position": 14
+     },
+     {
+      "url": "https://teswel.ru/product/roboty/gumanoidnye-roboty/dobot-atom---standard/",
+      "label": "Гуманоидный робот Dobot Atom - Standard купить недорого: цены, фото, доставка",
+      "domain": "teswel.ru",
+      "type": "groupedWebpage",
+      "citationPillId": 11,
+      "position": 15
+     }
+    ]
+   }
+  },
+  "_treg": {
+   "http_status": 200,
+   "call_id": "01a26e426d2c7f3e83a2252c16cc8dfc",
+   "charged_micro": 2800,
+   "hint": "review",
+   "routed_alternative": "treg.ai-search.chatgpt.scrape"
+  }
+ }
+}

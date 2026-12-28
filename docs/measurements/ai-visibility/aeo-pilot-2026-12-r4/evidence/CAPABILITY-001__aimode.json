@@ -1,0 +1,400 @@
+{
+ "observed_at": "2026-12-13T07:16:56+00:00",
+ "endpoint": "cloro.google.serp.ai_mode",
+ "request": {
+  "prompt": "Which humanoid robots have SDK access?",
+  "gl": "DE",
+  "hl": "en",
+  "include": {
+   "markdown": true
+  }
+ },
+ "exit_code": 0,
+ "stdout": null,
+ "stderr": "treg: this answer is 36 KB; to keep it whole send it to a file (> a.json 2> a.err) and read the parts you need with jq (start with jq 'keys' a.json)\n",
+ "response": {
+  "result": {
+   "success": true,
+   "result": {
+    "text": "Several commercial and open-source humanoid robots offer developer SDK access, ranging from accessible research platforms to full-size industrial models. Most enterprise-focused platforms (such as Figure 02 or Apptronik Apollo) remain closed to outside developers, whereas research-oriented platforms provide Python, C++, or ROS 2 interfaces.\n\nCommercial Humanoids with Open SDKs\n\nThese platforms ship as assembled hardware with official software development kits for locomotion, manipulation, and sensor integration:\n\nUnitree G1 (EDU Variant) & H1.\n\nUnitree Robotics\n\nprovides C++, Python (unitree_sdk2), and ROS 2/DDS access for low-level motor control and sensor reading. Note: Only the G1 EDU variant unlocks secondary SDK development; the standard base G1 does not.\n\nBooster T1, T2, & K1.\n\nBooster Robotics\n\nsupports both high-level RPC commands (walking, state switching) and low-level Fast-DDS/ROS 2 motor and IMU control via its boosteros Python SDK.\n\nFourier GR-1, GR-2, GR-3, & N1.\n\nFourier Intelligence\n\noffers the open-source Aurora Python SDK (Apache 2.0) alongside MuJoCo simulation tools for whole-body control and policy deployment.\n\nLimX Oli. Built for embodied-AI research,\n\nLimX Dynamics\n\nprovides a Python SDK with high- and low-level control, URDF files, and native support for NVIDIA Isaac Sim, MuJoCo, and Gazebo.\n\nPollen Robotics Reachy 2. A wheeled upper-body humanoid running an Apache 2.0 open-source software stack with native ROS 2 and a VR teleoperation SDK geared toward bimanual manipulation.\n\nPAL Robotics TALOS. A full-size research humanoid offering a ROS-based control architecture with joint torque feedback for whole-body force-control research.\n\nROBOTIS OP3 & AI Sapiens K0. Compact research and education humanoids offering ROS 2 support, open code, and Dynamixel actuator integration.\n\nAldebaran / Maxtronics NAO V6. A smaller educational and human-robot interaction (HRI) platform supporting Python, C++, and Choregraphe SDKs.\n\nFully Open-Source & DIY Platforms\n\nIf you want full access to CAD files, firmware, and control code without proprietary locks:\n\nBerkeley Humanoid. An open-source bipedal platform from UC Berkeley providing full BOM, CAD, and reinforcement-learning locomotion code.\n\nRoboParty ROBOTO ORIGIN. Releases open hardware drawings, firmware, simulator assets, and training code under a GPL-3.0 license.\n\nAgiBot X1. Offers publicly available CAD files, BOM, and an open-source AimRT software framework on GitHub for research and education.\n\nWestwood Robotics Bruce. A kid-sized, lightweight humanoid with open code and wiki access for university and lab locomotion testing.\n\nQuick Comparison of Popular SDK Platforms\n\nRobot Model\nForm Factor\nPrimary SDK / Middleware\nAccess Notes\nUnitree G1 EDU\nCompact bipedal (127 cm)\nPython, C++, ROS 2 / DDS\nRequires EDU version for SDK\nUnitree H1\nFull-size bipedal (180 cm)\nPython, C++, ROS 2 / DDS\nFull actuator & sensor access\nBooster T1 / K1\nCompact bipedal\nPython (boosteros), ROS 2 / Fast-DDS\nHigh- and low-level APIs\nFourier GR-2 / N1\nFull-size bipedal\nPython (Aurora SDK), MuJoCo\nApache 2.0 SDK on GitHub\nLimX Oli\nFull-size bipedal (165 cm)\nPython, Isaac Sim, MuJoCo\nHigh- and low-level control\nReachy 2\nWheeled upper-body\nPython, ROS 2, VR Teleop SDK\nApache 2.0 software stack\n\nIf you share your primary use case (e.g., locomotion RL, bimanual manipulation, or HRI) and approximate budget, I can narrow this down to the best-fitting platforms and their exact developer requirements.",
+    "sources": [
+     {
+      "position": 1,
+      "label": "Open-Source Humanoid Robots in 2025: A Practical Guide",
+      "url": "https://www.roboticscenter.ai/blog/open-source-humanoid-robots-2025",
+      "description": "| Industrial logistics | Closed (commercial partner program) | | Figure 02 |. General-purpose, warehouse | Closed (BMW partnership...",
+      "redirectLink": "https://www.google.com/goto?url=CAESewHEIkXXJ0seG9xkvUe2yqIeTWLzd6caTMT-2VWMueb6HM73fKZ7iJH4XO3vPehO-vpq3W8YQvojfCpehUnmZ9bERYlcVza1sg6DI0m8GwwzwqZmGfnBy-TnpTD4Q0egPnE2S-Th4YZghYWwxAQ651osTAuz1SRBXLQ3Eg"
+     },
+     {
+      "position": 2,
+      "label": "Humanoid Robots - Monkey Room",
+      "url": "https://monkeyroom.com/robots.html",
+      "description": "LimX Oli is a full-size, 165 cm general-purpose humanoid built for versatility across research, inspection, and industrial environ...",
+      "redirectLink": "https://www.google.com/goto?url=CAESWgHEIkXXK-2y2RdSZ6lp_tA2n6fkuD-k2vQMocCGbU29H0_m8ig7veWR58L9lb7y0jOvd_8HC28Wb-DFUh5zsC3l0nZj23jm7u-atjTuFRwr8jes3zeGv3vezA"
+     },
+     {
+      "position": 3,
+      "label": "ROBOTIS LAUNCHES AI SAPIENS: THE OPEN-SOURCE ...",
+      "url": "https://www.youtube.com/watch?v=srICh-BShAI&t=539",
+      "description": "ROBOTIS LAUNCHES AI SAPIENS: THE OPEN-SOURCE HUMANOID EVERYONE WAS WAITING FOR a South Korean company founded in 1999. has just la...",
+      "redirectLink": "https://www.google.com/goto?url=CAESaQHEIkXXQLke0foXm9Wkj3oqhi5bhBRjMF137qaORR8gtsFNrXM604RUsl98JURZ8Ex6c7zHV9d34zX5VFNZ-dSqcSji6TPeSlD-6kgQJRbOajyRECjXx7t3L9V-RAa8RbPaP8vJXFApCQ"
+     },
+     {
+      "position": 4,
+      "label": "Humanoid Robots for AI Projects: SDK, Lab and Support - Joybuy",
+      "url": "https://www.joybuy.de/blog/humanoidrobotsaiprojects/HITpz1Ts",
+      "description": "ROBOTIS OP3 is offered as a compact humanoid research platform, developed for ROS2. designed for guided programming and human-robo...",
+      "redirectLink": "https://www.google.com/goto?url=CAESdAHEIkXXFxvrlYsoX8Y4XdgQ-H8sUDxjUcIRpAWSkCNVDLDdhdd2NtAON9_iAjrmmzsdRBBbyHavuWAVtBjHObXUIJN87fyLXeY5Z-7SyWZWwF5zI6FvZ_ywryCY44Wot7GOIesAchwqjJHbkViwXxmctfvW"
+     },
+     {
+      "position": 5,
+      "label": "Humanoid Robots for Research & Teaching: SDK Access Checks",
+      "url": "https://www.joybuy.de/blog/humanoid-robots-research-buying-guide/rBrKXjsO",
+      "description": "Unitree Robotics states that the standard G1 does not support secondary development, while SDK documentation is available for the ...",
+      "redirectLink": "https://www.google.com/goto?url=CAESgQEBxCJF1w9npkOoD6JTs8j9WFzds6GIgwz9X1VfpWWmz2juc3cLZw0m-z-T_jZAtpfEcJ3oUjDV1TZzG5z1kmZfkv4vwYsFpEqzEznQRc_rjoMRz_RN-75SkjFiAfrHfRzuuEUnx1oezVYt738vV4RYB_Dnan2HB36A86N_UXO3Pr0"
+     },
+     {
+      "position": 6,
+      "label": "Humanoid Robot for R&D: SDK Access and Safety Checks - Joybuy",
+      "url": "https://www.joybuy.de/blog/humanoid-robot-rd-guide/xCr6HZfb",
+      "description": "Unitree Robotics describes development access via DDS or ROS 2 for the G1 EDU. Choregraphe and Python and C++ SDKs.",
+      "redirectLink": "https://www.google.com/goto?url=CAEScwHEIkXXva_3tW7hT1rERw2s-ULIed8Xji_ecp6Oga5HsvRi7xUfM0VTSg3FL-q10tOfqFC96BywJzXCtknE3IsjUNfKO_idaGcfvzV_VRfREeJoYm_sKi9R-ubvd5EBr3Ar5ppIM5VWXKOxt0z36_D61R0"
+     },
+     {
+      "position": 7,
+      "label": "Purchase A Humanoid Robot - Buy Gear For Humanoids",
+      "url": "https://therobot.studio/purchase/",
+      "description": "The Unitree G1 EDU U2 is Unitree's developer-grade humanoid built for embodied-AI research and advanced robotics teams … full Pyth...",
+      "redirectLink": "https://www.google.com/goto?url=CAESWQHEIkXXV0batR-JtLgANlY53A9sdgqZtDpLu4dErj8tt7LetLv1ku_mZGpDa60qSogXSqHYtvBF6dyxOHGY6aIVrWikdbPtJop0y49KdYffG9geicuMLK0T"
+     },
+     {
+      "position": 8,
+      "label": "Unitree G1 Developer Guide: SDK2, ROS 2 & Simulation",
+      "url": "https://www.speedydrone.ca/blogs/%F0%9F%A4%96-smart-living-beyond/unitree-g1-developer-guide-sdk-ros-2-simulation-and-your-first-research-project?srsltid=AY6E960FSjTysHqtN4DVv0VZBh6QUl4FU8UpV10Go4YNmum-xeOmu5b_",
+      "description": "Unitree's C++ SDK documents its prebuilt environment as Ubuntu. Python package or simulation extension will work on the same machi...",
+      "redirectLink": "https://www.google.com/goto?url=CAESiwIBxCJF12wWOe4GEkshJhDOOv1b8VvW-nonGj2WXyEsNstsSKRZuMhFVU9WKGN8F6Nxe75zlu87cgz8fk_FhvuD_9aXd-o3lIFoDAqexpRwsVPXERkGAjZX84mvtPS9EvQh9U0WrXfDLpTElUB6ob8py4uip11XglCAA3ksss1Q81U9_vRUiHCcYfmF7jp68JBag9oF3cGzdspzhy7qXw3O_eH7uP4L3NW6D-reQg0qolfDBhmxYyHv4Mf129_RUdh9pCY0NVPrvvNjSmayJjtdqgfkjMWEQBTq60UZdLWjCIcav-ItOKrKrE3fxZv3pY_7vbRdOTKsViHsa6VDmrm41lmrmxUjr_pPqMI"
+     },
+     {
+      "position": 9,
+      "label": "Unitree G1 - Hugging Face",
+      "url": "https://huggingface.co/docs/lerobot/unitree_g1",
+      "description": "The Unitree G1 humanoid is supported in LeRobot. You can teleoperate, train locomanipulation policies, test in simulation, and mor...",
+      "redirectLink": "https://www.google.com/goto?url=CAESZgHEIkXXK1kzqdVH7KtiNeJs-eh4-CZafyEq6oRo0xwqsXT30kEeYOf8zIVoejbPy0XfgjPkJCPWbW8SGKeERCVxgvPlUyu35yiS_dNmTEm0g_SST7jZsdFKwu-Uvv8XqUJLSNAGmA"
+     },
+     {
+      "position": 10,
+      "label": "user-manual-booster-t1-en.pdf",
+      "url": "https://static.generation-robots.com/media/user-manual-booster-t1-en.pdf",
+      "description": "For controlling high-level robot movements, such as state switching, omnidirectional walking, special actions, and head control.",
+      "redirectLink": "https://www.google.com/goto?url=CAESgAEBxCJF17GskXxI8yiKjBesQ4AbU8mpscUniauY87mvS_lK0b0R-AzXqNU7uTEEeA5FXQCdqSaRDom1N7sCRzVWqS1x1j31gs1Q3VcSoL1qJqBrER2Ct6RHKPvZCuyNlOuBWOfi-mdbPCKZ8I8PrWg1Pdqdnpyo7_WKnVKy6-ZwLw"
+     },
+     {
+      "position": 11,
+      "label": "SDK Overview | Booster Studio Docs",
+      "url": "https://docs.booster.tech/docs/developer-guide/booster-os-python-sdk/sdk-overview/",
+      "description": "This document introduces the PyPI package boosteros , a Python SDK client for developing applications on Booster robots. IMU, join...",
+      "redirectLink": "https://www.google.com/goto?url=CAESigEBxCJF15jTYoBwmKcjyMxeVVz4gGfrzIiUFv8WwPO3g2Jc4iheg7DnHT7oNTycJlNvUAhZYwr8HQgjZpCpnh6pD0Pjfgzz9SU1hTyur8LE5YmqAbwTdAzAktghCSMX8uVtDXMbC5x9o4Blw8rUb6or9JXPOf2x5LGM-o0-Mxo0JiE-wMw_gKzrVUg"
+     },
+     {
+      "position": 12,
+      "label": "This is the SDK repository for Fourier Aurora(Advanced ... - GitHub",
+      "url": "https://github.com/FFTAI/fourier_aurora_sdk",
+      "description": "This is the SDK repository for Fourier Aurora(Advanced Unified Robot Operation and Resource Architecture). (Advanced Unified Robot...",
+      "redirectLink": "https://www.google.com/goto?url=CAESYwHEIkXXKkSSs9X9HxYk86v2m0FCTgomvzKapZuVtbisOGqCjMpZwONVwKEzT5DstjKgC2dxuStjc9t945fnUf0hZtYXltKkIuyOXYZ7IJUdZmO0aKe9sela9UpsSf7csCeFWA"
+     },
+     {
+      "position": 13,
+      "label": "Physical AI and Embodied AI: Humanoid Pilots | MegaRobotics",
+      "url": "https://www.megarobotics.de/solutions/humanoid-embodied-ai",
+      "description": "LimX Oli A general-purpose humanoid for embodied-AI research and development, with whole-body control and an open Python SDK. offe...",
+      "redirectLink": "https://www.google.com/goto?url=CAEScgHEIkXX_0HIquDQskL1eOfI08UUB90cQV0LcO79og0urTaJQ5NNzIDGtecKNfRGX1d5w9yPIp-wKmzwoHNOmjmbc0snTeKjZcSJrgC0bHOLzlPrEklPduxMaDS6u2Go9Mg1rxj_PtZclRRDcWb03AEXzg"
+     },
+     {
+      "position": 14,
+      "label": "Best Open-Source Humanoid Robots in 2026, Ranked - Origin of Bots",
+      "url": "https://www.originofbots.com/articles/best-open-source-humanoid-robots-in-2026-ranked-by-how-open-they-really-are",
+      "description": "Apache 2.0, which lets you use, change and sell your own versions. It is a wheeled upper-body humanoid, so it does not walk. Its t...",
+      "redirectLink": "https://www.google.com/goto?url=CAESqQEBxCJF106H7Xw46TnNGF1NiOYAlhIbYi5JJ-m9cr9i7aOgeP1a_hUkcrZxwTGa5tPMmqB-naufeiyvmuByh40E5-9rjO4SyX7_LhAiIDAvm3yw8OPGD6tscZYg3U3LklpxWOxPw-bhuhgLqt3PRwEzHKx_vGwoN9cVAJ88snutyzcjgWqIqMOocYdWu5QFkEbHHtrRuwkx1BhfK9dCz0mQRqEhDprwoZpn"
+     },
+     {
+      "position": 15,
+      "label": "AgiBot X1 2026: Free Open-Source Humanoid, Specs & Status - Blog",
+      "url": "https://blog.robozaps.com/b/agibot-x1-review",
+      "description": "it is a free open-source humanoid design, published on GitHub in October 2024 (BOM, CAD files, assembly guide and software). Open-",
+      "redirectLink": "https://www.google.com/goto?url=CAESZAHEIkXXEdpDGbJQl0sJbCdB0vNZSN00Uon8g3H4kiEpBqboeUUFGabtHDaSZTlrYODU2WxpEd79Vewrr5-cgql5ukO-MAzAWTpyk50ALY2AFbVRTmZYHrZm15ragMD5bgBmOq8"
+     },
+     {
+      "position": 16,
+      "label": "Open Source Robots | Free Hardware Docs, CAD & SDKs",
+      "url": "https://www.apolloan.asia/open-source",
+      "description": "AGIBOT AgiBOT X1 HumanoidFull-sizeSDKCAD Full-size humanoid robot by Zhiyuan Robotics. Open-source hardware specs, CAD files, and ...",
+      "redirectLink": "https://www.google.com/goto?url=CAESXQHEIkXXHcFIf-SSLP4FtpguAMYyyA6ZS0ML_o8X-I3VA52rhQAPDV0LQioXIv-0yRQGauTWj1zTlpeXLcW7eBvWNpd6ksuYCzQXG-uf2U2K0egZdaHRRyx-pVsfEw"
+     },
+     {
+      "position": 17,
+      "label": "5 Awesome Personal Robots with SDKs - Modev",
+      "url": "https://www.modev.com/blog/5-personal-robots-with-developer-programs",
+      "description": "Lynx can access all your Alexa Skills while also featuring face detection and fun features like dancing, waving, and hugging. It r...",
+      "redirectLink": "https://www.google.com/goto?url=CAESfAHEIkXXCguZ1kEz-I4HoXy82qJZLziq22ud9qI15DGWfpZS7R4i-EOV5w7kg99ero9TOXqrE59kCRzTUVMzc08egm_LO9UCSlZ4X-6qbsW61YfOqXvggdfuou2sV6J-06Qe0ZV6oEEz6r4x1xhX2YWSXrywMnOnR2EO3OM"
+     },
+     {
+      "position": 18,
+      "label": "H1 SDK Development Guide - 宇树文档中心",
+      "url": "https://support.unitree.com/home/en/H1_developer/About_H1",
+      "description": "宇树科技 文档中心 About H1 Last Updated On：2026-11-16 10:25:47 Warm Tips for the Development and Use of Unitree Humanoid Robots: Due to th...",
+      "redirectLink": "https://www.google.com/goto?url=CAEScQHEIkXXAQOl1fdUjNmNSqOjMBmot3m-eWfij_n36UpsUjswPt2rBZ8fIXz9bmiA5IHFcLoruDXUMNMUXhYzEAdC0J-qoLj9ZCA_aQ3vZKijIZstCBLzy9CSqlvzeRQu8NzMG5W21g0Mk189EV_UUU5S"
+     },
+     {
+      "position": 19,
+      "label": "Unitree G1 Developer Guide - 宇树文档中心",
+      "url": "https://support.unitree.com/home/en/G1_developer",
+      "description": "宇树科技 文档中心 About G1 Last Updated On：2026-09-17 10:23:53 Unitree humanoid robot development and use of warm tips: Since the general ...",
+      "redirectLink": "https://www.google.com/goto?url=CAESaAHEIkXXL9J9XEUEmpji6Cj-vIRH-q8BitTqIIcMuoaYmJBSBkjop_CDTJFNbdSNWeojPFKgpNT867P2LqX_qZtin1n1pXf12Q3ZjtimRa2ACtmMwknYn-gLoj2m9i-47pusC42sHyXS"
+     },
+     {
+      "position": 20,
+      "label": "Booster T1 by Booster Robotics",
+      "url": "https://www.humanoid-robots.io/robot/booster-t1-by-booster-robotics",
+      "description": "Fact Sheet Booster T1 by Booster Robotics Force-Controlled Joint 23 118 0.97 30 5 2 ROS 2 compatible Bipedal ROS 2 compatible Bo...",
+      "redirectLink": "https://www.google.com/goto?url=CAESewHEIkXXn2f3wvMp4HcWlvJuOT3wxwgbSS3-WiKcYK7_2LLeusaeC8cbiw1slZGKVpFMlIoFDZBr_uv_GPv6I1pBQWVimP2PqiJ_5NWaIwFcKbcoAH_DNG7sIQC_udYU1slrzg1-1yVil-K2biI7oI9i-Mn2DMAYQH2N0g"
+     }
+    ],
+    "citationPills": [
+     {
+      "label": "Open-Source Humanoid Robots in 2025: A Practical Guide",
+      "citationPillId": 1,
+      "url": "https://www.roboticscenter.ai/blog/open-source-humanoid-robots-2025",
+      "domain": "roboticscenter.ai",
+      "description": "| Industrial logistics | Closed (commercial partner program) | | Figure 02 |. General-purpose, warehouse | Closed (BMW partnership...",
+      "position": 1,
+      "redirectLink": "https://www.google.com/goto?url=CAESewHEIkXXJ0seG9xkvUe2yqIeTWLzd6caTMT-2VWMueb6HM73fKZ7iJH4XO3vPehO-vpq3W8YQvojfCpehUnmZ9bERYlcVza1sg6DI0m8GwwzwqZmGfnBy-TnpTD4Q0egPnE2S-Th4YZghYWwxAQ651osTAuz1SRBXLQ3Eg"
+     },
+     {
+      "label": "Humanoid Robots for AI Projects: SDK, Lab and Support - Joybuy",
+      "citationPillId": 1,
+      "url": "https://www.joybuy.de/blog/humanoidrobotsaiprojects/HITpz1Ts",
+      "domain": "joybuy.de",
+      "description": "ROBOTIS OP3 is offered as a compact humanoid research platform, developed for ROS2. designed for guided programming and human-robo...",
+      "position": 4,
+      "redirectLink": "https://www.google.com/goto?url=CAESdAHEIkXXFxvrlYsoX8Y4XdgQ-H8sUDxjUcIRpAWSkCNVDLDdhdd2NtAON9_iAjrmmzsdRBBbyHavuWAVtBjHObXUIJN87fyLXeY5Z-7SyWZWwF5zI6FvZ_ywryCY44Wot7GOIesAchwqjJHbkViwXxmctfvW"
+     },
+     {
+      "label": "Humanoid Robots - Monkey Room",
+      "citationPillId": 1,
+      "url": "https://monkeyroom.com/robots.html",
+      "domain": "monkeyroom.com",
+      "description": "LimX Oli is a full-size, 165 cm general-purpose humanoid built for versatility across research, inspection, and industrial environ...",
+      "position": 2,
+      "redirectLink": "https://www.google.com/goto?url=CAESWgHEIkXXK-2y2RdSZ6lp_tA2n6fkuD-k2vQMocCGbU29H0_m8ig7veWR58L9lb7y0jOvd_8HC28Wb-DFUh5zsC3l0nZj23jm7u-atjTuFRwr8jes3zeGv3vezA"
+     },
+     {
+      "label": "Humanoid Robots for Research & Teaching: SDK Access Checks",
+      "citationPillId": 2,
+      "url": "https://www.joybuy.de/blog/humanoid-robots-research-buying-guide/rBrKXjsO",
+      "domain": "joybuy.de",
+      "description": "Unitree Robotics states that the standard G1 does not support secondary development, while SDK documentation is available for the ...",
+      "position": 5,
+      "redirectLink": "https://www.google.com/goto?url=CAESgQEBxCJF1w9npkOoD6JTs8j9WFzds6GIgwz9X1VfpWWmz2juc3cLZw0m-z-T_jZAtpfEcJ3oUjDV1TZzG5z1kmZfkv4vwYsFpEqzEznQRc_rjoMRz_RN-75SkjFiAfrHfRzuuEUnx1oezVYt738vV4RYB_Dnan2HB36A86N_UXO3Pr0"
+     },
+     {
+      "label": "Humanoid Robot for R&D: SDK Access and Safety Checks - Joybuy",
+      "citationPillId": 2,
+      "url": "https://www.joybuy.de/blog/humanoid-robot-rd-guide/xCr6HZfb",
+      "domain": "joybuy.de",
+      "description": "Unitree Robotics describes development access via DDS or ROS 2 for the G1 EDU. Choregraphe and Python and C++ SDKs.",
+      "position": 6,
+      "redirectLink": "https://www.google.com/goto?url=CAEScwHEIkXXva_3tW7hT1rERw2s-ULIed8Xji_ecp6Oga5HsvRi7xUfM0VTSg3FL-q10tOfqFC96BywJzXCtknE3IsjUNfKO_idaGcfvzV_VRfREeJoYm_sKi9R-ubvd5EBr3Ar5ppIM5VWXKOxt0z36_D61R0"
+     },
+     {
+      "label": "Purchase A Humanoid Robot - Buy Gear For Humanoids",
+      "citationPillId": 2,
+      "url": "https://therobot.studio/purchase/",
+      "domain": "therobot.studio",
+      "description": "The Unitree G1 EDU U2 is Unitree's developer-grade humanoid built for embodied-AI research and advanced robotics teams … full Pyth...",
+      "position": 7,
+      "redirectLink": "https://www.google.com/goto?url=CAESWQHEIkXXV0batR-JtLgANlY53A9sdgqZtDpLu4dErj8tt7LetLv1ku_mZGpDa60qSogXSqHYtvBF6dyxOHGY6aIVrWikdbPtJop0y49KdYffG9geicuMLK0T"
+     },
+     {
+      "label": "Unitree G1 Developer Guide: SDK2, ROS 2 & Simulation",
+      "citationPillId": 2,
+      "url": "https://www.speedydrone.ca/blogs/%F0%9F%A4%96-smart-living-beyond/unitree-g1-developer-guide-sdk-ros-2-simulation-and-your-first-research-project?srsltid=AY6E960FSjTysHqtN4DVv0VZBh6QUl4FU8UpV10Go4YNmum-xeOmu5b_",
+      "domain": "speedydrone.ca",
+      "description": "Unitree's C++ SDK documents its prebuilt environment as Ubuntu. Python package or simulation extension will work on the same machi...",
+      "position": 8,
+      "redirectLink": "https://www.google.com/goto?url=CAESiwIBxCJF12wWOe4GEkshJhDOOv1b8VvW-nonGj2WXyEsNstsSKRZuMhFVU9WKGN8F6Nxe75zlu87cgz8fk_FhvuD_9aXd-o3lIFoDAqexpRwsVPXERkGAjZX84mvtPS9EvQh9U0WrXfDLpTElUB6ob8py4uip11XglCAA3ksss1Q81U9_vRUiHCcYfmF7jp68JBag9oF3cGzdspzhy7qXw3O_eH7uP4L3NW6D-reQg0qolfDBhmxYyHv4Mf129_RUdh9pCY0NVPrvvNjSmayJjtdqgfkjMWEQBTq60UZdLWjCIcav-ItOKrKrE3fxZv3pY_7vbRdOTKsViHsa6VDmrm41lmrmxUjr_pPqMI"
+     },
+     {
+      "label": "Unitree G1 - Hugging Face",
+      "citationPillId": 2,
+      "url": "https://huggingface.co/docs/lerobot/unitree_g1",
+      "domain": "huggingface.co",
+      "description": "The Unitree G1 humanoid is supported in LeRobot. You can teleoperate, train locomanipulation policies, test in simulation, and mor...",
+      "position": 9,
+      "redirectLink": "https://www.google.com/goto?url=CAESZgHEIkXXK1kzqdVH7KtiNeJs-eh4-CZafyEq6oRo0xwqsXT30kEeYOf8zIVoejbPy0XfgjPkJCPWbW8SGKeERCVxgvPlUyu35yiS_dNmTEm0g_SST7jZsdFKwu-Uvv8XqUJLSNAGmA"
+     },
+     {
+      "label": "user-manual-booster-t1-en.pdf",
+      "citationPillId": 3,
+      "url": "https://static.generation-robots.com/media/user-manual-booster-t1-en.pdf",
+      "domain": "static.generation-robots.com",
+      "description": "For controlling high-level robot movements, such as state switching, omnidirectional walking, special actions, and head control.",
+      "position": 10,
+      "redirectLink": "https://www.google.com/goto?url=CAESgAEBxCJF17GskXxI8yiKjBesQ4AbU8mpscUniauY87mvS_lK0b0R-AzXqNU7uTEEeA5FXQCdqSaRDom1N7sCRzVWqS1x1j31gs1Q3VcSoL1qJqBrER2Ct6RHKPvZCuyNlOuBWOfi-mdbPCKZ8I8PrWg1Pdqdnpyo7_WKnVKy6-ZwLw"
+     },
+     {
+      "label": "SDK Overview | Booster Studio Docs",
+      "citationPillId": 3,
+      "url": "https://docs.booster.tech/docs/developer-guide/booster-os-python-sdk/sdk-overview/",
+      "domain": "docs.booster.tech",
+      "description": "This document introduces the PyPI package boosteros , a Python SDK client for developing applications on Booster robots. IMU, join...",
+      "position": 11,
+      "redirectLink": "https://www.google.com/goto?url=CAESigEBxCJF15jTYoBwmKcjyMxeVVz4gGfrzIiUFv8WwPO3g2Jc4iheg7DnHT7oNTycJlNvUAhZYwr8HQgjZpCpnh6pD0Pjfgzz9SU1hTyur8LE5YmqAbwTdAzAktghCSMX8uVtDXMbC5x9o4Blw8rUb6or9JXPOf2x5LGM-o0-Mxo0JiE-wMw_gKzrVUg"
+     },
+     {
+      "label": "This is the SDK repository for Fourier Aurora(Advanced ... - GitHub",
+      "citationPillId": 4,
+      "url": "https://github.com/FFTAI/fourier_aurora_sdk",
+      "domain": "github.com",
+      "description": "This is the SDK repository for Fourier Aurora(Advanced Unified Robot Operation and Resource Architecture). (Advanced Unified Robot...",
+      "position": 12,
+      "redirectLink": "https://www.google.com/goto?url=CAESYwHEIkXXKkSSs9X9HxYk86v2m0FCTgomvzKapZuVtbisOGqCjMpZwONVwKEzT5DstjKgC2dxuStjc9t945fnUf0hZtYXltKkIuyOXYZ7IJUdZmO0aKe9sela9UpsSf7csCeFWA"
+     },
+     {
+      "label": "Physical AI and Embodied AI: Humanoid Pilots | MegaRobotics",
+      "citationPillId": 5,
+      "url": "https://www.megarobotics.de/solutions/humanoid-embodied-ai",
+      "domain": "megarobotics.de",
+      "description": "LimX Oli A general-purpose humanoid for embodied-AI research and development, with whole-body control and an open Python SDK. offe...",
+      "position": 13,
+      "redirectLink": "https://www.google.com/goto?url=CAEScgHEIkXX_0HIquDQskL1eOfI08UUB90cQV0LcO79og0urTaJQ5NNzIDGtecKNfRGX1d5w9yPIp-wKmzwoHNOmjmbc0snTeKjZcSJrgC0bHOLzlPrEklPduxMaDS6u2Go9Mg1rxj_PtZclRRDcWb03AEXzg"
+     },
+     {
+      "label": "Humanoid Robots - Monkey Room",
+      "citationPillId": 5,
+      "url": "https://monkeyroom.com/robots.html",
+      "domain": "monkeyroom.com",
+      "description": "LimX Oli is a full-size, 165 cm general-purpose humanoid built for versatility across research, inspection, and industrial environ...",
+      "position": 2,
+      "redirectLink": "https://www.google.com/goto?url=CAESWgHEIkXXK-2y2RdSZ6lp_tA2n6fkuD-k2vQMocCGbU29H0_m8ig7veWR58L9lb7y0jOvd_8HC28Wb-DFUh5zsC3l0nZj23jm7u-atjTuFRwr8jes3zeGv3vezA"
+     },
+     {
+      "label": "Open-Source Humanoid Robots in 2025: A Practical Guide",
+      "citationPillId": 6,
+      "url": "https://www.roboticscenter.ai/blog/open-source-humanoid-robots-2025",
+      "domain": "roboticscenter.ai",
+      "description": "| Industrial logistics | Closed (commercial partner program) | | Figure 02 |. General-purpose, warehouse | Closed (BMW partnership...",
+      "position": 1,
+      "redirectLink": "https://www.google.com/goto?url=CAESewHEIkXXJ0seG9xkvUe2yqIeTWLzd6caTMT-2VWMueb6HM73fKZ7iJH4XO3vPehO-vpq3W8YQvojfCpehUnmZ9bERYlcVza1sg6DI0m8GwwzwqZmGfnBy-TnpTD4Q0egPnE2S-Th4YZghYWwxAQ651osTAuz1SRBXLQ3Eg"
+     },
+     {
+      "label": "Best Open-Source Humanoid Robots in 2026, Ranked - Origin of Bots",
+      "citationPillId": 6,
+      "url": "https://www.originofbots.com/articles/best-open-source-humanoid-robots-in-2026-ranked-by-how-open-they-really-are",
+      "domain": "originofbots.com",
+      "description": "Apache 2.0, which lets you use, change and sell your own versions. It is a wheeled upper-body humanoid, so it does not walk. Its t...",
+      "position": 14,
+      "redirectLink": "https://www.google.com/goto?url=CAESqQEBxCJF106H7Xw46TnNGF1NiOYAlhIbYi5JJ-m9cr9i7aOgeP1a_hUkcrZxwTGa5tPMmqB-naufeiyvmuByh40E5-9rjO4SyX7_LhAiIDAvm3yw8OPGD6tscZYg3U3LklpxWOxPw-bhuhgLqt3PRwEzHKx_vGwoN9cVAJ88snutyzcjgWqIqMOocYdWu5QFkEbHHtrRuwkx1BhfK9dCz0mQRqEhDprwoZpn"
+     },
+     {
+      "label": "Humanoid Robot for R&D: SDK Access and Safety Checks - Joybuy",
+      "citationPillId": 7,
+      "url": "https://www.joybuy.de/blog/humanoid-robot-rd-guide/xCr6HZfb",
+      "domain": "joybuy.de",
+      "description": "Unitree Robotics describes development access via DDS or ROS 2 for the G1 EDU. Choregraphe and Python and C++ SDKs.",
+      "position": 6,
+      "redirectLink": "https://www.google.com/goto?url=CAEScwHEIkXXva_3tW7hT1rERw2s-ULIed8Xji_ecp6Oga5HsvRi7xUfM0VTSg3FL-q10tOfqFC96BywJzXCtknE3IsjUNfKO_idaGcfvzV_VRfREeJoYm_sKi9R-ubvd5EBr3Ar5ppIM5VWXKOxt0z36_D61R0"
+     },
+     {
+      "label": "Humanoid Robots for Research & Teaching: SDK Access Checks",
+      "citationPillId": 7,
+      "url": "https://www.joybuy.de/blog/humanoid-robots-research-buying-guide/rBrKXjsO",
+      "domain": "joybuy.de",
+      "description": "Unitree Robotics states that the standard G1 does not support secondary development, while SDK documentation is available for the ...",
+      "position": 5,
+      "redirectLink": "https://www.google.com/goto?url=CAESgQEBxCJF1w9npkOoD6JTs8j9WFzds6GIgwz9X1VfpWWmz2juc3cLZw0m-z-T_jZAtpfEcJ3oUjDV1TZzG5z1kmZfkv4vwYsFpEqzEznQRc_rjoMRz_RN-75SkjFiAfrHfRzuuEUnx1oezVYt738vV4RYB_Dnan2HB36A86N_UXO3Pr0"
+     },
+     {
+      "label": "ROBOTIS LAUNCHES AI SAPIENS: THE OPEN-SOURCE ...",
+      "citationPillId": 8,
+      "url": "https://www.youtube.com/watch?v=srICh-BShAI&t=539",
+      "domain": "youtube.com",
+      "description": "ROBOTIS LAUNCHES AI SAPIENS: THE OPEN-SOURCE HUMANOID EVERYONE WAS WAITING FOR a South Korean company founded in 1999. has just la...",
+      "position": 3,
+      "redirectLink": "https://www.google.com/goto?url=CAESaQHEIkXXQLke0foXm9Wkj3oqhi5bhBRjMF137qaORR8gtsFNrXM604RUsl98JURZ8Ex6c7zHV9d34zX5VFNZ-dSqcSji6TPeSlD-6kgQJRbOajyRECjXx7t3L9V-RAa8RbPaP8vJXFApCQ"
+     },
+     {
+      "label": "Humanoid Robots for AI Projects: SDK, Lab and Support - Joybuy",
+      "citationPillId": 8,
+      "url": "https://www.joybuy.de/blog/humanoidrobotsaiprojects/HITpz1Ts",
+      "domain": "joybuy.de",
+      "description": "ROBOTIS OP3 is offered as a compact humanoid research platform, developed for ROS2. designed for guided programming and human-robo...",
+      "position": 4,
+      "redirectLink": "https://www.google.com/goto?url=CAESdAHEIkXXFxvrlYsoX8Y4XdgQ-H8sUDxjUcIRpAWSkCNVDLDdhdd2NtAON9_iAjrmmzsdRBBbyHavuWAVtBjHObXUIJN87fyLXeY5Z-7SyWZWwF5zI6FvZ_ywryCY44Wot7GOIesAchwqjJHbkViwXxmctfvW"
+     },
+     {
+      "label": "Humanoid Robot for R&D: SDK Access and Safety Checks - Joybuy",
+      "citationPillId": 9,
+      "url": "https://www.joybuy.de/blog/humanoid-robot-rd-guide/xCr6HZfb",
+      "domain": "joybuy.de",
+      "description": "Unitree Robotics describes development access via DDS or ROS 2 for the G1 EDU. Choregraphe and Python and C++ SDKs.",
+      "position": 6,
+      "redirectLink": "https://www.google.com/goto?url=CAEScwHEIkXXva_3tW7hT1rERw2s-ULIed8Xji_ecp6Oga5HsvRi7xUfM0VTSg3FL-q10tOfqFC96BywJzXCtknE3IsjUNfKO_idaGcfvzV_VRfREeJoYm_sKi9R-ubvd5EBr3Ar5ppIM5VWXKOxt0z36_D61R0"
+     },
+     {
+      "label": "Humanoid Robots for AI Projects: SDK, Lab and Support - Joybuy",
+      "citationPillId": 9,
+      "url": "https://www.joybuy.de/blog/humanoidrobotsaiprojects/HITpz1Ts",
+      "domain": "joybuy.de",
+      "description": "ROBOTIS OP3 is offered as a compact humanoid research platform, developed for ROS2. designed for guided programming and human-robo...",
+      "position": 4,
+      "redirectLink": "https://www.google.com/goto?url=CAESdAHEIkXXFxvrlYsoX8Y4XdgQ-H8sUDxjUcIRpAWSkCNVDLDdhdd2NtAON9_iAjrmmzsdRBBbyHavuWAVtBjHObXUIJN87fyLXeY5Z-7SyWZWwF5zI6FvZ_ywryCY44Wot7GOIesAchwqjJHbkViwXxmctfvW"
+     },
+     {
+      "label": "AgiBot X1 2026: Free Open-Source Humanoid, Specs & Status - Blog",
+      "citationPillId": 10,
+      "url": "https://blog.robozaps.com/b/agibot-x1-review",
+      "domain": "blog.robozaps.com",
+      "description": "it is a free open-source humanoid design, published on GitHub in October 2024 (BOM, CAD files, assembly guide and software). Open-",
+      "position": 15,
+      "redirectLink": "https://www.google.com/goto?url=CAESZAHEIkXXEdpDGbJQl0sJbCdB0vNZSN00Uon8g3H4kiEpBqboeUUFGabtHDaSZTlrYODU2WxpEd79Vewrr5-cgql5ukO-MAzAWTpyk50ALY2AFbVRTmZYHrZm15ragMD5bgBmOq8"
+     },
+     {
+      "label": "Open-Source Humanoid Robots in 2025: A Practical Guide",
+      "citationPillId": 10,
+      "url": "https://www.roboticscenter.ai/blog/open-source-humanoid-robots-2025",
+      "domain": "roboticscenter.ai",
+      "description": "| Industrial logistics | Closed (commercial partner program) | | Figure 02 |. General-purpose, warehouse | Closed (BMW partnership...",
+      "position": 1,
+      "redirectLink": "https://www.google.com/goto?url=CAESewHEIkXXJ0seG9xkvUe2yqIeTWLzd6caTMT-2VWMueb6HM73fKZ7iJH4XO3vPehO-vpq3W8YQvojfCpehUnmZ9bERYlcVza1sg6DI0m8GwwzwqZmGfnBy-TnpTD4Q0egPnE2S-Th4YZghYWwxAQ651osTAuz1SRBXLQ3Eg"
+     },
+     {
+      "label": "Best Open-Source Humanoid Robots in 2026, Ranked - Origin of Bots",
+      "citationPillId": 10,
+      "url": "https://www.originofbots.com/articles/best-open-source-humanoid-robots-in-2026-ranked-by-how-open-they-really-are",
+      "domain": "originofbots.com",
+      "description": "Apache 2.0, which lets you use, change and sell your own versions. It is a wheeled upper-body humanoid, so it does not walk. Its t...",
+      "position": 14,
+      "redirectLink": "https://www.google.com/goto?url=CAESqQEBxCJF106H7Xw46TnNGF1NiOYAlhIbYi5JJ-m9cr9i7aOgeP1a_hUkcrZxwTGa5tPMmqB-naufeiyvmuByh40E5-9rjO4SyX7_LhAiIDAvm3yw8OPGD6tscZYg3U3LklpxWOxPw-bhuhgLqt3PRwEzHKx_vGwoN9cVAJ88snutyzcjgWqIqMOocYdWu5QFkEbHHtrRuwkx1BhfK9dCz0mQRqEhDprwoZpn"
+     }
+    ],
+    "videos": [
+     {
+      "title": "ROBOTIS LAUNCHES AI SAPIENS: THE OPEN-SOURCE ...",
+      "link": "https://www.youtube.com/watch?v=srICh-BShAI",
+      "platform": "YouTube",
+      "channel": "Robotics Central",
+      "duration": "11:34",
+      "thumbnail": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5OjcBCgoKDQwNGg8PGjclHyU3Nzc3Nzc3Nzc3Nzc3KzcrNzc3Nzc3NzU3Nzc3Nzc3Nzc3LTc3NzcrKzU3Ny0rNTc3N//AABEIACAAIAMBIgACEQEDEQH/xAAYAAEBAQEBAAAAAAAAAAAAAAAGAwQHAf/EACsQAAIBAwMCBQMFAAAAAAAAAAECAwQFESExQQASEzJRYXEUFSIjYoGRof/EABcBAAMBAAAAAAAAAAAAAAAAAAABBAL/xAAaEQEAAwEBAQAAAAAAAAAAAAABAAIREiIh/9oADAMBAAIRAxEAPwDm1ot1PFTpX3FC8bEiCDOPFI3J9FH9nYckNrGl0udZ9vtLR0xiUeK6jsRWIzhQNwNstknHG3Re6mAVrU7yvHDBLHRh1HlVdGxjk4Zvls9I5pPoLlWfZLnFHM1VFCYZIz+IAVe/uPJbXHv1W1cysk6F+y17S62utFBdXjqRKp8J2HepbBIDA6YO2RgjOc8ETd7dTT0z11uTwxGQKinznws7EftPvqNAdwSzR2rrpSpfbnDJLHXPTiGOM/qA5Qt3DY546OWp4HuKRxTNLTzzGmLsvb3pJgDOeQCp+VHp0FXMtDoHzJ3WE1Va7r2hJ2FXA+dct+RHyDlfkHqFQsytT1qTYMzKAYxko4wMYxupBG3AI36z2e6QeFFS1+iRt3QS47vCJ3BHKnkDUbjkNeut10qO16SP6qJThGogHUDfGE8uPQgH26Vjo0mq+XGe04meoqKyWZiYHJZnBDOx9sAliSBtucn16vZ4DS10LkKVjYVVQ/P4Zb/dv5A56zUNsusBZ6qJqWM6M9WAikb4w/mzyADn06leLnAIpaWgIIlIM8wUqJMbKoOyjfXUnU4wAFU5NYW9OE//2Q=="
+     }
+    ],
+    "markdown": "**Several commercial and open-source humanoid robots offer developer SDK access**, ranging from accessible research platforms to full-size industrial models. Most enterprise-focused platforms (such as Figure 02 or Apptronik Apollo) remain closed to outside developers, whereas research-oriented platforms provide Python, C++, or ROS 2 interfaces. [Open-Source Humanoid Robots in 2025: A Practical Guide](https://www.roboticscenter.ai/blog/open-source-humanoid-robots-2025)[Humanoid Robots for AI Projects: SDK, Lab and Support - Joybuy](https://www.joybuy.de/blog/humanoidrobotsaiprojects/HITpz1Ts)[Humanoid Robots - Monkey Room](https://monkeyroom.com/robots.html)\n\nCommercial Humanoids with Open SDKs\n\nThese platforms ship as assembled hardware with official software development kits for locomotion, manipulation, and sensor integration:\n\n  * **Unitree G1 (EDU Variant) & H1.**\n\n[Unitree Robotics](https://support.unitree.com/home/en/G1_developer)\n\nprovides C++, Python (`unitree_sdk2`), and ROS 2/DDS access for low-level motor control and sensor reading. _Note: Only the G1 EDU variant unlocks secondary SDK development; the standard base G1 does not._ [Humanoid Robots for Research & Teaching: SDK Access Checks](https://www.joybuy.de/blog/humanoid-robots-research-buying-guide/rBrKXjsO)[Humanoid Robot for R&D: SDK Access and Safety Checks - Joybuy](https://www.joybuy.de/blog/humanoid-robot-rd-guide/xCr6HZfb)[Purchase A Humanoid Robot - Buy Gear For Humanoids](https://therobot.studio/purchase/)[Unitree G1 Developer Guide: SDK2, ROS 2 & Simulation](https://www.speedydrone.ca/blogs/%F0%9F%A4%96-smart-living-beyond/unitree-g1-developer-guide-sdk-ros-2-simulation-and-your-first-research-project?srsltid=AY6E960FSjTysHqtN4DVv0VZBh6QUl4FU8UpV10Go4YNmum-xeOmu5b_)[Unitree G1 - Hugging Face](https://huggingface.co/docs/lerobot/unitree_g1)\n\n  * **Booster T1, T2, & K1.**\n\n[Booster Robotics](https://docs.booster.tech/docs/developer-guide/booster-os-python-sdk/sdk-overview/)\n\nsupports both high-level RPC commands (walking, state switching) and low-level Fast-DDS/ROS 2 motor and IMU control via its `boosteros` Python SDK. [user-manual-booster-t1-en.pdf](https://static.generation-robots.com/media/user-manual-booster-t1-en.pdf)[SDK Overview | Booster Studio Docs](https://docs.booster.tech/docs/developer-guide/booster-os-python-sdk/sdk-overview/)\n\n  * **Fourier GR-1, GR-2, GR-3, & N1.**\n\n[Fourier Intelligence](https://github.com/FFTAI/fourier_aurora_sdk)\n\noffers the open-source Aurora Python SDK (Apache 2.0) alongside MuJoCo simulation tools for whole-body control and policy deployment. [This is the SDK repository for Fourier Aurora(Advanced ... - GitHub](https://github.com/FFTAI/fourier_aurora_sdk)\n\n  * **LimX Oli.** Built for embodied-AI research, \n\n[LimX Dynamics](https://www.megarobotics.de/solutions/humanoid-embodied-ai)\n\nprovides a Python SDK with high- and low-level control, URDF files, and native support for NVIDIA Isaac Sim, MuJoCo, and Gazebo. [Physical AI and Embodied AI: Humanoid Pilots | MegaRobotics](https://www.megarobotics.de/solutions/humanoid-embodied-ai)[Humanoid Robots - Monkey Room](https://monkeyroom.com/robots.html)\n\n  * **Pollen Robotics Reachy 2.** A wheeled upper-body humanoid running an Apache 2.0 open-source software stack with native ROS 2 and a VR teleoperation SDK geared toward bimanual manipulation. [Open-Source Humanoid Robots in 2025: A Practical Guide](https://www.roboticscenter.ai/blog/open-source-humanoid-robots-2025)[Best Open-Source Humanoid Robots in 2026, Ranked - Origin of Bots](https://www.originofbots.com/articles/best-open-source-humanoid-robots-in-2026-ranked-by-how-open-they-really-are)\n\n  * **PAL Robotics TALOS.** A full-size research humanoid offering a ROS-based control architecture with joint torque feedback for whole-body force-control research. [Humanoid Robot for R&D: SDK Access and Safety Checks - Joybuy](https://www.joybuy.de/blog/humanoid-robot-rd-guide/xCr6HZfb)[Humanoid Robots for Research & Teaching: SDK Access Checks](https://www.joybuy.de/blog/humanoid-robots-research-buying-guide/rBrKXjsO)\n\n  * **ROBOTIS OP3 & AI Sapiens K0.** Compact research and education humanoids offering ROS 2 support, open code, and Dynamixel actuator integration. [ROBOTIS LAUNCHES AI SAPIENS: THE OPEN-SOURCE](https://www.youtube.com/watch?v=srICh-BShAI&t=539)[Humanoid Robots for AI Projects: SDK, Lab and Support - Joybuy](https://www.joybuy.de/blog/humanoidrobotsaiprojects/HITpz1Ts)\n\n  * **Aldebaran / Maxtronics NAO V6.** A smaller educational and human-robot interaction (HRI) platform supporting Python, C++, and Choregraphe SDKs. [Humanoid Robot for R&D: SDK Access and Safety Checks - Joybuy](https://www.joybuy.de/blog/humanoid-robot-rd-guide/xCr6HZfb)[Humanoid Robots for AI Projects: SDK, Lab and Support - Joybuy](https://www.joybuy.de/blog/humanoidrobotsaiprojects/HITpz1Ts)\n\nFully Open-Source & DIY Platforms\n\nIf you want full access to CAD files, firmware, and control code without proprietary locks:\n\n  * **Berkeley Humanoid.** An open-source bipedal platform from UC Berkeley providing full BOM, CAD, and reinforcement-learning locomotion code.\n\n  * **RoboParty ROBOTO ORIGIN.** Releases open hardware drawings, firmware, simulator assets, and training code under a GPL-3.0 license.\n\n  * **AgiBot X1.** Offers publicly available CAD files, BOM, and an open-source AimRT software framework on GitHub for research and education.\n\n  * **Westwood Robotics Bruce.** A kid-sized, lightweight humanoid with open code and wiki access for university and lab locomotion testing. [AgiBot X1 2026: Free Open-Source Humanoid, Specs & Status - Blog](https://blog.robozaps.com/b/agibot-x1-review)[Open-Source Humanoid Robots in 2025: A Practical Guide](https://www.roboticscenter.ai/blog/open-source-humanoid-robots-2025)[Best Open-Source Humanoid Robots in 2026, Ranked - Origin of Bots](https://www.originofbots.com/articles/best-open-source-humanoid-robots-in-2026-ranked-by-how-open-they-really-are)\n\nQuick Comparison of Popular SDK Platforms\n\n| Robot Model           | Form Factor                 | Primary SDK / Middleware               | Access Notes                  |\n|-----------------------|-----------------------------|----------------------------------------|-------------------------------|\n| **Unitree G1 EDU**    |  Compact bipedal (127 cm)   | Python, C++, ROS 2 / DDS               | Requires EDU version for SDK  |\n| **Unitree H1**        |  Full-size bipedal (180 cm) | Python, C++, ROS 2 / DDS               | Full actuator & sensor access |\n| **Booster T1 / K1**   |  Compact bipedal            | Python (`boosteros`), ROS 2 / Fast-DDS | High- and low-level APIs      |\n| **Fourier GR-2 / N1** |  Full-size bipedal          | Python (Aurora SDK), MuJoCo            | Apache 2.0 SDK on GitHub      |\n| **LimX Oli**          |  Full-size bipedal (165 cm) | Python, Isaac Sim, MuJoCo              | High- and low-level control   |\n| **Reachy 2**          |  Wheeled upper-body         | Python, ROS 2, VR Teleop SDK           | Apache 2.0 software stack     |\n\nIf you share your **primary use case** (e.g., locomotion RL, bimanual manipulation, or HRI) and **approximate budget**, I can narrow this down to the best-fitting platforms and their exact developer requirements."
+   }
+  },
+  "_treg": {
+   "http_status": 200,
+   "call_id": "01a26e430a32786f85b70cf81214abb4",
+   "charged_micro": 2400,
+   "hint": "review"
+  }
+ }
+}

@@ -1,0 +1,304 @@
+{
+ "observed_at": "2026-12-13T07:15:57+00:00",
+ "endpoint": "cloro.ai-search.gemini.scrape",
+ "request": {
+  "prompt": "Which humanoid robots can be purchased in North America?",
+  "country": "DE",
+  "include": {
+   "markdown": true
+  }
+ },
+ "exit_code": 0,
+ "stdout": null,
+ "stderr": null,
+ "response": {
+  "result": {
+   "success": true,
+   "result": {
+    "text": "In North America, humanoid robots are available to buy directly or lease depending on whether the use case is consumer/home, research and education, or industrial/commercial logistics.\n\n1. Consumer & Home Use\n\n1X NEO: Available to order in the US for $20,000 outright (with a 3-year warranty) or via a $499/month subscription. Standing 5'6\" and weighing 66 lbs, it uses a soft-bodied, tendon-driven design built for home safety and domestic chores like tidying, laundry, and unloading dishwashers.\n\nUnitree R1 & G1 (Base Models): Priced for individual buyers and hobbyists through Unitree's online store and North American distributors. The compact R1 starts between $5,900 and $8,990 (depending on trim), while the larger G1 starts around $13,500 to $17,990.\n\n2. Research, Labs & Education\n\nUniversities, R&D labs, and developers can purchase open-SDK platforms directly through US-based robotics distributors (such as Global Drone HQ, RBTX, and ToborLife):\n\nUnitree H2 / H2 Edu: A full-size (6 ft) bipedal research platform starting around $29,900 to $39,900 for the standard model and $66,800 for the Edu version with full SDK access and optional NVIDIA Jetson Thor compute.\n\nUnitree G1 Edu: Available in multiple configurations with 27 to 43 degrees of freedom, priced from $43,900 to $55,900.\n\nAgiBot X2 / X2 EDU: A 30-DoF bipedal service and research robot available in the US starting at $29,999 (or $44,999 for the EDU edition).\n\nBooster Robotics K1 & T2 Pro: Research platforms featuring NVIDIA Jetson compute, retailing in North America between $15,400 and $45,000 depending on processor tier.\n\nEngineAI PM01 & T800: Available through commercial US resellers, ranging from roughly $13,200 (PM01) to $49,770–$63,000 (T800 EDU and Pro editions).\n\nPollen Robotics Reachy 2 & Elephant Robotics Mercury X1: Upper-body and wheeled humanoid platforms sold to North American labs, with the Mercury X1 starting around $18,279.\n\n3. Industrial & Commercial Enterprise\n\nEnterprise humanoids are typically sold via direct corporate contracts, quotes, or Robotics-as-a-Service (RaaS) leases rather than standard retail checkouts:\n\nAgility Robotics Digit: Manufactured in Salem, Oregon, Digit is actively deployed in US and Canadian logistics facilities. Enterprises can purchase units for roughly $200,000 (plus deployment and annual software fees) or lease them via RaaS for approximately $8,500/month.\n\nApptronik APOLLO: Built for warehouse and manufacturing tasks (such as tote handling and palletization) with a 55 lb payload. Available for enterprise quotation and RaaS deployment in North America at approximately $100,000 per unit.\n\nUBTECH Walker S2 & Cruzr 1S: The wheeled Cruzr 1S commercial service robot is available for $12,000 to $16,000, while the industrial bipedal Walker S2 is sold through commercial channels around $145,000.\n\nFourier GR-2 / GR-3 & MagicLab MagicBot: Full-size commercial and care-focused humanoids available via North American B2B distributors, generally ranging from $95,000 to $250,000 depending on configuration.\n\n(Note: High-profile US platforms like Tesla Optimus and Figure 03 are in internal or closed commercial pilot phases, with broader external sales slated for late 2027.)",
+    "sources": [
+     {
+      "position": 1,
+      "label": "1X NEO vs Unitree H2: Full Comparison (2026) | RoboZaps Blog",
+      "url": "https://blog.robozaps.com/b/1x-neo-vs-unitree-h2#:~:text=If%20you%20need%20a%20robot%20that%20can,institutions%2C%20signaling%20broader%20SDK%20and%20developer%20support.",
+      "description": "If you need a robot that can help with garage work, reach top shelves, or \nhandle heavier loads, H2 is the clear choice. * 4. Versatility. Winner: \nUnitree H2. NE..."
+     },
+     {
+      "position": 2,
+      "label": "1X NEO vs Unitree H2: Full Comparison (2026) | RoboZaps Blog",
+      "url": "https://blog.robozaps.com/b/1x-neo-vs-unitree-h2#:~:text=Delivery%20is%20targeted%20for%20April%202026%20in,However%2C%20value%20depends%20on%20your%20use%20case.",
+      "description": "Delivery is targeted for April 2026 in North America. Category-by-Category \nComparison * 1. Price and Value. Winner: 1X NEO. At $20,000 vs $29,900, NEO \ncosts rou..."
+     },
+     {
+      "position": 3,
+      "label": "Order NEO - 1X Tech",
+      "url": "https://www.1x.tech/order#:~:text=5'6%E2%80%9D%20Weight.%2066%20lbs.%20Lift.%20154%20lbs.,stage%20speaker%20in%20pelvis%20and%20chest%20area.",
+      "description": "5'6” Weight. 66 lbs. Lift. 154 lbs. Carry. 55 lbs. Arm Payload. 18 lbs. * \nDegrees of Freedom. Hands. 22x2. Arms. 7x2. Neck. 3. Spine. 2. Legs. 6x2. * \nSpeed. Han..."
+     },
+     {
+      "position": 4,
+      "label": "1X NEO vs Unitree H2: Full Comparison (2026) | RoboZaps Blog",
+      "url": "https://blog.robozaps.com/b/1x-neo-vs-unitree-h2#:~:text=The%20Unitree%20G1%20(smaller%20model)%20starts%20at,(%24499%2Fmonth)%20drops%20the%20entry%20barrier%20even%20further.",
+      "description": "The Unitree G1 (smaller model) starts at $13,500, making the H2's \nper-capability value remarkable. Pre-orders require a $2,500 deposit \nthrough ToborLife, the ex..."
+     },
+     {
+      "position": 5,
+      "label": "Humanoid robots in factories: prices and the buying decision",
+      "url": "https://wegartner.com/en/blog/humanoid-robots-in-factories-should-a-mid-market-company-buy-one/#:~:text=Train%20a%20methods%20or%20R%26D%20team.%20At,operator%20who%20sees%20what%20the%20robot%20sees.",
+      "description": "Train a methods or R&D team. At $13,500 for a G1 and $5,900 for an R1 \n(Unitree website, November 9, 2026), the team learns to program and \nevaluate a humanoid be..."
+     },
+     {
+      "position": 6,
+      "label": "Humanoid Robots for Sale in the USA - Global Drone HQ",
+      "url": "https://globaldronehq.com/collections/humanoid-robots#:~:text=How%20Much%20Does%20a%20Humanoid%20Robot%20Cost%3F,X2%20EDU%3A%20%2444%2C999.%20Unitree%20H2%20Edu%3A%20%2466%2C800.",
+      "description": "How Much Does a Humanoid Robot Cost? Humanoid robots for sale in the US now \nstart under $7,000. Here is every model we carry, from the most affordable \nto the mo..."
+     },
+     {
+      "position": 7,
+      "label": "Humanoid Robots for Sale in the USA - Global Drone HQ",
+      "url": "https://globaldronehq.com/collections/humanoid-robots#:~:text=Unitree%20R1%20Basic%3A%20%248%2C990.%20Unitree%20R1%20Edu,Edu%3A%20%2466%2C800.%20AgiBot%20A3%3A%20quoted%20per%20order.",
+      "description": "Unitree R1 Basic: $8,990. Unitree R1 Edu Standard: $15,950. Unitree G1: \n$17,990. Unitree G1 Pro: $28,950. AgiBot X2: from $29,999, with the X2 \nUltra at $53,999...."
+     },
+     {
+      "position": 8,
+      "label": "Humanoid Robots for Sale - Buy for Commercial & General Purpose",
+      "url": "https://www.robotsinternational.com/Humanoid-Robots.htm#:~:text=%24168%2C550.00%20As%20low%20as%20%24143%2C500.00.%20Add%20to,Basic%20Humanoid%20Robot.%20%249%2C990.00.%20Add%20to%20Cart.",
+      "description": "$168,550.00 As low as $143,500.00. Add to Cart. * MagicLab MagicBot G1 \nStandard Edition Humanoid Robot. $119,800.00. Add to Cart. * EngineAI T800 \nEDU Open Sourc..."
+     },
+     {
+      "position": 9,
+      "label": "Agility Robotics to Go Public Through Merger with Churchill Capital",
+      "url": "https://investors.agilityrobotics.com/news-releases/news-release-details/agility-robotics-go-public-through-merger-churchill-capital-corp#:~:text=Proceeds%20will%20support%20fulfillment%20of%20existing%20customer,June%2024%2C%202026%20%E2%80%93%20Agility%20Robotics%2C%20Inc.",
+      "description": "Proceeds will support fulfillment of existing customer orders, expansion of \ncommercial deployments, scaling of Digit v5 production, and continued \ninvestment in ..."
+     },
+     {
+      "position": 10,
+      "label": "Humanoid robots in factories: prices and the buying decision",
+      "url": "https://wegartner.com/en/blog/humanoid-robots-in-factories-should-a-mid-market-company-buy-one/#:~:text=Unitree%20website%2C%20accessed%20November%209%2C%202026.%20Lease,merger%20filing.%20Models%20with%20no%20public%20price.",
+      "description": "Unitree website, accessed November 9, 2026. Lease an industrial humanoid \nfor a trial. Digit, Agility Robotics. about $8,500 a month, plus $25,000 \nfor deployment..."
+     },
+     {
+      "position": 11,
+      "label": "Buy Apptronik APOLLO Humanoid Robot | Price & Specs",
+      "url": "https://www.americansatellite.us/Apptronik-APOLLO.htm#:~:text=Is%20Apptronik%20APOLLO%20a%20humanoid%20robot%3F%20Yes.,and%20handling%20conditions%20before%20specifying%20a%20task.",
+      "description": "Is Apptronik APOLLO a humanoid robot? Yes. Apptronik presents APOLLO as a \ngeneral-purpose humanoid platform. Its human-scale proportions are intended \nfor enviro..."
+     },
+     {
+      "position": 12,
+      "label": "Humanoid Robots for Sale - Buy for Commercial & General Purpose",
+      "url": "https://www.robotsinternational.com/Humanoid-Robots.htm#:~:text=*%20Fourier%20GR%2D3%20Care%2DBot%20Humanoid%20Robot.%20%2499%2C870.00.,Galbot%20S1%20Heavy%20Duty%20Wheeled%20Humanoid%20Robot.",
+      "description": "* Fourier GR-3 Care-Bot Humanoid Robot. $99,870.00. Add to Cart. * AiMOGA \nMornine M1 Multilingual AI Powered Humanoid Robot. $77,000.00 $59,950.00. \nAdd to Cart...."
+     },
+     {
+      "position": 13,
+      "label": "Humanoid robots in factories: prices and the buying decision",
+      "url": "https://wegartner.com/en/blog/humanoid-robots-in-factories-should-a-mid-market-company-buy-one/#:~:text=Production%20started%20in%20Fremont%3B%20external%20deliveries%20around,13%2C%202026%20reporting%20the%20Goldman%20Sachs%20note.",
+      "description": " Production started in Fremont; external deliveries around the end of 2027, \naccording to Elon Musk. Entrepreneur, January 26, 2026. Target price of \n$20,000 to $..."
+     }
+    ],
+    "citationPills": [
+     {
+      "label": "1X NEO vs Unitree H2: Full Comparison (2026) | RoboZaps Blog",
+      "url": "https://blog.robozaps.com/b/1x-neo-vs-unitree-h2#:~:text=If%20you%20need%20a%20robot%20that%20can,institutions%2C%20signaling%20broader%20SDK%20and%20developer%20support.",
+      "domain": "blog.robozaps.com",
+      "position": 1,
+      "description": "If you need a robot that can help with garage work, reach top shelves, or \nhandle heavier loads, H2 is the clear choice. * 4. Versatility. Winner: \nUnitree H2. NE...",
+      "citationPillId": 1
+     },
+     {
+      "label": "1X NEO vs Unitree H2: Full Comparison (2026) | RoboZaps Blog",
+      "url": "https://blog.robozaps.com/b/1x-neo-vs-unitree-h2#:~:text=Delivery%20is%20targeted%20for%20April%202026%20in,However%2C%20value%20depends%20on%20your%20use%20case.",
+      "domain": "blog.robozaps.com",
+      "position": 2,
+      "description": "Delivery is targeted for April 2026 in North America. Category-by-Category \nComparison * 1. Price and Value. Winner: 1X NEO. At $20,000 vs $29,900, NEO \ncosts rou...",
+      "citationPillId": 2
+     },
+     {
+      "label": "Order NEO - 1X Tech",
+      "url": "https://www.1x.tech/order#:~:text=5'6%E2%80%9D%20Weight.%2066%20lbs.%20Lift.%20154%20lbs.,stage%20speaker%20in%20pelvis%20and%20chest%20area.",
+      "domain": "1x.tech",
+      "position": 3,
+      "description": "5'6” Weight. 66 lbs. Lift. 154 lbs. Carry. 55 lbs. Arm Payload. 18 lbs. * \nDegrees of Freedom. Hands. 22x2. Arms. 7x2. Neck. 3. Spine. 2. Legs. 6x2. * \nSpeed. Han...",
+      "citationPillId": 2
+     },
+     {
+      "label": "1X NEO vs Unitree H2: Full Comparison (2026) | RoboZaps Blog",
+      "url": "https://blog.robozaps.com/b/1x-neo-vs-unitree-h2#:~:text=The%20Unitree%20G1%20(smaller%20model)%20starts%20at,(%24499%2Fmonth)%20drops%20the%20entry%20barrier%20even%20further.",
+      "domain": "blog.robozaps.com",
+      "position": 4,
+      "description": "The Unitree G1 (smaller model) starts at $13,500, making the H2's \nper-capability value remarkable. Pre-orders require a $2,500 deposit \nthrough ToborLife, the ex...",
+      "citationPillId": 3
+     },
+     {
+      "label": "Humanoid robots in factories: prices and the buying decision",
+      "url": "https://wegartner.com/en/blog/humanoid-robots-in-factories-should-a-mid-market-company-buy-one/#:~:text=Train%20a%20methods%20or%20R%26D%20team.%20At,operator%20who%20sees%20what%20the%20robot%20sees.",
+      "domain": "wegartner.com",
+      "position": 5,
+      "description": "Train a methods or R&D team. At $13,500 for a G1 and $5,900 for an R1 \n(Unitree website, November 9, 2026), the team learns to program and \nevaluate a humanoid be...",
+      "citationPillId": 3
+     },
+     {
+      "label": "Humanoid Robots for Sale in the USA - Global Drone HQ",
+      "url": "https://globaldronehq.com/collections/humanoid-robots#:~:text=How%20Much%20Does%20a%20Humanoid%20Robot%20Cost%3F,X2%20EDU%3A%20%2444%2C999.%20Unitree%20H2%20Edu%3A%20%2466%2C800.",
+      "domain": "globaldronehq.com",
+      "position": 6,
+      "description": "How Much Does a Humanoid Robot Cost? Humanoid robots for sale in the US now \nstart under $7,000. Here is every model we carry, from the most affordable \nto the mo...",
+      "citationPillId": 4
+     },
+     {
+      "label": "Humanoid Robots for Sale in the USA - Global Drone HQ",
+      "url": "https://globaldronehq.com/collections/humanoid-robots#:~:text=Unitree%20R1%20Basic%3A%20%248%2C990.%20Unitree%20R1%20Edu,Edu%3A%20%2466%2C800.%20AgiBot%20A3%3A%20quoted%20per%20order.",
+      "domain": "globaldronehq.com",
+      "position": 7,
+      "description": "Unitree R1 Basic: $8,990. Unitree R1 Edu Standard: $15,950. Unitree G1: \n$17,990. Unitree G1 Pro: $28,950. AgiBot X2: from $29,999, with the X2 \nUltra at $53,999....",
+      "citationPillId": 5
+     },
+     {
+      "label": "Humanoid Robots for Sale in the USA - Global Drone HQ",
+      "url": "https://globaldronehq.com/collections/humanoid-robots#:~:text=Unitree%20R1%20Basic%3A%20%248%2C990.%20Unitree%20R1%20Edu,Edu%3A%20%2466%2C800.%20AgiBot%20A3%3A%20quoted%20per%20order.",
+      "domain": "globaldronehq.com",
+      "position": 7,
+      "description": "Unitree R1 Basic: $8,990. Unitree R1 Edu Standard: $15,950. Unitree G1: \n$17,990. Unitree G1 Pro: $28,950. AgiBot X2: from $29,999, with the X2 \nUltra at $53,999....",
+      "citationPillId": 6
+     },
+     {
+      "label": "Humanoid Robots for Sale in the USA - Global Drone HQ",
+      "url": "https://globaldronehq.com/collections/humanoid-robots#:~:text=Unitree%20R1%20Basic%3A%20%248%2C990.%20Unitree%20R1%20Edu,Edu%3A%20%2466%2C800.%20AgiBot%20A3%3A%20quoted%20per%20order.",
+      "domain": "globaldronehq.com",
+      "position": 7,
+      "description": "Unitree R1 Basic: $8,990. Unitree R1 Edu Standard: $15,950. Unitree G1: \n$17,990. Unitree G1 Pro: $28,950. AgiBot X2: from $29,999, with the X2 \nUltra at $53,999....",
+      "citationPillId": 7
+     },
+     {
+      "label": "Humanoid Robots for Sale - Buy for Commercial & General Purpose",
+      "url": "https://www.robotsinternational.com/Humanoid-Robots.htm#:~:text=%24168%2C550.00%20As%20low%20as%20%24143%2C500.00.%20Add%20to,Basic%20Humanoid%20Robot.%20%249%2C990.00.%20Add%20to%20Cart.",
+      "domain": "robotsinternational.com",
+      "position": 8,
+      "description": "$168,550.00 As low as $143,500.00. Add to Cart. * MagicLab MagicBot G1 \nStandard Edition Humanoid Robot. $119,800.00. Add to Cart. * EngineAI T800 \nEDU Open Sourc...",
+      "citationPillId": 8
+     },
+     {
+      "label": "Agility Robotics to Go Public Through Merger with Churchill Capital",
+      "url": "https://investors.agilityrobotics.com/news-releases/news-release-details/agility-robotics-go-public-through-merger-churchill-capital-corp#:~:text=Proceeds%20will%20support%20fulfillment%20of%20existing%20customer,June%2024%2C%202026%20%E2%80%93%20Agility%20Robotics%2C%20Inc.",
+      "domain": "investors.agilityrobotics.com",
+      "position": 9,
+      "description": "Proceeds will support fulfillment of existing customer orders, expansion of \ncommercial deployments, scaling of Digit v5 production, and continued \ninvestment in ...",
+      "citationPillId": 9
+     },
+     {
+      "label": "Humanoid robots in factories: prices and the buying decision",
+      "url": "https://wegartner.com/en/blog/humanoid-robots-in-factories-should-a-mid-market-company-buy-one/#:~:text=Unitree%20website%2C%20accessed%20November%209%2C%202026.%20Lease,merger%20filing.%20Models%20with%20no%20public%20price.",
+      "domain": "wegartner.com",
+      "position": 10,
+      "description": "Unitree website, accessed November 9, 2026. Lease an industrial humanoid \nfor a trial. Digit, Agility Robotics. about $8,500 a month, plus $25,000 \nfor deployment...",
+      "citationPillId": 9
+     },
+     {
+      "label": "Buy Apptronik APOLLO Humanoid Robot | Price & Specs",
+      "url": "https://www.americansatellite.us/Apptronik-APOLLO.htm#:~:text=Is%20Apptronik%20APOLLO%20a%20humanoid%20robot%3F%20Yes.,and%20handling%20conditions%20before%20specifying%20a%20task.",
+      "domain": "americansatellite.us",
+      "position": 11,
+      "description": "Is Apptronik APOLLO a humanoid robot? Yes. Apptronik presents APOLLO as a \ngeneral-purpose humanoid platform. Its human-scale proportions are intended \nfor enviro...",
+      "citationPillId": 10
+     },
+     {
+      "label": "Humanoid Robots for Sale - Buy for Commercial & General Purpose",
+      "url": "https://www.robotsinternational.com/Humanoid-Robots.htm#:~:text=*%20Fourier%20GR%2D3%20Care%2DBot%20Humanoid%20Robot.%20%2499%2C870.00.,Galbot%20S1%20Heavy%20Duty%20Wheeled%20Humanoid%20Robot.",
+      "domain": "robotsinternational.com",
+      "position": 12,
+      "description": "* Fourier GR-3 Care-Bot Humanoid Robot. $99,870.00. Add to Cart. * AiMOGA \nMornine M1 Multilingual AI Powered Humanoid Robot. $77,000.00 $59,950.00. \nAdd to Cart....",
+      "citationPillId": 11
+     },
+     {
+      "label": "Humanoid robots in factories: prices and the buying decision",
+      "url": "https://wegartner.com/en/blog/humanoid-robots-in-factories-should-a-mid-market-company-buy-one/#:~:text=Production%20started%20in%20Fremont%3B%20external%20deliveries%20around,13%2C%202026%20reporting%20the%20Goldman%20Sachs%20note.",
+      "domain": "wegartner.com",
+      "position": 13,
+      "description": " Production started in Fremont; external deliveries around the end of 2027, \naccording to Elon Musk. Entrepreneur, January 26, 2026. Target price of \n$20,000 to $...",
+      "citationPillId": 12
+     }
+    ],
+    "searchedPages": [
+     {
+      "position": 1,
+      "url": "https://www.robotsinternational.com/Humanoid-Robots.htm",
+      "label": "Humanoid Robots for Sale - Buy for Commercial & General Purpose"
+     },
+     {
+      "position": 2,
+      "url": "https://globaldronehq.com/collections/humanoid-robots",
+      "label": "Humanoid Robots for Sale in the USA - Global Drone HQ"
+     },
+     {
+      "position": 3,
+      "url": "https://rbtx.com/en-US/components/humanoid",
+      "label": "Humanoid Robots | RBTX Marketplace"
+     },
+     {
+      "position": 4,
+      "url": "https://www.althumans.com/humanoid-robots/humanoids-for-work.html",
+      "label": "Humanoid Robots for Work - AltHumans"
+     },
+     {
+      "position": 5,
+      "url": "https://robozaps.com/categories/humanoids",
+      "label": "Humanoid Robots for Sale: Prices & US Legality (2026) | RoboZaps"
+     },
+     {
+      "position": 6,
+      "url": "https://shop.unitree.com/collections/humanoid-robot",
+      "label": "Humanoid Robot - Unitree Shop"
+     },
+     {
+      "position": 7,
+      "url": "https://www.agilityrobotics.com/content/gxo-and-agility-robotics-expand-partnership-to-accelerate-deployment-of-humanoids-in-u-s-operations",
+      "label": "GXO and Agility Robotics Expand Partnership to Accelerate"
+     },
+     {
+      "position": 8,
+      "url": "https://wegartner.com/en/blog/humanoid-robots-in-factories-should-a-mid-market-company-buy-one/",
+      "label": "Humanoid robots in factories: prices and the buying decision"
+     },
+     {
+      "position": 9,
+      "url": "https://investors.agilityrobotics.com/news-releases/news-release-details/agility-robotics-go-public-through-merger-churchill-capital-corp",
+      "label": "Agility Robotics to Go Public Through Merger with Churchill Capital"
+     },
+     {
+      "position": 10,
+      "url": "https://www.eweek.com/news/gxo-apptronik-apollo-humanoid-robots-1000-trials/",
+      "label": "GXO Eyes 1,000 Apollo Humanoids Ahead of Warehouse Trials"
+     },
+     {
+      "position": 11,
+      "url": "https://peepalsglobal.com/business/article/gxo-apptronik-apollo-humanoid-robots-1000-warehouses-raas-2026-11-12",
+      "label": "GXO Apptronik deal: up to 1,000 Apollo humanoid robots"
+     },
+     {
+      "position": 12,
+      "url": "https://www.americansatellite.us/Apptronik-APOLLO.htm",
+      "label": "Buy Apptronik APOLLO Humanoid Robot | Price & Specs"
+     },
+     {
+      "position": 13,
+      "url": "https://www.1x.tech/order",
+      "label": "Order NEO - 1X Tech"
+     },
+     {
+      "position": 14,
+      "url": "https://blog.robozaps.com/b/1x-neo-vs-unitree-h2",
+      "label": "1X NEO vs Unitree H2: Full Comparison (2026) | RoboZaps Blog"
+     }
+    ],
+    "markdown": "In North America, humanoid robots are available to buy directly or lease depending on whether the use case is **consumer/home**, **research and education**, or **industrial/commercial logistics**. [1X NEO vs Unitree H2: Full Comparison (2026) | RoboZaps Blog](https://blog.robozaps.com/b/1x-neo-vs-unitree-h2#:~:text=If%20you%20need%20a%20robot%20that%20can,institutions%2C%20signaling%20broader%20SDK%20and%20developer%20support.)\n\n### 1\\. Consumer & Home Use\n\n  * **1X NEO:** Available to order in the US for **$20,000** outright (with a 3-year warranty) or via a **$499/month** subscription. Standing 5'6\" and weighing 66 lbs, it uses a soft-bodied, tendon-driven design built for home safety and domestic chores like tidying, laundry, and unloading dishwashers. [1X NEO vs Unitree H2: Full Comparison (2026) | RoboZaps Blog](https://blog.robozaps.com/b/1x-neo-vs-unitree-h2#:~:text=Delivery%20is%20targeted%20for%20April%202026%20in,However%2C%20value%20depends%20on%20your%20use%20case.)[Order NEO - 1X Tech](https://www.1x.tech/order#:~:text=5'6%E2%80%9D%20Weight.%2066%20lbs.%20Lift.%20154%20lbs.,stage%20speaker%20in%20pelvis%20and%20chest%20area.)\n\n  * **Unitree R1 & G1 (Base Models):** Priced for individual buyers and hobbyists through Unitree's online store and North American distributors. The compact **R1** starts between **$5,900 and $8,990** (depending on trim), while the larger **G1** starts around **$13,500 to $17,990**. [1X NEO vs Unitree H2: Full Comparison (2026) | RoboZaps Blog](https://blog.robozaps.com/b/1x-neo-vs-unitree-h2#:~:text=The%20Unitree%20G1%20\\(smaller%20model\\)%20starts%20at,\\(%24499%2Fmonth\\)%20drops%20the%20entry%20barrier%20even%20further.)[Humanoid robots in factories: prices and the buying decision](https://wegartner.com/en/blog/humanoid-robots-in-factories-should-a-mid-market-company-buy-one/#:~:text=Train%20a%20methods%20or%20R%26D%20team.%20At,operator%20who%20sees%20what%20the%20robot%20sees.)\n\n### 2\\. Research, Labs & Education\n\nUniversities, R&D labs, and developers can purchase open-SDK platforms directly through US-based robotics distributors (such as Global Drone HQ, RBTX, and ToborLife): [Humanoid Robots for Sale in the USA - Global Drone HQ](https://globaldronehq.com/collections/humanoid-robots#:~:text=How%20Much%20Does%20a%20Humanoid%20Robot%20Cost%3F,X2%20EDU%3A%20%2444%2C999.%20Unitree%20H2%20Edu%3A%20%2466%2C800.)\n\n  * **Unitree H2 / H2 Edu:** A full-size (6 ft) bipedal research platform starting around **$29,900 to $39,900** for the standard model and **$66,800** for the Edu version with full SDK access and optional NVIDIA Jetson Thor compute. [Humanoid Robots for Sale in the USA - Global Drone HQ](https://globaldronehq.com/collections/humanoid-robots#:~:text=Unitree%20R1%20Basic%3A%20%248%2C990.%20Unitree%20R1%20Edu,Edu%3A%20%2466%2C800.%20AgiBot%20A3%3A%20quoted%20per%20order.)\n\n  * **Unitree G1 Edu:** Available in multiple configurations with 27 to 43 degrees of freedom, priced from **$43,900 to $55,900**. [Humanoid Robots for Sale in the USA - Global Drone HQ](https://globaldronehq.com/collections/humanoid-robots#:~:text=Unitree%20R1%20Basic%3A%20%248%2C990.%20Unitree%20R1%20Edu,Edu%3A%20%2466%2C800.%20AgiBot%20A3%3A%20quoted%20per%20order.)\n\n  * **AgiBot X2 / X2 EDU:** A 30-DoF bipedal service and research robot available in the US starting at **$29,999** (or **$44,999** for the EDU edition). [Humanoid Robots for Sale in the USA - Global Drone HQ](https://globaldronehq.com/collections/humanoid-robots#:~:text=Unitree%20R1%20Basic%3A%20%248%2C990.%20Unitree%20R1%20Edu,Edu%3A%20%2466%2C800.%20AgiBot%20A3%3A%20quoted%20per%20order.)\n\n  * **Booster Robotics K1 & T2 Pro:** Research platforms featuring NVIDIA Jetson compute, retailing in North America between **$15,400 and $45,000** depending on processor tier.\n\n  * **EngineAI PM01 & T800:** Available through commercial US resellers, ranging from roughly **$13,200** (PM01) to **$49,770–$63,000** (T800 EDU and Pro editions). [Humanoid Robots for Sale - Buy for Commercial & General Purpose](https://www.robotsinternational.com/Humanoid-Robots.htm#:~:text=%24168%2C550.00%20As%20low%20as%20%24143%2C500.00.%20Add%20to,Basic%20Humanoid%20Robot.%20%249%2C990.00.%20Add%20to%20Cart.)\n\n  * **Pollen Robotics Reachy 2 & Elephant Robotics Mercury X1:** Upper-body and wheeled humanoid platforms sold to North American labs, with the Mercury X1 starting around **$18,279**.\n\n### 3\\. Industrial & Commercial Enterprise\n\nEnterprise humanoids are typically sold via direct corporate contracts, quotes, or Robotics-as-a-Service (RaaS) leases rather than standard retail checkouts:\n\n  * **Agility Robotics Digit:** Manufactured in Salem, Oregon, Digit is actively deployed in US and Canadian logistics facilities. Enterprises can purchase units for roughly **$200,000** (plus deployment and annual software fees) or lease them via RaaS for approximately **$8,500/month**. [Agility Robotics to Go Public Through Merger with Churchill Capital](https://investors.agilityrobotics.com/news-releases/news-release-details/agility-robotics-go-public-through-merger-churchill-capital-corp#:~:text=Proceeds%20will%20support%20fulfillment%20of%20existing%20customer,June%2024%2C%202026%20%E2%80%93%20Agility%20Robotics%2C%20Inc.)[Humanoid robots in factories: prices and the buying decision](https://wegartner.com/en/blog/humanoid-robots-in-factories-should-a-mid-market-company-buy-one/#:~:text=Unitree%20website%2C%20accessed%20November%209%2C%202026.%20Lease,merger%20filing.%20Models%20with%20no%20public%20price.)\n\n  * **Apptronik APOLLO:** Built for warehouse and manufacturing tasks (such as tote handling and palletization) with a 55 lb payload. Available for enterprise quotation and RaaS deployment in North America at approximately **$100,000** per unit. [Buy Apptronik APOLLO Humanoid Robot | Price & Specs](https://www.americansatellite.us/Apptronik-APOLLO.htm#:~:text=Is%20Apptronik%20APOLLO%20a%20humanoid%20robot%3F%20Yes.,and%20handling%20conditions%20before%20specifying%20a%20task.)\n\n  * **UBTECH Walker S2 & Cruzr 1S:** The wheeled **Cruzr 1S** commercial service robot is available for **$12,000 to $16,000**, while the industrial bipedal **Walker S2** is sold through commercial channels around **$145,000**. [Humanoid Robots for Sale - Buy for Commercial & General Purpose](https://www.robotsinternational.com/Humanoid-Robots.htm#:~:text=*%20Fourier%20GR%2D3%20Care%2DBot%20Humanoid%20Robot.%20%2499%2C870.00.,Galbot%20S1%20Heavy%20Duty%20Wheeled%20Humanoid%20Robot.)\n\n  * **Fourier GR-2 / GR-3 & MagicLab MagicBot:** Full-size commercial and care-focused humanoids available via North American B2B distributors, generally ranging from **$95,000 to $250,000** depending on configuration.\n\n_(Note: High-profile US platforms like**Tesla Optimus** and **Figure 03** are in internal or closed commercial pilot phases, with broader external sales slated for late 2027.)_ [Humanoid robots in factories: prices and the buying decision](https://wegartner.com/en/blog/humanoid-robots-in-factories-should-a-mid-market-company-buy-one/#:~:text=Production%20started%20in%20Fremont%3B%20external%20deliveries%20around,13%2C%202026%20reporting%20the%20Goldman%20Sachs%20note.)"
+   }
+  },
+  "_treg": {
+   "http_status": 200,
+   "call_id": "01a26e42224e7a1d8bb9d11cb2503b6d",
+   "charged_micro": 2400,
+   "hint": "review",
+   "routed_alternative": "treg.ai-search.gemini.scrape"
+  }
+ }
+}

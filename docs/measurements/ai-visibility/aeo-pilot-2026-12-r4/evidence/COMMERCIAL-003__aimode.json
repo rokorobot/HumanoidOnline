@@ -1,0 +1,120 @@
+{
+ "observed_at": "2026-12-13T07:15:46+00:00",
+ "endpoint": "cloro.google.serp.ai_mode",
+ "request": {
+  "prompt": "Which humanoid robots can be purchased in Europe?",
+  "gl": "DE",
+  "hl": "en",
+  "include": {
+   "markdown": true
+  }
+ },
+ "exit_code": 0,
+ "stdout": null,
+ "stderr": null,
+ "response": {
+  "result": {
+   "success": true,
+   "result": {
+    "text": "In Europe (including Germany), most humanoid robots available to buy today are aimed at research, education, showrooms, or business pilot projects rather than general household use.\n\nModels Available Through European Distributors & Retailers\n\nUnitree G1, H1, and R1: Widely accessible in Europe for R&D, demos, and pilot projects, with entry pricing in Germany starting around EUR 8,400 for the compact R1 and around EUR 23,000 (including import) for the G1. You can browse models via\n\nRoboterly\n\nor\n\nRobotShop Europe\n\n.\n\nPudu D9\n\n: A 170 cm full-size bipedal humanoid (65 kg, 20+ kg payload) aimed at commercial pilot projects in hospitality, retail, and healthcare, distributed in Central Europe via\n\nRoboterly\n\n.\n\nDobot & UBTECH humanoid systems: Available through European robotics storefronts like\n\nRobotShop Europe\n\nfor research, education, and commercial integration.\n\nLIMX Dynamics: Featured among professional humanoid platforms listed on\n\nRobotShop Europe\n\n.\n\nWhat's Not Generally Sold on Open European Retail\n\nHigh-profile US industrial and consumer humanoids—such as Tesla Optimus, Figure (02/03), and Boston Dynamics Atlas—generally aren't sold through standard European distributors and rely on selective direct or enterprise partnerships instead.\n\nTo help narrow this down, let me know your:\n\nIntended use (research, business pilot, education, or personal/home)\nApproximate budget\nWhether you need local support/integration (such as in Germany)",
+    "sources": [
+     {
+      "position": 1,
+      "label": "Humanoid Robots | Roboterly GmbH",
+      "url": "https://www.roboterly.com/en/humanoid-robots/",
+      "description": "Integrating for German Pilot Projects. 80,000+ commercial robots delivered in 60+ countries. Suitable today for: research and deve...",
+      "redirectLink": "https://www.google.com/goto?url=CAESaAHEIkXXGgeSxiGUqGi4HzXYiQakF7C_uDgXNQuZ36kENfcCeBTESAPxK36T7OMbHsbhi8Ivfb2V6GOOHNzZET8GJgVlqsVqBQ_c9X0r7asZ709Yhk3J0yDe9RfoxV80b7OgLC67LPvn"
+     },
+     {
+      "position": 2,
+      "label": "Professional Humanoid Robots - RobotShop Europe",
+      "url": "https://eu.robotshop.com/collections/professional-humanoid-robots",
+      "description": "These robotics systems support a wide range of Humanoid Robot Application Scenarios including research and development, education,",
+      "redirectLink": "https://www.google.com/goto?url=CAESfAHEIkXX-9WIpwWtam0TvG4VyslFS2kV8ikTvmgf5gyWoRLOt87nbVXcJf9wcxjIBvulHsK5X5dKwfk3_hNluCFYWPc_DBv-kde_XQnfkHuzYtgKlXIwGst5RHFnimuEbmnr7-9q7JkGU-6UidwA5BUb1A-EZj9ySxWiieU"
+     }
+    ],
+    "citationPills": [
+     {
+      "label": "Professional Humanoid Robots - RobotShop Europe",
+      "citationPillId": 1,
+      "url": "https://eu.robotshop.com/collections/professional-humanoid-robots",
+      "domain": "eu.robotshop.com",
+      "description": "These robotics systems support a wide range of Humanoid Robot Application Scenarios including research and development, education,",
+      "position": 2,
+      "redirectLink": "https://www.google.com/goto?url=CAESfAHEIkXX-9WIpwWtam0TvG4VyslFS2kV8ikTvmgf5gyWoRLOt87nbVXcJf9wcxjIBvulHsK5X5dKwfk3_hNluCFYWPc_DBv-kde_XQnfkHuzYtgKlXIwGst5RHFnimuEbmnr7-9q7JkGU-6UidwA5BUb1A-EZj9ySxWiieU"
+     },
+     {
+      "label": "Humanoid Robots | Roboterly GmbH",
+      "citationPillId": 1,
+      "url": "https://www.roboterly.com/en/humanoid-robots/",
+      "domain": "roboterly.com",
+      "description": "Integrating for German Pilot Projects. 80,000+ commercial robots delivered in 60+ countries. Suitable today for: research and deve...",
+      "position": 1,
+      "redirectLink": "https://www.google.com/goto?url=CAESaAHEIkXXGgeSxiGUqGi4HzXYiQakF7C_uDgXNQuZ36kENfcCeBTESAPxK36T7OMbHsbhi8Ivfb2V6GOOHNzZET8GJgVlqsVqBQ_c9X0r7asZ709Yhk3J0yDe9RfoxV80b7OgLC67LPvn"
+     },
+     {
+      "label": "Humanoid Robots | Roboterly GmbH",
+      "citationPillId": 2,
+      "url": "https://www.roboterly.com/en/humanoid-robots/",
+      "domain": "roboterly.com",
+      "description": "Integrating for German Pilot Projects. 80,000+ commercial robots delivered in 60+ countries. Suitable today for: research and deve...",
+      "position": 1,
+      "redirectLink": "https://www.google.com/goto?url=CAESaAHEIkXXGgeSxiGUqGi4HzXYiQakF7C_uDgXNQuZ36kENfcCeBTESAPxK36T7OMbHsbhi8Ivfb2V6GOOHNzZET8GJgVlqsVqBQ_c9X0r7asZ709Yhk3J0yDe9RfoxV80b7OgLC67LPvn"
+     },
+     {
+      "label": "Professional Humanoid Robots - RobotShop Europe",
+      "citationPillId": 2,
+      "url": "https://eu.robotshop.com/collections/professional-humanoid-robots",
+      "domain": "eu.robotshop.com",
+      "description": "These robotics systems support a wide range of Humanoid Robot Application Scenarios including research and development, education,",
+      "position": 2,
+      "redirectLink": "https://www.google.com/goto?url=CAESfAHEIkXX-9WIpwWtam0TvG4VyslFS2kV8ikTvmgf5gyWoRLOt87nbVXcJf9wcxjIBvulHsK5X5dKwfk3_hNluCFYWPc_DBv-kde_XQnfkHuzYtgKlXIwGst5RHFnimuEbmnr7-9q7JkGU-6UidwA5BUb1A-EZj9ySxWiieU"
+     },
+     {
+      "label": "Humanoid Robots | Roboterly GmbH",
+      "citationPillId": 3,
+      "url": "https://www.roboterly.com/en/humanoid-robots/",
+      "domain": "roboterly.com",
+      "description": "Integrating for German Pilot Projects. 80,000+ commercial robots delivered in 60+ countries. Suitable today for: research and deve...",
+      "position": 1,
+      "redirectLink": "https://www.google.com/goto?url=CAESaAHEIkXXGgeSxiGUqGi4HzXYiQakF7C_uDgXNQuZ36kENfcCeBTESAPxK36T7OMbHsbhi8Ivfb2V6GOOHNzZET8GJgVlqsVqBQ_c9X0r7asZ709Yhk3J0yDe9RfoxV80b7OgLC67LPvn"
+     },
+     {
+      "label": "Professional Humanoid Robots - RobotShop Europe",
+      "citationPillId": 4,
+      "url": "https://eu.robotshop.com/collections/professional-humanoid-robots",
+      "domain": "eu.robotshop.com",
+      "description": "These robotics systems support a wide range of Humanoid Robot Application Scenarios including research and development, education,",
+      "position": 2,
+      "redirectLink": "https://www.google.com/goto?url=CAESfAHEIkXX-9WIpwWtam0TvG4VyslFS2kV8ikTvmgf5gyWoRLOt87nbVXcJf9wcxjIBvulHsK5X5dKwfk3_hNluCFYWPc_DBv-kde_XQnfkHuzYtgKlXIwGst5RHFnimuEbmnr7-9q7JkGU-6UidwA5BUb1A-EZj9ySxWiieU"
+     },
+     {
+      "label": "Professional Humanoid Robots - RobotShop Europe",
+      "citationPillId": 5,
+      "url": "https://eu.robotshop.com/collections/professional-humanoid-robots",
+      "domain": "eu.robotshop.com",
+      "description": "These robotics systems support a wide range of Humanoid Robot Application Scenarios including research and development, education,",
+      "position": 2,
+      "redirectLink": "https://www.google.com/goto?url=CAESfAHEIkXX-9WIpwWtam0TvG4VyslFS2kV8ikTvmgf5gyWoRLOt87nbVXcJf9wcxjIBvulHsK5X5dKwfk3_hNluCFYWPc_DBv-kde_XQnfkHuzYtgKlXIwGst5RHFnimuEbmnr7-9q7JkGU-6UidwA5BUb1A-EZj9ySxWiieU"
+     },
+     {
+      "label": "Humanoid Robots | Roboterly GmbH",
+      "citationPillId": 6,
+      "url": "https://www.roboterly.com/en/humanoid-robots/",
+      "domain": "roboterly.com",
+      "description": "Integrating for German Pilot Projects. 80,000+ commercial robots delivered in 60+ countries. Suitable today for: research and deve...",
+      "position": 1,
+      "redirectLink": "https://www.google.com/goto?url=CAESaAHEIkXXGgeSxiGUqGi4HzXYiQakF7C_uDgXNQuZ36kENfcCeBTESAPxK36T7OMbHsbhi8Ivfb2V6GOOHNzZET8GJgVlqsVqBQ_c9X0r7asZ709Yhk3J0yDe9RfoxV80b7OgLC67LPvn"
+     }
+    ],
+    "markdown": "In Europe (including Germany), most humanoid robots available to buy today are aimed at **research, education, showrooms, or business pilot projects** rather than general household use. [Professional Humanoid Robots - RobotShop Europe](https://eu.robotshop.com/collections/professional-humanoid-robots)[Humanoid Robots | Roboterly GmbH](https://www.roboterly.com/en/humanoid-robots/)\n\nModels Available Through European Distributors & Retailers\n\n  * **Unitree G1, H1, and R1**: Widely accessible in Europe for R&D, demos, and pilot projects, with entry pricing in Germany starting around EUR 8,400 for the compact R1 and around EUR 23,000 (including import) for the G1. You can browse models via \n\n[Roboterly](https://www.roboterly.com/en/humanoid-robots/)\n\nor \n\n[RobotShop Europe](https://eu.robotshop.com/collections/professional-humanoid-robots)\n\n. [Humanoid Robots | Roboterly GmbH](https://www.roboterly.com/en/humanoid-robots/)[Professional Humanoid Robots - RobotShop Europe](https://eu.robotshop.com/collections/professional-humanoid-robots)\n\n  * [Pudu D9](https://www.pudurobotics.com/en/products/d9)\n\n: A 170 cm full-size bipedal humanoid (65 kg, 20+ kg payload) aimed at commercial pilot projects in hospitality, retail, and healthcare, distributed in Central Europe via \n\nRoboterly\n\n. [Humanoid Robots | Roboterly GmbH](https://www.roboterly.com/en/humanoid-robots/)\n\n  * **Dobot & UBTECH humanoid systems**: Available through European robotics storefronts like \n\nRobotShop Europe\n\nfor research, education, and commercial integration. [Professional Humanoid Robots - RobotShop Europe](https://eu.robotshop.com/collections/professional-humanoid-robots)\n\n  * **LIMX Dynamics**: Featured among professional humanoid platforms listed on \n\nRobotShop Europe\n\n. [Professional Humanoid Robots - RobotShop Europe](https://eu.robotshop.com/collections/professional-humanoid-robots)\n\nWhat's Not Generally Sold on Open European Retail\n\nHigh-profile US industrial and consumer humanoids—such as **Tesla Optimus**, **Figure (02/03)**, and **Boston Dynamics Atlas**—generally aren't sold through standard European distributors and rely on selective direct or enterprise partnerships instead. [Humanoid Robots | Roboterly GmbH](https://www.roboterly.com/en/humanoid-robots/)\n\nTo help narrow this down, let me know your:\n\n  * **Intended use** (research, business pilot, education, or personal/home)\n  * Approximate **budget**\n  * Whether you need **local support/integration** (such as in Germany)"
+   }
+  },
+  "_treg": {
+   "http_status": 200,
+   "call_id": "01a26e41f71d789c8dadf55c98c494b5",
+   "charged_micro": 2400,
+   "hint": "review"
+  }
+ }
+}

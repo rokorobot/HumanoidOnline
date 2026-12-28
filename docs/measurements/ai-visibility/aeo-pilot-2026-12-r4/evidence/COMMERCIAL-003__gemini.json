@@ -1,0 +1,239 @@
+{
+ "observed_at": "2026-12-13T07:15:46+00:00",
+ "endpoint": "cloro.ai-search.gemini.scrape",
+ "request": {
+  "prompt": "Which humanoid robots can be purchased in Europe?",
+  "country": "DE",
+  "include": {
+   "markdown": true
+  }
+ },
+ "exit_code": 0,
+ "stdout": null,
+ "stderr": null,
+ "response": {
+  "result": {
+   "success": true,
+   "result": {
+    "text": "Dozens of commercial and research humanoid robots can be ordered in Europe through authorized distributors and European manufacturers, with starting prices ranging from roughly €4,500 to over €200,000 excluding VAT. Most commercially shipping units are designed for R&D, university labs, reception/events, and controlled industrial pilot projects rather than general consumer home use.\n\n1. Compact & Entry-Level Humanoids (Under €35,000)\n\nUsed primarily by universities, developers, and event exhibitors for locomotion research, reinforcement learning?, and public demonstrations.\n\nUnitree R1 / R1-D: Entry-level compact models starting around €4,540 to €7,990 excl. VAT.\n\nNoetix Bumi: A 98 cm educational and research biped starting around €6,340 excl. VAT.\n\nBooster K1: Compact embodied-AI development platform starting around €12,590 excl. VAT.\n\nUnitree G1: One of the most widely distributed research humanoids in Europe, standing 132 cm tall and starting around €16,800 excl. VAT (or ~€23,000 including import/taxes).\n\nNEURA 4NE1 Mini: A German-engineered compact platform available for reservation at €19,999 (Standard) or €29,999 (Pro with dexterous hands) excl. VAT.\n\nEngineAI PM01 & Unitree H2: Mid-tier research platforms starting between €27,490 and €31,590 excl. VAT.\n\n2. Full-Size Industrial & Service Humanoids (€39,000 – €155,000+)\n\nBuilt for factory floor pilots, logistics, manipulation with multi-fingered hands, and commercial reception.\n\nModel\nOrigin\nTypical Starting Price (Excl. VAT)\nPrimary Application\nBooster T1\nChina\n~€39,000\nUniversity robotics competitions & locomotion\nUBTECH Walker S1 / S2\nChina\n€39,690 – €152,990\nAutomotive assembly & industrial pilots\nAGIBOT A3 & G2\nChina\n€67,690 – €140,290\nFull-size bipedal & wheeled factory pilots\nUnitree H1 / H1-2\nChina\n€93,486 – €135,990\nFull-size bipedal research & manipulation\nNEURA 4NE1 Gen 3.5\nGermany\n€98,000 (single unit)\nEuropean manufacturing & cognitive automation\nFourier GR-3\nChina\n€126,990\nHealthcare assistance & dexterous manipulation\n\n3. European-Built Platforms (Quote & Reservation Based)\n\nSeveral European robotics companies sell directly to institutions and enterprises rather than through retail price lists:\n\nPAL Robotics (Spain): Sells the REEM-C (full-size bipedal R&D platform) and TIAGo (wheeled mobile manipulator) to universities and hospitals across Europe.\n\nEngineered Arts (UK): Sells and leases Ameca and Mesmer, ultra-expressive social humanoids designed for museums, exhibitions, and human-robot interaction research.\n\nAgile Robots (Germany): Offers the Agile ONE industrial humanoid to enterprise manufacturing partners.\n\nEnchanted Tools (France): Supplies Mirokaï, a wheeled semi-humanoid designed for hospitality and healthcare environments.\n\nHow to Buy in Europe\n\nEuropean Distributors: Resellers such as Robot Distribution, MERA Robotics, Robots Europa, and Roboterly handle EU import, CE compliance documentation, VAT invoicing, and warranty servicing.\n\nRobots-as-a-Service (RaaS): Many European distributors offer 12- to 36-month leasing plans (for example, starting around €489/month for a Unitree G1) that bundle maintenance and support.",
+    "sources": [
+     {
+      "position": 1,
+      "label": "Humanoid robot prices in Europe, 2026 barometer",
+      "url": "https://robot-distribution.com/en/guides/humanoid-robot-prices-europe#:~:text=10.%204%2C540%20%E2%82%AC%20135%2C990%20%E2%82%AC%20%5BAGIBOT%5D(https%3A%2F%2Frobot%2Ddistribution.com%2Fen%2Fbrands%2Fagibot)%207.,%E2%82%AC%20210%2C990%20%E2%82%AC%20%5BEngineAI%5D(https%3A%2F%2Frobot%2Ddistribution.com%2Fen%2Fbrands%2Fengineai)%203.%2010%2C590%20%E2%82%AC",
+      "description": " 10. 4,540 € 135,990 € \n[AGIBOT](https://robot-distribution.com/en/brands/agibot) 7. 27,090 € \n140,290 € [UBTECH](https://robot-distribution.com/en/brands/ubtech-..."
+     },
+     {
+      "position": 2,
+      "label": "Humanoid robot prices in Europe, 2026 barometer",
+      "url": "https://robot-distribution.com/en/guides/humanoid-robot-prices-europe#:~:text=The%20price%20follows%20the%20size%20and%20what,a%20wheeled%20base%20for%20a%20full%20shift.",
+      "description": "The price follows the size and what the robot can do with its hands. Below \n15,000 €, most robots are 95 to 123 cm tall and are mainly used to study \nwalking and ..."
+     },
+     {
+      "position": 3,
+      "label": "Humanoid robot prices in Europe, 2026 barometer",
+      "url": "https://robot-distribution.com/en/guides/humanoid-robot-prices-europe#:~:text=Typical%20use.%20Under%2015%2C000%20%E2%82%AC%206.%20Noetix,Ultra%2045%2C590%20%E2%82%AC%20Research%2C%20reception%2C%20first%20pilots.",
+      "description": "Typical use. Under 15,000 € 6. Noetix Bumi 6,340 €, [Unitree \nR1](https://robot-distribution.com/en/robots/unitree-r1) 7,990 €, Booster \nK1 12,590 € Teaching, eve..."
+     },
+     {
+      "position": 4,
+      "label": "Humanoid Robot Price Guide 2026: 30 Models Compared",
+      "url": "https://antonrobots.com/humanoid-robot-prices-2026/#:~:text=19.%20NEURA%204NE1%20Gen%203.5%20%E2%80%93%20Transparent,single%2Drobot%20pilot.%20Estimated%20single%2Dunit%20price%20is%20%E2%82%AC98%2C000.",
+      "description": "19. NEURA 4NE1 Gen 3.5 – Transparent European Industrial Reservation \nPricing. Estimated price: €98,000 each for 1–19 units or €60,000 each for \n20 or more, exclu..."
+     },
+     {
+      "position": 5,
+      "label": "Top 9 European Humanoid Robot Companies 2026-2027",
+      "url": "https://www.originofbots.com/articles/top-9-european-humanoid-companies-to-watch-in-2026-2027#:~:text=Ameca%2C%20which%20debuted%20at%20CES%20in%20January,entertainment%20and%20research.%20View%20Company%20Profile.%20%F0%9F%93%8D",
+      "description": " Ameca, which debuted at CES in January 2022, focuses on facial expression \nand conversation and runs on the company's own Tritium operating system. \nIts robots a..."
+     },
+     {
+      "position": 6,
+      "label": "Top 9 European Humanoid Robot Companies 2026-2027",
+      "url": "https://www.originofbots.com/articles/top-9-european-humanoid-companies-to-watch-in-2026-2027#:~:text=It%20has%20grown%20by%20buying%20Franka%20Emika%2C,its%20target%20customers.%20View%20Company%20Profile.%20%F0%9F%93%8D",
+      "description": " It has grown by buying Franka Emika, BMW's idealworks logistics robotics \nbusiness and Thyssenkrupp Automation Engineering. Its first humanoid, Agile \nONE, was s..."
+     },
+     {
+      "position": 7,
+      "label": "Top 9 European Humanoid Robot Companies 2026-2027",
+      "url": "https://www.originofbots.com/articles/top-9-european-humanoid-companies-to-watch-in-2026-2027#:~:text=Furhat%20Robotics.%20Stockholm%2C%20Stockholm%20County%2C%20Sweden.%20Social,Service%20humanoids%20for%20healthcare%20and%20hospitality.%20Miroka%C3%AF",
+      "description": " Furhat Robotics. Stockholm, Stockholm County, Sweden. Social AI interfaces \nand conversational robotics. Furhat robot. #9. Enchanted Tools. Paris, \nÎle-de-France..."
+     },
+     {
+      "position": 8,
+      "label": "Humanoid robots you can buy in 2026 - MERA Robotics",
+      "url": "https://merarobotics.com/blog/humanoids/list/available-to-buy-2026#:~:text=Humanoid%20robots%20you%20can%20buy%20in%202026,Models%20from%20this%20list%20in%20MERA%20SHOP.",
+      "description": "Humanoid robots you can buy in 2026 | MERA Robotics. MERA Robotics / \nKnowledge base / Humanoid catalogue / Humanoid robots you can buy in 2026 \nHumanoid catalogu..."
+     }
+    ],
+    "citationPills": [
+     {
+      "label": "Humanoid robot prices in Europe, 2026 barometer",
+      "url": "https://robot-distribution.com/en/guides/humanoid-robot-prices-europe#:~:text=10.%204%2C540%20%E2%82%AC%20135%2C990%20%E2%82%AC%20%5BAGIBOT%5D(https%3A%2F%2Frobot%2Ddistribution.com%2Fen%2Fbrands%2Fagibot)%207.,%E2%82%AC%20210%2C990%20%E2%82%AC%20%5BEngineAI%5D(https%3A%2F%2Frobot%2Ddistribution.com%2Fen%2Fbrands%2Fengineai)%203.%2010%2C590%20%E2%82%AC",
+      "domain": "robot-distribution.com",
+      "position": 1,
+      "description": " 10. 4,540 € 135,990 € \n[AGIBOT](https://robot-distribution.com/en/brands/agibot) 7. 27,090 € \n140,290 € [UBTECH](https://robot-distribution.com/en/brands/ubtech-...",
+      "citationPillId": 1
+     },
+     {
+      "label": "Humanoid robot prices in Europe, 2026 barometer",
+      "url": "https://robot-distribution.com/en/guides/humanoid-robot-prices-europe#:~:text=The%20price%20follows%20the%20size%20and%20what,a%20wheeled%20base%20for%20a%20full%20shift.",
+      "domain": "robot-distribution.com",
+      "position": 2,
+      "description": "The price follows the size and what the robot can do with its hands. Below \n15,000 €, most robots are 95 to 123 cm tall and are mainly used to study \nwalking and ...",
+      "citationPillId": 2
+     },
+     {
+      "label": "Humanoid robot prices in Europe, 2026 barometer",
+      "url": "https://robot-distribution.com/en/guides/humanoid-robot-prices-europe#:~:text=Typical%20use.%20Under%2015%2C000%20%E2%82%AC%206.%20Noetix,Ultra%2045%2C590%20%E2%82%AC%20Research%2C%20reception%2C%20first%20pilots.",
+      "domain": "robot-distribution.com",
+      "position": 3,
+      "description": "Typical use. Under 15,000 € 6. Noetix Bumi 6,340 €, [Unitree \nR1](https://robot-distribution.com/en/robots/unitree-r1) 7,990 €, Booster \nK1 12,590 € Teaching, eve...",
+      "citationPillId": 3
+     },
+     {
+      "label": "Humanoid robot prices in Europe, 2026 barometer",
+      "url": "https://robot-distribution.com/en/guides/humanoid-robot-prices-europe#:~:text=Typical%20use.%20Under%2015%2C000%20%E2%82%AC%206.%20Noetix,Ultra%2045%2C590%20%E2%82%AC%20Research%2C%20reception%2C%20first%20pilots.",
+      "domain": "robot-distribution.com",
+      "position": 3,
+      "description": "Typical use. Under 15,000 € 6. Noetix Bumi 6,340 €, [Unitree \nR1](https://robot-distribution.com/en/robots/unitree-r1) 7,990 €, Booster \nK1 12,590 € Teaching, eve...",
+      "citationPillId": 4
+     },
+     {
+      "label": "Humanoid robot prices in Europe, 2026 barometer",
+      "url": "https://robot-distribution.com/en/guides/humanoid-robot-prices-europe#:~:text=Typical%20use.%20Under%2015%2C000%20%E2%82%AC%206.%20Noetix,Ultra%2045%2C590%20%E2%82%AC%20Research%2C%20reception%2C%20first%20pilots.",
+      "domain": "robot-distribution.com",
+      "position": 3,
+      "description": "Typical use. Under 15,000 € 6. Noetix Bumi 6,340 €, [Unitree \nR1](https://robot-distribution.com/en/robots/unitree-r1) 7,990 €, Booster \nK1 12,590 € Teaching, eve...",
+      "citationPillId": 5
+     },
+     {
+      "label": "Humanoid Robot Price Guide 2026: 30 Models Compared",
+      "url": "https://antonrobots.com/humanoid-robot-prices-2026/#:~:text=19.%20NEURA%204NE1%20Gen%203.5%20%E2%80%93%20Transparent,single%2Drobot%20pilot.%20Estimated%20single%2Dunit%20price%20is%20%E2%82%AC98%2C000.",
+      "domain": "antonrobots.com",
+      "position": 4,
+      "description": "19. NEURA 4NE1 Gen 3.5 – Transparent European Industrial Reservation \nPricing. Estimated price: €98,000 each for 1–19 units or €60,000 each for \n20 or more, exclu...",
+      "citationPillId": 6
+     },
+     {
+      "label": "Humanoid robot prices in Europe, 2026 barometer",
+      "url": "https://robot-distribution.com/en/guides/humanoid-robot-prices-europe#:~:text=Typical%20use.%20Under%2015%2C000%20%E2%82%AC%206.%20Noetix,Ultra%2045%2C590%20%E2%82%AC%20Research%2C%20reception%2C%20first%20pilots.",
+      "domain": "robot-distribution.com",
+      "position": 3,
+      "description": "Typical use. Under 15,000 € 6. Noetix Bumi 6,340 €, [Unitree \nR1](https://robot-distribution.com/en/robots/unitree-r1) 7,990 €, Booster \nK1 12,590 € Teaching, eve...",
+      "citationPillId": 7
+     },
+     {
+      "label": "Top 9 European Humanoid Robot Companies 2026-2027",
+      "url": "https://www.originofbots.com/articles/top-9-european-humanoid-companies-to-watch-in-2026-2027#:~:text=Ameca%2C%20which%20debuted%20at%20CES%20in%20January,entertainment%20and%20research.%20View%20Company%20Profile.%20%F0%9F%93%8D",
+      "domain": "originofbots.com",
+      "position": 5,
+      "description": " Ameca, which debuted at CES in January 2022, focuses on facial expression \nand conversation and runs on the company's own Tritium operating system. \nIts robots a...",
+      "citationPillId": 8
+     },
+     {
+      "label": "Top 9 European Humanoid Robot Companies 2026-2027",
+      "url": "https://www.originofbots.com/articles/top-9-european-humanoid-companies-to-watch-in-2026-2027#:~:text=It%20has%20grown%20by%20buying%20Franka%20Emika%2C,its%20target%20customers.%20View%20Company%20Profile.%20%F0%9F%93%8D",
+      "domain": "originofbots.com",
+      "position": 6,
+      "description": " It has grown by buying Franka Emika, BMW's idealworks logistics robotics \nbusiness and Thyssenkrupp Automation Engineering. Its first humanoid, Agile \nONE, was s...",
+      "citationPillId": 9
+     },
+     {
+      "label": "Top 9 European Humanoid Robot Companies 2026-2027",
+      "url": "https://www.originofbots.com/articles/top-9-european-humanoid-companies-to-watch-in-2026-2027#:~:text=Furhat%20Robotics.%20Stockholm%2C%20Stockholm%20County%2C%20Sweden.%20Social,Service%20humanoids%20for%20healthcare%20and%20hospitality.%20Miroka%C3%AF",
+      "domain": "originofbots.com",
+      "position": 7,
+      "description": " Furhat Robotics. Stockholm, Stockholm County, Sweden. Social AI interfaces \nand conversational robotics. Furhat robot. #9. Enchanted Tools. Paris, \nÎle-de-France...",
+      "citationPillId": 10
+     },
+     {
+      "label": "Humanoid robots you can buy in 2026 - MERA Robotics",
+      "url": "https://merarobotics.com/blog/humanoids/list/available-to-buy-2026#:~:text=Humanoid%20robots%20you%20can%20buy%20in%202026,Models%20from%20this%20list%20in%20MERA%20SHOP.",
+      "domain": "merarobotics.com",
+      "position": 8,
+      "description": "Humanoid robots you can buy in 2026 | MERA Robotics. MERA Robotics / \nKnowledge base / Humanoid catalogue / Humanoid robots you can buy in 2026 \nHumanoid catalogu...",
+      "citationPillId": 11
+     }
+    ],
+    "images": [
+     {
+      "url": "https://images.cdn.europe-west1.gcp.commercetools.com/e6e8fb78-82fb-4fc9-8ac7-7ac06b850514/unitree-g1-nwPABGQU.png",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQq4TozLWDS1ohlCkUF90aDKo_1w2U7gqVmndrAcE62HwgyhT0cLpTVoGA&s=10",
+      "link": "https://rbtx.de/de-DE/components/humanoid/unitree-g1-edu-humanoid-robot/edu-u9-professional-a",
+      "title": "Humanoider Roboter Unitree G1 EDU | RBTX Marktplatz",
+      "source": "RBTX",
+      "caption": "Unitree G1 (Compact R&D)"
+     },
+     {
+      "url": "https://neura-robotics.com/wp-content/uploads/2026/01/NEURA_4NE1_Gen3.5-full.webp",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTV_8tVMYUz6vMG26mdii0Sj17xtQXaOI1oWO2qXIpsL943D5vhA7kh4R4&s=10",
+      "link": "https://neura-robotics.com/de/produkt/4ne1-reservierung/",
+      "title": "Reserviere 4NE1: Der kognitive humanoide Roboter | NEURA Robotics",
+      "source": "Neura Robotics",
+      "caption": "NEURA 4NE1 (Industrial)"
+     },
+     {
+      "url": "https://pal-robotics.com/wp-content/uploads/2024/04/REE-C-Robot-3.webp",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQahn4iDhwlwWOXZzts1lbf8S6FZXMt1gHDU_WKbfaVn4FYct8EktAeybvZ&s=10",
+      "link": "https://pal-robotics.com/robot/reem-c/",
+      "title": "REEM-C | Biped Humanoid Research Robot",
+      "source": "PAL Robotics",
+      "caption": "PAL Robotics REEM-C"
+     },
+     {
+      "url": "https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcSixmQZji-JXL_9QpnKkp-pm5D-RlG9B8shP4r2LxLMGew1aYLKjqbEJgEN4JpQFOO5HtaHBrjBxN-j42Y",
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcSixmQZji-JXL_9QpnKkp-pm5D-RlG9B8shP4r2LxLMGew1aYLKjqbEJgEN4JpQFOO5HtaHBrjBxN-j42Y",
+      "source": "NurPhoto / NurPhoto via Getty Images",
+      "caption": "Engineered Arts Ameca"
+     }
+    ],
+    "searchedPages": [
+     {
+      "position": 1,
+      "url": "https://robot-distribution.com/en/guides/humanoid-robot-prices-europe",
+      "label": "Humanoid robot prices in Europe, 2026 barometer"
+     },
+     {
+      "position": 2,
+      "url": "https://www.originofbots.com/articles/top-9-european-humanoid-companies-to-watch-in-2026-2027",
+      "label": "Top 9 European Humanoid Robot Companies 2026-2027"
+     },
+     {
+      "position": 3,
+      "url": "https://merarobotics.com/blog/humanoids/list/available-to-buy-2026",
+      "label": "Humanoid robots you can buy in 2026 - MERA Robotics"
+     },
+     {
+      "position": 4,
+      "url": "https://antonrobots.com/humanoid-robot-prices-2026/",
+      "label": "Humanoid Robot Price Guide 2026: 30 Models Compared"
+     },
+     {
+      "position": 5,
+      "url": "https://www.robotseuropa.com/Humanoid-Robots.htm",
+      "label": "Buy Humanoids for Sale, Price & Models - Robots Europa"
+     },
+     {
+      "position": 6,
+      "url": "https://www.roboterly.com/en/humanoid-robots/",
+      "label": "Humanoid Robots | Roboterly GmbH"
+     },
+     {
+      "position": 7,
+      "url": "https://www.robotsinternational.com/Humanoid-Robots.htm",
+      "label": "Humanoid Robots for Sale - Buy for Commercial & General Purpose"
+     }
+    ],
+    "markdown": "Dozens of commercial and research humanoid robots can be ordered in Europe through authorized distributors and European manufacturers, with starting prices ranging from roughly €4,500 to over €200,000 excluding VAT. Most commercially shipping units are designed for R&D, university labs, reception/events, and controlled industrial pilot projects rather than general consumer home use. [Humanoid robot prices in Europe, 2026 barometer](https://robot-distribution.com/en/guides/humanoid-robot-prices-europe#:~:text=10.%204%2C540%20%E2%82%AC%20135%2C990%20%E2%82%AC%20%5BAGIBOT%5D\\(https%3A%2F%2Frobot%2Ddistribution.com%2Fen%2Fbrands%2Fagibot\\)%207.,%E2%82%AC%20210%2C990%20%E2%82%AC%20%5BEngineAI%5D\\(https%3A%2F%2Frobot%2Ddistribution.com%2Fen%2Fbrands%2Fengineai\\)%203.%2010%2C590%20%E2%82%AC)\n\n### 1\\. Compact & Entry-Level Humanoids (Under €35,000)\n\nUsed primarily by universities, developers, and event exhibitors for locomotion research, reinforcement learning?, and public demonstrations. [Humanoid robot prices in Europe, 2026 barometer](https://robot-distribution.com/en/guides/humanoid-robot-prices-europe#:~:text=The%20price%20follows%20the%20size%20and%20what,a%20wheeled%20base%20for%20a%20full%20shift.)\n\n  * **Unitree R1 / R1-D:** Entry-level compact models starting around €4,540 to €7,990 excl. VAT. [Humanoid robot prices in Europe, 2026 barometer](https://robot-distribution.com/en/guides/humanoid-robot-prices-europe#:~:text=Typical%20use.%20Under%2015%2C000%20%E2%82%AC%206.%20Noetix,Ultra%2045%2C590%20%E2%82%AC%20Research%2C%20reception%2C%20first%20pilots.)\n\n  * **Noetix Bumi:** A 98 cm educational and research biped starting around €6,340 excl. VAT. [Humanoid robot prices in Europe, 2026 barometer](https://robot-distribution.com/en/guides/humanoid-robot-prices-europe#:~:text=Typical%20use.%20Under%2015%2C000%20%E2%82%AC%206.%20Noetix,Ultra%2045%2C590%20%E2%82%AC%20Research%2C%20reception%2C%20first%20pilots.)\n\n  * **Booster K1:** Compact embodied-AI development platform starting around €12,590 excl. VAT. [Humanoid robot prices in Europe, 2026 barometer](https://robot-distribution.com/en/guides/humanoid-robot-prices-europe#:~:text=Typical%20use.%20Under%2015%2C000%20%E2%82%AC%206.%20Noetix,Ultra%2045%2C590%20%E2%82%AC%20Research%2C%20reception%2C%20first%20pilots.)\n\n  * **Unitree G1:** One of the most widely distributed research humanoids in Europe, standing 132 cm tall and starting around €16,800 excl. VAT (or ~€23,000 including import/taxes).\n\n  * **NEURA 4NE1 Mini:** A German-engineered compact platform available for reservation at €19,999 (Standard) or €29,999 (Pro with dexterous hands) excl. VAT. [Humanoid Robot Price Guide 2026: 30 Models Compared](https://antonrobots.com/humanoid-robot-prices-2026/#:~:text=19.%20NEURA%204NE1%20Gen%203.5%20%E2%80%93%20Transparent,single%2Drobot%20pilot.%20Estimated%20single%2Dunit%20price%20is%20%E2%82%AC98%2C000.)\n\n  * **EngineAI PM01 & Unitree H2:** Mid-tier research platforms starting between €27,490 and €31,590 excl. VAT. [Humanoid robot prices in Europe, 2026 barometer](https://robot-distribution.com/en/guides/humanoid-robot-prices-europe#:~:text=Typical%20use.%20Under%2015%2C000%20%E2%82%AC%206.%20Noetix,Ultra%2045%2C590%20%E2%82%AC%20Research%2C%20reception%2C%20first%20pilots.)\n\n### 2\\. Full-Size Industrial & Service Humanoids (€39,000 – €155,000+)\n\nBuilt for factory floor pilots, logistics, manipulation with multi-fingered hands, and commercial reception.\n\n| Model | Origin | Typical Starting Price (Excl. VAT) | Primary Application |\n|---------------------------|----------|------------------------------------|------------------------------------------------|\n| **Booster T1** |  China | ~€39,000 | University robotics competitions & locomotion  |\n| **UBTECH Walker S1 / S2** |  China | €39,690 – €152,990 | Automotive assembly & industrial pilots |\n| **AGIBOT A3 & G2** | China | €67,690 – €140,290 | Full-size bipedal & wheeled factory pilots |\n| **Unitree H1 / H1-2** |  China | €93,486 – €135,990 | Full-size bipedal research & manipulation |\n| **NEURA 4NE1 Gen 3.5** |  Germany | €98,000 (single unit) | European manufacturing & cognitive automation  |\n| **Fourier GR-3** |  China | €126,990 | Healthcare assistance & dexterous manipulation |\n\n### 3\\. European-Built Platforms (Quote & Reservation Based)\n\nSeveral European robotics companies sell directly to institutions and enterprises rather than through retail price lists:\n\n  * **PAL Robotics (Spain):** Sells the **REEM-C** (full-size bipedal R&D platform) and **TIAGo** (wheeled mobile manipulator) to universities and hospitals across Europe.\n\n  * **Engineered Arts (UK):** Sells and leases **Ameca** and **Mesmer**, ultra-expressive social humanoids designed for museums, exhibitions, and human-robot interaction research. [Top 9 European Humanoid Robot Companies 2026-2027](https://www.originofbots.com/articles/top-9-european-humanoid-companies-to-watch-in-2026-2027#:~:text=Ameca%2C%20which%20debuted%20at%20CES%20in%20January,entertainment%20and%20research.%20View%20Company%20Profile.%20%F0%9F%93%8D)\n\n  * **Agile Robots (Germany):** Offers the **Agile ONE** industrial humanoid to enterprise manufacturing partners. [Top 9 European Humanoid Robot Companies 2026-2027](https://www.originofbots.com/articles/top-9-european-humanoid-companies-to-watch-in-2026-2027#:~:text=It%20has%20grown%20by%20buying%20Franka%20Emika%2C,its%20target%20customers.%20View%20Company%20Profile.%20%F0%9F%93%8D)\n\n  * **Enchanted Tools (France):** Supplies **Mirokaï**, a wheeled semi-humanoid designed for hospitality and healthcare environments. [Top 9 European Humanoid Robot Companies 2026-2027](https://www.originofbots.com/articles/top-9-european-humanoid-companies-to-watch-in-2026-2027#:~:text=Furhat%20Robotics.%20Stockholm%2C%20Stockholm%20County%2C%20Sweden.%20Social,Service%20humanoids%20for%20healthcare%20and%20hospitality.%20Miroka%C3%AF)\n\n### How to Buy in Europe\n\n  * **European Distributors:** Resellers such as _Robot Distribution_, _MERA Robotics_, _Robots Europa_, and _Roboterly_ handle EU import, CE compliance documentation, VAT invoicing, and warranty servicing. [Humanoid robots you can buy in 2026 - MERA Robotics](https://merarobotics.com/blog/humanoids/list/available-to-buy-2026#:~:text=Humanoid%20robots%20you%20can%20buy%20in%202026,Models%20from%20this%20list%20in%20MERA%20SHOP.)\n\n  * **Robots-as-a-Service (RaaS):** Many European distributors offer 12- to 36-month leasing plans (for example, starting around €489/month for a Unitree G1) that bundle maintenance and support."
+   }
+  },
+  "_treg": {
+   "http_status": 200,
+   "call_id": "01a26e41f7197d08ba9dc15e23ddd200",
+   "charged_micro": 2400,
+   "hint": "review",
+   "routed_alternative": "treg.ai-search.gemini.scrape"
+  }
+ }
+}

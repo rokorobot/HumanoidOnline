@@ -1,0 +1,233 @@
+{
+ "observed_at": "2026-12-13T07:17:22+00:00",
+ "endpoint": "cloro.ai-search.gemini.scrape",
+ "request": {
+  "prompt": "Unitree G1 vs Booster K1.",
+  "country": "DE",
+  "include": {
+   "markdown": true
+  }
+ },
+ "exit_code": 0,
+ "stdout": null,
+ "stderr": null,
+ "response": {
+  "result": {
+   "success": true,
+   "result": {
+    "text": "Both are compact, sub-$20k-entry humanoid robots, but they target very different budgets once you factor in programmability. The Unitree G1 is taller, stronger, and offers 3D LiDAR plus optional dexterous multi-finger hands, though its base model is locked down—requiring an expensive EDU upgrade for custom code. The Booster K1 is smaller, lighter, and built specifically as an open, affordable developer and RoboCup platform right out of the box.\n\nSide-by-Side Comparison\n\nFeature\nUnitree G1 (Base / EDU)\nBooster K1 (Geek / Edu / Pro)\nHeight & Weight\n127–132 cm / ~35 kg\n95 cm / ~19.5–20 kg\nDegrees of Freedom (DoF)\n23 (Base) up to 43+ (EDU with dexterous hands)\n22 (6 per leg, 4 per arm, 2 in head)\nMax Knee Torque\n90 N·m (Base) / 120 N·m (EDU)\n60 N·m\nSensors\nLivox MID-360 3D LiDAR + Intel RealSense D435i depth camera\nStereo/3D depth camera + 9-axis IMU (no LiDAR)\nOnboard Compute\n8-core CPU (Base); optional NVIDIA Jetson Orin NX (100 TOPS) on EDU\nQualcomm QCS8550 (48 TOPS), Jetson Orin NX (117 TOPS), or AGX Orin (200 TOPS)\nBattery & Runtime\nQuick-release 9,000 mAh (~2 hours)\n2 Ah or 5 Ah (~30 to 80 minutes)\nSDK / Programmability\nLocked on Base/Pro; full SDK/ROS2 only on EDU\nOpen on all trims (Python, ROS/ROS2, Isaac Sim, low-level API)\nStarting Price (Approx.)\n~$13,500–$17,990 (Base) / ~$37,000–$70,000+ (EDU)\n~$11,998 (Geek) / ~$19,998 (Edu) / ~$26,998 (Pro)\n\nKey Differences\n\nThe \"Developer Paywall\" (Biggest Deciding Factor): Unitree’s $13.5k–$18k base G1 does not include SDK or low-level API access—it is strictly for remote-controlled demos and pre-programmed routines. Getting an open developer version (G1 EDU) jumps the price past $37,000. Booster Robotics includes full low-level joint control, ROS 2 support, and simulation models even on the ~$12,000 K1 Geek entry trim.\n\nPhysical Capability & Manipulation: At 35 kg with up to 120 N·m of knee torque, the G1 is substantially more athletic (capable of high-speed running, kip-ups, and carrying up to 3 kg per arm) and can be configured with 3-finger or 5-finger tactile hands. The K1 tops out at 60 N·m of knee torque and lacks articulated multi-finger hands, making it geared toward locomotion, vision, and RoboCup soccer rather than heavy manipulation.\n\nSensing vs. Compute: The G1 pairs a 3D LiDAR with an RGB-D camera for strong spatial mapping out of the box. The K1 skips LiDAR to keep weight and cost down, relying on stereo vision and IMU data, while offering up to 200 TOPS of NVIDIA Jetson AGX Orin compute on its Pro tier for heavy onboard AI inference.\n\nPortability: At under 20 kg and less than a meter tall, a single person can easily lift the Booster K1 into a car trunk or carry it between classrooms. The 35 kg G1 is awkward to transport solo and typically requires a gantry support during reinforcement learning tests.\n\nWhich One Fits Best?\n\nChoose the Unitree G1 if you need full-scale athleticism, 3D LiDAR navigation, or dexterous multi-finger manipulation—and either only want out-of-the-box entertainment demos (Base/Pro) or have the $40k+ budget for a G1 EDU lab setup.\n\nChoose the Booster K1 if you are an independent developer, university lab, or RoboCup team looking for an affordable, lightweight, fully programmable bipedal platform under $20,000.",
+    "sources": [
+     {
+      "position": 1,
+      "label": "Booster K1 humanoid robot | Generation Robots",
+      "url": "https://www.generationrobots.com/en/404324-booster-k1-humanoid-robot.html#:~:text=Compact%2C%20portable%20and%20ready%20to%20deploy.%20The,degrees%20of%20freedom%20for%20locomotion%20and%20experimentation.",
+      "description": "Compact, portable and ready to deploy. The Booster K1 was designed for \npractical use in academic environments. Its compact format makes it easy to \nmove between ..."
+     },
+     {
+      "position": 2,
+      "label": "Technische Daten und Preis des Unitree Robotics G1",
+      "url": "https://humanoid.guide/de/produkt/g1/#:~:text=8%2Dcore%20high%2Dperformance%20CPU%3B%20EDU%20with%20Jetson%20Orin,die%20Entwicklung%20von%20Sekund%C3%A4rversionen%20(EDU%2DVersionen)%20LLM%20integration.",
+      "description": "8-core high-performance CPU; EDU with Jetson Orin module as an additional \noption. Camera resolution. „Intel RealSense D435i-Tiefenkamera und Livox \nMID360 3D-LiD..."
+     },
+     {
+      "position": 3,
+      "label": "Unitree G1 Price 2026: From $13,500, EDU Cost & Full Specs - Blog",
+      "url": "https://blog.robozaps.com/b/unitree-g1-review#:~:text=*%20The%20Unitree%20G1%20costs%20%2413%2C500%20direct,support%2C%20though%20availability%20fluctuates%20week%20to%20week.",
+      "description": "* The Unitree G1 costs $13,500 direct from Unitree's own store, and yes, \nanyone can order one — but that base model cannot be programmed, and as of \nNovember 25,..."
+     },
+     {
+      "position": 4,
+      "label": "Booster K1 - Robotics Center",
+      "url": "https://www.roboticscenter.ai/store/product/booster-k1#:~:text=Jointsfull%20torque%20control%2C%20hybrid%20torque%2Fspeed%2Fposition%2C%20dual%2Dencoder%20modules.,%E2%86%92Best%20Entry%2DLevel%20Humanoid%20Robots%20in%202026%20%E2%86%92",
+      "description": "Jointsfull torque control, hybrid torque/speed/position, dual-encoder \nmodules. Softwarelow-level joint/sensor + high-level motion APIs, ROS 2, \nIsaac Sim model, ..."
+     },
+     {
+      "position": 5,
+      "label": "Unitree G1 Humanoid Robot - RobotShop",
+      "url": "https://eu.robotshop.com/products/unitree-g1-humanoid-robot-eu#:~:text=Table_title%3A%20Hand%20Type%20Table_content%3A%20%7C%20%7C%20G1,Speaker%20%7C%205%20W%20speaker%20%7C%20%7C",
+      "description": "Table_title: Hand Type Table_content: | | G1 Basic | Other G1 EDU Models | \n| --- | --- | --- | | Height, Width and Thickness (Stand) | 1320 x 450 x \n200 mm | 132..."
+     },
+     {
+      "position": 6,
+      "label": "Booster K1 humanoid robot | Generation Robots",
+      "url": "https://www.generationrobots.com/en/404324-booster-k1-humanoid-robot.html#:~:text=19.5%20kg%20%7C%20%7C%20Total%20degrees%20of,Operating%20temperature%20%7C%20%2D10%C2%B0C%20~%2045%C2%B0C%20%7C",
+      "description": "19.5 kg | | Total degrees of freedom | 22 | | Degrees of freedom per leg | \n6 | | Degrees of freedom per arm | 4 | | Degrees of freedom for the head | \n2 | | Maxi..."
+     },
+     {
+      "position": 7,
+      "label": "Unitree G1 | QUADRUPED.DE, 23.000,00 €",
+      "url": "https://www.quadruped.de/Unitree-G1#:~:text=%7C%2023%20%7C%20%7C%20G1%20EDU%2DU2%20EDU,%7C%20Handgelenkkamera%20RGB%20inklusive.%20%7C%2043%20%7C",
+      "description": "| 23 | | G1 EDU-U2 EDU PLUS Version 29DoF | U2 (29 DOF) | – | – | Wie \nEDU-U1, zusätzlich 7-DOF-Arme und 3-DOF-Taille für komplexe Anwendungen. | \n29 | | EDU Ulti..."
+     },
+     {
+      "position": 8,
+      "label": "Unitree G1 | QUADRUPED.DE, 23.000,00 €",
+      "url": "https://www.quadruped.de/Unitree-G1#:~:text=Table_title%3A%20Spezifikation%20Table_content%3A%20%7C%20Spezifikation%20%7C%20G1,Betriebsdauer%20%7C%20ca.%202%20h%20%7C%20ca.",
+      "description": "Table_title: Spezifikation Table_content: | Spezifikation | G1 Base | G1 \nStandard Version | G1 Advanced Version | | --- | --- | --- | --- | | \nAbmessungen (stehe..."
+     },
+     {
+      "position": 9,
+      "label": "Unitree G1 Price 2026: From $13,500, EDU Cost & Full Specs - Blog",
+      "url": "https://blog.robozaps.com/b/unitree-g1-review#:~:text=same%20no%2Dprogramming%20limit%20%7C%20%7C%20G1%20EDU,additions%3A%20data%2Dacquisition%2C%20sports%2Dcompetition%20and%20combat%2Dentertainment%20variants%20%7C",
+      "description": "same no-programming limit | | G1 EDU (the developer version) | Quote-only \nfrom Unitree; $41,705–$70,205 at US resellers | SDK access, optional Jetson \ncompute an..."
+     },
+     {
+      "position": 10,
+      "label": "Unitree G1 Price 2026: From $13,500, EDU Cost & Full Specs - Blog",
+      "url": "https://blog.robozaps.com/b/unitree-g1-review#:~:text=no%20secondary%20development%20%7C%20%7C%20G1%2B%20(Unitree%2C,(the%20developer%20version)%20%7C%20Quote%2Donly%20from%20Unitree%3B",
+      "description": "no secondary development | | G1+ (Unitree, launched September 2026) | \n$15,000 | Upgraded base model: 25 DoF with a two-joint neck, about 3 kg arm \nload; no secon..."
+     },
+     {
+      "position": 11,
+      "label": "Booster K1 - Robotics Center",
+      "url": "https://www.roboticscenter.ai/store/product/booster-k1#:~:text=Choose%20the%20compute%20and%20battery%20configuration%20below.,Shipping%20(U.S.%20estimate)%24564.99.%20Estimated%20total%20before%20tax%2412%2C562.99.",
+      "description": "Choose the compute and battery configuration below. Model. K1 Edu$19,998.00 \nK1 Geek$11,998.00 K1 Geek Upgrade Package$15,398.00 K1 Pro$26,998.00. \nStandard shipp..."
+     }
+    ],
+    "citationPills": [
+     {
+      "label": "Booster K1 humanoid robot | Generation Robots",
+      "url": "https://www.generationrobots.com/en/404324-booster-k1-humanoid-robot.html#:~:text=Compact%2C%20portable%20and%20ready%20to%20deploy.%20The,degrees%20of%20freedom%20for%20locomotion%20and%20experimentation.",
+      "domain": "generationrobots.com",
+      "position": 1,
+      "description": "Compact, portable and ready to deploy. The Booster K1 was designed for \npractical use in academic environments. Its compact format makes it easy to \nmove between ...",
+      "citationPillId": 1
+     },
+     {
+      "label": "Technische Daten und Preis des Unitree Robotics G1",
+      "url": "https://humanoid.guide/de/produkt/g1/#:~:text=8%2Dcore%20high%2Dperformance%20CPU%3B%20EDU%20with%20Jetson%20Orin,die%20Entwicklung%20von%20Sekund%C3%A4rversionen%20(EDU%2DVersionen)%20LLM%20integration.",
+      "domain": "humanoid.guide",
+      "position": 2,
+      "description": "8-core high-performance CPU; EDU with Jetson Orin module as an additional \noption. Camera resolution. „Intel RealSense D435i-Tiefenkamera und Livox \nMID360 3D-LiD...",
+      "citationPillId": 1
+     },
+     {
+      "label": "Unitree G1 Price 2026: From $13,500, EDU Cost & Full Specs - Blog",
+      "url": "https://blog.robozaps.com/b/unitree-g1-review#:~:text=*%20The%20Unitree%20G1%20costs%20%2413%2C500%20direct,support%2C%20though%20availability%20fluctuates%20week%20to%20week.",
+      "domain": "blog.robozaps.com",
+      "position": 3,
+      "description": "* The Unitree G1 costs $13,500 direct from Unitree's own store, and yes, \nanyone can order one — but that base model cannot be programmed, and as of \nNovember 25,...",
+      "citationPillId": 2
+     },
+     {
+      "label": "Booster K1 - Robotics Center",
+      "url": "https://www.roboticscenter.ai/store/product/booster-k1#:~:text=Jointsfull%20torque%20control%2C%20hybrid%20torque%2Fspeed%2Fposition%2C%20dual%2Dencoder%20modules.,%E2%86%92Best%20Entry%2DLevel%20Humanoid%20Robots%20in%202026%20%E2%86%92",
+      "domain": "roboticscenter.ai",
+      "position": 4,
+      "description": "Jointsfull torque control, hybrid torque/speed/position, dual-encoder \nmodules. Softwarelow-level joint/sensor + high-level motion APIs, ROS 2, \nIsaac Sim model, ...",
+      "citationPillId": 2
+     },
+     {
+      "label": "Unitree G1 Humanoid Robot - RobotShop",
+      "url": "https://eu.robotshop.com/products/unitree-g1-humanoid-robot-eu#:~:text=Table_title%3A%20Hand%20Type%20Table_content%3A%20%7C%20%7C%20G1,Speaker%20%7C%205%20W%20speaker%20%7C%20%7C",
+      "domain": "eu.robotshop.com",
+      "position": 5,
+      "description": "Table_title: Hand Type Table_content: | | G1 Basic | Other G1 EDU Models | \n| --- | --- | --- | | Height, Width and Thickness (Stand) | 1320 x 450 x \n200 mm | 132...",
+      "citationPillId": 3
+     },
+     {
+      "label": "Booster K1 humanoid robot | Generation Robots",
+      "url": "https://www.generationrobots.com/en/404324-booster-k1-humanoid-robot.html#:~:text=19.5%20kg%20%7C%20%7C%20Total%20degrees%20of,Operating%20temperature%20%7C%20%2D10%C2%B0C%20~%2045%C2%B0C%20%7C",
+      "domain": "generationrobots.com",
+      "position": 6,
+      "description": "19.5 kg | | Total degrees of freedom | 22 | | Degrees of freedom per leg | \n6 | | Degrees of freedom per arm | 4 | | Degrees of freedom for the head | \n2 | | Maxi...",
+      "citationPillId": 3
+     },
+     {
+      "label": "Unitree G1 | QUADRUPED.DE, 23.000,00 €",
+      "url": "https://www.quadruped.de/Unitree-G1#:~:text=%7C%2023%20%7C%20%7C%20G1%20EDU%2DU2%20EDU,%7C%20Handgelenkkamera%20RGB%20inklusive.%20%7C%2043%20%7C",
+      "domain": "quadruped.de",
+      "position": 7,
+      "description": "| 23 | | G1 EDU-U2 EDU PLUS Version 29DoF | U2 (29 DOF) | – | – | Wie \nEDU-U1, zusätzlich 7-DOF-Arme und 3-DOF-Taille für komplexe Anwendungen. | \n29 | | EDU Ulti...",
+      "citationPillId": 4
+     },
+     {
+      "label": "Booster K1 humanoid robot | Generation Robots",
+      "url": "https://www.generationrobots.com/en/404324-booster-k1-humanoid-robot.html#:~:text=19.5%20kg%20%7C%20%7C%20Total%20degrees%20of,Operating%20temperature%20%7C%20%2D10%C2%B0C%20~%2045%C2%B0C%20%7C",
+      "domain": "generationrobots.com",
+      "position": 6,
+      "description": "19.5 kg | | Total degrees of freedom | 22 | | Degrees of freedom per leg | \n6 | | Degrees of freedom per arm | 4 | | Degrees of freedom for the head | \n2 | | Maxi...",
+      "citationPillId": 4
+     },
+     {
+      "label": "Booster K1 humanoid robot | Generation Robots",
+      "url": "https://www.generationrobots.com/en/404324-booster-k1-humanoid-robot.html#:~:text=Compact%2C%20portable%20and%20ready%20to%20deploy.%20The,degrees%20of%20freedom%20for%20locomotion%20and%20experimentation.",
+      "domain": "generationrobots.com",
+      "position": 1,
+      "description": "Compact, portable and ready to deploy. The Booster K1 was designed for \npractical use in academic environments. Its compact format makes it easy to \nmove between ...",
+      "citationPillId": 5
+     },
+     {
+      "label": "Unitree G1 | QUADRUPED.DE, 23.000,00 €",
+      "url": "https://www.quadruped.de/Unitree-G1#:~:text=Table_title%3A%20Spezifikation%20Table_content%3A%20%7C%20Spezifikation%20%7C%20G1,Betriebsdauer%20%7C%20ca.%202%20h%20%7C%20ca.",
+      "domain": "quadruped.de",
+      "position": 8,
+      "description": "Table_title: Spezifikation Table_content: | Spezifikation | G1 Base | G1 \nStandard Version | G1 Advanced Version | | --- | --- | --- | --- | | \nAbmessungen (stehe...",
+      "citationPillId": 5
+     },
+     {
+      "label": "Unitree G1 Price 2026: From $13,500, EDU Cost & Full Specs - Blog",
+      "url": "https://blog.robozaps.com/b/unitree-g1-review#:~:text=same%20no%2Dprogramming%20limit%20%7C%20%7C%20G1%20EDU,additions%3A%20data%2Dacquisition%2C%20sports%2Dcompetition%20and%20combat%2Dentertainment%20variants%20%7C",
+      "domain": "blog.robozaps.com",
+      "position": 9,
+      "description": "same no-programming limit | | G1 EDU (the developer version) | Quote-only \nfrom Unitree; $41,705–$70,205 at US resellers | SDK access, optional Jetson \ncompute an...",
+      "citationPillId": 6
+     },
+     {
+      "label": "Unitree G1 Price 2026: From $13,500, EDU Cost & Full Specs - Blog",
+      "url": "https://blog.robozaps.com/b/unitree-g1-review#:~:text=no%20secondary%20development%20%7C%20%7C%20G1%2B%20(Unitree%2C,(the%20developer%20version)%20%7C%20Quote%2Donly%20from%20Unitree%3B",
+      "domain": "blog.robozaps.com",
+      "position": 10,
+      "description": "no secondary development | | G1+ (Unitree, launched September 2026) | \n$15,000 | Upgraded base model: 25 DoF with a two-joint neck, about 3 kg arm \nload; no secon...",
+      "citationPillId": 7
+     }
+    ],
+    "searchedPages": [
+     {
+      "position": 1,
+      "url": "https://humanoid.guide/de/produkt/g1/",
+      "label": "Technische Daten und Preis des Unitree Robotics G1"
+     },
+     {
+      "position": 2,
+      "url": "https://www.quadruped.de/Unitree-G1",
+      "label": "Unitree G1 | QUADRUPED.DE, 23.000,00 €"
+     },
+     {
+      "position": 3,
+      "url": "https://www.drohnen.de/97666/unitree-g1-kaufen/",
+      "label": "Unitree G1 kaufen 2026: Preis, Varianten & Ausstattung - Drohnen.de"
+     },
+     {
+      "position": 4,
+      "url": "https://eu.robotshop.com/products/unitree-g1-humanoid-robot-eu",
+      "label": "Unitree G1 Humanoid Robot - RobotShop"
+     },
+     {
+      "position": 5,
+      "url": "https://blog.robozaps.com/b/unitree-g1-review",
+      "label": "Unitree G1 Price 2026: From $13,500, EDU Cost & Full Specs - Blog"
+     },
+     {
+      "position": 6,
+      "url": "https://www.roboticscenter.ai/store/product/booster-k1",
+      "label": "Booster K1 - Robotics Center"
+     },
+     {
+      "position": 7,
+      "url": "https://www.generationrobots.com/en/404324-booster-k1-humanoid-robot.html",
+      "label": "Booster K1 humanoid robot | Generation Robots"
+     }
+    ],
+    "markdown": "Both are compact, sub-$20k-entry humanoid robots, but they target very different budgets once you factor in programmability. The **Unitree G1** is taller, stronger, and offers 3D LiDAR plus optional dexterous multi-finger hands, though its base model is locked down—requiring an expensive EDU upgrade for custom code. The **Booster K1** is smaller, lighter, and built specifically as an open, affordable developer and RoboCup platform right out of the box. [Booster K1 humanoid robot | Generation Robots](https://www.generationrobots.com/en/404324-booster-k1-humanoid-robot.html#:~:text=Compact%2C%20portable%20and%20ready%20to%20deploy.%20The,degrees%20of%20freedom%20for%20locomotion%20and%20experimentation.)[Technische Daten und Preis des Unitree Robotics G1](https://humanoid.guide/de/produkt/g1/#:~:text=8%2Dcore%20high%2Dperformance%20CPU%3B%20EDU%20with%20Jetson%20Orin,die%20Entwicklung%20von%20Sekund%C3%A4rversionen%20\\(EDU%2DVersionen\\)%20LLM%20integration.)\n\n### Side-by-Side Comparison\n\n| Feature | Unitree G1 (Base / EDU) | Booster K1 (Geek / Edu / Pro) |\n|------------------------------|----------------------------------------------------------------------|-------------------------------------------------------------------------------|\n| **Height & Weight** | 127–132 cm / ~35 kg | 95 cm / ~19.5–20 kg |\n| **Degrees of Freedom (DoF)** |  23 (Base) up to 43+ (EDU with dexterous hands) | 22 (6 per leg, 4 per arm, 2 in head) |\n| **Max Knee Torque** |  90 N·m (Base) / 120 N·m (EDU) | 60 N·m |\n| **Sensors** |  Livox MID-360 3D LiDAR + Intel RealSense D435i depth camera | Stereo/3D depth camera + 9-axis IMU (no LiDAR) |\n| **Onboard Compute** |  8-core CPU (Base); optional NVIDIA Jetson Orin NX (100 TOPS) on EDU | Qualcomm QCS8550 (48 TOPS), Jetson Orin NX (117 TOPS), or AGX Orin (200 TOPS) |\n| **Battery & Runtime** | Quick-release 9,000 mAh (~2 hours) | 2 Ah or 5 Ah (~30 to 80 minutes) |\n| **SDK / Programmability** | **Locked** on Base/Pro; full SDK/ROS2 only on EDU | **Open on all trims** (Python, ROS/ROS2, Isaac Sim, low-level API) |\n| **Starting Price (Approx.)** |  ~$13,500–$17,990 (Base) / ~$37,000–$70,000+ (EDU) | ~$11,998 (Geek) / ~$19,998 (Edu) / ~$26,998 (Pro) |\n\n### Key Differences\n\n  * **The \"Developer Paywall\" (Biggest Deciding Factor):** Unitree’s $13.5k–$18k base G1 does **not** include SDK or low-level API access—it is strictly for remote-controlled demos and pre-programmed routines. Getting an open developer version (G1 EDU) jumps the price past $37,000. Booster Robotics includes full low-level joint control, ROS 2 support, and simulation models even on the ~$12,000 K1 Geek entry trim. [Unitree G1 Price 2026: From $13,500, EDU Cost & Full Specs - Blog](https://blog.robozaps.com/b/unitree-g1-review#:~:text=*%20The%20Unitree%20G1%20costs%20%2413%2C500%20direct,support%2C%20though%20availability%20fluctuates%20week%20to%20week.)[Booster K1 - Robotics Center](https://www.roboticscenter.ai/store/product/booster-k1#:~:text=Jointsfull%20torque%20control%2C%20hybrid%20torque%2Fspeed%2Fposition%2C%20dual%2Dencoder%20modules.,%E2%86%92Best%20Entry%2DLevel%20Humanoid%20Robots%20in%202026%20%E2%86%92)\n\n  * **Physical Capability & Manipulation:** At 35 kg with up to 120 N·m of knee torque, the G1 is substantially more athletic (capable of high-speed running, kip-ups, and carrying up to 3 kg per arm) and can be configured with 3-finger or 5-finger tactile hands. The K1 tops out at 60 N·m of knee torque and lacks articulated multi-finger hands, making it geared toward locomotion, vision, and RoboCup soccer rather than heavy manipulation. [Unitree G1 Humanoid Robot - RobotShop](https://eu.robotshop.com/products/unitree-g1-humanoid-robot-eu#:~:text=Table_title%3A%20Hand%20Type%20Table_content%3A%20%7C%20%7C%20G1,Speaker%20%7C%205%20W%20speaker%20%7C%20%7C)[Booster K1 humanoid robot | Generation Robots](https://www.generationrobots.com/en/404324-booster-k1-humanoid-robot.html#:~:text=19.5%20kg%20%7C%20%7C%20Total%20degrees%20of,Operating%20temperature%20%7C%20%2D10%C2%B0C%20~%2045%C2%B0C%20%7C)\n\n  * **Sensing vs. Compute:** The G1 pairs a 3D LiDAR with an RGB-D camera for strong spatial mapping out of the box. The K1 skips LiDAR to keep weight and cost down, relying on stereo vision and IMU data, while offering up to 200 TOPS of NVIDIA Jetson AGX Orin compute on its Pro tier for heavy onboard AI inference. [Unitree G1 | QUADRUPED.DE, 23.000,00 €](https://www.quadruped.de/Unitree-G1#:~:text=%7C%2023%20%7C%20%7C%20G1%20EDU%2DU2%20EDU,%7C%20Handgelenkkamera%20RGB%20inklusive.%20%7C%2043%20%7C)[Booster K1 humanoid robot | Generation Robots](https://www.generationrobots.com/en/404324-booster-k1-humanoid-robot.html#:~:text=19.5%20kg%20%7C%20%7C%20Total%20degrees%20of,Operating%20temperature%20%7C%20%2D10%C2%B0C%20~%2045%C2%B0C%20%7C)\n\n  * **Portability:** At under 20 kg and less than a meter tall, a single person can easily lift the Booster K1 into a car trunk or carry it between classrooms. The 35 kg G1 is awkward to transport solo and typically requires a gantry support during reinforcement learning tests. [Booster K1 humanoid robot | Generation Robots](https://www.generationrobots.com/en/404324-booster-k1-humanoid-robot.html#:~:text=Compact%2C%20portable%20and%20ready%20to%20deploy.%20The,degrees%20of%20freedom%20for%20locomotion%20and%20experimentation.)[Unitree G1 | QUADRUPED.DE, 23.000,00 €](https://www.quadruped.de/Unitree-G1#:~:text=Table_title%3A%20Spezifikation%20Table_content%3A%20%7C%20Spezifikation%20%7C%20G1,Betriebsdauer%20%7C%20ca.%202%20h%20%7C%20ca.)\n\n### Which One Fits Best?\n\n  * **Choose the Unitree G1** if you need **full-scale athleticism, 3D LiDAR navigation, or dexterous multi-finger manipulation**—and either only want out-of-the-box entertainment demos (Base/Pro) or have the $40k+ budget for a G1 EDU lab setup. [Unitree G1 Price 2026: From $13,500, EDU Cost & Full Specs - Blog](https://blog.robozaps.com/b/unitree-g1-review#:~:text=same%20no%2Dprogramming%20limit%20%7C%20%7C%20G1%20EDU,additions%3A%20data%2Dacquisition%2C%20sports%2Dcompetition%20and%20combat%2Dentertainment%20variants%20%7C)\n\n  * **Choose the Booster K1** if you are an **independent developer, university lab, or RoboCup team** looking for an affordable, lightweight, fully programmable bipedal platform under $20,000. [Unitree G1 Price 2026: From $13,500, EDU Cost & Full Specs - Blog](https://blog.robozaps.com/b/unitree-g1-review#:~:text=no%20secondary%20development%20%7C%20%7C%20G1%2B%20\\(Unitree%2C,\\(the%20developer%20version\\)%20%7C%20Quote%2Donly%20from%20Unitree%3B)"
+   }
+  },
+  "_treg": {
+   "http_status": 200,
+   "call_id": "01a26e436eb17186a7a9d8ad0390ac2c",
+   "charged_micro": 2400,
+   "hint": "review",
+   "routed_alternative": "treg.ai-search.gemini.scrape"
+  }
+ }
+}

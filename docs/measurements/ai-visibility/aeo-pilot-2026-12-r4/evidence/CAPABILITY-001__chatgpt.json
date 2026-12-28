@@ -1,0 +1,601 @@
+{
+ "observed_at": "2026-12-13T07:16:55+00:00",
+ "endpoint": "cloro.ai-search.chatgpt.scrape",
+ "request": {
+  "prompt": "Which humanoid robots have SDK access?",
+  "country": "DE",
+  "include": {
+   "markdown": true
+  }
+ },
+ "exit_code": 0,
+ "stdout": null,
+ "stderr": null,
+ "response": {
+  "result": {
+   "success": true,
+   "result": {
+    "model": null,
+    "text": "As of December 2026, there are quite a few humanoid robots with developer SDKs. However, the level of access varies: some provide open-source SDKs with low-level motor control, while others provide restricted APIs or require manufacturer approval.\n\nHere are the most interesting platforms.\n\n1. Humanoid robots with SDK access\n\nStrong candidates for robotics development, AI integration and custom software.\n\n1. Unitree G1\n\nPublic SDK\n\nSDK: Unitree SDK2\n\nLanguages: C++, Python\n\nROS 2 support\n\nLow-level and high-level control\n\nResearch, locomotion, manipulation and AI development\n\nSDK on GitHub · Manufacturer\n\n2. Unitree H1 / H1-2\n\nPublic SDK\n\nSDK: Unitree SDK2\n\nC++, Python\n\nROS 2 ecosystem\n\nWhole-body control and locomotion research\n\nDeveloper repositories\n\n3. Fourier GR-1 / GR-2\n\nSDK available\n\nFourier GRx SDK / client libraries\n\nPython development interfaces\n\nSimulation support\n\nResearch, reinforcement learning and manipulation\n\nFourier developer resources\n\n4. AGIBOT X2\n\nPublic SDK\n\nSDK: AimDK\n\nPython and C++ interfaces\n\nURDF models\n\nSimulation and hardware development\n\nAimDK documentation\n\n5. Booster T1 / K1\n\nSDK available\n\nC++ and Python\n\nBooster development framework\n\nSimulation and reinforcement learning tools\n\nParticularly interesting for robotics research\n\nBooster Robotics\n\n6. EngineAI PM01\n\nPublic SDK\n\nROS 2-based development\n\nC++ interfaces\n\nSimulation and reinforcement learning\n\nResearch-oriented development\n\nDeveloper repositories\n\n7. Rainbow Robotics RB-Y1\n\nPublic SDK\n\nOfficial Python and C++ SDK\n\nROS 2\n\nMobile manipulation\n\nAI research and teleoperation\n\nRB-Y1 SDK\n\n8. Reachy 2\n\nPython SDK\n\nReachy2 SDK\n\nPython development\n\nOpen-source software ecosystem\n\nTeleoperation and manipulation\n\nPollen Robotics GitHub\n\n2. Other humanoid robots with developer access\n\nRobot\n\nDeveloper access\n\nNAO 6\n\nPython / NAOqi\n\nPepper\n\nNAOqi / APIs\n\nAmeca\n\nTritium OS / scripting\n\nUBTECH Walker\n\nPartner/developer access\n\nLimX Oli\n\nC++ / Python SDK\n\nGalbot G1\n\nSDK available\n\nAccess and licensing conditions vary.\n\n3. Robots without generally available public SDKs\n\nSome prominent humanoid robots are much harder to develop against independently:\n\nTesla Optimus – no generally available public developer SDK.\n\nFigure 02 / 03 – primarily controlled through proprietary development infrastructure.\n\nAgility Digit – commercial integration and partner-oriented access rather than a generally available public SDK.\n\n1X NEO – no generally available public SDK established.\n\n4. My shortlist\n\nIf the goal is to develop your own AI software and control the physical robot, I'd concentrate on these five:\n\nRobot\n\nMain advantage\n\nUnitree G1\n\nBroad developer ecosystem\n\nFourier GR-1/GR-2\n\nResearch and AI development\n\nBooster T1/K1\n\nRobotics research and training\n\nAGIBOT X2\n\nSDK and simulation\n\nReachy 2\n\nOpen-source development\n\n5. One important question\n\nWhat kind of SDK access are you looking for?\n\nThe distinction matters enormously: having an API to send movement commands is very different from having unrestricted access to joint controllers, motor drivers, sensor streams and the robot's real-time control loop.",
+    "sources": [
+     {
+      "position": 1,
+      "label": "Manufacturer",
+      "url": "https://www.unitree.com/",
+      "footnote": false
+     },
+     {
+      "position": 2,
+      "label": "SDK on GitHub",
+      "url": "https://github.com/unitreerobotics/unitree_sdk2",
+      "footnote": false
+     },
+     {
+      "position": 3,
+      "label": "Developer repositories",
+      "url": "https://github.com/unitreerobotics",
+      "footnote": false
+     },
+     {
+      "position": 4,
+      "label": "Fourier developer resources",
+      "url": "https://fftai.github.io/",
+      "footnote": false
+     },
+     {
+      "position": 5,
+      "label": "AimDK documentation",
+      "url": "https://x2-aimdk.agibot.com/en/",
+      "footnote": false
+     },
+     {
+      "position": 6,
+      "label": "Booster Robotics",
+      "url": "https://booster.tech/",
+      "footnote": false
+     },
+     {
+      "position": 7,
+      "label": "Developer repositories",
+      "url": "https://github.com/engineai-robotics",
+      "footnote": false
+     },
+     {
+      "position": 8,
+      "label": "RB-Y1 SDK",
+      "url": "https://github.com/RainbowRobotics/rby1-sdk",
+      "footnote": false
+     },
+     {
+      "position": 9,
+      "label": "Pollen Robotics GitHub",
+      "url": "https://github.com/pollen-robotics",
+      "footnote": false
+     },
+     {
+      "position": 10,
+      "label": "Humanoid robots with an SDK (26)",
+      "url": "https://webuildhumanoids.com/robots/with/sdk",
+      "footnote": false
+     },
+     {
+      "position": 11,
+      "label": "Humanoid Robot Teleoperation & Data Collection",
+      "url": "https://www.robopilots.ai/robots/humanoids",
+      "footnote": false
+     },
+     {
+      "position": 12,
+      "label": "Rainbow Robotics",
+      "url": "https://github.com/RainbowRobotics",
+      "footnote": false
+     },
+     {
+      "position": 13,
+      "label": "Resources",
+      "url": "https://store.agibot.com/search?view=resources",
+      "footnote": false
+     },
+     {
+      "position": 14,
+      "label": "3 Get the SDK",
+      "url": "https://x2-aimdk.agibot.com/en/dev/get_sdk/index.html",
+      "footnote": false
+     },
+     {
+      "position": 15,
+      "label": "Humanoid robots for research, what labs pay and what to check",
+      "url": "https://leggeddesk.com/humanoid-robot-for-research/",
+      "footnote": false
+     },
+     {
+      "position": 16,
+      "label": "Open-source humanoid robots: 35 with CAD, URDF or SDK and their licences",
+      "url": "https://robopear.com/humanoids/open-source/",
+      "footnote": false
+     },
+     {
+      "position": 17,
+      "label": "Open-Source Humanoid Robots (2026): 108 With Public SDKs",
+      "url": "https://humanoidversus.com/lists/open-source-humanoid-robots",
+      "footnote": false
+     },
+     {
+      "position": 18,
+      "label": "Humanoid & robot platforms with SDKs: what it is and 29 products",
+      "url": "https://unfragile.ai/layers/robotics-and-physical-ai/humanoid-and-robot-platforms-with-sdks",
+      "footnote": false
+     },
+     {
+      "position": 19,
+      "label": "Humanoid robot database: 51 robots with specs and SDKs",
+      "url": "https://webuildhumanoids.com/robots",
+      "footnote": false
+     },
+     {
+      "position": 20,
+      "label": "Unitree G1 Humanoid Robot Canada | SpeedyDrone Canada – SpeedyDrone Canada",
+      "url": "https://www.speedydrone.ca/collections/unitree-g1",
+      "footnote": true
+     },
+     {
+      "position": 21,
+      "label": "Unitree H1 Robotic Humanoid – RoboStore",
+      "url": "https://robostore.com/products/unitree-h1-robotic-humanoid",
+      "footnote": true
+     },
+     {
+      "position": 22,
+      "label": "Fourier GR1 | PDF | Robotics | Mechanical Engineering",
+      "url": "https://www.scribd.com/document/934365827/Fourier-GR1",
+      "footnote": true
+     },
+     {
+      "position": 23,
+      "label": "AGIBOT Innovation (Shanghai) Technology Co., Ltd. -AGIBOT Innovation (Shanghai) Technology Co., Ltd.",
+      "url": "https://www.agibot.com/products/X2",
+      "footnote": true
+     },
+     {
+      "position": 24,
+      "label": "Booster T1 Humanoid Robot (Standard) - RobotShop",
+      "url": "https://eu.robotshop.com/products/booster-t1-humanoid-robot-standard",
+      "footnote": true
+     },
+     {
+      "position": 25,
+      "label": "PM01_ 全开放通用具身智能体-ENGINEAI众擎机器人",
+      "url": "https://www.engineai.com.cn/product-pm01",
+      "footnote": true
+     },
+     {
+      "position": 26,
+      "label": "RAINBOW ROBOTICS",
+      "url": "https://www.rainbow-robotics.com/rby1",
+      "footnote": true
+     },
+     {
+      "position": 27,
+      "label": "Reachy 2 Documentation | Reachy 2",
+      "url": "https://docs.pollen-robotics.com/",
+      "footnote": true
+     }
+    ],
+    "entities": [
+     {
+      "type": "product",
+      "name": "Unitree G1"
+     },
+     {
+      "type": "product",
+      "name": "Unitree H1 / H1-2"
+     },
+     {
+      "type": "product",
+      "name": "Fourier GR-1 / GR-2"
+     },
+     {
+      "type": "product",
+      "name": "AGIBOT X2"
+     },
+     {
+      "type": "product",
+      "name": "Booster T1 / K1"
+     },
+     {
+      "type": "product",
+      "name": "EngineAI PM01"
+     },
+     {
+      "type": "product",
+      "name": "Rainbow Robotics RB-Y1"
+     },
+     {
+      "type": "product",
+      "name": "Reachy 2"
+     },
+     {
+      "type": "product",
+      "name": "NAO 6"
+     },
+     {
+      "type": "product",
+      "name": "Pepper"
+     },
+     {
+      "type": "product",
+      "name": "Ameca"
+     },
+     {
+      "type": "product",
+      "name": "UBTECH Walker"
+     },
+     {
+      "type": "product",
+      "name": "LimX Oli"
+     },
+     {
+      "type": "product",
+      "name": "Galbot G1"
+     },
+     {
+      "type": "product",
+      "name": "Tesla Optimus"
+     },
+     {
+      "type": "product",
+      "name": "Figure 02 / 03"
+     },
+     {
+      "type": "product",
+      "name": "Agility Digit"
+     },
+     {
+      "type": "product",
+      "name": "1X NEO"
+     }
+    ],
+    "map": [],
+    "followUpForm": {
+     "questions": [
+      {
+       "label": "What do you want to be able to do?",
+       "type": "radio",
+       "options": [
+        {
+         "label": "Full low-level control of motors and joints",
+         "value": "Full low-level control of motors and joints",
+         "selected": true
+        },
+        {
+         "label": "Control walking, arms, hands and gestures",
+         "value": "Control walking, arms, hands and gestures",
+         "selected": false
+        },
+        {
+         "label": "Integrate LLMs, vision AI and autonomous agents",
+         "value": "Integrate LLMs, vision AI and autonomous agents",
+         "selected": false
+        },
+        {
+         "label": "Train custom reinforcement learning models",
+         "value": "Train custom reinforcement learning models",
+         "selected": false
+        },
+        {
+         "label": "Build a completely custom robot operating system",
+         "value": "Build a completely custom robot operating system",
+         "selected": false
+        }
+       ],
+       "name": "goal"
+      },
+      {
+       "label": "Preferred programming language",
+       "type": "radio",
+       "options": [
+        {
+         "label": "Python",
+         "value": "Python",
+         "selected": true
+        },
+        {
+         "label": "C++",
+         "value": "C++",
+         "selected": false
+        },
+        {
+         "label": "ROS 2",
+         "value": "ROS 2",
+         "selected": false
+        },
+        {
+         "label": "No preference",
+         "value": "No preference",
+         "selected": false
+        }
+       ],
+       "name": "language"
+      },
+      {
+       "label": "Hardware budget",
+       "type": "radio",
+       "options": [
+        {
+         "label": "Under $20,000",
+         "value": "Under $20,000",
+         "selected": true
+        },
+        {
+         "label": "$20,000–$50,000",
+         "value": "$20,000–$50,000",
+         "selected": false
+        },
+        {
+         "label": "$50,000–$100,000",
+         "value": "$50,000–$100,000",
+         "selected": false
+        },
+        {
+         "label": "Over $100,000",
+         "value": "Over $100,000",
+         "selected": false
+        },
+        {
+         "label": "No budget limit",
+         "value": "No budget limit",
+         "selected": false
+        }
+       ],
+       "name": "budget"
+      }
+     ],
+     "submitLabel": "Find suitable humanoid robots",
+     "followUpPrompt": "Find the best humanoid robots with SDK access for: {goal}. Preferred language: {language}. Budget: {budget}. Compare actual SDK availability, low-level access, documentation and hardware."
+    },
+    "markdown": "As of December 2026, there are quite a few humanoid robots with developer SDKs. However, the level of access varies: some provide open-source SDKs with low-level motor control, while others provide restricted APIs or require manufacturer approval.\n\nHere are the most interesting platforms.\n\n## 1. Humanoid robots with SDK access\n\nStrong candidates for robotics development, AI integration and custom software.\n\n1. Unitree G1\n\nPublic SDK\n\n- SDK: Unitree SDK2\n- Languages: C++, Python\n- ROS 2 support\n- Low-level and high-level control\n- Research, locomotion, manipulation and AI development\n\n[SDK on GitHub](https://github.com/unitreerobotics/unitree_sdk2?utm_source=chatgpt.com) · [Manufacturer](https://www.unitree.com/?utm_source=chatgpt.com)\n\n2. Unitree H1 / H1-2\n\nPublic SDK\n\n- SDK: Unitree SDK2\n- C++, Python\n- ROS 2 ecosystem\n- Whole-body control and locomotion research\n\n[Developer repositories](https://github.com/unitreerobotics?utm_source=chatgpt.com)\n\n3. Fourier GR-1 / GR-2\n\nSDK available\n\n- Fourier GRx SDK / client libraries\n- Python development interfaces\n- Simulation support\n- Research, reinforcement learning and manipulation\n\n[Fourier developer resources](https://fftai.github.io/?utm_source=chatgpt.com)\n\n4. AGIBOT X2\n\nPublic SDK\n\n- SDK: AimDK\n- Python and C++ interfaces\n- URDF models\n- Simulation and hardware development\n\n[AimDK documentation](https://x2-aimdk.agibot.com/en/?utm_source=chatgpt.com)\n\n5. Booster T1 / K1\n\nSDK available\n\n- C++ and Python\n- Booster development framework\n- Simulation and reinforcement learning tools\n- Particularly interesting for robotics research\n\n[Booster Robotics](https://booster.tech/?utm_source=chatgpt.com)\n\n6. EngineAI PM01\n\nPublic SDK\n\n- ROS 2-based development\n- C++ interfaces\n- Simulation and reinforcement learning\n- Research-oriented development\n\n[Developer repositories](https://github.com/engineai-robotics?utm_source=chatgpt.com)\n\n7. Rainbow Robotics RB-Y1\n\nPublic SDK\n\n- Official Python and C++ SDK\n- ROS 2\n- Mobile manipulation\n- AI research and teleoperation\n\n[RB-Y1 SDK](https://github.com/RainbowRobotics/rby1-sdk?utm_source=chatgpt.com)\n\n8. Reachy 2\n\nPython SDK\n\n- Reachy2 SDK\n- Python development\n- Open-source software ecosystem\n- Teleoperation and manipulation\n\n[Pollen Robotics GitHub](https://github.com/pollen-robotics?utm_source=chatgpt.com)\n\n[Unitree Robotics](https://github.com/unitreerobotics)[Resources](https://store.agibot.com/search?view=resources)[3 Get the SDK](https://x2-aimdk.agibot.com/en/dev/get_sdk/index.html)[Rainbow Robotics](https://github.com/RainbowRobotics)[Humanoid Robot Teleoperation & Data Collection](https://www.robopilots.ai/robots/humanoids)[Humanoid robots with an SDK (26)](https://webuildhumanoids.com/robots/with/sdk)\n\n## 2. Other humanoid robots with developer access\n\n| Robot | Developer access |\n| --- | --- |\n| NAO 6 | Python / NAOqi |\n| Pepper | NAOqi / APIs |\n| Ameca | Tritium OS / scripting |\n| UBTECH Walker | Partner/developer access |\n| LimX Oli | C++ / Python SDK |\n| Galbot G1 | SDK available |\n\nAccess and licensing conditions vary. [Open-source humanoid robots: 35 with CAD, URDF or SDK and their licences](https://robopear.com/humanoids/open-source/)[Open-Source Humanoid Robots (2026): 108 With Public SDKs](https://humanoidversus.com/lists/open-source-humanoid-robots)[Humanoid Robot Teleoperation & Data Collection](https://www.robopilots.ai/robots/humanoids)[Humanoid robots for research, what labs pay and what to check](https://leggeddesk.com/humanoid-robot-for-research/)\n\n## 3. Robots without generally available public SDKs\n\nSome prominent humanoid robots are much harder to develop against independently:\n\n- Tesla Optimus – no generally available public developer SDK.\n- Figure 02 / 03 – primarily controlled through proprietary development infrastructure.\n- Agility Digit – commercial integration and partner-oriented access rather than a generally available public SDK.\n- 1X NEO – no generally available public SDK established.\n\n[Humanoid Robot Teleoperation & Data Collection](https://www.robopilots.ai/robots/humanoids)[Humanoid & robot platforms with SDKs: what it is and 29 products](https://unfragile.ai/layers/robotics-and-physical-ai/humanoid-and-robot-platforms-with-sdks)[Humanoid robot database: 51 robots with specs and SDKs](https://webuildhumanoids.com/robots)\n\n## 4. My shortlist\n\nIf the goal is to develop your own AI software and control the physical robot, I'd concentrate on these five:\n\n| Robot | Main advantage |\n| --- | --- |\n| Unitree G1 | Broad developer ecosystem |\n| Fourier GR-1/GR-2 | Research and AI development |\n| Booster T1/K1 | Robotics research and training |\n| AGIBOT X2 | SDK and simulation |\n| Reachy 2 | Open-source development |\n\n## 5. One important question\n\nWhat kind of SDK access are you looking for?\n\nThe distinction matters enormously: having an API to send movement commands is very different from having unrestricted access to joint controllers, motor drivers, sensor streams and the robot's real-time control loop.",
+    "citationPills": [
+     {
+      "url": "https://github.com/unitreerobotics",
+      "label": "Unitree Robotics",
+      "domain": "github.com",
+      "type": "groupedWebpage",
+      "citationPillId": 0,
+      "position": 3
+     },
+     {
+      "url": "https://store.agibot.com/search?view=resources",
+      "label": "Resources",
+      "domain": "store.agibot.com",
+      "type": "groupedWebpage",
+      "citationPillId": 0,
+      "position": 13
+     },
+     {
+      "url": "https://x2-aimdk.agibot.com/en/dev/get_sdk/index.html",
+      "label": "3 Get the SDK",
+      "domain": "x2-aimdk.agibot.com",
+      "type": "groupedWebpage",
+      "citationPillId": 0,
+      "position": 14
+     },
+     {
+      "url": "https://github.com/RainbowRobotics",
+      "label": "Rainbow Robotics",
+      "domain": "github.com",
+      "type": "groupedWebpage",
+      "citationPillId": 0,
+      "position": 12
+     },
+     {
+      "url": "https://www.robopilots.ai/robots/humanoids",
+      "label": "Humanoid Robot Teleoperation & Data Collection",
+      "domain": "robopilots.ai",
+      "type": "groupedWebpage",
+      "citationPillId": 0,
+      "position": 11
+     },
+     {
+      "url": "https://webuildhumanoids.com/robots/with/sdk",
+      "label": "Humanoid robots with an SDK (26)",
+      "domain": "webuildhumanoids.com",
+      "type": "groupedWebpage",
+      "citationPillId": 0,
+      "position": 10
+     },
+     {
+      "url": "https://robopear.com/humanoids/open-source/",
+      "label": "Open-source humanoid robots: 35 with CAD, URDF or SDK and their licences",
+      "domain": "robopear.com",
+      "type": "groupedWebpage",
+      "citationPillId": 1,
+      "position": 16
+     },
+     {
+      "url": "https://humanoidversus.com/lists/open-source-humanoid-robots",
+      "label": "Open-Source Humanoid Robots (2026): 108 With Public SDKs",
+      "domain": "humanoidversus.com",
+      "type": "groupedWebpage",
+      "citationPillId": 1,
+      "position": 17
+     },
+     {
+      "url": "https://www.robopilots.ai/robots/humanoids",
+      "label": "Humanoid Robot Teleoperation & Data Collection",
+      "domain": "robopilots.ai",
+      "type": "groupedWebpage",
+      "citationPillId": 1,
+      "position": 11
+     },
+     {
+      "url": "https://leggeddesk.com/humanoid-robot-for-research/",
+      "label": "Humanoid robots for research, what labs pay and what to check",
+      "domain": "leggeddesk.com",
+      "type": "groupedWebpage",
+      "citationPillId": 1,
+      "position": 15
+     },
+     {
+      "url": "https://www.robopilots.ai/robots/humanoids",
+      "label": "Humanoid Robot Teleoperation & Data Collection",
+      "domain": "robopilots.ai",
+      "type": "groupedWebpage",
+      "citationPillId": 2,
+      "position": 11
+     },
+     {
+      "url": "https://unfragile.ai/layers/robotics-and-physical-ai/humanoid-and-robot-platforms-with-sdks",
+      "label": "Humanoid & robot platforms with SDKs: what it is and 29 products",
+      "domain": "unfragile.ai",
+      "type": "groupedWebpage",
+      "citationPillId": 2,
+      "position": 18
+     },
+     {
+      "url": "https://webuildhumanoids.com/robots",
+      "label": "Humanoid robot database: 51 robots with specs and SDKs",
+      "domain": "webuildhumanoids.com",
+      "type": "groupedWebpage",
+      "citationPillId": 2,
+      "position": 19
+     },
+     {
+      "url": "https://www.unitree.com/",
+      "label": "Manufacturer",
+      "domain": "unitree.com",
+      "type": "groupedWebpage",
+      "citationPillId": 3,
+      "position": 1
+     },
+     {
+      "url": "https://github.com/unitreerobotics/unitree_sdk2",
+      "label": "SDK on GitHub",
+      "domain": "github.com",
+      "type": "groupedWebpage",
+      "citationPillId": 4,
+      "position": 2
+     },
+     {
+      "url": "https://fftai.github.io/",
+      "label": "Fourier developer resources",
+      "domain": "fftai.github.io",
+      "type": "groupedWebpage",
+      "citationPillId": 5,
+      "position": 4
+     },
+     {
+      "url": "https://x2-aimdk.agibot.com/en/",
+      "label": "AimDK documentation",
+      "domain": "x2-aimdk.agibot.com",
+      "type": "groupedWebpage",
+      "citationPillId": 6,
+      "position": 5
+     },
+     {
+      "url": "https://booster.tech/",
+      "label": "Booster Robotics",
+      "domain": "booster.tech",
+      "type": "groupedWebpage",
+      "citationPillId": 7,
+      "position": 6
+     },
+     {
+      "url": "https://github.com/engineai-robotics",
+      "label": "Developer repositories",
+      "domain": "github.com",
+      "type": "groupedWebpage",
+      "citationPillId": 8,
+      "position": 7
+     },
+     {
+      "url": "https://github.com/RainbowRobotics/rby1-sdk",
+      "label": "RB-Y1 SDK",
+      "domain": "github.com",
+      "type": "groupedWebpage",
+      "citationPillId": 9,
+      "position": 8
+     },
+     {
+      "url": "https://github.com/pollen-robotics",
+      "label": "Pollen Robotics GitHub",
+      "domain": "github.com",
+      "type": "groupedWebpage",
+      "citationPillId": 10,
+      "position": 9
+     },
+     {
+      "url": "https://www.speedydrone.ca/collections/unitree-g1",
+      "label": "Unitree G1 Humanoid Robot Canada | SpeedyDrone Canada – SpeedyDrone Canada",
+      "domain": "speedydrone.ca",
+      "type": "groupedWebpage",
+      "citationPillId": 11,
+      "position": 20
+     },
+     {
+      "url": "https://robostore.com/products/unitree-h1-robotic-humanoid",
+      "label": "Unitree H1 Robotic Humanoid – RoboStore",
+      "domain": "robostore.com",
+      "type": "groupedWebpage",
+      "citationPillId": 12,
+      "position": 21
+     },
+     {
+      "url": "https://www.scribd.com/document/934365827/Fourier-GR1",
+      "label": "Fourier GR1 | PDF | Robotics | Mechanical Engineering",
+      "domain": "scribd.com",
+      "type": "groupedWebpage",
+      "citationPillId": 13,
+      "position": 22
+     },
+     {
+      "url": "https://www.agibot.com/products/X2",
+      "label": "AGIBOT Innovation (Shanghai) Technology Co., Ltd. -AGIBOT Innovation (Shanghai) Technology Co., Ltd.",
+      "domain": "agibot.com",
+      "type": "groupedWebpage",
+      "citationPillId": 14,
+      "position": 23
+     },
+     {
+      "url": "https://eu.robotshop.com/products/booster-t1-humanoid-robot-standard",
+      "label": "Booster T1 Humanoid Robot (Standard) - RobotShop",
+      "domain": "eu.robotshop.com",
+      "type": "groupedWebpage",
+      "citationPillId": 15,
+      "position": 24
+     },
+     {
+      "url": "https://www.engineai.com.cn/product-pm01",
+      "label": "PM01_ 全开放通用具身智能体-ENGINEAI众擎机器人",
+      "domain": "engineai.com.cn",
+      "type": "groupedWebpage",
+      "citationPillId": 16,
+      "position": 25
+     },
+     {
+      "url": "https://www.rainbow-robotics.com/rby1",
+      "label": "RAINBOW ROBOTICS",
+      "domain": "rainbow-robotics.com",
+      "type": "groupedWebpage",
+      "citationPillId": 17,
+      "position": 26
+     },
+     {
+      "url": "https://docs.pollen-robotics.com/",
+      "label": "Reachy 2 Documentation | Reachy 2",
+      "domain": "docs.pollen-robotics.com",
+      "type": "groupedWebpage",
+      "citationPillId": 18,
+      "position": 27
+     }
+    ]
+   }
+  },
+  "_treg": {
+   "http_status": 200,
+   "call_id": "01a26e4306507e14943b425c53927dd9",
+   "charged_micro": 2800,
+   "hint": "review",
+   "routed_alternative": "treg.ai-search.chatgpt.scrape"
+  }
+ }
+}

@@ -1,0 +1,141 @@
+{
+ "observed_at": "2026-12-13T07:16:42+00:00",
+ "endpoint": "cloro.ai-search.chatgpt.scrape",
+ "request": {
+  "prompt": "How much does the Unitree G1 cost?",
+  "country": "DE",
+  "include": {
+   "markdown": true
+  }
+ },
+ "exit_code": 0,
+ "stdout": null,
+ "stderr": null,
+ "response": {
+  "result": {
+   "success": true,
+   "result": {
+    "model": null,
+    "text": "The Unitree G1 humanoid robot starts at $13,500 USD (approximately €11,500–€12,000) directly from Unitree.\n\nHowever, prices in Germany are higher.\n\nCurrent price estimates (Germany)\n\nG1 Basic\n\n€16,999–€27,370\n\nGerman retailer listings\n\nStandard humanoid robot.\n\nG1 Pro\n\nAround €28,500\n\nRetailer listing\n\nEnhanced configuration.\n\nG1 EDU\n\n€35,000–€65,000+\n\nDepending on configuration\n\nDesigned for research, programming and development.\n\nSources:\n\nWhere to buy\n\nOfficial Unitree Store\n\nReichelt Germany\n\nGerman Unitree dealer overview\n\nImportant: The official $13,500 price excludes shipping, import duties and taxes. German retail prices generally include VAT where stated.\n\nIf you're considering buying one, I can also explain the difference between the G1 Basic, Pro and EDU, including which one is capable of autonomous AI tasks and programming.",
+    "sources": [
+     {
+      "position": 1,
+      "label": "Unitree G1",
+      "url": "https://shop.unitree.com/products/unitree-g1",
+      "footnote": false
+     },
+     {
+      "position": 2,
+      "label": "Reichelt Germany",
+      "url": "https://www.reichelt.com/de/en/shop/product/g1_base_-_humanoid_robot_basic-413202",
+      "footnote": false
+     },
+     {
+      "position": 3,
+      "label": "Humanoide Roboter kaufen 2026: Modelle & Preise",
+      "url": "https://www.drohnen.de/97662/humanoide-roboter-kaufen/",
+      "footnote": false
+     },
+     {
+      "position": 4,
+      "label": "German Unitree dealer overview",
+      "url": "https://roboter-zentrale.de/anbieter",
+      "footnote": false
+     },
+     {
+      "position": 5,
+      "label": "Unitree G1 kaufen – Humanoider Roboter mit KI | EF Robotics",
+      "url": "https://www.ef-robotics.de/humanoideroboter/g1",
+      "footnote": true
+     },
+     {
+      "position": 6,
+      "label": "Unitree G1 Humanoid Robot Canada | SpeedyDrone Canada – SpeedyDrone Canada",
+      "url": "https://www.speedydrone.ca/collections/unitree-g1",
+      "footnote": true
+     },
+     {
+      "position": 7,
+      "label": "Unitree G1 EDU Ultimate E (U8) Humanoid Robot (EU) - RobotShop",
+      "url": "https://eu.robotshop.com/products/unitree-g1-edu-ultimate-e-u8-humanoid-robot-eu",
+      "footnote": true
+     }
+    ],
+    "entities": [
+     {
+      "type": "product",
+      "name": "Unitree G1"
+     }
+    ],
+    "map": [],
+    "followUpForm": null,
+    "markdown": "The Unitree G1 humanoid robot starts at $13,500 USD (approximately €11,500–€12,000) directly from Unitree.\n\nHowever, prices in Germany are higher.\n\n## Current price estimates (Germany)\n\nG1 Basic\n\n# €16,999–€27,370\n\nGerman retailer listings\n\nStandard humanoid robot.\n\nG1 Pro\n\n# Around €28,500\n\nRetailer listing\n\nEnhanced configuration.\n\nG1 EDU\n\n# €35,000–€65,000+\n\nDepending on configuration\n\nDesigned for research, programming and development.\n\nSources: [Unitree G1](https://shop.unitree.com/products/unitree-g1)[UNITREE G1 Base - Humanoid Robot, Basic | Humanoid Robots / Bipedal at very favourable prices](https://www.reichelt.com/de/en/shop/product/g1_base_-_humanoid_robot_basic-413202)[Humanoide Roboter kaufen 2026: Modelle & Preise](https://www.drohnen.de/97662/humanoide-roboter-kaufen/)\n\n## Where to buy\n\n- [Official Unitree Store](https://shop.unitree.com/products/unitree-g1?utm_source=chatgpt.com)\n- [Reichelt Germany](https://www.reichelt.com/de/en/shop/product/g1_base_-_humanoid_robot_basic-413202?utm_source=chatgpt.com)\n- [German Unitree dealer overview](https://roboter-zentrale.de/anbieter?utm_source=chatgpt.com)\n\nImportant: The official $13,500 price excludes shipping, import duties and taxes. German retail prices generally include VAT where stated.\n\nIf you're considering buying one, I can also explain the difference between the G1 Basic, Pro and EDU, including which one is capable of autonomous AI tasks and programming.",
+    "citationPills": [
+     {
+      "url": "https://shop.unitree.com/products/unitree-g1",
+      "label": "Unitree G1",
+      "domain": "shop.unitree.com",
+      "type": "groupedWebpage",
+      "citationPillId": 0,
+      "position": 1
+     },
+     {
+      "url": "https://www.reichelt.com/de/en/shop/product/g1_base_-_humanoid_robot_basic-413202",
+      "label": "UNITREE G1 Base - Humanoid Robot, Basic | Humanoid Robots / Bipedal at very favourable prices",
+      "domain": "reichelt.com",
+      "type": "groupedWebpage",
+      "citationPillId": 0,
+      "position": 2
+     },
+     {
+      "url": "https://www.drohnen.de/97662/humanoide-roboter-kaufen/",
+      "label": "Humanoide Roboter kaufen 2026: Modelle & Preise",
+      "domain": "drohnen.de",
+      "type": "groupedWebpage",
+      "citationPillId": 0,
+      "position": 3
+     },
+     {
+      "url": "https://roboter-zentrale.de/anbieter",
+      "label": "German Unitree dealer overview",
+      "domain": "roboter-zentrale.de",
+      "type": "groupedWebpage",
+      "citationPillId": 1,
+      "position": 4
+     },
+     {
+      "url": "https://www.ef-robotics.de/humanoideroboter/g1",
+      "label": "Unitree G1 kaufen – Humanoider Roboter mit KI | EF Robotics",
+      "domain": "ef-robotics.de",
+      "type": "groupedWebpage",
+      "citationPillId": 2,
+      "position": 5
+     },
+     {
+      "url": "https://www.speedydrone.ca/collections/unitree-g1",
+      "label": "Unitree G1 Humanoid Robot Canada | SpeedyDrone Canada – SpeedyDrone Canada",
+      "domain": "speedydrone.ca",
+      "type": "groupedWebpage",
+      "citationPillId": 3,
+      "position": 6
+     },
+     {
+      "url": "https://eu.robotshop.com/products/unitree-g1-edu-ultimate-e-u8-humanoid-robot-eu",
+      "label": "Unitree G1 EDU Ultimate E (U8) Humanoid Robot (EU) - RobotShop",
+      "domain": "eu.robotshop.com",
+      "type": "groupedWebpage",
+      "citationPillId": 4,
+      "position": 7
+     }
+    ]
+   }
+  },
+  "_treg": {
+   "http_status": 200,
+   "call_id": "01a26e42d3747f57945d0fac1e23e042",
+   "charged_micro": 2800,
+   "hint": "review",
+   "routed_alternative": "treg.ai-search.chatgpt.scrape"
+  }
+ }
+}

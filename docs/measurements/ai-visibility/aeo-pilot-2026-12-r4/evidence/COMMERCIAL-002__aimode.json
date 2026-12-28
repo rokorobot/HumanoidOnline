@@ -1,0 +1,465 @@
+{
+ "observed_at": "2026-12-13T07:16:33+00:00",
+ "endpoint": "cloro.google.serp.ai_mode",
+ "request": {
+  "prompt": "Which humanoid robots are commercially available?",
+  "gl": "DE",
+  "hl": "en",
+  "include": {
+   "markdown": true
+  }
+ },
+ "exit_code": 0,
+ "stdout": null,
+ "stderr": "treg: this answer is 40 KB; to keep it whole send it to a file (> a.json 2> a.err) and read the parts you need with jq (start with jq 'keys' a.json)\n",
+ "response": {
+  "result": {
+   "success": true,
+   "result": {
+    "text": "Over a dozen humanoid robots are commercially available today, ranging from open-order research and educational platforms starting under $5,000 to enterprise-only industrial systems deployed via custom leases.\n\nBecause the market is split between models anyone can order online and heavy-duty machines restricted to corporate pilots, availability depends heavily on your budget and use case.\n\nDirect-Order Research & Education Models\n\nThese platforms are actively shipping with published retail pricing and open online ordering through manufacturers or distributors like\n\nRobotShop\n\nand\n\nRobots Europa\n\n.\n\nUnitree R1\n\nPrimary Use. Entry-level education, AI development, and demonstrations.\nKey Specs. Stands 123 cm tall, weighs roughly 29 kg, and features 20 to 26 degrees of freedom.\nAvailability. Open for direct online purchase starting around $4,900 (approx. €4,200).\n\nUnitree G1\n\nPrimary Use. Robotics research, reinforcement learning, and agile mobility demonstrations.\nKey Specs. Features 23 to 43 joints with force-controlled dexterous hands.\nAvailability. Shipping directly via the\n\nUnitree Robotics\n\nonline store starting around $13,500.\n\nUnitree H2\n\nPrimary Use. Advanced embodied AI research and industrial testing.\nKey Specs. Full-size 180 cm frame with 31 degrees of freedom and high-torque actuators.\nAvailability. Listed around $29,900 on\n\nUnitree's store\n\n, with high-spec Plus configurations available via direct confirmation.\n\nBooster K1\n\nPrimary Use. Classroom education, developer training, and robotics competitions.\nKey Specs. Compact 95 cm frame with 22 degrees of freedom.\nAvailability. Commercially available through global robotics distributors.\n\nEnterprise & Industrial Humanoids (Quote / Lease Only)\n\nIndustrial humanoids are actively working in automotive plants and logistics warehouses, though manufacturers sell them exclusively through direct B2B contracts or Robotics-as-a-Service (RaaS) agreements.\n\nAgility Robotics Digit\n\nPrimary Use. Warehouse logistics, tote handling, and material movement.\nKey Specs. 175 cm tall, weighs roughly 65 kg, and is built specifically for commercial supply-chain workflows.\nAvailability. Commercially deployed via enterprise agreements and monthly RaaS leases (around $8,500/month).\n\nUBTECH Walker S2\n\nPrimary Use. Continuous 24/7 automotive and aviation factory shifts.\nKey Specs. 176 cm tall and features autonomous three-minute battery swapping for uninterrupted uptime.\nAvailability. In mass production and sold via direct enterprise sales quotes.\n\nNEURA Robotics 4NE-1\n\nPrimary Use. Cognitive industrial tasks and safe human-robot collaboration.\nKey Specs. German-engineered platform equipped with high-torque actuators and multi-sensory perception.\nAvailability. Available for commercial order via direct quote (starting around €98,000 for single units).\n\nBoston Dynamics Electric Atlas\n\nPrimary Use. Heavy-duty automotive manufacturing and parts sorting.\nKey Specs. 190 cm tall, 90 kg, with 360-degree rotating electric joints and up to 50 kg peak lift capacity.\nAvailability. In commercial production for select enterprise partners (roughly $150,000 to $420,000, with near-term allocations booked out).\n\nAgiBot A2 & G2\n\nPrimary Use. Industrial assembly lines, commercial service, and retail.\nKey Specs. High-volume commercial lineup with over 15,000 cumulative units produced across models.\nAvailability. Deployed commercially with enterprise pricing starting around $44,500 for Lite variants.\n\nSocial, Hospitality & Early Home Models\n\nA third category targets customer-facing venues, entertainment, and early domestic adopters.\n\nEngineered Arts Ameca. A stationary, ultra-expressive social humanoid priced between $100,000 and $500,000 for museums, events, and customer interaction.\n\n1X NEO. A soft-bodied domestic humanoid designed for household chores, open for pre-order around $20,000 with initial deliveries rolling out.\n\nNotable models still restricted to pilots. High-profile robots like Figure 03 (partner-only deployments), Apptronik Apollo (enterprise pilots), and Tesla Optimus (internal factory training) are not yet available for general commercial purchase.\n\nIf you share your intended use case (academic research, factory automation, or public events) and approximate budget, I can narrow down the best-fitting models and regional distributors.",
+    "sources": [
+     {
+      "position": 1,
+      "label": "Professional Humanoid Robots - RobotShop",
+      "url": "https://www.robotshop.com/collections/professional-humanoid-robots",
+      "description": "Professional Humanoid Robots (RobotShop): Systems with mobility, perception, and interaction capabilities for research and develop...",
+      "redirectLink": "https://www.google.com/goto?url=CAESegHEIkXXU7m5lHCM7wsaBrT7AqQAXxr8h_pjuYRG-RbGkhn2ujZN5CukyqodyUui7C6d8VoVBI1Ta2IPwQuSFrLsBZ00YcXXo-GwJS4RoVQ4gA7KxDgM1QI4YBKrKJ1x0WZ7RmjVMuwSLGifWVrPTs7laLuqhOFZKMZx"
+     },
+     {
+      "position": 2,
+      "label": "All Humanoid Robots - Research, Commercial & Industrial ...",
+      "url": "https://www.humanoid-robots.io/robots",
+      "description": "NEURA Robotics 4NE-1 Gen 3.5 A cognitive humanoid robot with high-torque actuators and advanced sensory intelligence, built for co...",
+      "redirectLink": "https://www.google.com/goto?url=CAESXQHEIkXXueiWqHeksaAaMTJREXwFzKFus0AZnNwLGj6ZfAWBBAjZblio1s6RZTi5sgiIPGA0t1O1hk9-sorcdTRtbrVHmIDs96elcTyYZXTpBLCdfzR4Y_8hJ7pciA"
+     },
+     {
+      "position": 3,
+      "label": "Humanoid Robots for Sale in 2026: Complete Buyers Guide",
+      "url": "https://theresarobotforthat.com/blog/humanoid-robots-for-sale/",
+      "description": "Where Can You Buy a Humanoid Robot Right Now? | Model | Where to buy | Status | | --- | --- | --- | | 1X NEO | 1X order page | P...",
+      "redirectLink": "https://www.google.com/goto?url=CAESdgHEIkXX9HH9iV9VXc1MctJFqmjMckV4JHoshDAitqvNYh_3rykFeV_nQW2zDpX398hpnH53OZoBM5_wHCyX_Ifb7cwdvTP53Hb3D1lGjrIF5X3yfdVeSkvqYXgkwnvwQt83DHiiaWAKnVTEhbekdOnwccHlW3g"
+     },
+     {
+      "position": 4,
+      "label": "Unitree Robotics",
+      "url": "https://shop.unitree.com/",
+      "description": "Price from $4,900, fully customizable. Agile mobility 20-26-DOF. Lightweight structure, ≤123cm agile form, ultra-lightweight at ab...",
+      "redirectLink": "https://www.google.com/goto?url=CAESUQHEIkXXUWG-Fo2Wx1osVCsmGMh3BOTHCPnUIzlzNswbAL6hW7UaT_SNdPzGaG5grf1Z8Q_Quk-Zng5BxyZge7hcZachLGflGkoxugomv16epg"
+     },
+     {
+      "position": 5,
+      "label": "Unitree Humanoid Robot Buying Guide (2026): Which Model Should ...",
+      "url": "https://www.theconstruct.ai/unitree-humanoid-robot-buying-guide-2026-which-model-should-you-choose/",
+      "description": "This guide breaks down every current Unitree humanoid robot … education, demonstrations. AI development, reinforcement learning",
+      "redirectLink": "https://www.google.com/goto?url=CAESmwEBxCJF19vgM9HdjsgVjX-htRAsxg3XDS4lSdH4VyFsc0xEUTVwDU41200QEfxBKNX_6d7xjDbiK047oJhn6-4zoKi7M6PJqsJsB_uyobtgfRVO_mapNctKfjKQ_lXfhzNyejgmJrlwkL-S65EmZmuXBZ0Pdr-xPPpCNRRzYCJf-Subobpi6YCPKKQT2it5X46Dt50KCLnn7zOj8w"
+     },
+     {
+      "position": 6,
+      "label": "The humanoid revolution: 10 robots to watch in 2026",
+      "url": "https://bemags.com/techmag-features/the-humanoid-revolution",
+      "description": "is a 1.23-metre, 29kg humanoid … a functioning humanoid platform now starts below €5,000. Approx: €4,200",
+      "redirectLink": "https://www.google.com/goto?url=CAEScwHEIkXXhO9Q4m3_WB18US8g8HX4NnD3581CLcB3q-aEOTNT3-YxrINrl4-qXdXOVrbn49Gn6PVXk6TzI9o6TWoKs0ehUGj4g1_5wv2h663NQmD8grlYoH1uK6RLo3cZq42YZwZDwqq2UJQRXg6VHP9dbwM"
+     },
+     {
+      "position": 7,
+      "label": "Humanoid Robot Price Guide 2026: 30 Models Compared",
+      "url": "https://antonrobots.com/humanoid-robot-prices-2026/",
+      "description": "Direct sales and configuration-based quotation. H2 Plus Published store price: $100,000. delivery and final configuration require ...",
+      "redirectLink": "https://www.google.com/goto?url=CAESawHEIkXXnhUBd1vVn8p-SZ_9kUMIJLAfv2uJGkc8e6s92ZAteQU2i598OkWfD_Ohtnundax45LQScZfNwSwQTeXv6env-ePCW6P_Wu3pbdXyhMxAWP5gymYahyN3deWmdWllOuCF-52DLpGM"
+     },
+     {
+      "position": 8,
+      "label": "38 Best Humanoid Robots in 2026 (Evidence-Ranked) | RoboZaps Blog",
+      "url": "https://blog.robozaps.com/b/best-humanoid-robots",
+      "description": "roughly 13,000 humanoids shipped in 2025 dedicated factories are running in the US and China, we rank 38 humanoid robots that are ...",
+      "redirectLink": "https://www.google.com/goto?url=CAESaAHEIkXXgrBHY5m1IH0KuhuWVj-6-e09X-Uweb87HokP497Vsk5oYY0auEL2tF8-KPLUMVc3QV77bo2tG-k7C4pgyVx02UrBiH8TYgxZLf40pYAi6E6nb4iKxLmWrx-rZx0_rjlkGlMV"
+     },
+     {
+      "position": 9,
+      "label": "Humanoid Robots in 2026: What Is Actually Available, Piloting, or ...",
+      "url": "https://physicalaiguide.com/guides/humanoid-robots-2026-availability/",
+      "description": "Which humanoid robots are commercially available in 2026? Agility sells Digit through commercial agreements and robotics-as-a-serv...",
+      "redirectLink": "https://www.google.com/goto?url=CAESfQHEIkXXQgAOGSFklf-nWQALtsUKkfuGLXT1iP-u_Q2bnQjQ46WTRfQNJUEBkPbwZDNKj94Wxa3sPt_PmPaUCLC2vBaTEL5EAEXwOdoPc65eBseu2Bf3QWd-6YC6gXDm6OE04wo0_zxtFcWQkvj0IobeMQcWTLWJziFwOZ4z"
+     },
+     {
+      "position": 10,
+      "label": "10 Great Humanoid Robots to Watch in 2026",
+      "url": "https://www.therobotgroup.co.uk/post/10-great-humanoid-robots",
+      "description": "**Agility Robotics Digit** This humanoid is designed for warehouse tasks like tote handling and material movement.",
+      "redirectLink": "https://www.google.com/goto?url=CAESdQHEIkXXz-nKsDml4DseUWLpSa67C2HWYAqPSczcEkrAKbA8EMhF7V7To0WgEHbvVbxZ23kqNoN4b5AM_6m0wHxYo2ql9R_QM2qYHVLsS-B-ptc-n6oPjP1WN5JE6g4ZUwCiWgOb8NqcqzTn0MkZQq3RXa6NCA"
+     },
+     {
+      "position": 11,
+      "label": "Buy Humanoids for Sale, Price & Models - Robots Europa",
+      "url": "https://www.robotseuropa.com/Humanoid-Robots.htm",
+      "description": "Humanoid robots have crossed from demonstration to deployment, with more than 13,000 units shipped worldwide in 2025, mass product...",
+      "redirectLink": "https://www.google.com/goto?url=CAESaAHEIkXXl1fm2TZUeLucO3TPIr4oYqiTjcISFyVNTVoKwV4xWMdwBsDMTeDXBOLvr88N7ulB8-My2cFEPev67E-Xv1qHY-8kRS9QHwI2aOuZNb0MVAHTE_0Xgn3T1jKxdLyruzzIkZrQ"
+     },
+     {
+      "position": 12,
+      "label": "5 INSANE Humanoid Robots You Can Actually Buy in 2026",
+      "url": "https://www.youtube.com/watch?v=wetRWg4xWA4",
+      "description": "The Atlas robot by Boston Dynamics is designed for industrial applications and heavy-duty work in factories. sorting parts alongsi...",
+      "redirectLink": "https://www.google.com/goto?url=CAESYwHEIkXXcFOXcPDkGkyNqvgnPWEnz4oEQ4c89Sh4edPm3hGONGg1KWBzbqJ-o3u3wOPiYgq3rjQhFdFprSmtpErLEBtK56hwEEHB4v859n_Wx8ELz-agDS_-86EtshG2J6IkrA"
+     },
+     {
+      "position": 13,
+      "label": "Humanoid Robots — Prices & Use Cases",
+      "url": "https://www.robotlab.com/capabilities/humanoid-robots/",
+      "description": "The humanoid robots you need to know. Price: $100K-$500K. Best fit: Customer interaction, events, entertainment, HRI research. Bes...",
+      "redirectLink": "https://www.google.com/goto?url=CAESbgHEIkXXjtbpdJOZvokIomeILfXyRvcyaSHuiUOpJXykF2afTQXEtpcXWKdDsxgzUez9d2WdSMgTyRQTgpCoNdzsueSvBTsdLvkqw3Ef7uISBO_zDCaWVhrNKKLHZMw1aGR6hCQSc_1KArS2rWy7"
+     },
+     {
+      "position": 14,
+      "label": "Humanoid Robots 2026: Full Guide to Figure, Optimus, Atlas, Digit",
+      "url": "https://www.insidedeeptech.com/humanoid-robots-2026-full-guide/",
+      "description": "Figure 03 launch, Figure Helix 2.5, Tesla … what Tesla still hasn't disclosed,",
+      "redirectLink": "https://www.google.com/goto?url=CAESdwHEIkXXUo05Ak4Hw5oo4H18MfZbU7zpyPw-T7coLMcKfch7g4tbOlFrXxShI7Yny1tIEEF_0RRIkhjz5DOc8cPzBD-GmEfmeRfjPnbyNrGNEaNJpB_SyYrNq6gkkVSZZDFaJ_3q0BgOQZ6Ehz0EE1YcRzpljscu"
+     }
+    ],
+    "citationPills": [
+     {
+      "label": "Unitree Robotics",
+      "citationPillId": 1,
+      "url": "https://shop.unitree.com/",
+      "domain": "shop.unitree.com",
+      "description": "Price from $4,900, fully customizable. Agile mobility 20-26-DOF. Lightweight structure, ≤123cm agile form, ultra-lightweight at ab...",
+      "position": 4,
+      "redirectLink": "https://www.google.com/goto?url=CAESUQHEIkXXUWG-Fo2Wx1osVCsmGMh3BOTHCPnUIzlzNswbAL6hW7UaT_SNdPzGaG5grf1Z8Q_Quk-Zng5BxyZge7hcZachLGflGkoxugomv16epg"
+     },
+     {
+      "label": "Unitree Humanoid Robot Buying Guide (2026): Which Model Should ...",
+      "citationPillId": 1,
+      "url": "https://www.theconstruct.ai/unitree-humanoid-robot-buying-guide-2026-which-model-should-you-choose/",
+      "domain": "theconstruct.ai",
+      "description": "This guide breaks down every current Unitree humanoid robot … education, demonstrations. AI development, reinforcement learning",
+      "position": 5,
+      "redirectLink": "https://www.google.com/goto?url=CAESmwEBxCJF19vgM9HdjsgVjX-htRAsxg3XDS4lSdH4VyFsc0xEUTVwDU41200QEfxBKNX_6d7xjDbiK047oJhn6-4zoKi7M6PJqsJsB_uyobtgfRVO_mapNctKfjKQ_lXfhzNyejgmJrlwkL-S65EmZmuXBZ0Pdr-xPPpCNRRzYCJf-Subobpi6YCPKKQT2it5X46Dt50KCLnn7zOj8w"
+     },
+     {
+      "label": "The humanoid revolution: 10 robots to watch in 2026",
+      "citationPillId": 1,
+      "url": "https://bemags.com/techmag-features/the-humanoid-revolution",
+      "domain": "bemags.com",
+      "description": "is a 1.23-metre, 29kg humanoid … a functioning humanoid platform now starts below €5,000. Approx: €4,200",
+      "position": 6,
+      "redirectLink": "https://www.google.com/goto?url=CAEScwHEIkXXhO9Q4m3_WB18US8g8HX4NnD3581CLcB3q-aEOTNT3-YxrINrl4-qXdXOVrbn49Gn6PVXk6TzI9o6TWoKs0ehUGj4g1_5wv2h663NQmD8grlYoH1uK6RLo3cZq42YZwZDwqq2UJQRXg6VHP9dbwM"
+     },
+     {
+      "label": "Unitree Humanoid Robot Buying Guide (2026): Which Model Should ...",
+      "citationPillId": 2,
+      "url": "https://www.theconstruct.ai/unitree-humanoid-robot-buying-guide-2026-which-model-should-you-choose/",
+      "domain": "theconstruct.ai",
+      "description": "This guide breaks down every current Unitree humanoid robot … education, demonstrations. AI development, reinforcement learning",
+      "position": 5,
+      "redirectLink": "https://www.google.com/goto?url=CAESmwEBxCJF19vgM9HdjsgVjX-htRAsxg3XDS4lSdH4VyFsc0xEUTVwDU41200QEfxBKNX_6d7xjDbiK047oJhn6-4zoKi7M6PJqsJsB_uyobtgfRVO_mapNctKfjKQ_lXfhzNyejgmJrlwkL-S65EmZmuXBZ0Pdr-xPPpCNRRzYCJf-Subobpi6YCPKKQT2it5X46Dt50KCLnn7zOj8w"
+     },
+     {
+      "label": "Unitree Robotics",
+      "citationPillId": 2,
+      "url": "https://shop.unitree.com/",
+      "domain": "shop.unitree.com",
+      "description": "Price from $4,900, fully customizable. Agile mobility 20-26-DOF. Lightweight structure, ≤123cm agile form, ultra-lightweight at ab...",
+      "position": 4,
+      "redirectLink": "https://www.google.com/goto?url=CAESUQHEIkXXUWG-Fo2Wx1osVCsmGMh3BOTHCPnUIzlzNswbAL6hW7UaT_SNdPzGaG5grf1Z8Q_Quk-Zng5BxyZge7hcZachLGflGkoxugomv16epg"
+     },
+     {
+      "label": "Humanoid Robots for Sale in 2026: Complete Buyers Guide",
+      "citationPillId": 2,
+      "url": "https://theresarobotforthat.com/blog/humanoid-robots-for-sale/",
+      "domain": "theresarobotforthat.com",
+      "description": "Where Can You Buy a Humanoid Robot Right Now? | Model | Where to buy | Status | | --- | --- | --- | | 1X NEO | 1X order page | P...",
+      "position": 3,
+      "redirectLink": "https://www.google.com/goto?url=CAESdgHEIkXX9HH9iV9VXc1MctJFqmjMckV4JHoshDAitqvNYh_3rykFeV_nQW2zDpX398hpnH53OZoBM5_wHCyX_Ifb7cwdvTP53Hb3D1lGjrIF5X3yfdVeSkvqYXgkwnvwQt83DHiiaWAKnVTEhbekdOnwccHlW3g"
+     },
+     {
+      "label": "Humanoid Robot Price Guide 2026: 30 Models Compared",
+      "citationPillId": 3,
+      "url": "https://antonrobots.com/humanoid-robot-prices-2026/",
+      "domain": "antonrobots.com",
+      "description": "Direct sales and configuration-based quotation. H2 Plus Published store price: $100,000. delivery and final configuration require ...",
+      "position": 7,
+      "redirectLink": "https://www.google.com/goto?url=CAESawHEIkXXnhUBd1vVn8p-SZ_9kUMIJLAfv2uJGkc8e6s92ZAteQU2i598OkWfD_Ohtnundax45LQScZfNwSwQTeXv6env-ePCW6P_Wu3pbdXyhMxAWP5gymYahyN3deWmdWllOuCF-52DLpGM"
+     },
+     {
+      "label": "Unitree Robotics",
+      "citationPillId": 3,
+      "url": "https://shop.unitree.com/",
+      "domain": "shop.unitree.com",
+      "description": "Price from $4,900, fully customizable. Agile mobility 20-26-DOF. Lightweight structure, ≤123cm agile form, ultra-lightweight at ab...",
+      "position": 4,
+      "redirectLink": "https://www.google.com/goto?url=CAESUQHEIkXXUWG-Fo2Wx1osVCsmGMh3BOTHCPnUIzlzNswbAL6hW7UaT_SNdPzGaG5grf1Z8Q_Quk-Zng5BxyZge7hcZachLGflGkoxugomv16epg"
+     },
+     {
+      "label": "Unitree Humanoid Robot Buying Guide (2026): Which Model Should ...",
+      "citationPillId": 3,
+      "url": "https://www.theconstruct.ai/unitree-humanoid-robot-buying-guide-2026-which-model-should-you-choose/",
+      "domain": "theconstruct.ai",
+      "description": "This guide breaks down every current Unitree humanoid robot … education, demonstrations. AI development, reinforcement learning",
+      "position": 5,
+      "redirectLink": "https://www.google.com/goto?url=CAESmwEBxCJF19vgM9HdjsgVjX-htRAsxg3XDS4lSdH4VyFsc0xEUTVwDU41200QEfxBKNX_6d7xjDbiK047oJhn6-4zoKi7M6PJqsJsB_uyobtgfRVO_mapNctKfjKQ_lXfhzNyejgmJrlwkL-S65EmZmuXBZ0Pdr-xPPpCNRRzYCJf-Subobpi6YCPKKQT2it5X46Dt50KCLnn7zOj8w"
+     },
+     {
+      "label": "Humanoid Robots for Sale in 2026: Complete Buyers Guide",
+      "citationPillId": 3,
+      "url": "https://theresarobotforthat.com/blog/humanoid-robots-for-sale/",
+      "domain": "theresarobotforthat.com",
+      "description": "Where Can You Buy a Humanoid Robot Right Now? | Model | Where to buy | Status | | --- | --- | --- | | 1X NEO | 1X order page | P...",
+      "position": 3,
+      "redirectLink": "https://www.google.com/goto?url=CAESdgHEIkXX9HH9iV9VXc1MctJFqmjMckV4JHoshDAitqvNYh_3rykFeV_nQW2zDpX398hpnH53OZoBM5_wHCyX_Ifb7cwdvTP53Hb3D1lGjrIF5X3yfdVeSkvqYXgkwnvwQt83DHiiaWAKnVTEhbekdOnwccHlW3g"
+     },
+     {
+      "label": "Professional Humanoid Robots - RobotShop",
+      "citationPillId": 4,
+      "url": "https://www.robotshop.com/collections/professional-humanoid-robots",
+      "domain": "robotshop.com",
+      "description": "Professional Humanoid Robots (RobotShop): Systems with mobility, perception, and interaction capabilities for research and develop...",
+      "position": 1,
+      "redirectLink": "https://www.google.com/goto?url=CAESegHEIkXXU7m5lHCM7wsaBrT7AqQAXxr8h_pjuYRG-RbGkhn2ujZN5CukyqodyUui7C6d8VoVBI1Ta2IPwQuSFrLsBZ00YcXXo-GwJS4RoVQ4gA7KxDgM1QI4YBKrKJ1x0WZ7RmjVMuwSLGifWVrPTs7laLuqhOFZKMZx"
+     },
+     {
+      "label": "All Humanoid Robots - Research, Commercial & Industrial ...",
+      "citationPillId": 4,
+      "url": "https://www.humanoid-robots.io/robots",
+      "domain": "humanoid-robots.io",
+      "description": "NEURA Robotics 4NE-1 Gen 3.5 A cognitive humanoid robot with high-torque actuators and advanced sensory intelligence, built for co...",
+      "position": 2,
+      "redirectLink": "https://www.google.com/goto?url=CAESXQHEIkXXueiWqHeksaAaMTJREXwFzKFus0AZnNwLGj6ZfAWBBAjZblio1s6RZTi5sgiIPGA0t1O1hk9-sorcdTRtbrVHmIDs96elcTyYZXTpBLCdfzR4Y_8hJ7pciA"
+     },
+     {
+      "label": "38 Best Humanoid Robots in 2026 (Evidence-Ranked) | RoboZaps Blog",
+      "citationPillId": 5,
+      "url": "https://blog.robozaps.com/b/best-humanoid-robots",
+      "domain": "blog.robozaps.com",
+      "description": "roughly 13,000 humanoids shipped in 2025 dedicated factories are running in the US and China, we rank 38 humanoid robots that are ...",
+      "position": 8,
+      "redirectLink": "https://www.google.com/goto?url=CAESaAHEIkXXgrBHY5m1IH0KuhuWVj-6-e09X-Uweb87HokP497Vsk5oYY0auEL2tF8-KPLUMVc3QV77bo2tG-k7C4pgyVx02UrBiH8TYgxZLf40pYAi6E6nb4iKxLmWrx-rZx0_rjlkGlMV"
+     },
+     {
+      "label": "Humanoid Robots in 2026: What Is Actually Available, Piloting, or ...",
+      "citationPillId": 5,
+      "url": "https://physicalaiguide.com/guides/humanoid-robots-2026-availability/",
+      "domain": "physicalaiguide.com",
+      "description": "Which humanoid robots are commercially available in 2026? Agility sells Digit through commercial agreements and robotics-as-a-serv...",
+      "position": 9,
+      "redirectLink": "https://www.google.com/goto?url=CAESfQHEIkXXQgAOGSFklf-nWQALtsUKkfuGLXT1iP-u_Q2bnQjQ46WTRfQNJUEBkPbwZDNKj94Wxa3sPt_PmPaUCLC2vBaTEL5EAEXwOdoPc65eBseu2Bf3QWd-6YC6gXDm6OE04wo0_zxtFcWQkvj0IobeMQcWTLWJziFwOZ4z"
+     },
+     {
+      "label": "10 Great Humanoid Robots to Watch in 2026",
+      "citationPillId": 6,
+      "url": "https://www.therobotgroup.co.uk/post/10-great-humanoid-robots",
+      "domain": "therobotgroup.co.uk",
+      "description": "**Agility Robotics Digit** This humanoid is designed for warehouse tasks like tote handling and material movement.",
+      "position": 10,
+      "redirectLink": "https://www.google.com/goto?url=CAESdQHEIkXXz-nKsDml4DseUWLpSa67C2HWYAqPSczcEkrAKbA8EMhF7V7To0WgEHbvVbxZ23kqNoN4b5AM_6m0wHxYo2ql9R_QM2qYHVLsS-B-ptc-n6oPjP1WN5JE6g4ZUwCiWgOb8NqcqzTn0MkZQq3RXa6NCA"
+     },
+     {
+      "label": "38 Best Humanoid Robots in 2026 (Evidence-Ranked) | RoboZaps Blog",
+      "citationPillId": 6,
+      "url": "https://blog.robozaps.com/b/best-humanoid-robots",
+      "domain": "blog.robozaps.com",
+      "description": "roughly 13,000 humanoids shipped in 2025 dedicated factories are running in the US and China, we rank 38 humanoid robots that are ...",
+      "position": 8,
+      "redirectLink": "https://www.google.com/goto?url=CAESaAHEIkXXgrBHY5m1IH0KuhuWVj-6-e09X-Uweb87HokP497Vsk5oYY0auEL2tF8-KPLUMVc3QV77bo2tG-k7C4pgyVx02UrBiH8TYgxZLf40pYAi6E6nb4iKxLmWrx-rZx0_rjlkGlMV"
+     },
+     {
+      "label": "Humanoid Robots in 2026: What Is Actually Available, Piloting, or ...",
+      "citationPillId": 6,
+      "url": "https://physicalaiguide.com/guides/humanoid-robots-2026-availability/",
+      "domain": "physicalaiguide.com",
+      "description": "Which humanoid robots are commercially available in 2026? Agility sells Digit through commercial agreements and robotics-as-a-serv...",
+      "position": 9,
+      "redirectLink": "https://www.google.com/goto?url=CAESfQHEIkXXQgAOGSFklf-nWQALtsUKkfuGLXT1iP-u_Q2bnQjQ46WTRfQNJUEBkPbwZDNKj94Wxa3sPt_PmPaUCLC2vBaTEL5EAEXwOdoPc65eBseu2Bf3QWd-6YC6gXDm6OE04wo0_zxtFcWQkvj0IobeMQcWTLWJziFwOZ4z"
+     },
+     {
+      "label": "Humanoid Robots for Sale in 2026: Complete Buyers Guide",
+      "citationPillId": 6,
+      "url": "https://theresarobotforthat.com/blog/humanoid-robots-for-sale/",
+      "domain": "theresarobotforthat.com",
+      "description": "Where Can You Buy a Humanoid Robot Right Now? | Model | Where to buy | Status | | --- | --- | --- | | 1X NEO | 1X order page | P...",
+      "position": 3,
+      "redirectLink": "https://www.google.com/goto?url=CAESdgHEIkXX9HH9iV9VXc1MctJFqmjMckV4JHoshDAitqvNYh_3rykFeV_nQW2zDpX398hpnH53OZoBM5_wHCyX_Ifb7cwdvTP53Hb3D1lGjrIF5X3yfdVeSkvqYXgkwnvwQt83DHiiaWAKnVTEhbekdOnwccHlW3g"
+     },
+     {
+      "label": "Buy Humanoids for Sale, Price & Models - Robots Europa",
+      "citationPillId": 7,
+      "url": "https://www.robotseuropa.com/Humanoid-Robots.htm",
+      "domain": "robotseuropa.com",
+      "description": "Humanoid robots have crossed from demonstration to deployment, with more than 13,000 units shipped worldwide in 2025, mass product...",
+      "position": 11,
+      "redirectLink": "https://www.google.com/goto?url=CAESaAHEIkXXl1fm2TZUeLucO3TPIr4oYqiTjcISFyVNTVoKwV4xWMdwBsDMTeDXBOLvr88N7ulB8-My2cFEPev67E-Xv1qHY-8kRS9QHwI2aOuZNb0MVAHTE_0Xgn3T1jKxdLyruzzIkZrQ"
+     },
+     {
+      "label": "38 Best Humanoid Robots in 2026 (Evidence-Ranked) | RoboZaps Blog",
+      "citationPillId": 7,
+      "url": "https://blog.robozaps.com/b/best-humanoid-robots",
+      "domain": "blog.robozaps.com",
+      "description": "roughly 13,000 humanoids shipped in 2025 dedicated factories are running in the US and China, we rank 38 humanoid robots that are ...",
+      "position": 8,
+      "redirectLink": "https://www.google.com/goto?url=CAESaAHEIkXXgrBHY5m1IH0KuhuWVj-6-e09X-Uweb87HokP497Vsk5oYY0auEL2tF8-KPLUMVc3QV77bo2tG-k7C4pgyVx02UrBiH8TYgxZLf40pYAi6E6nb4iKxLmWrx-rZx0_rjlkGlMV"
+     },
+     {
+      "label": "Humanoid Robots for Sale in 2026: Complete Buyers Guide",
+      "citationPillId": 7,
+      "url": "https://theresarobotforthat.com/blog/humanoid-robots-for-sale/",
+      "domain": "theresarobotforthat.com",
+      "description": "Where Can You Buy a Humanoid Robot Right Now? | Model | Where to buy | Status | | --- | --- | --- | | 1X NEO | 1X order page | P...",
+      "position": 3,
+      "redirectLink": "https://www.google.com/goto?url=CAESdgHEIkXX9HH9iV9VXc1MctJFqmjMckV4JHoshDAitqvNYh_3rykFeV_nQW2zDpX398hpnH53OZoBM5_wHCyX_Ifb7cwdvTP53Hb3D1lGjrIF5X3yfdVeSkvqYXgkwnvwQt83DHiiaWAKnVTEhbekdOnwccHlW3g"
+     },
+     {
+      "label": "All Humanoid Robots - Research, Commercial & Industrial ...",
+      "citationPillId": 8,
+      "url": "https://www.humanoid-robots.io/robots",
+      "domain": "humanoid-robots.io",
+      "description": "NEURA Robotics 4NE-1 Gen 3.5 A cognitive humanoid robot with high-torque actuators and advanced sensory intelligence, built for co...",
+      "position": 2,
+      "redirectLink": "https://www.google.com/goto?url=CAESXQHEIkXXueiWqHeksaAaMTJREXwFzKFus0AZnNwLGj6ZfAWBBAjZblio1s6RZTi5sgiIPGA0t1O1hk9-sorcdTRtbrVHmIDs96elcTyYZXTpBLCdfzR4Y_8hJ7pciA"
+     },
+     {
+      "label": "Humanoid Robot Price Guide 2026: 30 Models Compared",
+      "citationPillId": 8,
+      "url": "https://antonrobots.com/humanoid-robot-prices-2026/",
+      "domain": "antonrobots.com",
+      "description": "Direct sales and configuration-based quotation. H2 Plus Published store price: $100,000. delivery and final configuration require ...",
+      "position": 7,
+      "redirectLink": "https://www.google.com/goto?url=CAESawHEIkXXnhUBd1vVn8p-SZ_9kUMIJLAfv2uJGkc8e6s92ZAteQU2i598OkWfD_Ohtnundax45LQScZfNwSwQTeXv6env-ePCW6P_Wu3pbdXyhMxAWP5gymYahyN3deWmdWllOuCF-52DLpGM"
+     },
+     {
+      "label": "5 INSANE Humanoid Robots You Can Actually Buy in 2026",
+      "citationPillId": 9,
+      "url": "https://www.youtube.com/watch?v=wetRWg4xWA4",
+      "domain": "youtube.com",
+      "description": "The Atlas robot by Boston Dynamics is designed for industrial applications and heavy-duty work in factories. sorting parts alongsi...",
+      "position": 12,
+      "redirectLink": "https://www.google.com/goto?url=CAESYwHEIkXXcFOXcPDkGkyNqvgnPWEnz4oEQ4c89Sh4edPm3hGONGg1KWBzbqJ-o3u3wOPiYgq3rjQhFdFprSmtpErLEBtK56hwEEHB4v859n_Wx8ELz-agDS_-86EtshG2J6IkrA"
+     },
+     {
+      "label": "38 Best Humanoid Robots in 2026 (Evidence-Ranked) | RoboZaps Blog",
+      "citationPillId": 9,
+      "url": "https://blog.robozaps.com/b/best-humanoid-robots",
+      "domain": "blog.robozaps.com",
+      "description": "roughly 13,000 humanoids shipped in 2025 dedicated factories are running in the US and China, we rank 38 humanoid robots that are ...",
+      "position": 8,
+      "redirectLink": "https://www.google.com/goto?url=CAESaAHEIkXXgrBHY5m1IH0KuhuWVj-6-e09X-Uweb87HokP497Vsk5oYY0auEL2tF8-KPLUMVc3QV77bo2tG-k7C4pgyVx02UrBiH8TYgxZLf40pYAi6E6nb4iKxLmWrx-rZx0_rjlkGlMV"
+     },
+     {
+      "label": "Humanoid Robots for Sale in 2026: Complete Buyers Guide",
+      "citationPillId": 9,
+      "url": "https://theresarobotforthat.com/blog/humanoid-robots-for-sale/",
+      "domain": "theresarobotforthat.com",
+      "description": "Where Can You Buy a Humanoid Robot Right Now? | Model | Where to buy | Status | | --- | --- | --- | | 1X NEO | 1X order page | P...",
+      "position": 3,
+      "redirectLink": "https://www.google.com/goto?url=CAESdgHEIkXX9HH9iV9VXc1MctJFqmjMckV4JHoshDAitqvNYh_3rykFeV_nQW2zDpX398hpnH53OZoBM5_wHCyX_Ifb7cwdvTP53Hb3D1lGjrIF5X3yfdVeSkvqYXgkwnvwQt83DHiiaWAKnVTEhbekdOnwccHlW3g"
+     },
+     {
+      "label": "38 Best Humanoid Robots in 2026 (Evidence-Ranked) | RoboZaps Blog",
+      "citationPillId": 10,
+      "url": "https://blog.robozaps.com/b/best-humanoid-robots",
+      "domain": "blog.robozaps.com",
+      "description": "roughly 13,000 humanoids shipped in 2025 dedicated factories are running in the US and China, we rank 38 humanoid robots that are ...",
+      "position": 8,
+      "redirectLink": "https://www.google.com/goto?url=CAESaAHEIkXXgrBHY5m1IH0KuhuWVj-6-e09X-Uweb87HokP497Vsk5oYY0auEL2tF8-KPLUMVc3QV77bo2tG-k7C4pgyVx02UrBiH8TYgxZLf40pYAi6E6nb4iKxLmWrx-rZx0_rjlkGlMV"
+     },
+     {
+      "label": "Buy Humanoids for Sale, Price & Models - Robots Europa",
+      "citationPillId": 10,
+      "url": "https://www.robotseuropa.com/Humanoid-Robots.htm",
+      "domain": "robotseuropa.com",
+      "description": "Humanoid robots have crossed from demonstration to deployment, with more than 13,000 units shipped worldwide in 2025, mass product...",
+      "position": 11,
+      "redirectLink": "https://www.google.com/goto?url=CAESaAHEIkXXl1fm2TZUeLucO3TPIr4oYqiTjcISFyVNTVoKwV4xWMdwBsDMTeDXBOLvr88N7ulB8-My2cFEPev67E-Xv1qHY-8kRS9QHwI2aOuZNb0MVAHTE_0Xgn3T1jKxdLyruzzIkZrQ"
+     },
+     {
+      "label": "Humanoid Robots in 2026: What Is Actually Available, Piloting, or ...",
+      "citationPillId": 10,
+      "url": "https://physicalaiguide.com/guides/humanoid-robots-2026-availability/",
+      "domain": "physicalaiguide.com",
+      "description": "Which humanoid robots are commercially available in 2026? Agility sells Digit through commercial agreements and robotics-as-a-serv...",
+      "position": 9,
+      "redirectLink": "https://www.google.com/goto?url=CAESfQHEIkXXQgAOGSFklf-nWQALtsUKkfuGLXT1iP-u_Q2bnQjQ46WTRfQNJUEBkPbwZDNKj94Wxa3sPt_PmPaUCLC2vBaTEL5EAEXwOdoPc65eBseu2Bf3QWd-6YC6gXDm6OE04wo0_zxtFcWQkvj0IobeMQcWTLWJziFwOZ4z"
+     },
+     {
+      "label": "Humanoid Robots for Sale in 2026: Complete Buyers Guide",
+      "citationPillId": 10,
+      "url": "https://theresarobotforthat.com/blog/humanoid-robots-for-sale/",
+      "domain": "theresarobotforthat.com",
+      "description": "Where Can You Buy a Humanoid Robot Right Now? | Model | Where to buy | Status | | --- | --- | --- | | 1X NEO | 1X order page | P...",
+      "position": 3,
+      "redirectLink": "https://www.google.com/goto?url=CAESdgHEIkXX9HH9iV9VXc1MctJFqmjMckV4JHoshDAitqvNYh_3rykFeV_nQW2zDpX398hpnH53OZoBM5_wHCyX_Ifb7cwdvTP53Hb3D1lGjrIF5X3yfdVeSkvqYXgkwnvwQt83DHiiaWAKnVTEhbekdOnwccHlW3g"
+     },
+     {
+      "label": "Humanoid Robots — Prices & Use Cases",
+      "citationPillId": 11,
+      "url": "https://www.robotlab.com/capabilities/humanoid-robots/",
+      "domain": "robotlab.com",
+      "description": "The humanoid robots you need to know. Price: $100K-$500K. Best fit: Customer interaction, events, entertainment, HRI research. Bes...",
+      "position": 13,
+      "redirectLink": "https://www.google.com/goto?url=CAESbgHEIkXXjtbpdJOZvokIomeILfXyRvcyaSHuiUOpJXykF2afTQXEtpcXWKdDsxgzUez9d2WdSMgTyRQTgpCoNdzsueSvBTsdLvkqw3Ef7uISBO_zDCaWVhrNKKLHZMw1aGR6hCQSc_1KArS2rWy7"
+     },
+     {
+      "label": "Humanoid Robots for Sale in 2026: Complete Buyers Guide",
+      "citationPillId": 11,
+      "url": "https://theresarobotforthat.com/blog/humanoid-robots-for-sale/",
+      "domain": "theresarobotforthat.com",
+      "description": "Where Can You Buy a Humanoid Robot Right Now? | Model | Where to buy | Status | | --- | --- | --- | | 1X NEO | 1X order page | P...",
+      "position": 3,
+      "redirectLink": "https://www.google.com/goto?url=CAESdgHEIkXX9HH9iV9VXc1MctJFqmjMckV4JHoshDAitqvNYh_3rykFeV_nQW2zDpX398hpnH53OZoBM5_wHCyX_Ifb7cwdvTP53Hb3D1lGjrIF5X3yfdVeSkvqYXgkwnvwQt83DHiiaWAKnVTEhbekdOnwccHlW3g"
+     },
+     {
+      "label": "Humanoid Robots 2026: Full Guide to Figure, Optimus, Atlas, Digit",
+      "citationPillId": 12,
+      "url": "https://www.insidedeeptech.com/humanoid-robots-2026-full-guide/",
+      "domain": "insidedeeptech.com",
+      "description": "Figure 03 launch, Figure Helix 2.5, Tesla … what Tesla still hasn't disclosed,",
+      "position": 14,
+      "redirectLink": "https://www.google.com/goto?url=CAESdwHEIkXXUo05Ak4Hw5oo4H18MfZbU7zpyPw-T7coLMcKfch7g4tbOlFrXxShI7Yny1tIEEF_0RRIkhjz5DOc8cPzBD-GmEfmeRfjPnbyNrGNEaNJpB_SyYrNq6gkkVSZZDFaJ_3q0BgOQZ6Ehz0EE1YcRzpljscu"
+     },
+     {
+      "label": "38 Best Humanoid Robots in 2026 (Evidence-Ranked) | RoboZaps Blog",
+      "citationPillId": 12,
+      "url": "https://blog.robozaps.com/b/best-humanoid-robots",
+      "domain": "blog.robozaps.com",
+      "description": "roughly 13,000 humanoids shipped in 2025 dedicated factories are running in the US and China, we rank 38 humanoid robots that are ...",
+      "position": 8,
+      "redirectLink": "https://www.google.com/goto?url=CAESaAHEIkXXgrBHY5m1IH0KuhuWVj-6-e09X-Uweb87HokP497Vsk5oYY0auEL2tF8-KPLUMVc3QV77bo2tG-k7C4pgyVx02UrBiH8TYgxZLf40pYAi6E6nb4iKxLmWrx-rZx0_rjlkGlMV"
+     },
+     {
+      "label": "Humanoid Robots — Prices & Use Cases",
+      "citationPillId": 12,
+      "url": "https://www.robotlab.com/capabilities/humanoid-robots/",
+      "domain": "robotlab.com",
+      "description": "The humanoid robots you need to know. Price: $100K-$500K. Best fit: Customer interaction, events, entertainment, HRI research. Bes...",
+      "position": 13,
+      "redirectLink": "https://www.google.com/goto?url=CAESbgHEIkXXjtbpdJOZvokIomeILfXyRvcyaSHuiUOpJXykF2afTQXEtpcXWKdDsxgzUez9d2WdSMgTyRQTgpCoNdzsueSvBTsdLvkqw3Ef7uISBO_zDCaWVhrNKKLHZMw1aGR6hCQSc_1KArS2rWy7"
+     },
+     {
+      "label": "All Humanoid Robots - Research, Commercial & Industrial ...",
+      "citationPillId": 12,
+      "url": "https://www.humanoid-robots.io/robots",
+      "domain": "humanoid-robots.io",
+      "description": "NEURA Robotics 4NE-1 Gen 3.5 A cognitive humanoid robot with high-torque actuators and advanced sensory intelligence, built for co...",
+      "position": 2,
+      "redirectLink": "https://www.google.com/goto?url=CAESXQHEIkXXueiWqHeksaAaMTJREXwFzKFus0AZnNwLGj6ZfAWBBAjZblio1s6RZTi5sgiIPGA0t1O1hk9-sorcdTRtbrVHmIDs96elcTyYZXTpBLCdfzR4Y_8hJ7pciA"
+     },
+     {
+      "label": "Humanoid Robots for Sale in 2026: Complete Buyers Guide",
+      "citationPillId": 12,
+      "url": "https://theresarobotforthat.com/blog/humanoid-robots-for-sale/",
+      "domain": "theresarobotforthat.com",
+      "description": "Where Can You Buy a Humanoid Robot Right Now? | Model | Where to buy | Status | | --- | --- | --- | | 1X NEO | 1X order page | P...",
+      "position": 3,
+      "redirectLink": "https://www.google.com/goto?url=CAESdgHEIkXX9HH9iV9VXc1MctJFqmjMckV4JHoshDAitqvNYh_3rykFeV_nQW2zDpX398hpnH53OZoBM5_wHCyX_Ifb7cwdvTP53Hb3D1lGjrIF5X3yfdVeSkvqYXgkwnvwQt83DHiiaWAKnVTEhbekdOnwccHlW3g"
+     }
+    ],
+    "markdown": "**Over a dozen humanoid robots are commercially available today**, ranging from open-order research and educational platforms starting under $5,000 to enterprise-only industrial systems deployed via custom leases.\n\nBecause the market is split between models anyone can order online and heavy-duty machines restricted to corporate pilots, availability depends heavily on your budget and use case.\n\nDirect-Order Research & Education Models\n\nThese platforms are actively shipping with published retail pricing and open online ordering through manufacturers or distributors like \n\n[RobotShop](https://eu.robotshop.com/collections/unitree-robotics-robots)\n\nand \n\n[Robots Europa](https://www.robotseuropa.com/Humanoid-Robots.htm)\n\n.\n\n  * **Unitree R1**\n    * **Primary Use.** Entry-level education, AI development, and demonstrations.\n    * **Key Specs.** Stands 123 cm tall, weighs roughly 29 kg, and features 20 to 26 degrees of freedom.\n    * **Availability.** Open for direct online purchase starting around $4,900 (approx. €4,200). [Unitree Robotics](https://shop.unitree.com/)[Unitree Humanoid Robot Buying Guide (2026): Which Model Should](https://www.theconstruct.ai/unitree-humanoid-robot-buying-guide-2026-which-model-should-you-choose/)[The humanoid revolution: 10 robots to watch in 2026](https://bemags.com/techmag-features/the-humanoid-revolution)\n\n  * **Unitree G1**\n    * **Primary Use.** Robotics research, reinforcement learning, and agile mobility demonstrations.\n    * **Key Specs.** Features 23 to 43 joints with force-controlled dexterous hands.\n    * **Availability.** Shipping directly via the \n\n[Unitree Robotics](https://shop.unitree.com/)\n\nonline store starting around $13,500. [Unitree Humanoid Robot Buying Guide (2026): Which Model Should](https://www.theconstruct.ai/unitree-humanoid-robot-buying-guide-2026-which-model-should-you-choose/)[Unitree Robotics](https://shop.unitree.com/)[Humanoid Robots for Sale in 2026: Complete Buyers Guide](https://theresarobotforthat.com/blog/humanoid-robots-for-sale/)\n\n  * **Unitree H2**\n    * **Primary Use.** Advanced embodied AI research and industrial testing.\n    * **Key Specs.** Full-size 180 cm frame with 31 degrees of freedom and high-torque actuators.\n    * **Availability.** Listed around $29,900 on \n\nUnitree's store\n\n, with high-spec Plus configurations available via direct confirmation. [Humanoid Robot Price Guide 2026: 30 Models Compared](https://antonrobots.com/humanoid-robot-prices-2026/)[Unitree Robotics](https://shop.unitree.com/)[Unitree Humanoid Robot Buying Guide (2026): Which Model Should](https://www.theconstruct.ai/unitree-humanoid-robot-buying-guide-2026-which-model-should-you-choose/)[Humanoid Robots for Sale in 2026: Complete Buyers Guide](https://theresarobotforthat.com/blog/humanoid-robots-for-sale/)\n\n  * **Booster K1**\n    * **Primary Use.** Classroom education, developer training, and robotics competitions.\n    * **Key Specs.** Compact 95 cm frame with 22 degrees of freedom.\n    * **Availability.** Commercially available through global robotics distributors. [Professional Humanoid Robots - RobotShop](https://www.robotshop.com/collections/professional-humanoid-robots)[All Humanoid Robots - Research, Commercial & Industrial](https://www.humanoid-robots.io/robots)\n\nEnterprise & Industrial Humanoids (Quote / Lease Only)\n\nIndustrial humanoids are actively working in automotive plants and logistics warehouses, though manufacturers sell them exclusively through direct B2B contracts or Robotics-as-a-Service (RaaS) agreements. [38 Best Humanoid Robots in 2026 (Evidence-Ranked) | RoboZaps Blog](https://blog.robozaps.com/b/best-humanoid-robots)[Humanoid Robots in 2026: What Is Actually Available, Piloting, or](https://physicalaiguide.com/guides/humanoid-robots-2026-availability/)\n\n  * **Agility Robotics Digit**\n    * **Primary Use.** Warehouse logistics, tote handling, and material movement.\n    * **Key Specs.** 175 cm tall, weighs roughly 65 kg, and is built specifically for commercial supply-chain workflows.\n    * **Availability.** Commercially deployed via enterprise agreements and monthly RaaS leases (around $8,500/month). [10 Great Humanoid Robots to Watch in 2026](https://www.therobotgroup.co.uk/post/10-great-humanoid-robots)[38 Best Humanoid Robots in 2026 (Evidence-Ranked) | RoboZaps Blog](https://blog.robozaps.com/b/best-humanoid-robots)[Humanoid Robots in 2026: What Is Actually Available, Piloting, or](https://physicalaiguide.com/guides/humanoid-robots-2026-availability/)[Humanoid Robots for Sale in 2026: Complete Buyers Guide](https://theresarobotforthat.com/blog/humanoid-robots-for-sale/)\n\n  * **UBTECH Walker S2**\n    * **Primary Use.** Continuous 24/7 automotive and aviation factory shifts.\n    * **Key Specs.** 176 cm tall and features autonomous three-minute battery swapping for uninterrupted uptime.\n    * **Availability.** In mass production and sold via direct enterprise sales quotes. [Buy Humanoids for Sale, Price & Models - Robots Europa](https://www.robotseuropa.com/Humanoid-Robots.htm)[38 Best Humanoid Robots in 2026 (Evidence-Ranked) | RoboZaps Blog](https://blog.robozaps.com/b/best-humanoid-robots)[Humanoid Robots for Sale in 2026: Complete Buyers Guide](https://theresarobotforthat.com/blog/humanoid-robots-for-sale/)\n\n  * **NEURA Robotics 4NE-1**\n    * **Primary Use.** Cognitive industrial tasks and safe human-robot collaboration.\n    * **Key Specs.** German-engineered platform equipped with high-torque actuators and multi-sensory perception.\n    * **Availability.** Available for commercial order via direct quote (starting around €98,000 for single units). [All Humanoid Robots - Research, Commercial & Industrial](https://www.humanoid-robots.io/robots)[Humanoid Robot Price Guide 2026: 30 Models Compared](https://antonrobots.com/humanoid-robot-prices-2026/)\n\n  * **Boston Dynamics Electric Atlas**\n    * **Primary Use.** Heavy-duty automotive manufacturing and parts sorting.\n    * **Key Specs.** 190 cm tall, 90 kg, with 360-degree rotating electric joints and up to 50 kg peak lift capacity.\n    * **Availability.** In commercial production for select enterprise partners (roughly $150,000 to $420,000, with near-term allocations booked out). [5 INSANE Humanoid Robots You Can Actually Buy in 2026](https://www.youtube.com/watch?v=wetRWg4xWA4)[38 Best Humanoid Robots in 2026 (Evidence-Ranked) | RoboZaps Blog](https://blog.robozaps.com/b/best-humanoid-robots)[Humanoid Robots for Sale in 2026: Complete Buyers Guide](https://theresarobotforthat.com/blog/humanoid-robots-for-sale/)\n\n  * **AgiBot A2 & G2**\n    * **Primary Use.** Industrial assembly lines, commercial service, and retail.\n    * **Key Specs.** High-volume commercial lineup with over 15,000 cumulative units produced across models.\n    * **Availability.** Deployed commercially with enterprise pricing starting around $44,500 for Lite variants. [38 Best Humanoid Robots in 2026 (Evidence-Ranked) | RoboZaps Blog](https://blog.robozaps.com/b/best-humanoid-robots)[Buy Humanoids for Sale, Price & Models - Robots Europa](https://www.robotseuropa.com/Humanoid-Robots.htm)[Humanoid Robots in 2026: What Is Actually Available, Piloting, or](https://physicalaiguide.com/guides/humanoid-robots-2026-availability/)[Humanoid Robots for Sale in 2026: Complete Buyers Guide](https://theresarobotforthat.com/blog/humanoid-robots-for-sale/)\n\nSocial, Hospitality & Early Home Models\n\nA third category targets customer-facing venues, entertainment, and early domestic adopters. [Humanoid Robots — Prices & Use Cases](https://www.robotlab.com/capabilities/humanoid-robots/)[Humanoid Robots for Sale in 2026: Complete Buyers Guide](https://theresarobotforthat.com/blog/humanoid-robots-for-sale/)\n\n  * **Engineered Arts Ameca.** A stationary, ultra-expressive social humanoid priced between $100,000 and $500,000 for museums, events, and customer interaction.\n\n  * **1X NEO.** A soft-bodied domestic humanoid designed for household chores, open for pre-order around $20,000 with initial deliveries rolling out.\n\n  * **Notable models still restricted to pilots.** High-profile robots like **Figure 03** (partner-only deployments), **Apptronik Apollo** (enterprise pilots), and **Tesla Optimus** (internal factory training) are not yet available for general commercial purchase. [Humanoid Robots 2026: Full Guide to Figure, Optimus, Atlas, Digit](https://www.insidedeeptech.com/humanoid-robots-2026-full-guide/)[38 Best Humanoid Robots in 2026 (Evidence-Ranked) | RoboZaps Blog](https://blog.robozaps.com/b/best-humanoid-robots)[Humanoid Robots — Prices & Use Cases](https://www.robotlab.com/capabilities/humanoid-robots/)[All Humanoid Robots - Research, Commercial & Industrial](https://www.humanoid-robots.io/robots)[Humanoid Robots for Sale in 2026: Complete Buyers Guide](https://theresarobotforthat.com/blog/humanoid-robots-for-sale/)\n\nIf you share your **intended use case** (academic research, factory automation, or public events) and **approximate budget**, I can narrow down the best-fitting models and regional distributors."
+   }
+  },
+  "_treg": {
+   "http_status": 200,
+   "call_id": "01a26e42afd57996ae6580f943d7ffb1",
+   "charged_micro": 2400,
+   "hint": "review"
+  }
+ }
+}

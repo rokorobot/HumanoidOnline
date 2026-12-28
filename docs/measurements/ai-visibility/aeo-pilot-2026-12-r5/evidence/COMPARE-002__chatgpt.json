@@ -1,0 +1,412 @@
+{
+ "observed_at": "2026-12-28T07:17:27+00:00",
+ "endpoint": "cloro.ai-search.chatgpt.scrape",
+ "request": {
+  "prompt": "Unitree G1 vs Booster K1.",
+  "country": "DE",
+  "include": {
+   "markdown": true
+  }
+ },
+ "exit_code": 0,
+ "stdout": null,
+ "stderr": null,
+ "response": {
+  "result": {
+   "success": true,
+   "result": {
+    "model": null,
+    "text": "Unitree G1 vs Booster K1\n\nHumanoid robot comparison · December 2026\n\nUnitree G1\n\nMore capable overall\n\n132 cm · 35 kg\n\nBooster K1\n\nBest compact platform\n\n95 cm · 19.5 kg\n\nThe short answer: The Unitree G1 is the more advanced humanoid platform, particularly for manipulation, research and sophisticated whole-body movement. The Booster K1 is smaller, lighter and particularly attractive for robotics education, programming, robot football and locomotion research.\n\n1. Technical specifications\n\nSpecification\n\nUnitree G1\n\nBooster K1\n\nHeight\n\n132 cm\n\n95 cm\n\nWeight\n\n35 kg\n\n19.5 kg\n\nDegrees of freedom\n\n23\n\n22\n\nLeg DOF\n\n6 each\n\n6 each\n\nArm DOF\n\n5 each\n\n4 each\n\nHead DOF\n\n0*\n\n2\n\nHands\n\nOptional on EDU\n\nNo\n\nDepth camera\n\nYes\n\nYes\n\n3D LiDAR\n\nYes\n\nNot listed\n\nWi-Fi 6\n\nYes\n\nYes\n\nROS 2 ecosystem\n\nYes\n\nYes\n\nBattery runtime\n\nUp to ~2 hours\n\n~20–70 min\n\n*G1 configurations differ; EDU versions can add joints and other capabilities.\n\nSources:\n\n2. Movement and physical capabilities\n\nUnitree G1\n\nMore sophisticated full-body movement.\n\nStronger potential for dynamic manipulation.\n\nFive-DOF arms, with optional wrists and dexterous hands on selected EDU configurations.\n\nBetter suited to advanced manipulation experiments.\n\nBooster K1\n\nDesigned around bipedal locomotion and robot football.\n\nSupports forward, backward and lateral walking.\n\nLightweight construction makes transportation easier.\n\nFour-DOF arms without wrists or hands.\n\nImportant distinction: The G1 has a much better foundation for robotic manipulation. The K1 is primarily a locomotion and education platform, not a robot designed to pick up and manipulate everyday objects.\n\n3. Computing and programming\n\nFeature\n\nUnitree G1\n\nBooster K1\n\nDevelopment\n\nMainly EDU\n\nAll editions\n\nProgramming\n\nC++ / SDK / ROS 2\n\nPython / C++ / ROS 2\n\nReinforcement learning\n\nYes\n\nYes\n\nSimulation\n\nMuJoCo, Isaac Lab\n\nIsaac Lab\n\nAI computing\n\nConfiguration-dependent\n\n48–200 TOPS\n\nDeveloper ecosystem\n\nLarger\n\nMore focused\n\nThe distinction is important:\n\nUnitree G1: The standard version is not equivalent to the programmable EDU version. Check the exact EDU configuration before buying.\n\nBooster K1: Programming is supported across its Geek, Education and Professional editions.\n\nFor someone developing their own walking algorithms, reinforcement-learning policies or robot-control software, the K1 is an interesting proposition because you don't necessarily need its most expensive edition to get development access.\n\n4. Indicative European prices\n\nThese are retailer listings, not guaranteed manufacturer prices. Different configurations explain some of the variation.\n\nBooster K1 Basic EDU\n\n€16,128.00\n\nFunduino + others\n\n- Education/development configuration.\n\nUnitree G1 Basic\n\n€23,661.99\n\nAiO + others\n\n- Basic configuration, not equivalent to a fully equipped G1 EDU.\n\nFor context, other European listings include K1 Geek configurations around €10,900 and G1 EDU configurations above €40,000. Always compare the included computing module, hands, warranty, software access and VAT treatment.\n\n5. Which one should you buy?\n\nApplication\n\nBetter choice\n\nAI and robotics research\n\nUnitree G1 EDU\n\nReinforcement learning\n\nBoth\n\nRobot football\n\nBooster K1\n\nHumanoid walking research\n\nBoth\n\nObject manipulation\n\nUnitree G1 EDU\n\nRobotics education\n\nBooster K1\n\nROS 2 development\n\nBoth\n\nAdvanced teleoperation\n\nUnitree G1 EDU\n\nPortability\n\nBooster K1\n\nDexterous hands\n\nUnitree G1 EDU\n\nMy verdict\n\nUnitree G1 EDU\n\nMy overall winner\n\nChoose it if you want to explore:\n\nVision-language-action models (VLA).\n\nManipulation and grasping.\n\nHuman-to-robot imitation learning.\n\nWhole-body control.\n\nAdvanced humanoid AI research.\n\nBooster K1\n\nChoose it if you want:\n\nAn affordable development platform.\n\nWalking and balance experiments.\n\nReinforcement learning.\n\nRobot football and competitions.\n\nA smaller robot that is easier to transport.\n\nOne important consideration: Don't compare a basic Unitree G1 against a fully configured Booster K1 EDU, or vice versa. The EDU configuration makes a substantial difference to what you can actually develop.\n\nOne question that would change my recommendation\n\nWhat is your primary objective?\n\nI can then narrow it down to the actual robot configuration worth buying, rather than simply recommending the more impressive-looking humanoid.",
+    "sources": [
+     {
+      "position": 1,
+      "label": "G1  \nUser Manual V1.1\n\n<visual_element id=\"e1\">\nCo",
+      "url": "https://reliablerobotics.ai/wp-content/uploads/2025/03/G1-User-Manual_compressed.pdf#page=1",
+      "footnote": false
+     },
+     {
+      "position": 2,
+      "label": "# Booster K1",
+      "url": "https://static.generation-robots.com/media/datasheet-booster-k1.pdf#page=2",
+      "footnote": false
+     },
+     {
+      "position": 3,
+      "label": "Booster K1 Instruction Manual",
+      "url": "https://docs.bipedal.de/projects/k1/doc/Booster_K1_Docs.pdf#page=4",
+      "footnote": false
+     },
+     {
+      "position": 4,
+      "label": "Unitree G1 vs Booster Robotics K1",
+      "url": "https://whatro.bot/compare/unitree-g1-vs-booster-robotics-k1/",
+      "footnote": false
+     },
+     {
+      "position": 5,
+      "label": "Booster K1 Teleoperation & Data Collection",
+      "url": "https://www.robopilots.ai/robots/humanoids/booster-k1",
+      "footnote": false
+     },
+     {
+      "position": 6,
+      "label": "Booster K1 vs T2 vs Unitree G1: price in India, specs",
+      "url": "https://dexorarobotics.com/blog/booster-k1-vs-t2-vs-unitree-g1",
+      "footnote": false
+     },
+     {
+      "position": 7,
+      "label": "Unitree G1 EDU vs. Booster K1",
+      "url": "https://www.robot24.com/unitree-g1-edu-vs-booster-k1",
+      "footnote": false
+     },
+     {
+      "position": 8,
+      "label": "Unitree G1 vs Booster K1 vs Unitree R1 compared",
+      "url": "https://everyboti.com/news/unitree-g1-vs-booster-k1-vs-unitree-r1",
+      "footnote": false
+     }
+    ],
+    "entities": [
+     {
+      "type": "product",
+      "name": "Unitree G1"
+     },
+     {
+      "type": "product",
+      "name": "Booster K1"
+     },
+     {
+      "type": "product",
+      "name": "Booster K1 Basic EDU"
+     },
+     {
+      "type": "product",
+      "name": "Unitree G1 Basic"
+     }
+    ],
+    "map": [],
+    "followUpForm": {
+     "questions": [
+      {
+       "label": "1. What do you want the robot to do?",
+       "type": "radio",
+       "options": [
+        {
+         "label": "Developing humanoid AI / VLA",
+         "value": "Developing humanoid AI / VLA",
+         "selected": true
+        },
+        {
+         "label": "Walking, balance and reinforcement learning",
+         "value": "Walking, balance and reinforcement learning",
+         "selected": false
+        },
+        {
+         "label": "Manipulation, grasping and picking objects",
+         "value": "Manipulation, grasping and picking objects",
+         "selected": false
+        },
+        {
+         "label": "General-purpose humanoid research",
+         "value": "General-purpose humanoid research",
+         "selected": false
+        },
+        {
+         "label": "Education, demonstrations and entertainment",
+         "value": "Education, demonstrations and entertainment",
+         "selected": false
+        }
+       ],
+       "name": "goal"
+      },
+      {
+       "label": "2. Approximate budget?",
+       "type": "radio",
+       "options": [
+        {
+         "label": "Under €10,000",
+         "value": "Under €10,000",
+         "selected": false
+        },
+        {
+         "label": "€10,000–€20,000",
+         "value": "€10,000–€20,000",
+         "selected": true
+        },
+        {
+         "label": "€20,000–€40,000",
+         "value": "€20,000–€40,000",
+         "selected": false
+        },
+        {
+         "label": "€40,000–€70,000",
+         "value": "€40,000–€70,000",
+         "selected": false
+        },
+        {
+         "label": "Above €70,000",
+         "value": "Above €70,000",
+         "selected": false
+        }
+       ],
+       "name": "budget"
+      },
+      {
+       "label": "3. Intended use?",
+       "type": "radio",
+       "options": [
+        {
+         "label": "Hobby / personal project",
+         "value": "Hobby / personal project",
+         "selected": false
+        },
+        {
+         "label": "University / education",
+         "value": "University / education",
+         "selected": false
+        },
+        {
+         "label": "Advanced research / development",
+         "value": "Advanced research / development",
+         "selected": true
+        },
+        {
+         "label": "Commercial product development",
+         "value": "Commercial product development",
+         "selected": false
+        }
+       ],
+       "name": "experience"
+      }
+     ],
+     "submitLabel": "Compare for my requirements",
+     "followUpPrompt": "Compare Unitree G1 and Booster K1 for my requirements. Goal: {goal}. Budget: {budget}. Intended use: {experience}. Recommend the best configuration and explain why."
+    },
+    "markdown": "# Unitree G1 vs Booster K1\n\nHumanoid robot comparison · December 2026\n\nUnitree G1\n\nMore capable overall\n\n132 cm · 35 kg\n\nBooster K1\n\nBest compact platform\n\n95 cm · 19.5 kg\n\nThe short answer: The Unitree G1 is the more advanced humanoid platform, particularly for manipulation, research and sophisticated whole-body movement. The Booster K1 is smaller, lighter and particularly attractive for robotics education, programming, robot football and locomotion research.\n\n## 1. Technical specifications\n\n| Specification | Unitree G1 | Booster K1 |\n| --- | --- | --- |\n| Height | 132 cm | 95 cm |\n| Weight | 35 kg | 19.5 kg |\n| Degrees of freedom | 23 | 22 |\n| Leg DOF | 6 each | 6 each |\n| Arm DOF | 5 each | 4 each |\n| Head DOF | 0\\* | 2 |\n| Hands | Optional on EDU | No |\n| Depth camera | Yes | Yes |\n| 3D LiDAR | Yes | Not listed |\n| Wi-Fi 6 | Yes | Yes |\n| ROS 2 ecosystem | Yes | Yes |\n| Battery runtime | Up to ~2 hours | ~20–70 min |\n\n\\*G1 configurations differ; EDU versions can add joints and other capabilities.\n\nSources: [G1\nUser Manual V1.1\n<visual\\_element id=\"e1\">\nCo](https://reliablerobotics.ai/wp-content/uploads/2025/03/G1-User-Manual_compressed.pdf#page=1)[# Booster K1](https://static.generation-robots.com/media/datasheet-booster-k1.pdf#page=2)[Booster K1 Instruction Manual](https://docs.bipedal.de/projects/k1/doc/Booster_K1_Docs.pdf#page=4)[Unitree G1 vs Booster Robotics K1](https://whatro.bot/compare/unitree-g1-vs-booster-robotics-k1/)\n\n## 2. Movement and physical capabilities\n\nUnitree G1\n\n- More sophisticated full-body movement.\n- Stronger potential for dynamic manipulation.\n- Five-DOF arms, with optional wrists and dexterous hands on selected EDU configurations.\n- Better suited to advanced manipulation experiments.\n\nBooster K1\n\n- Designed around bipedal locomotion and robot football.\n- Supports forward, backward and lateral walking.\n- Lightweight construction makes transportation easier.\n- Four-DOF arms without wrists or hands.\n\nImportant distinction: The G1 has a much better foundation for robotic manipulation. The K1 is primarily a locomotion and education platform, not a robot designed to pick up and manipulate everyday objects. [Booster K1 Teleoperation & Data Collection](https://www.robopilots.ai/robots/humanoids/booster-k1)[Booster K1 Instruction Manual](https://docs.bipedal.de/projects/k1/doc/Booster_K1_Docs.pdf#page=4)[G1\nUser Manual V1.1\n<visual\\_element id=\"e1\">\nCo](https://reliablerobotics.ai/wp-content/uploads/2025/03/G1-User-Manual_compressed.pdf#page=1)\n\n## 3. Computing and programming\n\n| Feature | Unitree G1 | Booster K1 |\n| --- | --- | --- |\n| Development | Mainly EDU | All editions |\n| Programming | C++ / SDK / ROS 2 | Python / C++ / ROS 2 |\n| Reinforcement learning | Yes | Yes |\n| Simulation | MuJoCo, Isaac Lab | Isaac Lab |\n| AI computing | Configuration-dependent | 48–200 TOPS |\n| Developer ecosystem | Larger | More focused |\n\n[Booster K1 vs T2 vs Unitree G1: price in India, specs](https://dexorarobotics.com/blog/booster-k1-vs-t2-vs-unitree-g1)[Unitree G1 EDU vs. Booster K1](https://www.robot24.com/unitree-g1-edu-vs-booster-k1)[Booster K1 Instruction Manual](https://docs.bipedal.de/projects/k1/doc/Booster_K1_Docs.pdf#page=4)\n\nThe distinction is important:\n\n- Unitree G1: The standard version is not equivalent to the programmable EDU version. Check the exact EDU configuration before buying.\n- Booster K1: Programming is supported across its Geek, Education and Professional editions.\n\nFor someone developing their own walking algorithms, reinforcement-learning policies or robot-control software, the K1 is an interesting proposition because you don't necessarily need its most expensive edition to get development access.\n\n## 4. Indicative European prices\n\nThese are retailer listings, not guaranteed manufacturer prices. Different configurations explain some of the variation.\n\nBooster K1 Basic EDU\n\n## €16,128.00\n\nFunduino + others\n\n- Education/development configuration.\n\nUnitree G1 Basic\n\n## €23,661.99\n\nAiO + others\n\n- Basic configuration, not equivalent to a fully equipped G1 EDU.\n\nFor context, other European listings include K1 Geek configurations around €10,900 and G1 EDU configurations above €40,000. Always compare the included computing module, hands, warranty, software access and VAT treatment. [Unitree G1 vs Booster K1 vs Unitree R1 compared](https://everyboti.com/news/unitree-g1-vs-booster-k1-vs-unitree-r1)\n\n## 5. Which one should you buy?\n\n| Application | Better choice |\n| --- | --- |\n| AI and robotics research | Unitree G1 EDU |\n| Reinforcement learning | Both |\n| Robot football | Booster K1 |\n| Humanoid walking research | Both |\n| Object manipulation | Unitree G1 EDU |\n| Robotics education | Booster K1 |\n| ROS 2 development | Both |\n| Advanced teleoperation | Unitree G1 EDU |\n| Portability | Booster K1 |\n| Dexterous hands | Unitree G1 EDU |\n\n## My verdict\n\nUnitree G1 EDU\n\nMy overall winner\n\nChoose it if you want to explore:\n\n- Vision-language-action models (VLA).\n- Manipulation and grasping.\n- Human-to-robot imitation learning.\n- Whole-body control.\n- Advanced humanoid AI research.\n\n  Booster K1\n\n  Choose it if you want:\n- An affordable development platform.\n- Walking and balance experiments.\n- Reinforcement learning.\n- Robot football and competitions.\n- A smaller robot that is easier to transport.\n\nOne important consideration: Don't compare a basic Unitree G1 against a fully configured Booster K1 EDU, or vice versa. The EDU configuration makes a substantial difference to what you can actually develop.\n\n## One question that would change my recommendation\n\nWhat is your primary objective?\n\nI can then narrow it down to the actual robot configuration worth buying, rather than simply recommending the more impressive-looking humanoid.",
+    "citationPills": [
+     {
+      "url": "https://reliablerobotics.ai/wp-content/uploads/2025/03/G1-User-Manual_compressed.pdf#page=1",
+      "label": "G1  \nUser Manual V1.1\n\n<visual_element id=\"e1\">\nCo",
+      "domain": "reliablerobotics.ai",
+      "type": "groupedWebpage",
+      "citationPillId": 0,
+      "position": 1
+     },
+     {
+      "url": "https://static.generation-robots.com/media/datasheet-booster-k1.pdf#page=2",
+      "label": "# Booster K1",
+      "domain": "static.generation-robots.com",
+      "type": "groupedWebpage",
+      "citationPillId": 0,
+      "position": 2
+     },
+     {
+      "url": "https://docs.bipedal.de/projects/k1/doc/Booster_K1_Docs.pdf#page=4",
+      "label": "Booster K1 Instruction Manual",
+      "domain": "docs.bipedal.de",
+      "type": "groupedWebpage",
+      "citationPillId": 0,
+      "position": 3
+     },
+     {
+      "url": "https://whatro.bot/compare/unitree-g1-vs-booster-robotics-k1/",
+      "label": "Unitree G1 vs Booster Robotics K1",
+      "domain": "whatro.bot",
+      "type": "groupedWebpage",
+      "citationPillId": 0,
+      "position": 4
+     },
+     {
+      "url": "https://www.robopilots.ai/robots/humanoids/booster-k1",
+      "label": "Booster K1 Teleoperation & Data Collection",
+      "domain": "robopilots.ai",
+      "type": "groupedWebpage",
+      "citationPillId": 1,
+      "position": 5
+     },
+     {
+      "url": "https://docs.bipedal.de/projects/k1/doc/Booster_K1_Docs.pdf#page=4",
+      "label": "Booster K1 Instruction Manual",
+      "domain": "docs.bipedal.de",
+      "type": "groupedWebpage",
+      "citationPillId": 1,
+      "position": 3
+     },
+     {
+      "url": "https://reliablerobotics.ai/wp-content/uploads/2025/03/G1-User-Manual_compressed.pdf#page=1",
+      "label": "G1  \nUser Manual V1.1\n\n<visual_element id=\"e1\">\nCo",
+      "domain": "reliablerobotics.ai",
+      "type": "groupedWebpage",
+      "citationPillId": 1,
+      "position": 1
+     },
+     {
+      "url": "https://dexorarobotics.com/blog/booster-k1-vs-t2-vs-unitree-g1",
+      "label": "Booster K1 vs T2 vs Unitree G1: price in India, specs",
+      "domain": "dexorarobotics.com",
+      "type": "groupedWebpage",
+      "citationPillId": 2,
+      "position": 6
+     },
+     {
+      "url": "https://www.robot24.com/unitree-g1-edu-vs-booster-k1",
+      "label": "Unitree G1 EDU vs. Booster K1",
+      "domain": "robot24.com",
+      "type": "groupedWebpage",
+      "citationPillId": 2,
+      "position": 7
+     },
+     {
+      "url": "https://docs.bipedal.de/projects/k1/doc/Booster_K1_Docs.pdf#page=4",
+      "label": "Booster K1 Instruction Manual",
+      "domain": "docs.bipedal.de",
+      "type": "groupedWebpage",
+      "citationPillId": 2,
+      "position": 3
+     },
+     {
+      "url": "https://everyboti.com/news/unitree-g1-vs-booster-k1-vs-unitree-r1",
+      "label": "Unitree G1 vs Booster K1 vs Unitree R1 compared",
+      "domain": "everyboti.com",
+      "type": "groupedWebpage",
+      "citationPillId": 3,
+      "position": 8
+     }
+    ],
+    "searchedPages": [
+     {
+      "position": 1,
+      "url": "https://robostore.com/products/unitree-g1-robotic-humanoid",
+      "label": "Unitree G1 Standard: Versatile Humanoid Robot for Diverse Applications – RoboStore"
+     },
+     {
+      "position": 2,
+      "url": "https://rbtx.nl/nl-NL/components/humanoid/booster-k1-humanoid-robot-22-dof",
+      "label": "BOOSTER K1 | Humanoid Robot | 22 DOF"
+     },
+     {
+      "position": 3,
+      "url": "https://www.notebookcheck.it/Robot-Kung-Fu-Unitree-G1-impressiona-con-calci-rotanti-e-altro-ancora.970805.0.html",
+      "label": "Robot Kung Fu: Unitree G1 impressiona con calci rotanti e altro ancora - NotebookCheck.it News"
+     },
+     {
+      "position": 4,
+      "url": "https://xinwen.bjd.com.cn/content/s6a113104e4b0e45f3fd1eb4c.html",
+      "label": "机器人踢足球，“教练”竟然都是中学生！"
+     },
+     {
+      "position": 5,
+      "url": "https://chatgpt.com/?hints=search&q=Booster+Robotics+K1+Basic+EDU",
+      "label": ""
+     },
+     {
+      "position": 6,
+      "url": "https://chatgpt.com/?hints=search&q=Unitree+G1+Basic+Humanoid+Robot",
+      "label": ""
+     },
+     {
+      "position": 7,
+      "url": "https://center3dprint.com/en/shop/robots/unitree-g1-edu-standard-u1-humanoid-robot",
+      "label": "Unitree G1 Edu Standard-U1 humanoid robot | Center3DPrint Poland"
+     },
+     {
+      "position": 8,
+      "url": "https://endux.co.uk/product/humanoid-and-bipedal/booster-k1",
+      "label": "K1 | EnduX - Advanced Robotics"
+     },
+     {
+      "position": 9,
+      "url": "https://cdn-reichelt.de/documents/datenblatt/A300/UNITREEG1MODELLUBERSICHT.pdf#page=2",
+      "label": "Unitree G1"
+     },
+     {
+      "position": 10,
+      "url": "https://humanoidreview.co.uk/buyers-guide/",
+      "label": ""
+     },
+     {
+      "position": 11,
+      "url": "https://humanoidreview.co.uk/buyers-guide/?use=research",
+      "label": "Humanoid Robot Buyer’s Guide: Compare, Buy or Wait"
+     },
+     {
+      "position": 12,
+      "url": "https://manuals.plus/m/88aecdb9fe18e727ace460d502ee9b69c8a06eec2a8e30497e7e068afd857484_optim.pdf#page=6",
+      "label": "Unitree G1 Humanoid Robot Instruction Manual"
+     },
+     {
+      "position": 13,
+      "url": "https://robotecture.com/robots/booster-k1/",
+      "label": "Booster K1: specs, price, pros and cons | Robotecture"
+     },
+     {
+      "position": 14,
+      "url": "https://static.generation-robots.com/media/datasheet-booster-k1-de.pdf#page=2",
+      "label": ""
+     },
+     {
+      "position": 15,
+      "url": "https://www.reddit.com/r/humanoidrobotics/comments/1ydzcti/meet_booster_k1_t2_open_humanoid_robots_for/",
+      "label": "Meet Booster K1 & T2: Open Humanoid Robots for Robotics Research, Education and Physical AI"
+     },
+     {
+      "position": 16,
+      "url": "https://www.reuters.com/technology/chinas-unitree-prices-new-humanoid-robot-deep-discount-2024-model-2025-07-25/",
+      "label": "China's Unitree prices new humanoid robot at deep discount to 2024 model"
+     },
+     {
+      "position": 17,
+      "url": "https://www.youtube.com/watch?v=GzX1qOIO1bE",
+      "label": "Unitree Introducing | Unitree G1 Humanoid Agent | AI Avatar | Price from $16K - YouTube"
+     }
+    ],
+    "images": [
+     {
+      "url": "https://images.openai.com/static-rsc-4/eFnwv6wjcNtdrCVu7vw98_WGHxc6IkpZzxr_pN0KVJLL2fTkrtyHhLX0raIVIhxWMNdO9jiCc91Vg327w6fudTvh7qF0bF_rIoZtz0UisGlPcjGI5_feY5JuY4VnrNdZvhHlzrpHEqc32Zw7bdmONtOgwlF9v4SCMFncQUZmbMm96VgxWNRMInb2wG-9c7t4?purpose=fullsize",
+      "thumbnail": "https://images.openai.com/static-rsc-4/AdjxbALWLTUSt6HWickQWsNUlOLPdqNcXD5Vo5R_5E1aGQR4Awxj6O2Gj2sRjh6Yze73o6FTC1Y_AMqWCCbe2_AXTx7SQ6JwTGhGXsI1SlFSkChR6ZsAZgRqtILgXQVSRyVmT5u9KzcDPm5jKqeLAjpEJgsbhHo_DDLKrj5VhmA?purpose=inline",
+      "title": "Unitree G1 Standard: Versatile Humanoid Robot for Diverse Applications – RoboStore",
+      "link": "https://robostore.com/products/unitree-g1-robotic-humanoid"
+     },
+     {
+      "url": "https://images.openai.com/static-rsc-4/1ciHZBE7slINc1o_x5MHAVsP1JXCQVxjVmBsjDSjaApkuHatnPBsR6yI02xCQQVcxuUpZkrHz7PxLbOwzAP39rw4g4xPbHr8c6Do3OjLHX4d0pQTKaA569tf1qpj0Y91Um6fu7x3JBvzDbBxSVlxYppeiDQ407GlulAi6ZZflY_xNyJEE_wxkKglHmaWwfpd?purpose=fullsize",
+      "thumbnail": "https://images.openai.com/static-rsc-4/XeP280P2xAuQC22eJ82BRClWEF2hfMsDjaDe6I-Y1RZbXombdNVkxa00n7dlwFK21D-CEMAGZwEzk7XCyYgtjDl_1OE9hyYVNJEMaH6w-Vq-9i4c8KQ_H4O5OhiYRKf_15yrTl9DFl9zZV8LuZGrzPXpBJUbOxtLkrqShB6guWQ?purpose=inline",
+      "title": "BOOSTER K1 | Humanoid Robot | 22 DOF",
+      "link": "https://rbtx.nl/nl-NL/components/humanoid/booster-k1-humanoid-robot-22-dof"
+     },
+     {
+      "url": "https://images.openai.com/static-rsc-4/gGq_SK7rn0FTunDyNkpedqjZ6Gr39NOZvw0cTjEABkiXJMoV5yXEiVzuLAycGkL9lPNwkBC_gn2oez_9PoXI-oEIs9HOuryVDzvib_fMtal5IgMkIzFjrDGKjYp16U586BYNjJPke-sqme7LFwfMo0D4w7kaQvtKMATS7TsX1-4fXbGy_q33qyKYMtdp2Rgq?purpose=fullsize",
+      "thumbnail": "https://images.openai.com/static-rsc-4/6hRqmZ-cmK9B_oxegRdEQPTvQmO4sByrexXX5XcHiYkKvokU0oJZgnbmrzvZiEgAl2y9hZ5C-YHxsmUGCg0Uqpp4fNQZplHoSk-PqkmC_bjOK4Fv6j3CMjmVU9odqbkLk8_vf9S6nm37Y3bqZt4Y_Hiq1QdEuG1fRDTjFK2gLSw?purpose=inline",
+      "title": "Robot Kung Fu: Unitree G1 impressiona con calci rotanti e altro ancora - NotebookCheck.it News",
+      "link": "https://www.notebookcheck.it/Robot-Kung-Fu-Unitree-G1-impressiona-con-calci-rotanti-e-altro-ancora.970805.0.html"
+     },
+     {
+      "url": "https://images.openai.com/static-rsc-4/FVDJP3nc6IoO5Wgk3oyD1gLx8nQMd8kDdBDQ2tTd131Ph4riBCXDO09ErsAtUe3w0ZxaeWFIQcTRD_Y1R-RdvKKlvfiGNRY6cmT8TMBp3O9zfgxdwi6YhOU2kY0ai8HBtbyl2y0Vz710DSmXLyEpY6xLk6Rq9oPDVHGwFyiT6llTesvP-ILJ7gcaa7C2t5yn?purpose=fullsize",
+      "thumbnail": "https://images.openai.com/static-rsc-4/HbAem17DRl4mSGepFEOfhUe5BnfJIqghPV7J17pb_WNWE65MbmKGvJtrM9HZur7U7fKC-udHa6LZt06hTiiGjB-wB_S9k6xMBgv_1jw8_Cn-Bmdvcfj_5SjGwgNrx6_cPrTHxlmfJLn1dm4_6Ys9tm0YZfh8Cfr0XKFj05905Lg?purpose=inline",
+      "title": "机器人踢足球，“教练”竟然都是中学生！",
+      "link": "https://xinwen.bjd.com.cn/content/s6a113104e4b0e45f3fd1eb4c.html"
+     },
+     {
+      "url": "https://images.openai.com/static-rsc-4/ApuLIfTGSFheWODGiZF83x9IcKYQc-hqj1KASk3ytqEecpl3SNGKTiZ704akgczTqe8Ez_MrGXGSvCcK2-PAsGmyR4kgsu6QVQkuPfvWa2J5XiLNE08xSYFuNAwTMbHuLhVK0iynbCNzD-w2-mk5IGQecpZlOSE05ZaTluWp66haja-CmFMP8TWQtNJRMYjS?purpose=fullsize",
+      "thumbnail": "https://images.openai.com/static-rsc-4/XShqR8RaMNv1SRsygcOtX50UcIjCu8Euvdw5FJsIt2PYTsy2NYKNwOQWEPGBB74WBejLDdmDOieglQspR2blYUrK43E8o4LqkCpYuwID8kW6Tb999C97OSxDkVJlLVxDFYHGZnEjTx1wdDDPHL2pswl6S9s_s0hz9PC2wFJ4fkA?purpose=inline",
+      "title": "Unitree G1 Edu Standard-U1 humanoid robot | Center3DPrint Poland",
+      "link": "https://center3dprint.com/en/shop/robots/unitree-g1-edu-standard-u1-humanoid-robot"
+     },
+     {
+      "url": "https://images.openai.com/static-rsc-4/RICWjuGSSC0-TsfObjpZyfZzwOoX8T3-gKWu2U8Gi2VMJhbejyekSSzY3EjCJXyAywlFt53yOFojDNZGTEE_YMbxzYMTKbi_WWsl8XFttaXQ7B0DBFdxPyg8HBJYzeHKXrgZvOY7H7uLAhjLLZ7giH-gRFLrE8zY-DlIsZTpif16KpxDi6XY0EAeBnUodmLu?purpose=fullsize",
+      "thumbnail": "https://images.openai.com/static-rsc-4/nSHFxBbOK-zsmKxaES-KhRJITLeLeeEVLHpLseENnwNdeYSJ5bJ-G7C69ZZ_e4Tu926Pe4YltI-otgrX_AJ3Cc24zfiBcmmemergjiWrShi8wn_zszfMia5pPpMNt5WzIloyVCwvKV09t1Zhb9nImblAKPuPhnpBfzHQNEE8cnI?purpose=inline",
+      "title": "K1 | EnduX - Advanced Robotics",
+      "link": "https://endux.co.uk/product/humanoid-and-bipedal/booster-k1"
+     }
+    ]
+   }
+  },
+  "_treg": {
+   "http_status": 200,
+   "call_id": "01a2bb82e5dc7de983f6f12786ed24f7",
+   "charged_micro": 2000,
+   "hint": "review",
+   "routed_alternative": "treg.ai-search.chatgpt.scrape"
+  }
+ }
+}

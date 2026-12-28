@@ -1,0 +1,474 @@
+{
+ "observed_at": "2026-12-28T07:17:01+00:00",
+ "endpoint": "cloro.ai-search.chatgpt.scrape",
+ "request": {
+  "prompt": "Which humanoid robots have SDK access?",
+  "country": "DE",
+  "include": {
+   "markdown": true
+  }
+ },
+ "exit_code": 0,
+ "stdout": null,
+ "stderr": null,
+ "response": {
+  "result": {
+   "success": true,
+   "result": {
+    "model": null,
+    "text": "As of December 2026, several humanoid robots provide SDK or developer-interface access, but there is a significant difference between open SDKs that let you program the robot directly and proprietary platforms that only provide access to selected partners or customers.\n\nIf your goal is to develop custom AI applications, control movements, integrate ROS 2, use Python/C++, or experiment with autonomous behavior, these are the most relevant platforms.\n\n1. Humanoid robots with SDK access\n\n1. Unitree G1\n\nPublic SDK\n\nC++ SDK: unitree_sdk2\n\nPython: unitree_sdk2_python\n\nROS 2 / DDS integration\n\nJoint-level and high-level control, teleoperation and simulation.\n\nBest overall starting point for developers.\n\nOfficial SDK and GitHub · Open-source resources\n\n2. Unitree H1 / H1-2\n\nPublic SDK\n\nUnitree SDK2\n\nPython and C++ interfaces\n\nROS integration and teleoperation\n\nLow-level robot control.\n\nGood for full-size humanoid research.\n\nDeveloper resources\n\n3. Unitree H2\n\nSDK ecosystem\n\nUnitree SDK2 ecosystem\n\nPython/C++ development resources\n\nRobot models and simulation resources.\n\nOfficial SDK repositories\n\n4. Fourier GR-1\n\nDeveloper interface\n\nFourier GRX client\n\nPython-oriented development ecosystem\n\nRobot control and research integrations.\n\nSDK availability and access conditions depend on the robot configuration and commercial agreement.\n\nSDK integration reference\n\n5. Agibot G1\n\nDeveloper interface\n\nAgibot GDK\n\nRobot communication through GDK topics\n\nIntegration with external robotics software.\n\nDeveloper integration reference\n\nThe strongest evidence for accessible SDKs is Unitree's official open-source repositories, which explicitly list G1, H1, H2 and other supported robots.\n\n2. Other humanoids with developer APIs or restricted access\n\n6. Engineered Arts Ameca\n\nDocumented SDKs\n\nREST API\n\nWebSocket\n\nPython SDK\n\nNode.js SDK\n\nTritium robotOS.\n\nParticularly interesting for conversational AI, social robotics and interactive applications.\n\nOfficial API specifications · Tritium documentation\n\n7. Agility Robotics Digit\n\nRestricted access\n\nCustomer-facing APIs through Agility Arc\n\nLow-level interfaces in selected deployments\n\nLimited research/community integrations.\n\nNot a generally available public SDK.\n\nDeveloper access overview\n\n8. Fourier GR-2\n\nAccess dependent\n\nFourier Aurora client ecosystem\n\nResearch and software integration interfaces\n\nAccess depends on hardware and developer arrangements.\n\nSDK integration reference\n\n3. Popular humanoids without generally available public SDKs\n\nRobot\n\nManufacturer\n\nDeveloper access\n\nOptimus\n\nTesla\n\nProprietary\n\nFigure 03\n\nFigure AI\n\nProprietary\n\nApollo\n\nApptronik\n\nRestricted\n\nNEO\n\n1X\n\nNo public SDK\n\nDigit\n\nAgility\n\nRestricted\n\nThese companies primarily develop their own robotics software stacks rather than offering open low-level programming interfaces.\n\n4. My recommendations\n\nIf the objective is to build your own robotics software, AI agents, computer vision, manipulation and autonomous behaviors, I would shortlist:\n\nPriority\n\nRobot\n\nMain advantage\n\n1\n\nUnitree G1\n\nStrongest accessible development ecosystem\n\n2\n\nUnitree H1\n\nFull-size research platform\n\n3\n\nEngineered Arts Ameca\n\nPython, Node.js and REST APIs\n\n4\n\nFourier GR-1\n\nResearch-oriented development\n\n5\n\nAgibot G1\n\nAlternative developer ecosystem\n\n5. What kind of SDK access are you looking for?\n\nThere are three substantially different levels:\n\nLevel 1 – Application SDK: Create applications, connect AI models, speech, vision and external services.\n\nLevel 2 – Robot control SDK: Control arms, legs, hands, joints, sensors and movements using Python/C++.\n\nLevel 3 – Full autonomy access: Access perception, motor control, real-time control loops, reinforcement learning, custom policies and onboard computing.\n\nI can then narrow this down to robots where you can genuinely write and deploy your own code, rather than simply control them through a manufacturer's application.",
+    "sources": [
+     {
+      "position": 1,
+      "label": "Official Open Source",
+      "url": "https://www.unitree.com/opensource/",
+      "footnote": false
+     },
+     {
+      "position": 2,
+      "label": "Unitree Robotics",
+      "url": "https://github.com/unitreerobotics",
+      "footnote": false
+     },
+     {
+      "position": 3,
+      "label": "urml-humanoid-runtime",
+      "url": "https://pypi.org/project/urml-humanoid-runtime/0.5.0/",
+      "footnote": false
+     },
+     {
+      "position": 4,
+      "label": "Programmable humanoid robots: SDKs, ROS 2 and simulators",
+      "url": "https://www.robotecture.com/programmable-humanoid-robots/",
+      "footnote": false
+     },
+     {
+      "position": 5,
+      "label": "NEO: 1X’s Home Humanoid and the Limits of Early Consumer Autonomy",
+      "url": "https://embodiedaiinsights.com/robots/1x-neo",
+      "footnote": false
+     }
+    ],
+    "entities": [
+     {
+      "type": "product",
+      "name": "Unitree G1"
+     },
+     {
+      "type": "product",
+      "name": "Unitree H1 / H1-2"
+     },
+     {
+      "type": "product",
+      "name": "Unitree H2"
+     },
+     {
+      "type": "product",
+      "name": "Fourier GR-1"
+     },
+     {
+      "type": "product",
+      "name": "Agibot G1"
+     },
+     {
+      "type": "product",
+      "name": "Engineered Arts Ameca"
+     },
+     {
+      "type": "product",
+      "name": "Agility Robotics Digit"
+     },
+     {
+      "type": "product",
+      "name": "Fourier GR-2"
+     },
+     {
+      "type": "product",
+      "name": "Optimus"
+     },
+     {
+      "type": "product",
+      "name": "Figure 03"
+     },
+     {
+      "type": "product",
+      "name": "Apollo"
+     },
+     {
+      "type": "product",
+      "name": "NEO"
+     },
+     {
+      "type": "product",
+      "name": "Digit"
+     }
+    ],
+    "map": [],
+    "followUpForm": {
+     "questions": [
+      {
+       "label": "What level of access do you need?",
+       "type": "radio",
+       "options": [
+        {
+         "label": "Level 1 – AI applications and APIs",
+         "value": "1",
+         "selected": false
+        },
+        {
+         "label": "Level 2 – Direct robot control",
+         "value": "2",
+         "selected": false
+        },
+        {
+         "label": "Level 3 – Full autonomy and low-level access",
+         "value": "3",
+         "selected": true
+        }
+       ],
+       "name": "level"
+      },
+      {
+       "label": "Approximate hardware budget",
+       "type": "radio",
+       "options": [
+        {
+         "label": "Under €20,000",
+         "value": "under20",
+         "selected": true
+        },
+        {
+         "label": "€20,000–€50,000",
+         "value": "20to50",
+         "selected": false
+        },
+        {
+         "label": "€50,000–€100,000",
+         "value": "50to100",
+         "selected": false
+        },
+        {
+         "label": "Above €100,000",
+         "value": "over100",
+         "selected": false
+        },
+        {
+         "label": "No fixed budget",
+         "value": "any",
+         "selected": false
+        }
+       ],
+       "name": "budget"
+      },
+      {
+       "label": "Primary application",
+       "type": "radio",
+       "options": [
+        {
+         "label": "Robotics research and development",
+         "value": "research",
+         "selected": true
+        },
+        {
+         "label": "Autonomous AI agents / LLM integration",
+         "value": "ai",
+         "selected": false
+        },
+        {
+         "label": "Object manipulation and dexterous hands",
+         "value": "manipulation",
+         "selected": false
+        },
+        {
+         "label": "Industrial automation",
+         "value": "industrial",
+         "selected": false
+        },
+        {
+         "label": "Education and experimentation",
+         "value": "education",
+         "selected": false
+        }
+       ],
+       "name": "purpose"
+      }
+     ],
+     "submitLabel": "Find suitable humanoid robots",
+     "followUpPrompt": "Recommend humanoid robots with SDK access. Required access: Level {level}. Budget: {budget}. Application: {purpose}. Compare actual SDK availability, Python/C++ support, ROS 2, low-level control and purchasing options."
+    },
+    "markdown": "As of December 2026, several humanoid robots provide SDK or developer-interface access, but there is a significant difference between open SDKs that let you program the robot directly and proprietary platforms that only provide access to selected partners or customers.\n\nIf your goal is to develop custom AI applications, control movements, integrate ROS 2, use Python/C++, or experiment with autonomous behavior, these are the most relevant platforms.\n\n## 1. Humanoid robots with SDK access\n\n1. Unitree G1\n\nPublic SDK\n\n- C++ SDK: `unitree_sdk2`\n- Python: `unitree_sdk2_python`\n- ROS 2 / DDS integration\n- Joint-level and high-level control, teleoperation and simulation.\n\nBest overall starting point for developers.\n\n[Official SDK and GitHub](https://github.com/unitreerobotics?utm_source=chatgpt.com) · [Open-source resources](https://www.unitree.com/opensource/?utm_source=chatgpt.com)\n\n2. Unitree H1 / H1-2\n\nPublic SDK\n\n- Unitree SDK2\n- Python and C++ interfaces\n- ROS integration and teleoperation\n- Low-level robot control.\n\nGood for full-size humanoid research.\n\n[Developer resources](https://www.unitree.com/opensource/?utm_source=chatgpt.com)\n\n3. Unitree H2\n\nSDK ecosystem\n\n- Unitree SDK2 ecosystem\n- Python/C++ development resources\n- Robot models and simulation resources.\n\n[Official SDK repositories](https://github.com/unitreerobotics?utm_source=chatgpt.com)\n\n4. Fourier GR-1\n\nDeveloper interface\n\n- Fourier GRX client\n- Python-oriented development ecosystem\n- Robot control and research integrations.\n\nSDK availability and access conditions depend on the robot configuration and commercial agreement.\n\n[SDK integration reference](https://github.com/humanoidintelligence/hiRobot/blob/main/docs/supported_robots.md?utm_source=chatgpt.com)\n\n5. Agibot G1\n\nDeveloper interface\n\n- Agibot GDK\n- Robot communication through GDK topics\n- Integration with external robotics software.\n\n[Developer integration reference](https://github.com/humanoidintelligence/hiRobot/blob/main/docs/supported_robots.md?utm_source=chatgpt.com)\n\nThe strongest evidence for accessible SDKs is Unitree's official open-source repositories, which explicitly list G1, H1, H2 and other supported robots. [Official Open Source](https://www.unitree.com/opensource/)[Unitree Robotics](https://github.com/unitreerobotics)\n\n## 2. Other humanoids with developer APIs or restricted access\n\n6. Engineered Arts Ameca\n\nDocumented SDKs\n\n- REST API\n- WebSocket\n- Python SDK\n- Node.js SDK\n- Tritium robotOS.\n\nParticularly interesting for conversational AI, social robotics and interactive applications.\n\n[Official API specifications](https://www.engineeredarts.com/en/robots/ameca/specs?utm_source=chatgpt.com) · [Tritium documentation](https://www.engineeredarts.com/documentation/software/tritium?utm_source=chatgpt.com)\n\n7. Agility Robotics Digit\n\nRestricted access\n\n- Customer-facing APIs through Agility Arc\n- Low-level interfaces in selected deployments\n- Limited research/community integrations.\n\nNot a generally available public SDK.\n\n[Developer access overview](https://robotecture.com/robots/agility-digit/?utm_source=chatgpt.com)\n\n8. Fourier GR-2\n\nAccess dependent\n\n- Fourier Aurora client ecosystem\n- Research and software integration interfaces\n- Access depends on hardware and developer arrangements.\n\n[SDK integration reference](https://github.com/humanoidintelligence/hiRobot/blob/main/docs/supported_robots.md?utm_source=chatgpt.com)\n\n## 3. Popular humanoids without generally available public SDKs\n\n| Robot | Manufacturer | Developer access |\n| --- | --- | --- |\n| Optimus | Tesla | Proprietary |\n| Figure 03 | Figure AI | Proprietary |\n| Apollo | Apptronik | Restricted |\n| NEO | 1X | No public SDK |\n| Digit | Agility | Restricted |\n\nThese companies primarily develop their own robotics software stacks rather than offering open low-level programming interfaces. [urml-humanoid-runtime](https://pypi.org/project/urml-humanoid-runtime/0.5.0/)[Programmable humanoid robots: SDKs, ROS 2 and simulators](https://www.robotecture.com/programmable-humanoid-robots/)[NEO: 1X’s Home Humanoid and the Limits of Early Consumer Autonomy](https://embodiedaiinsights.com/robots/1x-neo)\n\n## 4. My recommendations\n\nIf the objective is to build your own robotics software, AI agents, computer vision, manipulation and autonomous behaviors, I would shortlist:\n\n| Priority | Robot | Main advantage |\n| --- | --- | --- |\n| 1 | Unitree G1 | Strongest accessible development ecosystem |\n| 2 | Unitree H1 | Full-size research platform |\n| 3 | Engineered Arts Ameca | Python, Node.js and REST APIs |\n| 4 | Fourier GR-1 | Research-oriented development |\n| 5 | Agibot G1 | Alternative developer ecosystem |\n\n## 5. What kind of SDK access are you looking for?\n\nThere are three substantially different levels:\n\n- Level 1 – Application SDK: Create applications, connect AI models, speech, vision and external services.\n- Level 2 – Robot control SDK: Control arms, legs, hands, joints, sensors and movements using Python/C++.\n- Level 3 – Full autonomy access: Access perception, motor control, real-time control loops, reinforcement learning, custom policies and onboard computing.\n\nI can then narrow this down to robots where you can genuinely write and deploy your own code, rather than simply control them through a manufacturer's application.",
+    "citationPills": [
+     {
+      "url": "https://www.unitree.com/opensource/",
+      "label": "Official Open Source",
+      "domain": "unitree.com",
+      "type": "groupedWebpage",
+      "citationPillId": 0,
+      "position": 1
+     },
+     {
+      "url": "https://github.com/unitreerobotics",
+      "label": "Unitree Robotics",
+      "domain": "github.com",
+      "type": "groupedWebpage",
+      "citationPillId": 0,
+      "position": 2
+     },
+     {
+      "url": "https://pypi.org/project/urml-humanoid-runtime/0.5.0/",
+      "label": "urml-humanoid-runtime",
+      "domain": "pypi.org",
+      "type": "groupedWebpage",
+      "citationPillId": 1,
+      "position": 3
+     },
+     {
+      "url": "https://www.robotecture.com/programmable-humanoid-robots/",
+      "label": "Programmable humanoid robots: SDKs, ROS 2 and simulators",
+      "domain": "robotecture.com",
+      "type": "groupedWebpage",
+      "citationPillId": 1,
+      "position": 4
+     },
+     {
+      "url": "https://embodiedaiinsights.com/robots/1x-neo",
+      "label": "NEO: 1X’s Home Humanoid and the Limits of Early Consumer Autonomy",
+      "domain": "embodiedaiinsights.com",
+      "type": "groupedWebpage",
+      "citationPillId": 1,
+      "position": 5
+     }
+    ],
+    "searchedPages": [
+     {
+      "position": 1,
+      "url": "https://unitree.ru/products/g1/",
+      "label": "Робот Unitree G1: гуманоид basic, edu, обзор что умеет"
+     },
+     {
+      "position": 2,
+      "url": "https://www.pbtech.co.nz/product/TOYUNT0004/Unitree-Humanoid-Robot-Unitree-H1-Unitrees-First-G",
+      "label": "Buy the Unitree Humanoid Robot Unitree H1 Unitree's First General-purpose... ( H1 ) online - PBTech.co.nz"
+     },
+     {
+      "position": 3,
+      "url": "https://www.mybotshop.de/Unitree-H2-Humanoid-Robot",
+      "label": "Unitree H2 (Humanoid Robot) | MYBOTSHOP.DE"
+     },
+     {
+      "position": 4,
+      "url": "https://github.com/humanoidintelligence/hiRobot/blob/main/docs/supported_robots.md",
+      "label": "SDK integration reference"
+     },
+     {
+      "position": 5,
+      "url": "https://www.robotsj.cn/service/119.html",
+      "label": "傅利叶GR-1 pro 通用人形机器人 - 机器人世界"
+     },
+     {
+      "position": 6,
+      "url": "https://cmcc-tao.github.io/open-rail/",
+      "label": "OPEN-RAIL 2026 — Where inference ends, real robots begin"
+     },
+     {
+      "position": 7,
+      "url": "https://www.engineeredarts.com/documentation/software/tritium",
+      "label": "Tritium documentation"
+     },
+     {
+      "position": 8,
+      "url": "https://www.engineeredarts.com/en/robots/ameca/specs",
+      "label": "Official API specifications"
+     },
+     {
+      "position": 9,
+      "url": "https://techblitz.com/tech-trend/humanoid-robots/",
+      "label": "人型ロボット、AI技術の進歩が開発に追い風 │ TECHBLITZが選ぶスタートアップ5選 – TECHBLITZ"
+     },
+     {
+      "position": 10,
+      "url": "https://robotecture.com/robots/agility-digit/",
+      "label": "Developer access overview"
+     },
+     {
+      "position": 11,
+      "url": "https://infoaday.com/humanoid-robots-are-attending-to-work/",
+      "label": "Humanoid Robots Are Attending to Work - Info A Day"
+     },
+     {
+      "position": 12,
+      "url": "https://www.canadasatellite.ca/Fourier-GR2.htm",
+      "label": "Fourier GR2 Humanoid Robot | Canada Satellite"
+     },
+     {
+      "position": 13,
+      "url": "https://apis.io/providers/1x-technologies/",
+      "label": "1X Technologies API — Docs, Pricing & OpenAPI | APIs.io"
+     },
+     {
+      "position": 14,
+      "url": "https://arworks.hu/en/humanoid-robots/robots/1x-neo",
+      "label": "1X NEO – humanoid robot data sheet — ARworks"
+     },
+     {
+      "position": 15,
+      "url": "https://embodiedaiinsights.com/robots/agility-digit",
+      "label": "Digit: The Humanoid Robot Already Moving Totes in Commercial Warehouses | Embodied AI Insights"
+     },
+     {
+      "position": 16,
+      "url": "https://engineeredarts.com/careers/robots/ameca-desktop/specs",
+      "label": "Ameca Desktop Specs | Engineered Arts"
+     },
+     {
+      "position": 17,
+      "url": "https://engineeredarts.com/documentation/robots/ameca",
+      "label": ""
+     },
+     {
+      "position": 18,
+      "url": "https://engineeredarts.com/robots/ameca-desktop/specs/",
+      "label": ""
+     },
+     {
+      "position": 19,
+      "url": "https://github.com/api-evangelist/figure-robotics",
+      "label": ""
+     },
+     {
+      "position": 20,
+      "url": "https://github.com/unitreerobotics/unitree_ros",
+      "label": ""
+     },
+     {
+      "position": 21,
+      "url": "https://huggingface.co/docs/lerobot/unitree_g1",
+      "label": "Unitree G1 · Hugging Face"
+     },
+     {
+      "position": 22,
+      "url": "https://humanoza.com/robots/figure-03",
+      "label": "Figure 03 Robot: Price, Specs & 2026 Home Robot Guide"
+     },
+     {
+      "position": 23,
+      "url": "https://providers.apievangelist.com/providers/figure-robotics/",
+      "label": "Figure Robotics - API Evangelist Providers"
+     },
+     {
+      "position": 24,
+      "url": "https://pypi.org/project/urml-humanoid-runtime/0.5.1/",
+      "label": ""
+     },
+     {
+      "position": 25,
+      "url": "https://pypi.org/project/urml-humanoid-runtime/0.5.11/",
+      "label": ""
+     },
+     {
+      "position": 26,
+      "url": "https://pypi.org/project/urml-humanoid-runtime/0.5.12/",
+      "label": "urml-humanoid-runtime · PyPI"
+     },
+     {
+      "position": 27,
+      "url": "https://pypi.org/project/urml-humanoid-runtime/0.5.7/",
+      "label": ""
+     },
+     {
+      "position": 28,
+      "url": "https://robostore.com/pages/developer-resources",
+      "label": "Unitree & AgiBot Robot SDKs, Docs and Downloads – RoboStore"
+     },
+     {
+      "position": 29,
+      "url": "https://unitree-robot.com/mobile/opensource/index.html",
+      "label": "Official Open Source - Unitree Robotics"
+     },
+     {
+      "position": 30,
+      "url": "https://www.anchorterminal.com/tools/1x-neo",
+      "label": "NEO review (2026): pricing, alternatives and grade F | Anchor Terminal"
+     },
+     {
+      "position": 31,
+      "url": "https://www.firgellirobots.com/pages/figure-ai-figure-02",
+      "label": "Figure 02 specs, price & images | FIRGELLI Robots"
+     },
+     {
+      "position": 32,
+      "url": "https://www.robopilots.ai/robots/humanoids/figure-03",
+      "label": "Figure 03 Teleoperation & Helix Training Data | RoboPilots"
+     },
+     {
+      "position": 33,
+      "url": "https://www.unitree.com/cn/opensource/",
+      "label": ""
+     },
+     {
+      "position": 34,
+      "url": "https://www.unitree.com/disclosure/protocol/Unitree_Humanoid_Robot_Experimental_Platform_EN.pdf#page=4",
+      "label": ""
+     }
+    ],
+    "images": [
+     {
+      "url": "https://images.openai.com/static-rsc-4/QHUmQgrAVMOBg19H90YlSeJnC-n_vx0JRgf06YNxSwLvUl8fQT90ZOL-JSoiDfnGhx_KwPyUvnhxlOk1MHAhiD4iyRhJJzwwoRadCNZ6EvF2pNwuzWQ6pJYkBKyEoWafEyDjIxx91NPOo2hD_QFSVHlv6OlbdJh3UqleRTGhPT3g3eDedusL1rila9v05suY?purpose=fullsize",
+      "thumbnail": "https://images.openai.com/static-rsc-4/qrPAqx8EGFvtyJaupZcFuBieUWjnymBeSd26J7Ia2sQGx3FWFcgeHUwvfnF0QIUi2Ifq0cqu_DiE5OF6IDe2gxNT8t1oWyJOqTykwDtvDLFBlYDp3wbxOa9JY02-HYRHkw1_B7CsQfC41L_IWYoVXZWVLjHZtY8NXlIHVZji4Mc?purpose=inline",
+      "title": "Робот Unitree G1: гуманоид basic, edu, обзор что умеет",
+      "link": "https://unitree.ru/products/g1/"
+     },
+     {
+      "url": "https://images.openai.com/static-rsc-4/rgge0-bjurOryNPs5Z9inOi_QLOvdxRk088vtFAw-S_65k1m3T1oVhF4QjbjnHNreO_3YDBwWd1pMxYq4XGGdMUKZN1AvcElEDY0NBqoCPczgrY3At7rj5B6q3jIAZ-NOaEZ5lgPiNXPBp9cJyLCl7YRXGTwUDJWtzpDRDuBniAjw_zpL61MvqqDcDCHh_d_?purpose=fullsize",
+      "thumbnail": "https://images.openai.com/static-rsc-4/pwv7qesd3ZYG9uhdlxqVVVqyvx-wvj7YsMBCka_PzzzSz2VIJYVltMXMjXhV-vWj7o1Dn_5_AuvLX-_DEFUEL6jzB7R1UcLviJgiJOJJMBkxIJfoIuHhxzKt--H7B6MgK8gP-mKz7eJiu17S4SY0mLUTNpFx6V3ot78PgjZ87JI?purpose=inline",
+      "title": "Buy the Unitree Humanoid Robot Unitree H1 Unitree's First General-purpose... ( H1 ) online - PBTech.co.nz",
+      "link": "https://www.pbtech.co.nz/product/TOYUNT0004/Unitree-Humanoid-Robot-Unitree-H1-Unitrees-First-G"
+     },
+     {
+      "url": "https://images.openai.com/static-rsc-4/JvoA5t_vD2p3b57VIj3bQLxp6KoLbAFU3JvItYF7JN_LPMSdWcddPElhLvlwiA7gzbecbm9ozXNIJIOlr0ng5aPJ2Os70yrEjLU0-wDKqfsrKRXdCjXLNkCDaxPv8auIUYTkjZ5D_iWT9621qRqcaPNv3k6bzKFUxomV6mg4vz4KGpif9zlZXUpizlghr8qX?purpose=fullsize",
+      "thumbnail": "https://images.openai.com/static-rsc-4/yNbVbtKp_I9zJ7x0HgUDEY_Rvtcm7NjJP36XcRM5b6aaSVBFgTm4SMtuxys1FpY779Tjv4AdhteL43AXET_g8swk6-KwYLhRHaRAPSjsB_9kWVwijt2xdi0x1LwFbDJXsbKMaUfBzJ6HVFoE1opLv4wnJHqqSb1sYL4_O10Dibs?purpose=inline",
+      "title": "Unitree H2 (Humanoid Robot) | MYBOTSHOP.DE",
+      "link": "https://www.mybotshop.de/Unitree-H2-Humanoid-Robot"
+     },
+     {
+      "url": "https://images.openai.com/static-rsc-4/sGs_DGEDk9O4r4QOGb_O4vwtHIrHbk-TLsZTxd30byaxIGIoECPFv22dtcOPUaNcvZT5an5Cw-dAhXTIbeF79u4w3fqmApj3XTJZQHSOU-a7grikcF30dv2_QqGKg6WmGwXll50XU9XG7aE0awYHodwxpPKzX71GcGULggohn03fMykokJonVkPlWxKO1EXv?purpose=fullsize",
+      "thumbnail": "https://images.openai.com/static-rsc-4/Yj6r2-4mEhe8AW_jJiaBdyiFQdtZem9N9oBzwtTzv6Ja8aclMZZRtQnwHx05cRkgMAssAW7NrpYvrbESBga-1mURFoSyKgnA3Q1Bs38catcUs96oMRfr8V0Z2myycbv5ZMfr9NqpGtdUrOP_KnltzdCNhWgh2L_zfZEEdSyD0eo?purpose=inline",
+      "title": "傅利叶GR-1 pro 通用人形机器人 - 机器人世界",
+      "link": "https://www.robotsj.cn/service/119.html"
+     },
+     {
+      "url": "https://images.openai.com/static-rsc-4/qJIQW0LTLEZeuOu-KIoDqKagCCYMIXeiiV80TMnJFa0oBmg2mfqS4DOnLnXpU6IEiviziIU6ndYliZiqdWs1BNu71Uts5FyrECcFIN6vEM-Fg_I3ZjWjbmzWHUtfRHk6dNDj3kGUFF3jHs-I0upQC0sDYe3CwP_wooP1_WtOidUprWkX4GgU2oSt1KiT4c3B?purpose=fullsize",
+      "thumbnail": "https://images.openai.com/static-rsc-4/OEPcI3ZgeDRBKUBdeiuBGGJNrOOFUDPDeq7Tn3_n2bigMXYsfGwW3vDeObaRiqqjwDBjfmkw4wGfeKRfsVueUWc_BRJtQt-nf4kQ6tUqqxfoWAUwKHSeB_W0PQG9lAbLGRjHy9eJQe9-St8Nd5GnhnL3-X453Mf9FZfvl6-RbjY?purpose=inline",
+      "title": "OPEN-RAIL 2026 — Where inference ends, real robots begin",
+      "link": "https://cmcc-tao.github.io/open-rail/"
+     },
+     {
+      "url": "https://images.openai.com/static-rsc-4/D1EmkElwgRMJgrCNkQtgCxTTgGoWwhS1aD7_g6SXkQ740VZrXi4GV8_3t_3lVmQQkbN2n11AjT7432w_Puy3rHXgz-4Yc7nrIStFXLmcV5Uc65xThvPCLOBbA9FUEtyHk2fGX66QBp-noEne7O8HnlRJO_IV-ZPpt1W0wvJiF-RVJly-rfCnhiuR8aAyhv1I?purpose=fullsize",
+      "thumbnail": "https://images.openai.com/static-rsc-4/W4UNAadxCvIRd55a8idYCqp9Xhx-aLovMxENyBGLwpycfTzACKncMJJYSI_R5s6rqR052X4Azvs9_l-n4Ff7TjOIsvcyDithDSWu1rjxATrBPQkFVneDt3sYDEU6Gswf_GcMFO7sXo9t3XR_kmbHurEuF7DRJeTybQhfhrnpunQ?purpose=inline",
+      "title": "人型ロボット、AI技術の進歩が開発に追い風 │ TECHBLITZが選ぶスタートアップ5選 – TECHBLITZ",
+      "link": "https://techblitz.com/tech-trend/humanoid-robots/"
+     },
+     {
+      "url": "https://images.openai.com/static-rsc-4/U0gDbebUFMESFv99mpSkBLeXvalGrMX-rZxGht0S4FNe_6C8A-zkURRfV-vFrzzFWP7g6IIQb6v_mD_zIX3Wg9O_7Hdax5HhCSxAhYEDfDTddhK1g6DiI-PLlCSXmQcLTzANKANTDiK1vjfRRu2xsf1CZWiqrGfh-_0h2UXyYWSVXFltGXTmo-BSGHOjMNzN?purpose=fullsize",
+      "thumbnail": "https://images.openai.com/static-rsc-4/cPanIu8u3E_FR3BDcXCBDIffk_dje6ZCvGJLREy8gJ0WetDpx_mzIll5YsYtzXtJkywpviKabH7lIUt8ZNzTTatiyww_62jwCovfHe1GlPtJdkufwgPjxyj95Zw_z4U53G8tLYo3kCbQX45YcCZFBUbzeoXr2gSMOglb8qvVanM?purpose=inline",
+      "title": "Humanoid Robots Are Attending to Work - Info A Day",
+      "link": "https://infoaday.com/humanoid-robots-are-attending-to-work/"
+     },
+     {
+      "url": "https://images.openai.com/static-rsc-4/B717h73aOvA8NQd_4kZHpBCWnqACYcYf_ygPJF-GCTPjRNvyg7XvQU3FbmlVwApp_U87iPX1dllMWSUCIQN8fx508rKwhlfERrI2MHl2sgbM3aifeBFAS1YKLsHOkDQ-fZFXA8rIn9lRIv_Ct6tzm4crKntzRq9qJlqv_faN6dfpGAkW1hbaMzzEOV9FCpSl?purpose=fullsize",
+      "thumbnail": "https://images.openai.com/static-rsc-4/tS7uWMRz4NQycK1gs30OT1-2ArYGo4Uvpx_w8a3yyAkKReycOJM-iqcyVfAATzLTX1zZsJRIrEW5c-jwKxEcCiT9JnM3lSUGkHllrvdY1Nlfgopo_IV7gPUU7URWQrkasQZFGeTsYyHycdyFXg_4oE3wLoTTEQDxl3Xk7H79NCs?purpose=inline",
+      "title": "Fourier GR2 Humanoid Robot | Canada Satellite",
+      "link": "https://www.canadasatellite.ca/Fourier-GR2.htm"
+     }
+    ]
+   }
+  },
+  "_treg": {
+   "http_status": 200,
+   "call_id": "01a2bb8281b57719ab95a3245637edb7",
+   "charged_micro": 2000,
+   "hint": "review",
+   "routed_alternative": "treg.ai-search.chatgpt.scrape"
+  }
+ }
+}

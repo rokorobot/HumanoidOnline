@@ -1,0 +1,71 @@
+{
+ "observed_at": "2026-12-28T07:17:46+00:00",
+ "endpoint": "cloro.ai-search.chatgpt.scrape",
+ "request": {
+  "prompt": "How tall is the Unitree G1?",
+  "country": "DE",
+  "include": {
+   "markdown": true
+  }
+ },
+ "exit_code": 0,
+ "stdout": null,
+ "stderr": null,
+ "response": {
+  "result": {
+   "success": true,
+   "result": {
+    "model": null,
+    "text": "The Unitree G1 is approximately 1.32 metres (132 cm or 4 feet 4 inches) tall when standing upright.\n\nStanding height: 132 cm\n\nFolded height: 69 cm\n\nWeight: Approximately 35 kg\n\nThese are the specifications for the standard G1 and G1 EDU models.\n\nOfficial specifications: Unitree G1.",
+    "sources": [
+     {
+      "position": 1,
+      "label": "Humanoid robot G1_Humanoid Robot Functions_Humanoid Robot Price",
+      "url": "https://www.unitree.com/g1/?trk=public_post_main-feed-card-text",
+      "footnote": false
+     },
+     {
+      "position": 2,
+      "label": "Unitree G1 in the Netherlands: see, test and deploy safely",
+      "url": "https://humanoidcenter.nl/en/robots/unitree-g1",
+      "footnote": false
+     }
+    ],
+    "entities": [
+     {
+      "type": "product",
+      "name": "Unitree G1"
+     }
+    ],
+    "map": [],
+    "followUpForm": null,
+    "markdown": "The Unitree G1 is approximately 1.32 metres (132 cm or 4 feet 4 inches) tall when standing upright.\n\n- Standing height: 132 cm\n- Folded height: 69 cm\n- Weight: Approximately 35 kg\n\nThese are the specifications for the standard G1 and G1 EDU models. [Humanoid robot G1\\_Humanoid Robot Functions\\_Humanoid Robot Price](https://www.unitree.com/g1/?trk=public_post_main-feed-card-text)[Unitree G1 in the Netherlands: see, test and deploy safely](https://humanoidcenter.nl/en/robots/unitree-g1)\n\nOfficial specifications: [Unitree G1](https://www.unitree.com/g1/?trk=public_post_main-feed-card-text&utm_source=chatgpt.com).",
+    "citationPills": [
+     {
+      "url": "https://www.unitree.com/g1/?trk=public_post_main-feed-card-text",
+      "label": "Humanoid robot G1_Humanoid Robot Functions_Humanoid Robot Price",
+      "domain": "unitree.com",
+      "type": "groupedWebpage",
+      "citationPillId": 0,
+      "position": 1
+     },
+     {
+      "url": "https://humanoidcenter.nl/en/robots/unitree-g1",
+      "label": "Unitree G1 in the Netherlands: see, test and deploy safely",
+      "domain": "humanoidcenter.nl",
+      "type": "groupedWebpage",
+      "citationPillId": 0,
+      "position": 2
+     }
+    ]
+   }
+  },
+  "_treg": {
+   "http_status": 200,
+   "call_id": "01a2bb8330ad7347bd2dc129910863c7",
+   "charged_micro": 2000,
+   "hint": "review",
+   "routed_alternative": "treg.ai-search.chatgpt.scrape"
+  }
+ }
+}

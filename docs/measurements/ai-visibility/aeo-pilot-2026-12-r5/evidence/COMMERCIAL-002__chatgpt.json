@@ -1,0 +1,378 @@
+{
+ "observed_at": "2026-12-28T07:16:34+00:00",
+ "endpoint": "cloro.ai-search.chatgpt.scrape",
+ "request": {
+  "prompt": "Which humanoid robots are commercially available?",
+  "country": "DE",
+  "include": {
+   "markdown": true
+  }
+ },
+ "exit_code": 0,
+ "stdout": null,
+ "stderr": null,
+ "response": {
+  "result": {
+   "success": true,
+   "result": {
+    "model": null,
+    "text": "As of December 2026, there are several humanoid robots commercially available, although the market is still in its early stages.\n\nThe important distinction is between:\n\nCommercially purchasable: Companies can order the robot, generally for research, development or industrial use.\n\nCommercially deployed: Robots are being used in factories, warehouses or other real-world workplaces.\n\nPre-commercial: Prototypes, demonstrations or robots available only through pilot programmes.\n\nHere are the main companies and models worth knowing.\n\n1. Robots you can actually buy\n\nThese are among the most accessible commercial platforms, particularly for research, education and robotics development.\n\n1. Unitree R1\n\nAvailable to order\n\nManufacturer: Unitree Robotics, China\n\nPrice: approximately $4,900–$5,900\n\nCompact, lightweight humanoid\n\nSuitable for education, research and development.\n\nOfficial store\n\n2. Unitree G1\n\nAvailable to order\n\nManufacturer: Unitree Robotics\n\nPrice: from approximately $13,500\n\nAround 132 cm tall\n\nAdvanced motion control, manipulation and AI research.\n\nOfficial store\n\n3. Unitree H2\n\nCommercial offering\n\nManufacturer: Unitree Robotics\n\nListed price: approximately $29,900\n\nAround 182 cm tall\n\nLarger, more human-sized platform with 31 degrees of freedom.\n\nOfficial store\n\n4. Booster K1\n\nAvailable through distributors\n\nManufacturer: Booster Robotics\n\nIndicative European price: approximately €12,000\n\nCompact research and educational humanoid.\n\nEuropean distributor\n\n5. EngineAI T800\n\nListed for purchase\n\nManufacturer: EngineAI, China\n\nListed price: approximately $40,500\n\nFull-size humanoid platform.\n\nAimed at advanced robotics and industrial development.\n\nAvailability and pricing\n\n6. Agibot X2\n\nCommercial sales\n\nManufacturer: AGIBOT, China\n\nPrice depends on configuration and sales channel.\n\nDesigned for embodied AI, interaction and real-world applications.\n\nEuropean availability\n\n2. Commercially deployed, but generally not available for ordinary purchase\n\nThese are particularly interesting if the objective is industrial automation rather than robotics experimentation.\n\nDigit — Agility Robotics\n\nWarehouse and logistics automation.\n\nMoves totes and containers.\n\nCommercial customer deployments and robots-as-a-service contracts.\n\nManufacturer website.\n\nWalker S2 — UBTECH\n\nIndustrial manufacturing and logistics.\n\nDesigned for factory environments.\n\nCommercial supply through enterprise sales.\n\nManufacturer website.\n\nFourier GR-1 / GRW — Fourier Intelligence\n\nResearch, rehabilitation and industrial applications.\n\nAvailable through commercial distribution and quotation.\n\nEuropean purchase information.\n\n3. Famous robots that aren't generally available to buy\n\nTesla Optimus\n\nFactory-focused development.\n\nNot publicly available for purchase.\n\nFigure 03\n\nGeneral-purpose home and industrial ambitions.\n\nSelected customer deployments, no public retail sales.\n\nAtlas\n\nAdvanced industrial humanoid.\n\nInitial production allocated to selected partners.\n\nNot generally available.\n\nApollo\n\nIndustrial material handling.\n\nCustomer pilots and enterprise partnerships.\n\nNo standard public purchase price.\n\nNEO\n\nDesigned for domestic applications.\n\nPre-order programme rather than established general availability.\n\n1X website.\n\n4. What is available in Germany?\n\nSince European availability, shipping, CE conformity and after-sales support matter, I would pay particular attention to these options:\n\nRobot\n\nIndicative European price\n\nUnitree R1\n\nFrom €6,900\n\nBooster K1\n\nFrom €12,000\n\nUnitree G1\n\nFrom €16,800\n\nEngineAI PM01\n\nFrom €27,500\n\nUnitree H2\n\nFrom €31,500\n\nAGIBOT A2 Lite\n\nFrom €47,000\n\nThese are indicative distributor prices, not guaranteed quotes. VAT, shipping, configuration and delivery terms can differ.\n\n5. My assessment: which are most interesting?\n\nIt depends on the intended application:\n\nApplication\n\nRobots worth investigating\n\nAffordable experimentation\n\nUnitree R1\n\nAdvanced AI and robotics research\n\nUnitree G1\n\nFull-size humanoid development\n\nUnitree H2\n\nIndustrial automation\n\nDigit, Walker S2\n\nHuman interaction\n\nFourier, AGIBOT\n\nDomestic assistance\n\n1X NEO\n\nOne important point: Buying a humanoid robot does not mean buying a ready-to-work robotic employee. Most commercially available models still require substantial software development, integration, safety engineering and task-specific training.\n\n6. A question that would help narrow this down\n\nWhat is your primary interest in humanoid robots?\n\nIndustrial use: Assembly, handling, machine tending, warehouse work.\n\nResearch and development: AI, autonomous movement, manipulation and programming.\n\nGeneral-purpose assistance: Cleaning, carrying, household tasks.\n\nCommercial investment: Identifying manufacturers and evaluating the market.\n\nBuying one: Finding a robot that can actually be ordered and delivered in Germany.\n\nI can then narrow the list to the most suitable robots, including realistic purchase prices, technical specifications, availability in Germany and their actual capabilities.",
+    "sources": [
+     {
+      "position": 1,
+      "label": "Humanoide Roboter kaufen 2026: Was Sie in Deutschland bestellen können",
+      "url": "https://roboteratlas.com/humanoide-roboter/kaufen/",
+      "footnote": false
+     },
+     {
+      "position": 2,
+      "label": "Humanoid robots for sale: models and prices in Europe",
+      "url": "https://robot-distribution.com/en/robots/humanoids",
+      "footnote": false
+     }
+    ],
+    "entities": [
+     {
+      "type": "product",
+      "name": "Unitree R1"
+     },
+     {
+      "type": "product",
+      "name": "Unitree G1"
+     },
+     {
+      "type": "product",
+      "name": "Unitree H2"
+     },
+     {
+      "type": "product",
+      "name": "Booster K1"
+     },
+     {
+      "type": "product",
+      "name": "EngineAI T800"
+     },
+     {
+      "type": "product",
+      "name": "Agibot X2"
+     },
+     {
+      "type": "product",
+      "name": "Digit"
+     },
+     {
+      "type": "company",
+      "name": "Agility Robotics"
+     },
+     {
+      "type": "product",
+      "name": "Walker S2"
+     },
+     {
+      "type": "company",
+      "name": "UBTECH"
+     },
+     {
+      "type": "product",
+      "name": "Fourier GR-1 / GRW"
+     },
+     {
+      "type": "company",
+      "name": "Fourier Intelligence"
+     },
+     {
+      "type": "product",
+      "name": "Tesla Optimus"
+     },
+     {
+      "type": "product",
+      "name": "Figure 03"
+     },
+     {
+      "type": "product",
+      "name": "Atlas"
+     },
+     {
+      "type": "product",
+      "name": "Apollo"
+     },
+     {
+      "type": "product",
+      "name": "NEO"
+     }
+    ],
+    "map": [],
+    "followUpForm": null,
+    "markdown": "As of December 2026, there are several humanoid robots commercially available, although the market is still in its early stages.\n\nThe important distinction is between:\n\n- Commercially purchasable: Companies can order the robot, generally for research, development or industrial use.\n- Commercially deployed: Robots are being used in factories, warehouses or other real-world workplaces.\n- Pre-commercial: Prototypes, demonstrations or robots available only through pilot programmes.\n\nHere are the main companies and models worth knowing.\n\n## 1. Robots you can actually buy\n\nThese are among the most accessible commercial platforms, particularly for research, education and robotics development.\n\n1. Unitree R1\n\nAvailable to order\n\n- Manufacturer: Unitree Robotics, China\n- Price: approximately $4,900–$5,900\n- Compact, lightweight humanoid\n- Suitable for education, research and development.\n- [Official store](https://shop.unitree.com/?trk=article-ssr-frontend-pulse_little-text-block&utm_source=chatgpt.com)\n\n2. Unitree G1\n\nAvailable to order\n\n- Manufacturer: Unitree Robotics\n- Price: from approximately $13,500\n- Around 132 cm tall\n- Advanced motion control, manipulation and AI research.\n- [Official store](https://shop.unitree.com/?trk=article-ssr-frontend-pulse_little-text-block&utm_source=chatgpt.com)\n\n3. Unitree H2\n\nCommercial offering\n\n- Manufacturer: Unitree Robotics\n- Listed price: approximately $29,900\n- Around 182 cm tall\n- Larger, more human-sized platform with 31 degrees of freedom.\n- [Official store](https://shop.unitree.com/?trk=article-ssr-frontend-pulse_little-text-block&utm_source=chatgpt.com)\n\n4. Booster K1\n\nAvailable through distributors\n\n- Manufacturer: Booster Robotics\n- Indicative European price: approximately €12,000\n- Compact research and educational humanoid.\n- [European distributor](https://robot-distribution.com/en/robots/humanoids?utm_source=chatgpt.com)\n\n5. EngineAI T800\n\nListed for purchase\n\n- Manufacturer: EngineAI, China\n- Listed price: approximately $40,500\n- Full-size humanoid platform.\n- Aimed at advanced robotics and industrial development.\n- [Availability and pricing](https://robotmatchup.com/humanoid-robot-availability?utm_source=chatgpt.com)\n\n6. Agibot X2\n\nCommercial sales\n\n- Manufacturer: AGIBOT, China\n- Price depends on configuration and sales channel.\n- Designed for embodied AI, interaction and real-world applications.\n- [European availability](https://roboteratlas.com/humanoide-roboter/kaufen/?utm_source=chatgpt.com)\n\n## 2. Commercially deployed, but generally not available for ordinary purchase\n\nThese are particularly interesting if the objective is industrial automation rather than robotics experimentation.\n\nDigit — Agility Robotics\n\n- Warehouse and logistics automation.\n- Moves totes and containers.\n- Commercial customer deployments and robots-as-a-service contracts.\n- [Manufacturer website](https://agilityrobotics.com/?utm_source=chatgpt.com).\n\nWalker S2 — UBTECH\n\n- Industrial manufacturing and logistics.\n- Designed for factory environments.\n- Commercial supply through enterprise sales.\n- [Manufacturer website](https://www.ubtrobot.com/?utm_source=chatgpt.com).\n\nFourier GR-1 / GRW — Fourier Intelligence\n\n- Research, rehabilitation and industrial applications.\n- Available through commercial distribution and quotation.\n- [European purchase information](https://robot-distribution.com/en/robots/fourier-grw?utm_source=chatgpt.com).\n\n## 3. Famous robots that aren't generally available to buy\n\nTesla Optimus\n\n- Factory-focused development.\n- Not publicly available for purchase.\n\nFigure 03\n\n- General-purpose home and industrial ambitions.\n- Selected customer deployments, no public retail sales.\n\nAtlas\n\n- Advanced industrial humanoid.\n- Initial production allocated to selected partners.\n- Not generally available.\n\nApollo\n\n- Industrial material handling.\n- Customer pilots and enterprise partnerships.\n- No standard public purchase price.\n\nNEO\n\n- Designed for domestic applications.\n- Pre-order programme rather than established general availability.\n- [1X website](https://www.1x.tech/?utm_source=chatgpt.com).\n\n## 4. What is available in Germany?\n\nSince European availability, shipping, CE conformity and after-sales support matter, I would pay particular attention to these options:\n\n| Robot | Indicative European price |\n| --- | --- |\n| Unitree R1 | From €6,900 |\n| Booster K1 | From €12,000 |\n| Unitree G1 | From €16,800 |\n| EngineAI PM01 | From €27,500 |\n| Unitree H2 | From €31,500 |\n| AGIBOT A2 Lite | From €47,000 |\n\nThese are indicative distributor prices, not guaranteed quotes. VAT, shipping, configuration and delivery terms can differ. [Humanoide Roboter kaufen 2026: Was Sie in Deutschland bestellen können](https://roboteratlas.com/humanoide-roboter/kaufen/)[Humanoid robots for sale: models and prices in Europe](https://robot-distribution.com/en/robots/humanoids)\n\n## 5. My assessment: which are most interesting?\n\nIt depends on the intended application:\n\n| Application | Robots worth investigating |\n| --- | --- |\n| Affordable experimentation | Unitree R1 |\n| Advanced AI and robotics research | Unitree G1 |\n| Full-size humanoid development | Unitree H2 |\n| Industrial automation | Digit, Walker S2 |\n| Human interaction | Fourier, AGIBOT |\n| Domestic assistance | 1X NEO |\n\nOne important point: Buying a humanoid robot does not mean buying a ready-to-work robotic employee. Most commercially available models still require substantial software development, integration, safety engineering and task-specific training.\n\n## 6. A question that would help narrow this down\n\nWhat is your primary interest in humanoid robots?\n\n- Industrial use: Assembly, handling, machine tending, warehouse work.\n- Research and development: AI, autonomous movement, manipulation and programming.\n- General-purpose assistance: Cleaning, carrying, household tasks.\n- Commercial investment: Identifying manufacturers and evaluating the market.\n- Buying one: Finding a robot that can actually be ordered and delivered in Germany.\n\nI can then narrow the list to the most suitable robots, including realistic purchase prices, technical specifications, availability in Germany and their actual capabilities.",
+    "citationPills": [
+     {
+      "url": "https://roboteratlas.com/humanoide-roboter/kaufen/",
+      "label": "Humanoide Roboter kaufen 2026: Was Sie in Deutschland bestellen können",
+      "domain": "roboteratlas.com",
+      "type": "groupedWebpage",
+      "citationPillId": 0,
+      "position": 1
+     },
+     {
+      "url": "https://robot-distribution.com/en/robots/humanoids",
+      "label": "Humanoid robots for sale: models and prices in Europe",
+      "domain": "robot-distribution.com",
+      "type": "groupedWebpage",
+      "citationPillId": 0,
+      "position": 2
+     }
+    ],
+    "searchedPages": [
+     {
+      "position": 1,
+      "url": "https://shop.unitree.com/?trk=article-ssr-frontend-pulse_little-text-block",
+      "label": "Official store"
+     },
+     {
+      "position": 2,
+      "url": "https://robostore.com/products/unitree-r1-basic-humanoid-robot",
+      "label": "Unitree R1 Basic Humanoid Robot | RoboStore"
+     },
+     {
+      "position": 3,
+      "url": "https://robostore.com/products/unitree-h2-destiny-awakening-humanoid",
+      "label": "Unitree H2 Destiny Awakening Humanoid Robot Platform | RoboStore"
+     },
+     {
+      "position": 4,
+      "url": "https://www.zhihu.com/tardis/bd/art/1899025561671672121",
+      "label": "宇树Unitree G1 具身智能机器人 人形机器人 AI化身 开启智能体新纪元推荐"
+     },
+     {
+      "position": 5,
+      "url": "https://www.europasatellite.com/hr-eu/Booster-K1-Humanoid-Robot.htm",
+      "label": "Booster K1 - Advanced Robotic System for Industry and Automation - Europa Satellite"
+     },
+     {
+      "position": 6,
+      "url": "https://robotmatchup.com/humanoid-robot-availability",
+      "label": "Availability and pricing"
+     },
+     {
+      "position": 7,
+      "url": "https://www.humanoid.press/database/www-humanoid-press-database-engineai-t800/",
+      "label": "EngineAI T-800 — Heavy-Duty Full-Size Humanoid Robot | Humanoid Press"
+     },
+     {
+      "position": 8,
+      "url": "https://rbtx.de/de-DE/components/humanoid/agibot-agibot-x2-humanoid-robot-humanoid",
+      "label": "AGIBOT X2 | Humanoider Roboter | 25 DOF"
+     },
+     {
+      "position": 9,
+      "url": "https://agilityrobotics.com/",
+      "label": "Manufacturer website"
+     },
+     {
+      "position": 10,
+      "url": "https://www.ubtrobot.com/",
+      "label": "Manufacturer website"
+     },
+     {
+      "position": 11,
+      "url": "https://infoaday.com/humanoid-robots-are-attending-to-work/",
+      "label": "Humanoid Robots Are Attending to Work - Info A Day"
+     },
+     {
+      "position": 12,
+      "url": "https://www.gongboshi-robot.com/sale-54576777-new-ubtech-walker-s2-industrial-humanoid-robot-intelligent-warehouse-robot.html",
+      "label": "UBTECH Walker S2 Industrial Humanoid Robot for Smart Factories"
+     },
+     {
+      "position": 13,
+      "url": "https://robot-distribution.com/en/robots/fourier-grw",
+      "label": "European purchase information"
+     },
+     {
+      "position": 14,
+      "url": "https://www.robotsj.cn/service/119.html",
+      "label": "傅利叶GR-1 pro 通用人形机器人 - 机器人世界"
+     },
+     {
+      "position": 15,
+      "url": "https://www.elespanol.com/omicrono/tecnologia/20240820/tesla-busca-voluntarios-entrenar-robot-optimus-euros-hora-capturar-movimientos/879662249_0.html",
+      "label": "Tesla busca voluntarios para entrenar a su robot Optimus: hasta 44 euros a la hora por capturar sus movimientos"
+     },
+     {
+      "position": 16,
+      "url": "https://www.robothub.app/zh/robots/figure-03",
+      "label": "Figure 03 - 参数、公司、价格、发布时间与对比 | RobotHub | RobotHub"
+     },
+     {
+      "position": 17,
+      "url": "https://www.1x.tech/",
+      "label": "1X website"
+     },
+     {
+      "position": 18,
+      "url": "https://robotsguide.com/robots/atlas/",
+      "label": "Atlas - ROBOTS: Your Guide to the World of Robotics"
+     },
+     {
+      "position": 19,
+      "url": "https://apptronik.com/apollo",
+      "label": "Apollo"
+     },
+     {
+      "position": 20,
+      "url": "https://www.mt.co.kr/world/2025/11/03/2025110307440659699",
+      "label": "월 71만원에 설거지·청소 뚝딱 '로봇 이모'…\"주문 완료\" vs \"해킹 불안\" - 머니투데이"
+     },
+     {
+      "position": 21,
+      "url": "https://apnews.com/article/39f2356b9c1e167d0985b821f70079c5",
+      "label": "Agility Robotics heads to Wall Street in a $2.5B bet on staffing warehouses with humanoids"
+     },
+     {
+      "position": 22,
+      "url": "https://internetofthingsnews.com/robotics/chinese-humanoid-robots/",
+      "label": "Chinese humanoid robots: who makes them, what they cost, and whether you can buy one in Europe | IoT News"
+     },
+     {
+      "position": 23,
+      "url": "https://investors.agilityrobotics.com/static-files/1c76d4d0-2445-4378-9f9b-994e2242bf54#page=73",
+      "label": "ANALYST & INVESTOR DAY 2026"
+     },
+     {
+      "position": 24,
+      "url": "https://kynorrobotics.com/en/insights/humanoid-robot-platforms-compared/",
+      "label": "Humanoid robots compared: which can you buy in 2026?"
+     },
+     {
+      "position": 25,
+      "url": "https://rankedrobot.com/trackers/humanoid-robots-for-sale/",
+      "label": "Humanoid robots for sale: what you can buy now | RankedRobot"
+     },
+     {
+      "position": 26,
+      "url": "https://roboticaguide.com/humanoid-robot-prices-2026/",
+      "label": "Humanoid Robot Prices 2026: What You Can Actually Buy"
+     },
+     {
+      "position": 27,
+      "url": "https://theresarobotforthat.com/blog/humanoid-robots-for-sale/",
+      "label": "Humanoid Robots for Sale in 2026: 19 Models Compared"
+     },
+     {
+      "position": 28,
+      "url": "https://whatrobot.uk/humanoids/",
+      "label": "Humanoid robots you can buy in 2026 | What Robot?"
+     },
+     {
+      "position": 29,
+      "url": "https://www.businessinsider.com/cost-of-humanoid-robot-factory-worker-agility-robotics-digit-v5-2026-9",
+      "label": "Want a humanoid in your factory? Here's how much one could cost you."
+     },
+     {
+      "position": 30,
+      "url": "https://www.humanrobots.si/humanoid-robots-2026-industry/",
+      "label": "Humanoid robots 2026: who ships, who pilots, who demos"
+     },
+     {
+      "position": 31,
+      "url": "https://www.modernrobotics.co.uk/topics/robot-makers",
+      "label": "Robot makers 2026: Tesla, Figure, Boston Dynamics, Unitree and the UK firms | Modern Robotics & A.I."
+     }
+    ],
+    "images": [
+     {
+      "url": "https://images.openai.com/static-rsc-4/RkxqKi7LFXm9jQ4oL8psYDB99s_f4jlTPUPcZ61FrE1GVBBLwVuJZhgukm-urp6iRBiKu1Hlip7KHbBv9aYY_u23g_NyGgw03gT0gYsLiRYRcZBHFhlDpsLUKx6KShw8_jFStImhhJ7meQmC7uFukHeDGGcXalYoKRFVNVElUF3jmq6ojpyinfmS2FwacUuc?purpose=fullsize",
+      "thumbnail": "https://images.openai.com/static-rsc-4/IpOGPEbvr6eXgNbt7YZW408ZLjY0vk-8S1YxL1O_rT3JMnkS-4QuN5-3OhvD3149WNG5n9-woLoItDryVml3l6O-uvS_ir_wYsfRXK7aXbH09ZFg_zFNWC_lmQZXMK8R6SRwhsgLhewrAhjbYhLXgYiCIkMGsR79qFPfzlp9mx8?purpose=inline",
+      "title": "Unitree R1 Basic Humanoid Robot | RoboStore",
+      "link": "https://robostore.com/products/unitree-r1-basic-humanoid-robot"
+     },
+     {
+      "url": "https://images.openai.com/static-rsc-4/USirS9oVMPN8rqpv7OMEdFAhscGyVnOQiWZyv3MrsSpzgWnJVWhgcTnRMhc-ynS3vC6T27SCvGIObzBTz74BoeeAI1Eq-u6rVZ5EtQ9eeqL8dWUksh7O5bIOMlNa6KuA-JVBj26qq_xcnRQM_Ve22t-2XokfYAQr9bIGm5dY_rRVHc4gKFTxvKsAbeP-r2_Q?purpose=fullsize",
+      "thumbnail": "https://images.openai.com/static-rsc-4/-dEFMOTAr52eH6lbU8D42jlOB-peAIlgOhfVcVPIduMcDrQpm1niPmEwhuT1u8PrWt09AVwhaI6X9HuiAcparG8220Clb1BNQ6TR7PV5FQvE9W2Fdd4QC253zF5lIvgOLepPx6o5xJ1GG_29hgJ30SPTaj7OT7_APzY1Xs5SyfI?purpose=inline",
+      "title": "宇树Unitree G1 具身智能机器人 人形机器人 AI化身 开启智能体新纪元推荐",
+      "link": "https://www.zhihu.com/tardis/bd/art/1899025561671672121"
+     },
+     {
+      "url": "https://images.openai.com/static-rsc-4/SwZ53v3P0jgdNphBblRVWQrTPfMKEeX34ewIvd018QSwL_0yFoCYY8ACll8-Pvp_8E_F_Uv9rsaTWup8iUBQNYPVxR71lxXHXXVg2fH_zYA1xJJNHeCO4-Hdf02iY0dVDjF2RmQWt9YYxU8xeTFwYV4Vo-9M-_41KVAVUQlV7CegLHa4b2w3dosOE6HqfnNE?purpose=fullsize",
+      "thumbnail": "https://images.openai.com/static-rsc-4/vRGL7aoTEHUQomMBfg8KmSXqcAaAyiJLJxkFUURDe92yWtMFE9jjA-ESXeSzFv4Aluq6rd4ELWPhraRQCdDKoDJkcWIYByZTwrcjCjEXKNBsNp5U3IDIrTi-LEl8v7Xdg4RvwsPmwfmfuS9DoTwz5sSKyaU2a9f3lmxqzmWSQ0I?purpose=inline",
+      "title": "Unitree H2 Destiny Awakening Humanoid Robot Platform | RoboStore",
+      "link": "https://robostore.com/products/unitree-h2-destiny-awakening-humanoid"
+     },
+     {
+      "url": "https://images.openai.com/static-rsc-4/q-kZHFtQE0BDdWyd33a4EKxEvhuTm2F4C68y4jWzy5_FzGc7x7K6AWiKJHoDjRwrfvjxQecGtCFA5dVmq-K7Zvim2b78PVPOxcjmau9HO4YXsx4gCqkW4bOloao4DAfJCwuYP2nvPucZfVFm5dGC1OCno-MlHPuGyzaVRsoA2oLXJiCK2s8mQnfqdSAzkulp?purpose=fullsize",
+      "thumbnail": "https://images.openai.com/static-rsc-4/BN7zqCKKIkqGFjSWy3Qmby-NvEuqZZ8NWvYDDQ4LMXij7jWXk-W36KJOKXgVx0rhZNsBCMU6vIg0tn16iyP-JXPRUbs6ERYLrvqEWKkCF07Q3YzxkM-4lgYcjTQfearrFQ1BEAYFTJQvAur15UCkCNfBXNREMrQudGOh-HCKT-8?purpose=inline",
+      "title": "Booster K1 - Advanced Robotic System for Industry and Automation - Europa Satellite",
+      "link": "https://www.europasatellite.com/hr-eu/Booster-K1-Humanoid-Robot.htm"
+     },
+     {
+      "url": "https://images.openai.com/static-rsc-4/w3o-VT0-AIK2TyjoYjIj9KXhiBglMCgmqAG-3Kg7lDfWW9ewfWrRwT_E6GLRICR45GYT_AxUWMOXL3dFNRL6rJh2S1dRE4TuXpCuxR5-B3vfaIW3uBCmw2GCzYOASc4O4xSkoOPwz3G8e6avpLFNbfGdO8ew-Cnsccb2ww5Ga76lLwIH75M8yjMRSrrXbYh_?purpose=fullsize",
+      "thumbnail": "https://images.openai.com/static-rsc-4/9hxFLcHW1wfpwDqUJhAmFARbWCORGTisSmWwctO2UPJ8LPFpW_UhOq5AIRjDEd6_x2yOlWhrEWYLEYIWPT5xyY432Fq0nPb7g0iwwZ1zGUElJKJzphyIHfn317tnhPxLPqI_6n26KC7AogTzVGfKSajubG7QMIM58TJiHHO8BGs?purpose=inline",
+      "title": "EngineAI T-800 — Heavy-Duty Full-Size Humanoid Robot | Humanoid Press",
+      "link": "https://www.humanoid.press/database/www-humanoid-press-database-engineai-t800/"
+     },
+     {
+      "url": "https://images.openai.com/static-rsc-4/nChwAsYaRhcD2ozBqzo-TkUoII_moOIxuzd87GjVWOzTS_gpmY2E_QZcXG91bQM0914v_aPfx_wCXWaqm7tvhHeRjDV5txaUmlEiuR97Z-cEVFq5GD8t01P4sb6N28G_n1YZvNNpJlOAk_K7uWWB2goRFoIBuFS-QM1hFbMfGR8lXcM-AFw9BAYAp3xw1Pe_?purpose=fullsize",
+      "thumbnail": "https://images.openai.com/static-rsc-4/7LtC69Alo5V8b-SDHVjjZboe3_tvTo6yDYQid-_HqCfutadBs_CicxTE9IiENDVzFrHeAh47TQFWtEQEd9dewf7YhywEEPHLpypN6iU7Rb7WriGwcDlO5oj4TFvUMENVDSvmZBC_pxwBqYHZeR2Md1F_w0TxLkBBVTIeB5JQgnY?purpose=inline",
+      "title": "AGIBOT X2 | Humanoider Roboter | 25 DOF",
+      "link": "https://rbtx.de/de-DE/components/humanoid/agibot-agibot-x2-humanoid-robot-humanoid"
+     },
+     {
+      "url": "https://images.openai.com/static-rsc-4/U0gDbebUFMESFv99mpSkBLeXvalGrMX-rZxGht0S4FNe_6C8A-zkURRfV-vFrzzFWP7g6IIQb6v_mD_zIX3Wg9O_7Hdax5HhCSxAhYEDfDTddhK1g6DiI-PLlCSXmQcLTzANKANTDiK1vjfRRu2xsf1CZWiqrGfh-_0h2UXyYWSVXFltGXTmo-BSGHOjMNzN?purpose=fullsize",
+      "thumbnail": "https://images.openai.com/static-rsc-4/cPanIu8u3E_FR3BDcXCBDIffk_dje6ZCvGJLREy8gJ0WetDpx_mzIll5YsYtzXtJkywpviKabH7lIUt8ZNzTTatiyww_62jwCovfHe1GlPtJdkufwgPjxyj95Zw_z4U53G8tLYo3kCbQX45YcCZFBUbzeoXr2gSMOglb8qvVanM?purpose=inline",
+      "title": "Humanoid Robots Are Attending to Work - Info A Day",
+      "link": "https://infoaday.com/humanoid-robots-are-attending-to-work/"
+     },
+     {
+      "url": "https://images.openai.com/static-rsc-4/JUS4_BgaycPA-NdJTQY2a6BolWKLZlCDqKWLmixBxb0WsWqIGGaRLjnZnfA1eT5L7wMQcQnjmvCNPuCdeDIVmWC3ypDwn0z2aqgrALmb6VLiTx457WTDZDZnIwH-gkJ2dKjdw9sC7IGyssG05t1W67RxxN7D3bX0gt7dqvSYqr0bDcLV_LuhZ9N-5tIAyI35?purpose=fullsize",
+      "thumbnail": "https://images.openai.com/static-rsc-4/Kk-f7kcY52HV-LHi7R55zv5wmUCusutbb97I-BsEecjfve_up9keZLXYyJMWyS8TxWpWMrawCqaOtVsTsR4y9YONpwAQTF_kvrpb2gJp-4lEXN71jtmFQyiUtdJm4jWUSWA2nMYhY3S0znH_yjUTNOSC7aoQogHJ3b2VUsZrwQA?purpose=inline",
+      "title": "UBTECH Walker S2 Industrial Humanoid Robot for Smart Factories",
+      "link": "https://www.gongboshi-robot.com/sale-54576777-new-ubtech-walker-s2-industrial-humanoid-robot-intelligent-warehouse-robot.html"
+     },
+     {
+      "url": "https://images.openai.com/static-rsc-4/sGs_DGEDk9O4r4QOGb_O4vwtHIrHbk-TLsZTxd30byaxIGIoECPFv22dtcOPUaNcvZT5an5Cw-dAhXTIbeF79u4w3fqmApj3XTJZQHSOU-a7grikcF30dv2_QqGKg6WmGwXll50XU9XG7aE0awYHodwxpPKzX71GcGULggohn03fMykokJonVkPlWxKO1EXv?purpose=fullsize",
+      "thumbnail": "https://images.openai.com/static-rsc-4/Yj6r2-4mEhe8AW_jJiaBdyiFQdtZem9N9oBzwtTzv6Ja8aclMZZRtQnwHx05cRkgMAssAW7NrpYvrbESBga-1mURFoSyKgnA3Q1Bs38catcUs96oMRfr8V0Z2myycbv5ZMfr9NqpGtdUrOP_KnltzdCNhWgh2L_zfZEEdSyD0eo?purpose=inline",
+      "title": "傅利叶GR-1 pro 通用人形机器人 - 机器人世界",
+      "link": "https://www.robotsj.cn/service/119.html"
+     },
+     {
+      "url": "https://images.openai.com/static-rsc-4/e6_FC2KthRLWe-h7sg677chAH14SIlh45ztHUaWLUD4oUloH7TruMK2IOOT4UMQu9UwMBAf8T93omFA7Puj5fr-pDVMgymHBz4sIpDaPnlOvl60MZ0TLxCAGqFEo1VHg-nklwNiHS9gcX_TMg27IX0W9rnIjQ102NJaMxgNPXtUKr4heMxJf6aHR7iALr4uJ?purpose=fullsize",
+      "thumbnail": "https://images.openai.com/static-rsc-4/Of5DomDVNmvd42XLWPgLzDp_QJ_4dWNV9xDElRoHmfqGBMOFDG-sS8KNctsukRNlWN8un1OVB2BDDX3tTgfcp9oOmlrLO19doalq1KrL0jIgE9t4ukBAd923mkqmfFObdnLfPKL4E_wU8wynmenpQFtWqB0qo1v-70HiDmz7PWE?purpose=inline",
+      "title": "Tesla busca voluntarios para entrenar a su robot Optimus: hasta 44 euros a la hora por capturar sus movimientos",
+      "link": "https://www.elespanol.com/omicrono/tecnologia/20240820/tesla-busca-voluntarios-entrenar-robot-optimus-euros-hora-capturar-movimientos/879662249_0.html"
+     },
+     {
+      "url": "https://images.openai.com/static-rsc-4/Qud9hAbaPUUXQ7i0ZoDa0hnVhT0kApdfwdMIw7yXL5YJRfhnzqNNtgqTQ8A0nNuCRWq5SXWHq5OXM8xPnSTR-3qkCOe1E6lDlZ6avmJZbz-2nmo7xrURWIQU7_bYsVMeEFJuX4IA3Pp-JCZ3D6NzT8hJaR9X9s1tNp0eJlpYDG2HLf7Wpupz_wARFFciFice?purpose=fullsize",
+      "thumbnail": "https://images.openai.com/static-rsc-4/IivgmFlc5rzKETmlkRHjGvFoaKy4LPyo4GrDGRER2Gk5iqVi9MIfr6X4UDGJkF3-zv51JAAQTaps-efBQivn7FOTWg9lw8KtaKRoC4sLbu7Ve9S-1Yf0YLaTK-rSe5FQns4eDjK_boyKlhFQQmpyAnT0ddKEvc1bPtdjqi9qyVU?purpose=inline",
+      "title": "Figure 03 - 参数、公司、价格、发布时间与对比 | RobotHub | RobotHub",
+      "link": "https://www.robothub.app/zh/robots/figure-03"
+     },
+     {
+      "url": "https://images.openai.com/static-rsc-4/ABF5ON6NFGunaV4ZDCtV7EMqbW0RBS3g-1azUr8mFR4mfbJ6MRcQXnzaTnKncfx_x7KkBWEp9B4IeR0l7rZpV0BDVEpdL_tlv-T0eWWODngjmo4J1ihg2NYntAqUYJmhbzOj6LLTstiq6Vv4DgRny_2hP5uCsXO_w_4dXmZG5UxxyirTIyPOn3NMgMYgkBXe?purpose=fullsize",
+      "thumbnail": "https://images.openai.com/static-rsc-4/_lUYjED4zUGLsBrcH2GDm6QeRlRPqPrP8vT5AGh4v87AStqYcOcfHsT6UT5ay8qIUew3wdXBxoNP1ixR9H-BFbB1uiE7FeSvqC8kGiAuTc6FtQUolb2tItGEZKbGDT60SNzWnZxMFaaqRqW80N9_cXIQm_ohs0XgQTlQWxbYlCg?purpose=inline",
+      "title": "Atlas - ROBOTS: Your Guide to the World of Robotics",
+      "link": "https://robotsguide.com/robots/atlas/"
+     },
+     {
+      "url": "https://images.openai.com/static-rsc-4/9_e4Ks60dWUsyVDwB-Qd7bi9mCRnX0KbypjRw3B8si7FE_xgSNcen0QMmomKdm1Va036tuLbkpUIavuPYn8zChykFP2eSEjoMGPhn4j6BWRA4YW0lwDK4G4ExUDzORoLtvUw-zl0a6_P_Bc3xlRbAwVJoVEBPTy0_kmGqIUc4roUVchvAppV8SfyS0Vb-pUt?purpose=fullsize",
+      "thumbnail": "https://images.openai.com/static-rsc-4/rbyXQ_MUX04kd-psDiTXcy-z8PGbm_4AKFZBKRQRrIHGEi0g5NDmSEc0L9K2IVY9KcIIXgFbKOjhIFEE0MkAIGFuEs7DibxWSN1G7VRtn3r1wN7EBn_OAwcW-8n44LDPFuVB1OHdg_30x3I1eTuuf1uKIfhB2FbT6qV20hdShOE?purpose=inline",
+      "title": "Apollo",
+      "link": "https://apptronik.com/apollo"
+     },
+     {
+      "url": "https://images.openai.com/static-rsc-4/2nbJIKGweq_PPStxWlzYdVMNTgVnS3J5REKm6_RBM2MNAAh6KScDIke9rlzyJ0MO9kMa-DgAWgloxRpwcAO6ORYxnhqFtdj9PzWIwKp-J4EwzCLXCkb7N28LjukBssgyn6fqOEHLj1n4h-1BGBIX5alOItmBQW8jxtI3y-oXFigZags8RbtcnR6tRymfNAYK?purpose=fullsize",
+      "thumbnail": "https://images.openai.com/static-rsc-4/MVoYhcZS9zTc27uY5ayumX1tLyIbo4t9BK3QbLBvQ_kGSGDuyLh4OGXKSKC45Oldp91hbuegGqFN2wmlV9jjDIYWBcshGulFZ48p3It3nfcNeVC9bndBOLvnxRN3_iO8cZX5AYOpdu0MB3093DyM5h1TOzCaiJ6JDMXPGg21C_s?purpose=inline",
+      "title": "월 71만원에 설거지·청소 뚝딱 '로봇 이모'…\"주문 완료\" vs \"해킹 불안\" - 머니투데이",
+      "link": "https://www.mt.co.kr/world/2025/11/03/2025110307440659699"
+     }
+    ]
+   }
+  },
+  "_treg": {
+   "http_status": 200,
+   "call_id": "01a2bb8215a37fc3949b651e689fecbf",
+   "charged_micro": 2000,
+   "hint": "review",
+   "routed_alternative": "treg.ai-search.chatgpt.scrape"
+  }
+ }
+}

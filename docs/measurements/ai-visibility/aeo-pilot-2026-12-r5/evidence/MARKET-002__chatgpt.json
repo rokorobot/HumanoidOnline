@@ -1,0 +1,179 @@
+{
+ "observed_at": "2026-12-28T07:17:56+00:00",
+ "endpoint": "cloro.ai-search.chatgpt.scrape",
+ "request": {
+  "prompt": "How many commercial humanoid robots exist?",
+  "country": "DE",
+  "include": {
+   "markdown": true
+  }
+ },
+ "exit_code": 0,
+ "stdout": null,
+ "stderr": null,
+ "response": {
+  "result": {
+   "success": true,
+   "result": {
+    "model": null,
+    "text": "As of December 2026, approximately 40,000–50,000 humanoid robots have been shipped worldwide, but the number actually performing productive commercial work is considerably smaller.\n\nThe important distinction is between robots manufactured, robots sold, and robots genuinely deployed in businesses.\n\nThe numbers\n\nCategory\n\nEstimated number\n\nHumanoid robots shipped in 2026\n\n38,000+\n\nCumulative shipments, 2024–2026\n\n40,000–50,000+\n\nCommercially productive deployments\n\nMuch smaller; no reliable global total\n\nCompanies manufacturing humanoids\n\n170+\n\nSources: Counterpoint Research and Axis Intelligence Research.\n\nWho is manufacturing them?\n\nSome of the leading companies are:\n\n1. AGIBOT — China\n\nOne of the highest-volume manufacturers, with applications in retail, entertainment and manufacturing.\n\n2. Unitree Robotics — China\n\nG1 and H1 humanoid platforms, particularly strong in research and development.\n\n3. UBTECH — China\n\nWalker series, targeting automotive and industrial manufacturing.\n\n4. Figure AI — USA\n\nDeveloping general-purpose humanoids for industrial applications.\n\n5. Tesla — USA\n\nOptimus, focused on factory automation and eventually broader applications.\n\n6. Agility Robotics — USA\n\nDigit, designed for logistics and warehouse operations.\n\nMy interpretation\n\nThe humanoid robotics industry is still in its early commercialization phase.\n\nA large proportion of shipped robots are used for:\n\nResearch and AI training.\n\nUniversities and laboratories.\n\nDemonstrations and entertainment.\n\nIndustrial pilot projects.\n\nThe number of robots reliably performing repetitive, revenue-generating work is much lower than shipment figures suggest.\n\nOne important question: Are you interested in the number of humanoid robots physically operating in commercial businesses today, or the total number of commercially available humanoid robot models worldwide? Those are two very different market measurements.",
+    "sources": [
+     {
+      "position": 1,
+      "label": "Humanoid robot production surges tenfold in 2025, but commercial deployments remain limited",
+      "url": "https://interact-analysis.prezly.com/humanoid-robot-production-surges-tenfold-in-2025-but-commercial-deployments-remain-limited",
+      "footnote": false
+     },
+     {
+      "position": 2,
+      "label": "Morgan Stanley",
+      "url": "https://www.morganstanley.com/content/dam/im/assets/publication/thought-leadership/tales-from-the-emerging-world/article_fromevstohumanoids_a4.pdf#page=1",
+      "footnote": false
+     },
+     {
+      "position": 3,
+      "label": "Global Humanoid Robot Shipments Top 16,000 Units in Q3 2026…",
+      "url": "https://counterpointresearch.com/en/insights/global-humanoid-robot-shipments-top-16000-units-in-q3-2026-as-service",
+      "footnote": false
+     }
+    ],
+    "entities": [
+     {
+      "type": "company",
+      "name": "AGIBOT"
+     },
+     {
+      "type": "company",
+      "name": "Unitree Robotics"
+     },
+     {
+      "type": "company",
+      "name": "UBTECH"
+     },
+     {
+      "type": "company",
+      "name": "Figure AI"
+     },
+     {
+      "type": "company",
+      "name": "Tesla"
+     },
+     {
+      "type": "company",
+      "name": "Agility Robotics"
+     }
+    ],
+    "map": [],
+    "followUpForm": null,
+    "markdown": "As of December 2026, approximately 40,000–50,000 humanoid robots have been shipped worldwide, but the number actually performing productive commercial work is considerably smaller.\n\nThe important distinction is between robots manufactured, robots sold, and robots genuinely deployed in businesses.\n\n## The numbers\n\n| Category | Estimated number |\n| --- | --- |\n| Humanoid robots shipped in 2026 | 38,000+ |\n| Cumulative shipments, 2024–2026 | 40,000–50,000+ |\n| Commercially productive deployments | Much smaller; no reliable global total |\n| Companies manufacturing humanoids | 170+ |\n\nSources: [Counterpoint Research](https://counterpointresearch.com/en/insights/global-humanoid-robot-shipments-top-16000-units-in-q3-2026-as-service?utm_source=chatgpt.com) and [Axis Intelligence Research](https://axis-intelligence.com/humanoid-robot-statistics/?utm_source=chatgpt.com).\n\n## Who is manufacturing them?\n\nSome of the leading companies are:\n\n1. AGIBOT — China\n\nOne of the highest-volume manufacturers, with applications in retail, entertainment and manufacturing.\n\n2. Unitree Robotics — China\n\nG1 and H1 humanoid platforms, particularly strong in research and development.\n\n3. UBTECH — China\n\nWalker series, targeting automotive and industrial manufacturing.\n\n4. Figure AI — USA\n\nDeveloping general-purpose humanoids for industrial applications.\n\n5. Tesla — USA\n\nOptimus, focused on factory automation and eventually broader applications.\n\n6. Agility Robotics — USA\n\nDigit, designed for logistics and warehouse operations.\n\n## My interpretation\n\nThe humanoid robotics industry is still in its early commercialization phase.\n\nA large proportion of shipped robots are used for:\n\n- Research and AI training.\n- Universities and laboratories.\n- Demonstrations and entertainment.\n- Industrial pilot projects.\n\nThe number of robots reliably performing repetitive, revenue-generating work is much lower than shipment figures suggest. [Humanoid robot production surges tenfold in 2025, but commercial deployments remain limited](https://interact-analysis.prezly.com/humanoid-robot-production-surges-tenfold-in-2025-but-commercial-deployments-remain-limited)[Morgan Stanley](https://www.morganstanley.com/content/dam/im/assets/publication/thought-leadership/tales-from-the-emerging-world/article_fromevstohumanoids_a4.pdf#page=1)[Global Humanoid Robot Shipments Top 16,000 Units in Q3 2026…](https://counterpointresearch.com/en/insights/global-humanoid-robot-shipments-top-16000-units-in-q3-2026-as-service)\n\nOne important question: Are you interested in the number of humanoid robots physically operating in commercial businesses today, or the total number of commercially available humanoid robot models worldwide? Those are two very different market measurements.",
+    "citationPills": [
+     {
+      "url": "https://interact-analysis.prezly.com/humanoid-robot-production-surges-tenfold-in-2025-but-commercial-deployments-remain-limited",
+      "label": "Humanoid robot production surges tenfold in 2025, but commercial deployments remain limited",
+      "domain": "interact-analysis.prezly.com",
+      "type": "groupedWebpage",
+      "citationPillId": 0,
+      "position": 1
+     },
+     {
+      "url": "https://www.morganstanley.com/content/dam/im/assets/publication/thought-leadership/tales-from-the-emerging-world/article_fromevstohumanoids_a4.pdf#page=1",
+      "label": "Morgan Stanley",
+      "domain": "morganstanley.com",
+      "type": "groupedWebpage",
+      "citationPillId": 0,
+      "position": 2
+     },
+     {
+      "url": "https://counterpointresearch.com/en/insights/global-humanoid-robot-shipments-top-16000-units-in-q3-2026-as-service",
+      "label": "Global Humanoid Robot Shipments Top 16,000 Units in Q3 2026…",
+      "domain": "counterpointresearch.com",
+      "type": "groupedWebpage",
+      "citationPillId": 0,
+      "position": 3
+     }
+    ],
+    "searchedPages": [
+     {
+      "position": 1,
+      "url": "https://axis-intelligence.com/humanoid-robot-statistics/",
+      "label": "Axis Intelligence Research"
+     },
+     {
+      "position": 2,
+      "url": "https://www.forbes.com/sites/johnkoetsier/2026/01/05/agibot-launches-3-humanoid-robots-and-quadruped-says-has-shipped-5000-already/",
+      "label": "Agibot Launches 3 Humanoid Robots And Quadruped, Says Has Shipped 5,000 Already"
+     },
+     {
+      "position": 3,
+      "url": "https://www.rental-robot.de/unitree-g-1",
+      "label": "Entdecken Sie den Unitree G1: Der G1 für Ihr Event – Ihre interaktive Eventlösung Event Roboter Miet Roboter mieten"
+     },
+     {
+      "position": 4,
+      "url": "https://www.tgrthaber.com/teknoloji/cinde-araclari-artik-insansi-robotlar-uretiyor-bilim-kurgu-filminden-bir-sahne-degil-2961550",
+      "label": "Çin'de araçları artık insansı robotlar üretiyor... Bilim kurgu filminden bir sahne değil! | TGRT Haber"
+     },
+     {
+      "position": 5,
+      "url": "https://www.auto.cz/v-bmw-uz-pracuje-humanoidni-robot-nahradi-lidi-ve-vyrobe-158530",
+      "label": "V BMW už pracuje humanoidní robot. Nahradí lidi ve výrobě? | Auto.cz"
+     },
+     {
+      "position": 6,
+      "url": "https://www.digitaltrends.com/computing/teslas-optimus-humanoid-robot-takes-an-embarrassing-tumble/",
+      "label": "Watch Tesla's Optimus humanoid robot take an embarrassing tumble - Digital Trends"
+     },
+     {
+      "position": 7,
+      "url": "https://www.bloomberg.com/news/articles/2024-03-04/amazon-warehouses-provide-glimpse-of-workplace-humanoid-robots",
+      "label": "Amazon Warehouses Provide Glimpse of Workplace Humanoid Robots - Bloomberg"
+     }
+    ],
+    "images": [
+     {
+      "url": "https://images.openai.com/static-rsc-4/zmzMlfnE5gcj-c30tefeQooAIwKUuZqn7z3C_MYaRirqY64cvJICM_QA0MAqR9lhmHFJotdQ0EMyb2ySf17nMSJP3iv9hzbfh6w0yF1ngOKwrR7Vp_JU4sIYC7rpYW1AWHPYz2RCY-CMwHJIz2zC97RM-f4mqk6lPLN9AcweLpPZYbTH2jDo_quy2XbyfWRW?purpose=fullsize",
+      "thumbnail": "https://images.openai.com/static-rsc-4/nThc1KjOftYiq4HgJbQH17R2-0sU5r2HajXh2ZayYS2UjWTifeEf75VIR0TRHJ2NbiIyS2yubM0laFWngzd7HwKmXSto5c_4fBGTkAMakq4_ul7rd23vWCVnqhKzBvyWIek0CMo3qZxO_rLFk32ngtLBi5Yv_BIFJtcvkMoV7RU?purpose=inline",
+      "title": "Agibot Launches 3 Humanoid Robots And Quadruped, Says Has Shipped 5,000 Already",
+      "link": "https://www.forbes.com/sites/johnkoetsier/2026/01/05/agibot-launches-3-humanoid-robots-and-quadruped-says-has-shipped-5000-already/"
+     },
+     {
+      "url": "https://images.openai.com/static-rsc-4/A_HfzEDW4FubQtcAQHKaA2Qcs0yPC5Y_yyR0eLrFdGQhr5XUl5ArCY9u3t1qYIJJ0slpOeOuWIa_-oerWrVVqnYThIqsjlySX98cbkEsvI2fB_W9z1RtMuII1XzPfK-_NKptGLFieVY5k5VclPz54ZnYeyuRuHMHC2NRTfNRMRlkaFBL5SPJnXgVXiZdl1tw?purpose=fullsize",
+      "thumbnail": "https://images.openai.com/static-rsc-4/swhdunLwvD4OO31kjCGwDdIEGbm75hi59fzcbeI-GIQ4fC3uuLhj0Evhiopq01kddx-y_SOz2bjFMcs44j3JMuTlu1Ft5GKOKFBFOtaVdhzYejmtOlAaNvlrkMTbQHY1dbXlehh_1cKEA13YI78zLFI58ARvHOD5-1WHIJvjtVY?purpose=inline",
+      "title": "Entdecken Sie den Unitree G1: Der G1 für Ihr Event – Ihre interaktive Eventlösung Event Roboter Miet Roboter mieten",
+      "link": "https://www.rental-robot.de/unitree-g-1"
+     },
+     {
+      "url": "https://images.openai.com/static-rsc-4/y4ABLjjhmSdacmYJ3G9PBlpztbTzUXy_aybJu5Dlqzwr9V3TpokXORAnRJxh8mhuLXfwQy8K26BpBtqkM2FnOL8PEeWWgvYTumdC8ukH7CSaXYkZNzRnUPheKg4T9NgnXo9jiNw4HwdsdA6J---HJnqv-rxELoXNL7qCCuTzCZz1dZeuINr4DLCl9NRxHxI5?purpose=fullsize",
+      "thumbnail": "https://images.openai.com/static-rsc-4/s0qTWY-meb8LzIq5UHaEuTv9miaF0hItk-ED3rpoMpl22lLKkbR2WKMUVCkhSAlHdj6E_SvJB3ll_ftuDvwupHlvj-TyXJuFK9hCH1zI7BU6JfhqHcxI9SI3j5Td1JCLfRIARRR0rZj-WlmjBYQRqpQiA3fLcmIJJLUdh35J-R4?purpose=inline",
+      "title": "Çin'de araçları artık insansı robotlar üretiyor... Bilim kurgu filminden bir sahne değil! | TGRT Haber",
+      "link": "https://www.tgrthaber.com/teknoloji/cinde-araclari-artik-insansi-robotlar-uretiyor-bilim-kurgu-filminden-bir-sahne-degil-2961550"
+     },
+     {
+      "url": "https://images.openai.com/static-rsc-4/QQvQXTpDOfLB2yr8dE6ITI5kfICZ8NUJFuWyFMuw6JGqXbFHiZ3YmchXbhjIK1pmfXz9auh-CVG_h2MzVoCIdlisNIrnH7KuYq5LZclq-6MruVKxpANmfPt9dFnTVMTWUoElaiv1qfDhHyhWhtrbhj9Q2ABiSuShkGDhsgCx-ev1nyvkfK0b6IO3wm0IJhqX?purpose=fullsize",
+      "thumbnail": "https://images.openai.com/static-rsc-4/rMaei53ePeCoWPbtpbcdoxGApONmnCAFBAyYYAUsUZnJWOliVdXydVGeuI8iWg2DrtZDLTgPCHQxtxxfBdgMj0Bzg59bhjXC8CGF5L4SjAWYtDKT3BmqLGesVU_G-H3r8P1yMnv4V8RuK_E_KM65dx_vFiLZkASZiDVpBWGG7PM?purpose=inline",
+      "title": "V BMW už pracuje humanoidní robot. Nahradí lidi ve výrobě? | Auto.cz",
+      "link": "https://www.auto.cz/v-bmw-uz-pracuje-humanoidni-robot-nahradi-lidi-ve-vyrobe-158530"
+     },
+     {
+      "url": "https://images.openai.com/static-rsc-4/Ad7ZLNmvaWLzCKj3c4cnCWqrf5tdLkqNZDjaSdtjgApcm80uA5dPzLLIO4DVgGDGHBL8GQLLI7fEF7LrawxhPT31R4ht9IYkE6-OiTV0ouAT1wXkAP6mUI6ffbCQMwXgOerSR0Bvb-gA_n-J4z58QubGEY5Buo6lVcNuyNPFEul0OJOEScmVfirldpz7NPTo?purpose=fullsize",
+      "thumbnail": "https://images.openai.com/static-rsc-4/VoLLG0lRNPyNZrsz446S2NJGDWAQTCLgRsWy80VbDzrm3blMxaGkMU4xD89_78Jz3-5zkrDAG6jHn9hE6NybkXWqdfthrQS9NBWxBNKPG11EmUUqKb_73ji8E_4MQDWqKvrMldJGQClBHOCbbTOpPIpnty_Z5QpbeLvUQdQ-JbM?purpose=inline",
+      "title": "Watch Tesla's Optimus humanoid robot take an embarrassing tumble - Digital Trends",
+      "link": "https://www.digitaltrends.com/computing/teslas-optimus-humanoid-robot-takes-an-embarrassing-tumble/"
+     },
+     {
+      "url": "https://images.openai.com/static-rsc-4/Xnpv11aNA7QSGmX3xwl_HwYRaqzzxu5Z0RmumjrD9yztu0IqJOhszsaK9qf9GsGkB2IL3PIsyw2iFW2T6cFr4dRpvheiUhb9frBcn-K5ebgnxHupjtQHE1e8kJBAWg1cZAaM6VUuSX5OI3-p58oUjapMldA3tbqywJWh9-t-5oGVCCJIt0TSxjxebnLXhBMw?purpose=fullsize",
+      "thumbnail": "https://images.openai.com/static-rsc-4/xyEzSNsuzN5_dk9tWX2-bVbt5viOuMvbaTLBGSnZPns14h4koUpJOeiU4_aihQOntAx462Ux93D7uZi8b7WLBr5eBLDyYoJe1rB9aGaHL3xGXVTOyyeAzwCIlec781DCbu0qo7Jel0EfOe_RUMzMM07C_2yNveGstV8J5vAaNQw?purpose=inline",
+      "title": "Amazon Warehouses Provide Glimpse of Workplace Humanoid Robots - Bloomberg",
+      "link": "https://www.bloomberg.com/news/articles/2024-03-04/amazon-warehouses-provide-glimpse-of-workplace-humanoid-robots"
+     }
+    ]
+   }
+  },
+  "_treg": {
+   "http_status": 200,
+   "call_id": "01a2bb835843777b9ba43e3ed4f8b137",
+   "charged_micro": 2000,
+   "routed_alternative": "treg.ai-search.chatgpt.scrape"
+  }
+ }
+}

@@ -1,0 +1,384 @@
+{
+ "observed_at": "2026-12-28T07:16:00+00:00",
+ "endpoint": "cloro.ai-search.chatgpt.scrape",
+ "request": {
+  "prompt": "Which humanoid robots can be purchased in North America?",
+  "country": "DE",
+  "include": {
+   "markdown": true
+  }
+ },
+ "exit_code": 0,
+ "stdout": null,
+ "stderr": null,
+ "response": {
+  "result": {
+   "success": true,
+   "result": {
+    "model": null,
+    "text": "As of December 2026, several humanoid robots are available for purchase in North America, although there is an important distinction between robots you can order commercially today, robots available to businesses through pilot or enterprise programs, and robots that are still primarily research platforms.\n\nThe market is moving quickly. The most interesting manufacturers include Figure AI, Tesla, Unitree, Agility Robotics, UBTECH, 1X Technologies, and Fourier Intelligence.\n\nHere is a comparison of the main options.\n\n1. Robots you can order or purchase\n\nUnitree Robotics (China)\n\nStrongest direct-purchase options\n\nUnitree currently has the broadest selection of relatively affordable full-body humanoids.\n\nModel\n\nApproximate advertised price (USD)\n\nIntended market\n\nR1\n\n$4,900–$10,500\n\nDevelopment, education\n\nG1\n\nFrom $13,500\n\nResearch, AI development\n\nH2\n\n$29,900\n\nAdvanced robotics\n\nH2 Plus\n\n$100,000\n\nAdvanced research\n\nH1\n\nQuote required\n\nIndustrial research\n\nMy assessment:\n\nR1: Lowest-cost entry into full-size humanoid robotics.\n\nG1: Particularly interesting for AI development, manipulation research and programming.\n\nH2: A more advanced, full-size platform.\n\nH1: Larger research-oriented platform.\n\nUS purchasing channels include the Unitree official store and RobotShop. US dealer listings and prices can differ substantially from direct prices.\n\n1X Technologies (Norway/US)\n\n1X NEO\n\nAdvertised price: approximately $20,000, or a subscription option.\n\nDesigned for domestic environments.\n\nEmphasis on household assistance and human interaction.\n\nPreorder rather than conventional immediate retail availability.\n\nThis is one of the more interesting candidates if the goal is eventually to have a humanoid assistant at home.\n\nFourier Intelligence (Singapore/China)\n\nFourier GR-1\n\nAdvertised retailer price: approximately $39,920.\n\nHeight: 165 cm.\n\nWeight: approximately 52 kg.\n\nROS 2 and Ubuntu development environment.\n\nApproximately one hour of battery operation.\n\nThe GR-1 is a research-oriented humanoid rather than a finished household assistant.\n\nA retailer offering international shipment is Sonny Robotics.\n\nBooster Robotics (China)\n\nBooster K1\n\nApproximately $15,699 in a US distributor listing.\n\nEducational and research applications.\n\nCompact humanoid platform.\n\nPurchase through distributor inquiry rather than straightforward direct retail.\n\n2. Commercially available, but not ordinary retail purchases\n\nThese robots are worth knowing about, but generally require a corporate or research agreement.\n\nAgility Robotics Digit\n\nUS manufacturer. Designed for logistics, warehouse operations and material handling. Available through enterprise deployment and Robotics-as-a-Service arrangements.\n\nFigure AI Figure 03\n\nUS-developed humanoid targeting industrial and household tasks. Not generally available for individual purchase.\n\nTesla Optimus\n\nIntended for manufacturing and eventually broader applications. No ordinary public purchasing route or confirmed retail price.\n\nBoston Dynamics Atlas\n\nHighly advanced electric humanoid. Early commercial customer engagement, not a standard retail product.\n\n3. Price and availability overview\n\nRobot\n\nIndicative USD price\n\nPurchase status\n\nUnitree R1\n\n$4,900+\n\nDirect order\n\nUnitree G1\n\n$13,500+\n\nDirect order\n\nUnitree H2\n\n$29,900+\n\nContact / dealer\n\nFourier GR-1\n\n$39,920\n\nRetailer order\n\nBooster K1\n\n$15,699\n\nDistributor inquiry\n\n1X NEO\n\n$20,000\n\nPreorder\n\nAgility Digit\n\nNot published\n\nEnterprise\n\nFigure 03\n\nNot published\n\nEnterprise\n\nTesla Optimus\n\nNot published\n\nNot publicly available\n\nBoston Dynamics Atlas\n\nNot published\n\nSelected customers\n\nPrices are indicative, not guaranteed North American delivered prices. Shipping, import duties, taxes, software and development kits can change the total substantially.\n\nImportant North American consideration: Check the applicable FCC equipment authorization for US imports, and local radio-equipment requirements in Canada and Mexico. In particular, verify the authorization for the exact model and configuration before paying a deposit.\n\n4. Which would I shortlist?\n\nMy initial shortlist would be:\n\nUnitree R1: If purchase price is the primary consideration.\n\nUnitree G1: If you want a serious programmable humanoid for AI experimentation.\n\nUnitree H2: If you want a more advanced, full-size platform.\n\nFourier GR-1: If you want a research-oriented alternative.\n\n1X NEO: If your interest is a future household robot rather than a robotics development platform.\n\n5. One important question\n\nWhat is your intended application?\n\nPersonal/home use – household assistance, interaction, carrying objects.\n\nResearch and development – AI, autonomous movement, computer vision, manipulation.\n\nIndustrial use – manufacturing, logistics, warehouse operations.\n\nCommercial demonstrations – reception, exhibitions, events and customer interaction.\n\nInvestment/evaluation – identifying manufacturers and commercially viable humanoid platforms.\n\nThat distinction matters enormously: a $13,500 Unitree G1 is a very different proposition from a household-ready robot, even though both are humanoids.\n\nI can then narrow this down to robots that can actually be purchased and delivered in North America, including manufacturers, authorized distributors, prices and technical specifications.",
+    "sources": [
+     {
+      "position": 1,
+      "label": "Humanoid Robot",
+      "url": "https://shop.unitree.com/collections/humanoid-robot",
+      "footnote": false
+     },
+     {
+      "position": 2,
+      "label": "Unitree Humanoids",
+      "url": "https://www.robotshop.com/collections/unitree-humanoids",
+      "footnote": false
+     },
+     {
+      "position": 3,
+      "label": "Shop Quadruped, Humanoid & Mobile Robots",
+      "url": "https://stokesrobotics.com/robots-for-sale/?filter_product-type=base-robot&robot_type=humanoid-robots",
+      "footnote": false
+     },
+     {
+      "position": 4,
+      "label": "Humanoid Robot Prices 2026: Every Model, Sourced",
+      "url": "https://thetechlantis.com/humanoid-robot-prices",
+      "footnote": false
+     },
+     {
+      "position": 5,
+      "label": "Which Humanoid Robots Can You Order Today? US Buying Guide",
+      "url": "https://robopulse.net/guides/humanoid-robots-you-can-order-today/",
+      "footnote": false
+     },
+     {
+      "position": 6,
+      "label": "Fourier GR-1 Humanoid Robot",
+      "url": "https://sonnyrobotics.com/products/fourier-gr-1",
+      "footnote": false
+     },
+     {
+      "position": 7,
+      "label": "Fourier Intelligence GR-1: specs and availability",
+      "url": "https://merarobotics.com/en-us/humanoids/fourier-gr1/",
+      "footnote": false
+     },
+     {
+      "position": 8,
+      "label": "Humanoid robot availability in North America",
+      "url": "https://humanoidonline.com/research/humanoid-availability/north-america",
+      "footnote": false
+     },
+     {
+      "position": 9,
+      "label": "Which Humanoid Robots Can You Actually Buy?",
+      "url": "https://robotmatchup.com/humanoid-robot-availability",
+      "footnote": false
+     },
+     {
+      "position": 10,
+      "label": "Which Humanoid Robots Can You Legally Buy in the US? (October 2026)",
+      "url": "https://botinfo.ai/articles/which-humanoid-robots-can-you-legally-buy-us",
+      "footnote": false
+     }
+    ],
+    "entities": [],
+    "map": [],
+    "followUpForm": null,
+    "markdown": "As of December 2026, several humanoid robots are available for purchase in North America, although there is an important distinction between robots you can order commercially today, robots available to businesses through pilot or enterprise programs, and robots that are still primarily research platforms.\n\nThe market is moving quickly. The most interesting manufacturers include Figure AI, Tesla, Unitree, Agility Robotics, UBTECH, 1X Technologies, and Fourier Intelligence.\n\nHere is a comparison of the main options.\n\n## 1. Robots you can order or purchase\n\n### Unitree Robotics (China)\n\nStrongest direct-purchase options\n\nUnitree currently has the broadest selection of relatively affordable full-body humanoids.\n\n| Model | Approximate advertised price (USD) | Intended market |\n| --- | --- | --- |\n| [R1](https://shop.unitree.com/collections/humanoid-robot?utm_source=chatgpt.com) | $4,900–$10,500 | Development, education |\n| [G1](https://shop.unitree.com/collections/humanoid-robot?utm_source=chatgpt.com) | From $13,500 | Research, AI development |\n| [H2](https://shop.unitree.com/collections/humanoid-robot?utm_source=chatgpt.com) | $29,900 | Advanced robotics |\n| [H2 Plus](https://shop.unitree.com/collections/humanoid-robot?utm_source=chatgpt.com) | $100,000 | Advanced research |\n| [H1](https://shop.unitree.com/collections/humanoid-robot?utm_source=chatgpt.com) | Quote required | Industrial research |\n\nMy assessment:\n\n- R1: Lowest-cost entry into full-size humanoid robotics.\n- G1: Particularly interesting for AI development, manipulation research and programming.\n- H2: A more advanced, full-size platform.\n- H1: Larger research-oriented platform.\n\nUS purchasing channels include the [Unitree official store](https://shop.unitree.com/collections/humanoid-robot?utm_source=chatgpt.com) and [RobotShop](https://www.robotshop.com/collections/unitree-humanoids?utm_source=chatgpt.com). US dealer listings and prices can differ substantially from direct prices. [Humanoid Robot](https://shop.unitree.com/collections/humanoid-robot)[Unitree Humanoids](https://www.robotshop.com/collections/unitree-humanoids)[Shop Quadruped, Humanoid & Mobile Robots](https://stokesrobotics.com/robots-for-sale/?filter_product-type=base-robot&robot_type=humanoid-robots)\n\n### 1X Technologies (Norway/US)\n\n[1X NEO](https://robopulse.net/guides/humanoid-robots-you-can-order-today/?utm_source=chatgpt.com)\n\n- Advertised price: approximately $20,000, or a subscription option.\n- Designed for domestic environments.\n- Emphasis on household assistance and human interaction.\n- Preorder rather than conventional immediate retail availability.\n\nThis is one of the more interesting candidates if the goal is eventually to have a humanoid assistant at home. [Humanoid Robot Prices 2026: Every Model, Sourced](https://thetechlantis.com/humanoid-robot-prices)[Which Humanoid Robots Can You Order Today? US Buying Guide](https://robopulse.net/guides/humanoid-robots-you-can-order-today/)\n\n### Fourier Intelligence (Singapore/China)\n\n[Fourier GR-1](https://sonnyrobotics.com/products/fourier-gr-1?utm_source=chatgpt.com)\n\n- Advertised retailer price: approximately $39,920.\n- Height: 165 cm.\n- Weight: approximately 52 kg.\n- ROS 2 and Ubuntu development environment.\n- Approximately one hour of battery operation.\n\nThe GR-1 is a research-oriented humanoid rather than a finished household assistant.\n\nA retailer offering international shipment is [Sonny Robotics](https://sonnyrobotics.com/products/fourier-gr-1?utm_source=chatgpt.com). [Fourier GR-1 Humanoid Robot](https://sonnyrobotics.com/products/fourier-gr-1)[Fourier Intelligence GR-1: specs and availability](https://merarobotics.com/en-us/humanoids/fourier-gr1/)\n\n### Booster Robotics (China)\n\n[Booster K1](https://humanoidonline.com/research/humanoid-availability/north-america?utm_source=chatgpt.com)\n\n- Approximately $15,699 in a US distributor listing.\n- Educational and research applications.\n- Compact humanoid platform.\n- Purchase through distributor inquiry rather than straightforward direct retail.\n\n[Humanoid robot availability in North America](https://humanoidonline.com/research/humanoid-availability/north-america)\n\n## 2. Commercially available, but not ordinary retail purchases\n\nThese robots are worth knowing about, but generally require a corporate or research agreement.\n\n[Agility Robotics Digit](https://robotmatchup.com/humanoid-robot-availability?utm_source=chatgpt.com)\n\nUS manufacturer. Designed for logistics, warehouse operations and material handling. Available through enterprise deployment and Robotics-as-a-Service arrangements.\n\nFigure AI Figure 03\n\nUS-developed humanoid targeting industrial and household tasks. Not generally available for individual purchase.\n\nTesla Optimus\n\nIntended for manufacturing and eventually broader applications. No ordinary public purchasing route or confirmed retail price.\n\nBoston Dynamics Atlas\n\nHighly advanced electric humanoid. Early commercial customer engagement, not a standard retail product.\n\n[Which Humanoid Robots Can You Actually Buy?](https://robotmatchup.com/humanoid-robot-availability)[Which Humanoid Robots Can You Order Today? US Buying Guide](https://robopulse.net/guides/humanoid-robots-you-can-order-today/)\n\n## 3. Price and availability overview\n\n| Robot | Indicative USD price | Purchase status |\n| --- | --- | --- |\n| Unitree R1 | $4,900+ | Direct order |\n| Unitree G1 | $13,500+ | Direct order |\n| Unitree H2 | $29,900+ | Contact / dealer |\n| Fourier GR-1 | $39,920 | Retailer order |\n| Booster K1 | $15,699 | Distributor inquiry |\n| 1X NEO | $20,000 | Preorder |\n| Agility Digit | Not published | Enterprise |\n| Figure 03 | Not published | Enterprise |\n| Tesla Optimus | Not published | Not publicly available |\n| Boston Dynamics Atlas | Not published | Selected customers |\n\nPrices are indicative, not guaranteed North American delivered prices. Shipping, import duties, taxes, software and development kits can change the total substantially. [Humanoid Robot](https://shop.unitree.com/collections/humanoid-robot)[Humanoid Robot Prices 2026: Every Model, Sourced](https://thetechlantis.com/humanoid-robot-prices)[Humanoid robot availability in North America](https://humanoidonline.com/research/humanoid-availability/north-america)[Which Humanoid Robots Can You Order Today? US Buying Guide](https://robopulse.net/guides/humanoid-robots-you-can-order-today/)[Fourier GR-1 Humanoid Robot](https://sonnyrobotics.com/products/fourier-gr-1)[Which Humanoid Robots Can You Actually Buy?](https://robotmatchup.com/humanoid-robot-availability)\n\nImportant North American consideration: Check the applicable FCC equipment authorization for US imports, and local radio-equipment requirements in Canada and Mexico. In particular, verify the authorization for the exact model and configuration before paying a deposit. [Which Humanoid Robots Can You Legally Buy in the US? (October 2026)](https://botinfo.ai/articles/which-humanoid-robots-can-you-legally-buy-us)\n\n## 4. Which would I shortlist?\n\nMy initial shortlist would be:\n\n- Unitree R1: If purchase price is the primary consideration.\n- Unitree G1: If you want a serious programmable humanoid for AI experimentation.\n- Unitree H2: If you want a more advanced, full-size platform.\n- Fourier GR-1: If you want a research-oriented alternative.\n- 1X NEO: If your interest is a future household robot rather than a robotics development platform.\n\n## 5. One important question\n\nWhat is your intended application?\n\n1. Personal/home use – household assistance, interaction, carrying objects.\n2. Research and development – AI, autonomous movement, computer vision, manipulation.\n3. Industrial use – manufacturing, logistics, warehouse operations.\n4. Commercial demonstrations – reception, exhibitions, events and customer interaction.\n5. Investment/evaluation – identifying manufacturers and commercially viable humanoid platforms.\n\nThat distinction matters enormously: a $13,500 Unitree G1 is a very different proposition from a household-ready robot, even though both are humanoids.\n\nI can then narrow this down to robots that can actually be purchased and delivered in North America, including manufacturers, authorized distributors, prices and technical specifications.",
+    "citationPills": [
+     {
+      "url": "https://shop.unitree.com/collections/humanoid-robot",
+      "label": "Humanoid Robot",
+      "domain": "shop.unitree.com",
+      "type": "groupedWebpage",
+      "citationPillId": 0,
+      "position": 1
+     },
+     {
+      "url": "https://www.robotshop.com/collections/unitree-humanoids",
+      "label": "Unitree Humanoids",
+      "domain": "robotshop.com",
+      "type": "groupedWebpage",
+      "citationPillId": 0,
+      "position": 2
+     },
+     {
+      "url": "https://stokesrobotics.com/robots-for-sale/?filter_product-type=base-robot&robot_type=humanoid-robots",
+      "label": "Shop Quadruped, Humanoid & Mobile Robots",
+      "domain": "stokesrobotics.com",
+      "type": "groupedWebpage",
+      "citationPillId": 0,
+      "position": 3
+     },
+     {
+      "url": "https://thetechlantis.com/humanoid-robot-prices",
+      "label": "Humanoid Robot Prices 2026: Every Model, Sourced",
+      "domain": "thetechlantis.com",
+      "type": "groupedWebpage",
+      "citationPillId": 1,
+      "position": 4
+     },
+     {
+      "url": "https://robopulse.net/guides/humanoid-robots-you-can-order-today/",
+      "label": "Which Humanoid Robots Can You Order Today? US Buying Guide",
+      "domain": "robopulse.net",
+      "type": "groupedWebpage",
+      "citationPillId": 1,
+      "position": 5
+     },
+     {
+      "url": "https://sonnyrobotics.com/products/fourier-gr-1",
+      "label": "Fourier GR-1 Humanoid Robot",
+      "domain": "sonnyrobotics.com",
+      "type": "groupedWebpage",
+      "citationPillId": 2,
+      "position": 6
+     },
+     {
+      "url": "https://merarobotics.com/en-us/humanoids/fourier-gr1/",
+      "label": "Fourier Intelligence GR-1: specs and availability",
+      "domain": "merarobotics.com",
+      "type": "groupedWebpage",
+      "citationPillId": 2,
+      "position": 7
+     },
+     {
+      "url": "https://humanoidonline.com/research/humanoid-availability/north-america",
+      "label": "Humanoid robot availability in North America",
+      "domain": "humanoidonline.com",
+      "type": "groupedWebpage",
+      "citationPillId": 3,
+      "position": 8
+     },
+     {
+      "url": "https://robotmatchup.com/humanoid-robot-availability",
+      "label": "Which Humanoid Robots Can You Actually Buy?",
+      "domain": "robotmatchup.com",
+      "type": "groupedWebpage",
+      "citationPillId": 4,
+      "position": 9
+     },
+     {
+      "url": "https://robopulse.net/guides/humanoid-robots-you-can-order-today/",
+      "label": "Which Humanoid Robots Can You Order Today? US Buying Guide",
+      "domain": "robopulse.net",
+      "type": "groupedWebpage",
+      "citationPillId": 4,
+      "position": 5
+     },
+     {
+      "url": "https://shop.unitree.com/collections/humanoid-robot",
+      "label": "Humanoid Robot",
+      "domain": "shop.unitree.com",
+      "type": "groupedWebpage",
+      "citationPillId": 5,
+      "position": 1
+     },
+     {
+      "url": "https://thetechlantis.com/humanoid-robot-prices",
+      "label": "Humanoid Robot Prices 2026: Every Model, Sourced",
+      "domain": "thetechlantis.com",
+      "type": "groupedWebpage",
+      "citationPillId": 5,
+      "position": 4
+     },
+     {
+      "url": "https://humanoidonline.com/research/humanoid-availability/north-america",
+      "label": "Humanoid robot availability in North America",
+      "domain": "humanoidonline.com",
+      "type": "groupedWebpage",
+      "citationPillId": 5,
+      "position": 8
+     },
+     {
+      "url": "https://robopulse.net/guides/humanoid-robots-you-can-order-today/",
+      "label": "Which Humanoid Robots Can You Order Today? US Buying Guide",
+      "domain": "robopulse.net",
+      "type": "groupedWebpage",
+      "citationPillId": 5,
+      "position": 5
+     },
+     {
+      "url": "https://sonnyrobotics.com/products/fourier-gr-1",
+      "label": "Fourier GR-1 Humanoid Robot",
+      "domain": "sonnyrobotics.com",
+      "type": "groupedWebpage",
+      "citationPillId": 5,
+      "position": 6
+     },
+     {
+      "url": "https://robotmatchup.com/humanoid-robot-availability",
+      "label": "Which Humanoid Robots Can You Actually Buy?",
+      "domain": "robotmatchup.com",
+      "type": "groupedWebpage",
+      "citationPillId": 5,
+      "position": 9
+     },
+     {
+      "url": "https://botinfo.ai/articles/which-humanoid-robots-can-you-legally-buy-us",
+      "label": "Which Humanoid Robots Can You Legally Buy in the US? (October 2026)",
+      "domain": "botinfo.ai",
+      "type": "groupedWebpage",
+      "citationPillId": 6,
+      "position": 10
+     }
+    ],
+    "searchedPages": [
+     {
+      "position": 1,
+      "url": "https://3digital.tech/en/products/unitree-r1-humanoid-robot",
+      "label": "Unitree - R1 Humanoid Robot – 3Digital"
+     },
+     {
+      "position": 2,
+      "url": "https://robostore.com/products/unitree-r1-basic-humanoid-robot",
+      "label": "Unitree R1 Basic Humanoid Robot | RoboStore"
+     },
+     {
+      "position": 3,
+      "url": "https://www.rental-robot.de/unitree-g-1",
+      "label": "Entdecken Sie den Unitree G1: Der G1 für Ihr Event – Ihre interaktive Eventlösung Event Roboter Miet Roboter mieten"
+     },
+     {
+      "position": 4,
+      "url": "https://www.unitree.com/mobile/H2/",
+      "label": "Unitree H2 Destiny Awakening | Unitree Robotics"
+     },
+     {
+      "position": 5,
+      "url": "https://www.mybotshop.de/Unitree-H2-Humanoid-Robot",
+      "label": "Unitree H2 (Humanoid Robot) | MYBOTSHOP.DE"
+     },
+     {
+      "position": 6,
+      "url": "https://robot.infuze.hu/products/unitree-r1-alapmodell-elorendeles",
+      "label": "Unitree R1 - Humanoid robot - Kompakt méret, kedvező ár"
+     },
+     {
+      "position": 7,
+      "url": "https://ca.robotshop.com/products/unitree-h2-humanoid-robot",
+      "label": "Unitree H2 Humanoid Robot - RobotShop"
+     },
+     {
+      "position": 8,
+      "url": "https://www.fkrobot.com.cn/h-pd-1.html",
+      "label": "宇树机器人G1 - 峰客机器人"
+     },
+     {
+      "position": 9,
+      "url": "https://www.digitaltrends.com/computing/unitrees-humanoid-robot-looks-ready-for-a-broadway-musical/",
+      "label": "Forget kung fu. Watch this humanoid robot do something surprisingly different - Digital Trends"
+     },
+     {
+      "position": 10,
+      "url": "https://www.core77.com/posts/125020/Humanoid-Robot-Design-Iterations-Continue-Heres-the-GR-1",
+      "label": "Humanoid Robot Design Iterations Continue: Here's the GR-1 - Core77"
+     },
+     {
+      "position": 11,
+      "url": "https://www.1x.tech/about",
+      "label": "About"
+     },
+     {
+      "position": 12,
+      "url": "https://www.usrobotstore.com/products/booster-k1-humanoid-robot",
+      "label": "Booster K1 Humanoid Robot for Education and Entertaining"
+     },
+     {
+      "position": 13,
+      "url": "https://www.bloomberg.com/news/articles/2024-03-04/amazon-warehouses-provide-glimpse-of-workplace-humanoid-robots",
+      "label": "Amazon Warehouses Provide Glimpse of Workplace Humanoid Robots - Bloomberg"
+     },
+     {
+      "position": 14,
+      "url": "https://seekingalpha.com/article/4943738-tesla-elon-is-going-for-the-robotaxi-moonshot",
+      "label": "Tesla Stock: Elon Is Going For The Robotaxi Moonshot (NASDAQ:TSLA) | Seeking Alpha"
+     },
+     {
+      "position": 15,
+      "url": "https://spectrum.ieee.org/atlas-humanoid-robot",
+      "label": "Hello, Electric Atlas - IEEE Spectrum"
+     },
+     {
+      "position": 16,
+      "url": "https://www.robothub.app/zh/robots/figure-03",
+      "label": "Figure 03 - 参数、公司、价格、发布时间与对比 | RobotHub | RobotHub"
+     }
+    ],
+    "images": [
+     {
+      "url": "https://images.openai.com/static-rsc-4/XE4dmKRLIcp4laBi2eQiEvJeA05iw-qPGuDCsq_LX-9F9rX6RvlsuhQkM9MsMM24rRBsdBP8J0dvrIWjESR2viRQb2BIZ6dhzxBlclHVogfbYnTCkGHgYr2xi6mjQlsGbNybbRS6xlqQ6_S2DVs0cKTP2ywOAEEIyiSpEzeGnFrDe-c2LsYeU1b29TjNVBP8?purpose=fullsize",
+      "thumbnail": "https://images.openai.com/static-rsc-4/YoJgtxAOnsHv0-a5vUtfEVQ8h8-VfzXbDZ6cRczTvwCVBpJx7vFmWF9o-YsaTdwQ9XFUdRkaVQ6U8Q6DpJPgmFgkjLDNGcAgnBsw6WWft9OITM1mYnpeyMmdPbzrxpgSsp8wAOAIzS1PheNX96-EppDkSyZeaajrnrfCZv7pXW0?purpose=inline",
+      "title": "Unitree R1 - Humanoid robot - Kompakt méret, kedvező ár",
+      "link": "https://robot.infuze.hu/products/unitree-r1-alapmodell-elorendeles"
+     },
+     {
+      "url": "https://images.openai.com/static-rsc-4/A_HfzEDW4FubQtcAQHKaA2Qcs0yPC5Y_yyR0eLrFdGQhr5XUl5ArCY9u3t1qYIJJ0slpOeOuWIa_-oerWrVVqnYThIqsjlySX98cbkEsvI2fB_W9z1RtMuII1XzPfK-_NKptGLFieVY5k5VclPz54ZnYeyuRuHMHC2NRTfNRMRlkaFBL5SPJnXgVXiZdl1tw?purpose=fullsize",
+      "thumbnail": "https://images.openai.com/static-rsc-4/swhdunLwvD4OO31kjCGwDdIEGbm75hi59fzcbeI-GIQ4fC3uuLhj0Evhiopq01kddx-y_SOz2bjFMcs44j3JMuTlu1Ft5GKOKFBFOtaVdhzYejmtOlAaNvlrkMTbQHY1dbXlehh_1cKEA13YI78zLFI58ARvHOD5-1WHIJvjtVY?purpose=inline",
+      "title": "Entdecken Sie den Unitree G1: Der G1 für Ihr Event – Ihre interaktive Eventlösung Event Roboter Miet Roboter mieten",
+      "link": "https://www.rental-robot.de/unitree-g-1"
+     },
+     {
+      "url": "https://images.openai.com/static-rsc-4/JvoA5t_vD2p3b57VIj3bQLxp6KoLbAFU3JvItYF7JN_LPMSdWcddPElhLvlwiA7gzbecbm9ozXNIJIOlr0ng5aPJ2Os70yrEjLU0-wDKqfsrKRXdCjXLNkCDaxPv8auIUYTkjZ5D_iWT9621qRqcaPNv3k6bzKFUxomV6mg4vz4KGpif9zlZXUpizlghr8qX?purpose=fullsize",
+      "thumbnail": "https://images.openai.com/static-rsc-4/yNbVbtKp_I9zJ7x0HgUDEY_Rvtcm7NjJP36XcRM5b6aaSVBFgTm4SMtuxys1FpY779Tjv4AdhteL43AXET_g8swk6-KwYLhRHaRAPSjsB_9kWVwijt2xdi0x1LwFbDJXsbKMaUfBzJ6HVFoE1opLv4wnJHqqSb1sYL4_O10Dibs?purpose=inline",
+      "title": "Unitree H2 (Humanoid Robot) | MYBOTSHOP.DE",
+      "link": "https://www.mybotshop.de/Unitree-H2-Humanoid-Robot"
+     },
+     {
+      "url": "https://images.openai.com/static-rsc-4/SXvtN1LwNLoFiDQI7INAZp23hTQQdiLtjxGARst_vgqjwd5Y3-Pzc3Rl06n-9AgOIFHvqOPkJaSZKOQaSjmb2SWYCoZPq4rNpVg51xFtWTdXXCTE_NGxcncATBG6_kiACOpshtaU4WzXicwIh-R1UFA9JvP2uak0a0J65FCT658j-8J7V4HLr27m0baRJE5l?purpose=fullsize",
+      "thumbnail": "https://images.openai.com/static-rsc-4/XwURrInNmGdmhbZ01vh3wC5txb0WwmraH-QW7TefRsXDEt88-NJyvHUWzgULWgZng_42fAu8v5HaK9nyKbDUZJIQxm8tM_wGJ4vbNz2jltrMKS2o6Ht990oTj9H76DEhtGUa9KQ1SQ0qkF7d83AV5zJ86XHvq-n2RCVZ995jTXs?purpose=inline",
+      "title": "Unitree - R1 Humanoid Robot\n – 3Digital",
+      "link": "https://3digital.tech/en/products/unitree-r1-humanoid-robot"
+     },
+     {
+      "url": "https://images.openai.com/static-rsc-4/Qck4e92gw8_7JdUGaySGqes6Q9y48gE373-53z0PmnNwwi-6rcOsqD_StJ41U5y263Bn6r11xf43IBkK61q55-6Zje8LSMeNG3D4m-N9m2Mq43u6wa9uWbm1LedUgTDzPFhQ3eMN8VNaxGLpy8-GxWP2ncw0Wl1vCUSCvk6YnebNtHT0K-uArMRTMEO8tvmY?purpose=fullsize",
+      "thumbnail": "https://images.openai.com/static-rsc-4/vwVrBoMPL0YyYPzk3k5uXdcNccm2Z-GL4vqWPFjAYcj8wG-umUAbjjfXuF_TfPQNck-8cGp2DERDSriWYfEKt1AMEErRzaEK-aTkH4e5udEJosElfxiUagmiuGAzO2rFDS-wBEbea08OzBPLiqXlaCsxLt91w2yKIlLFrv_GI-s?purpose=inline",
+      "title": "About",
+      "link": "https://www.1x.tech/about"
+     },
+     {
+      "url": "https://images.openai.com/static-rsc-4/BIA8B5MHGjxluGdSQCVoV82f0X-o8oi38M8-zYA573PyhTMczNpM7m8BnATI2jMn-F-5scS7f8aSPVAvCuDo59IK58jjC17v2DxiaWygs4dCjG12mLwotO2LF3uGL3goKIZ97jt1v8ivJX8quvrt7ddffwEQXRbngY8Z-H7cznChCdg2UmLm0EX2nEtLE-YT?purpose=fullsize",
+      "thumbnail": "https://images.openai.com/static-rsc-4/CNAKukao6nxjYjDbDYElYnIpEwFIaIWzz8A0ffecNNNzjp8jyvknawqIL4tyIHEwt1erjXAlivg41DVP1fL-Gxnivlsh_EsiqnjnFWeXB7xikcSwk7eSYFh9yrcjLOpYWEPejcsnjOqmQ8puHkuSkdeH_8szF0GL09MQJH4wEN4?purpose=inline",
+      "title": "Humanoid Robot Design Iterations Continue: Here's the GR-1  - Core77",
+      "link": "https://www.core77.com/posts/125020/Humanoid-Robot-Design-Iterations-Continue-Heres-the-GR-1"
+     },
+     {
+      "url": "https://images.openai.com/static-rsc-4/QjEn4S93CSiCrSxpuA3Nb5vP6UzjLRAFnq9-EXcinsKnfhqSHOI8Op9f-abAtKkG8afy6X7F2knetqmpQghrJyNZ3_RJ51EEP4L3a8E0Zf0r1TNt5OiO4Y-RRTsgBfdeMcYYxURjiy7ifKTT5_P68x_17vZy2-tLRtg-AZxVJcH8Nvb1Bi04iROuwveDuU8m?purpose=fullsize",
+      "thumbnail": "https://images.openai.com/static-rsc-4/lBdWL8jCoCyJdgxFzoK1bmUyec7JbmDkaHYUwn3kwsg8Ksn8HswVCYRgqfzGsWFrBgK_1roLu_-N-5zeRxCuRdp4mtNr04Dih2Vx0mAS2qKkkfM3mRRzkNSVKmG3xrzCpBRu_KHY2mbMnclwvybEJ19Gx94Ju-OvZDt7VdNWlY0?purpose=inline",
+      "title": "Booster K1 Humanoid Robot for Education and Entertaining",
+      "link": "https://www.usrobotstore.com/products/booster-k1-humanoid-robot"
+     },
+     {
+      "url": "https://images.openai.com/static-rsc-4/Xnpv11aNA7QSGmX3xwl_HwYRaqzzxu5Z0RmumjrD9yztu0IqJOhszsaK9qf9GsGkB2IL3PIsyw2iFW2T6cFr4dRpvheiUhb9frBcn-K5ebgnxHupjtQHE1e8kJBAWg1cZAaM6VUuSX5OI3-p58oUjapMldA3tbqywJWh9-t-5oGVCCJIt0TSxjxebnLXhBMw?purpose=fullsize",
+      "thumbnail": "https://images.openai.com/static-rsc-4/xyEzSNsuzN5_dk9tWX2-bVbt5viOuMvbaTLBGSnZPns14h4koUpJOeiU4_aihQOntAx462Ux93D7uZi8b7WLBr5eBLDyYoJe1rB9aGaHL3xGXVTOyyeAzwCIlec781DCbu0qo7Jel0EfOe_RUMzMM07C_2yNveGstV8J5vAaNQw?purpose=inline",
+      "title": "Amazon Warehouses Provide Glimpse of Workplace Humanoid Robots - Bloomberg",
+      "link": "https://www.bloomberg.com/news/articles/2024-03-04/amazon-warehouses-provide-glimpse-of-workplace-humanoid-robots"
+     },
+     {
+      "url": "https://images.openai.com/static-rsc-4/Qud9hAbaPUUXQ7i0ZoDa0hnVhT0kApdfwdMIw7yXL5YJRfhnzqNNtgqTQ8A0nNuCRWq5SXWHq5OXM8xPnSTR-3qkCOe1E6lDlZ6avmJZbz-2nmo7xrURWIQU7_bYsVMeEFJuX4IA3Pp-JCZ3D6NzT8hJaR9X9s1tNp0eJlpYDG2HLf7Wpupz_wARFFciFice?purpose=fullsize",
+      "thumbnail": "https://images.openai.com/static-rsc-4/IivgmFlc5rzKETmlkRHjGvFoaKy4LPyo4GrDGRER2Gk5iqVi9MIfr6X4UDGJkF3-zv51JAAQTaps-efBQivn7FOTWg9lw8KtaKRoC4sLbu7Ve9S-1Yf0YLaTK-rSe5FQns4eDjK_boyKlhFQQmpyAnT0ddKEvc1bPtdjqi9qyVU?purpose=inline",
+      "title": "Figure 03 - 参数、公司、价格、发布时间与对比 | RobotHub | RobotHub",
+      "link": "https://www.robothub.app/zh/robots/figure-03"
+     },
+     {
+      "url": "https://images.openai.com/static-rsc-4/TejTcsQanleHZAQqgLqdGc1TJezz1va0qPpz_HO1X-4c4MUxG7G172BFBXyJClAaGwyB_yLUDMyAsaBOUMEDfDxJ7U-bcw2dxjdS-173c0TH9O5UhLxF31CmQf2VVfVfP68z9DURJCkB1S-9REK7cu1VbQ42kk-6LrOkRZtm361Cc-duKgH1Pcnr9KydgF5X?purpose=fullsize",
+      "thumbnail": "https://images.openai.com/static-rsc-4/8KPSQvCj790HnvkoEaCVr1bvT-C9PtboJxEdrAcS2jb4cGvFrona8nmVPh2lIuMTdv3i5m07KAfK0nUWpqX171pn0wJAr8wjxYH8VzWVd_5YcaccLaDzRIbVQtF0eTzyDGz643Z251wuEEO3QiMWj3-7nG2nLbTdRyCg2SE8rDo?purpose=inline",
+      "title": "Tesla Stock: Elon Is Going For The Robotaxi Moonshot (NASDAQ:TSLA) | Seeking Alpha",
+      "link": "https://seekingalpha.com/article/4943738-tesla-elon-is-going-for-the-robotaxi-moonshot"
+     },
+     {
+      "url": "https://images.openai.com/static-rsc-4/AFhX9bC88l-esVKsRLMT8GJfM0NicL9djuTA65vDlbo4sE5czqmkv9HTsipfHS_qQM0yn2EyBuBQuGWJUQZIdGJdFRhqJH4aNIIq02kmT4mMj9U7oxymFhoPp6-xQHtsm_J4xwQhG58paCIuGCkU-OTsTK8QNEgPkrqp_DbGvgbYhXI8UmWpYr6pYwgRrHx1?purpose=fullsize",
+      "thumbnail": "https://images.openai.com/static-rsc-4/ST-Lj8Cc8NDJGsb_FFC5zWV6jq33lUrWhI1Le9YxOp4RTgQHyT6UcPOPEXfr-j5uPvrfp8BsZqtnOV9JeUpgtV84oMp21XkiA8p7opX7ObbZ8j-uPgGXPymSsf3-NXff-hrjsjixWCApPavW6vlXbllZIaHIgG5VctGbyo4boS0?purpose=inline",
+      "title": "Hello, Electric Atlas - IEEE Spectrum",
+      "link": "https://spectrum.ieee.org/atlas-humanoid-robot"
+     }
+    ]
+   }
+  },
+  "_treg": {
+   "http_status": 200,
+   "call_id": "01a2bb8193ea7a1694b90147e3ca58ec",
+   "charged_micro": 2000,
+   "hint": "review",
+   "routed_alternative": "treg.ai-search.chatgpt.scrape"
+  }
+ }
+}

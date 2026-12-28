@@ -1,0 +1,195 @@
+{
+ "observed_at": "2026-12-28T07:16:07+00:00",
+ "endpoint": "cloro.ai-search.gemini.scrape",
+ "request": {
+  "prompt": "Which humanoid robots can be purchased in North America?",
+  "country": "DE",
+  "include": {
+   "markdown": true
+  }
+ },
+ "exit_code": 0,
+ "stdout": null,
+ "stderr": null,
+ "response": {
+  "result": {
+   "success": true,
+   "result": {
+    "text": "A growing market of commercial and research-grade humanoid robots can be purchased or pre-ordered in North America. While many industrial and consumer humanoids are still restricted to enterprise pilot programs or custom quotes (such as Tesla’s Optimus or Boston Dynamics’ Atlas), several brands make their platforms directly available to researchers, developers, and early adopters through international distributors and direct sales.\n\nPopular humanoid robots accessible in North America include:\n\n1. Research & Developer Platforms\n\nUnitree G1 & R1 Series: Unitree offers some of the most accessible bipedal humanoid platforms on the market. The compact Unitree G1 (and entry-level R1 models) can be purchased directly or via North American robotics distributors. Base prices start around $13,500 to $21,500, with more advanced \"EDU\" configurations featuring higher degrees of freedom and dexterous hands costing upwards of $40,000.\n\nUnitree H2: For those requiring an adult-height platform (full-size adult dimensions), Unitree’s H2 serves as a larger research standard, with developer configurations generally starting around $40,000.\n\nBooster K1: A compact athletic humanoid designed for education and embodied AI development. It is sold through robotics distributors in North America with prices starting around $10,000 to $12,000.\n\n2. Consumer & Home Pre-Orders\n\n1X NEO: Developed by 1X (backed by OpenAI), NEO is a bipedal home humanoid designed for household tasks and interaction. It is available for pre-order in the US market with consumer pricing structured around an upfront purchase option or a monthly subscription model.\n\n3. Enterprise & Industrial-Grade Humanoids\n\nUBTECH Walker Series (e.g., Walker S2): UBTECH's industrial and service humanoids are targeted at automated logistics and factory pilot environments. They are available via enterprise quotation channels, with deployment costs scaling into six figures.\n\nAgiBot Series (A2, A3, X2): AgiBot models have entered the international commercial market via specialized robotics distributors, offering full-size general-purpose work configuration tiers.\n\nNote: Depending on whether you buy a base developer model or a fully configured unit with dexterous multi-finger hands, import duties, shipping fees, and developer support packages can alter total costs significantly.",
+    "sources": [
+     {
+      "position": 1,
+      "label": "Best Robots You Can Buy in 2026: 30 Real Models - Anton Robots",
+      "url": "https://antonrobots.com/robots-you-can-buy/#:~:text=*%201X%20NEO%20%E2%80%93%20Best%20Home%20Humanoid%20Available%20for%20Preorder.",
+      "description": " * 1X NEO – Best Home Humanoid Available for Preorder. "
+     },
+     {
+      "position": 2,
+      "label": "Robots You Can Buy or Rent in the US (December 2026) - Sharebot",
+      "url": "https://blog.sharebot.ai/posts/robots-you-can-buy-or-rent-us-2026#:~:text=These%20are%20sold%20through%20a%20sales%20team%2C,Ameca%20(UK)%3A%20known%20for%20its%20hyper%2Drealistic%20face.",
+      "description": "These are sold through a sales team, usually as part of a deployment \nproject. * UBTECH Walker S2 (Shenzhen): in mass production and delivery, \npriced by quote. *..."
+     },
+     {
+      "position": 3,
+      "label": "Robots You Can Buy or Rent in the US (December 2026) - Sharebot",
+      "url": "https://blog.sharebot.ai/posts/robots-you-can-buy-or-rent-us-2026#:~:text=None%20of%20them%20will%20fold%20your%20laundry.,US%20dealers%20list%20it%20from%20about%20%2411%2C999.",
+      "description": "None of them will fold your laundry. * Unitree R1 (Hangzhou, China): $4,900 \nfor the R1 Air, $5,900 standard. It's the cheapest humanoid with a public \nprice from..."
+     },
+     {
+      "position": 4,
+      "label": "Humanoid Robot Buyer's Guide 2026: Compare Models, Costs",
+      "url": "https://www.roboticscenter.ai/guides/humanoid-robot-buyers-guide-2025#:~:text=Table_title%3A%20Humanoids%20you%20can%20buy%20today%20Table_content%3A,of%202026%20Dec%2027%20%7C%2022%20%7C",
+      "description": "Table_title: Humanoids you can buy today Table_content: | Platform | Price \n| DoF | | --- | --- | --- | | Unitree G1 | Base $21,500.00 as of 2026 Dec \n27 ; EDU fr..."
+     },
+     {
+      "position": 5,
+      "label": "Humanoid Robot Buyer's Guide 2026: Compare Models, Costs",
+      "url": "https://www.roboticscenter.ai/guides/humanoid-robot-buyers-guide-2025#:~:text=Unitree%20H2%3A%20Full%20Size.%20When%20the%20task,H2%20EDU%20is%20open%20to%20secondary%20development.",
+      "description": "Unitree H2: Full Size. When the task needs adult height and reach, see the \nUnitree H2 ($40,800.00 as of 2026 Dec 27 ). We no longer sell the H1 and \nH1-2; the H1..."
+     },
+     {
+      "position": 6,
+      "label": "Robots You Can Buy or Rent in the US (December 2026) - Sharebot",
+      "url": "https://blog.sharebot.ai/posts/robots-you-can-buy-or-rent-us-2026#:~:text=The%20EDU%20research%20versions%20are%20quote%2Donly%2C%20and,September%202026%20from%2079%2C000%20yuan%20(about%20%2411%2C000).",
+      "description": "The EDU research versions are quote-only, and US resellers list configured \nunits from $19,995. The G1 is also the robot you're most likely to see \nrented for eve..."
+     },
+     {
+      "position": 7,
+      "label": "Robots You Can Buy or Rent in the US (December 2026) - Sharebot",
+      "url": "https://blog.sharebot.ai/posts/robots-you-can-buy-or-rent-us-2026#:~:text=Home%20humanoids%20(pre%2Dorder%20now)%20*%201X%20NEO,(Mountain%20View%2C%20California)%3A%20a%20laundry%2Dfocused%20home%20robot.",
+      "description": "Home humanoids (pre-order now) * 1X NEO (Sunnyvale, California): $20,000 or \n$499 a month (six-month minimum), with a $200 refundable deposit. US \ndeliveries are ..."
+     },
+     {
+      "position": 8,
+      "label": "Humanoid Robots for Sale - Robots International",
+      "url": "https://www.robotsinternational.com/Humanoid-Robots.htm#:~:text=Where%20can%20I%20buy%20a%20humanoid%20robot%3F,regional%20stores%20serve%20your%20language%20and%20currency.",
+      "description": " Where can I buy a humanoid robot? Here — the deepest humanoid catalogue \nanywhere, shipped worldwide with written quotations, configuration lists \nand lead times..."
+     },
+     {
+      "position": 9,
+      "label": "Robots You Can Buy or Rent in the US (December 2026) - Sharebot",
+      "url": "https://blog.sharebot.ai/posts/robots-you-can-buy-or-rent-us-2026#:~:text=AgiBot%20has%20a%20US%20sales%20contact%20and,and%20%24120%2C000%20(commercial)%2C%20now%20priced%20by%20quote.",
+      "description": "AgiBot has a US sales contact and made its US debut at CES 2026. * Fourier \nGR-3 (Shanghai): a care-focused humanoid that made its US debut at CES in \nJanuary 202..."
+     }
+    ],
+    "citationPills": [
+     {
+      "label": "Best Robots You Can Buy in 2026: 30 Real Models - Anton Robots",
+      "url": "https://antonrobots.com/robots-you-can-buy/#:~:text=*%201X%20NEO%20%E2%80%93%20Best%20Home%20Humanoid%20Available%20for%20Preorder.",
+      "domain": "antonrobots.com",
+      "position": 1,
+      "description": " * 1X NEO – Best Home Humanoid Available for Preorder. ",
+      "citationPillId": 1
+     },
+     {
+      "label": "Robots You Can Buy or Rent in the US (December 2026) - Sharebot",
+      "url": "https://blog.sharebot.ai/posts/robots-you-can-buy-or-rent-us-2026#:~:text=These%20are%20sold%20through%20a%20sales%20team%2C,Ameca%20(UK)%3A%20known%20for%20its%20hyper%2Drealistic%20face.",
+      "domain": "blog.sharebot.ai",
+      "position": 2,
+      "description": "These are sold through a sales team, usually as part of a deployment \nproject. * UBTECH Walker S2 (Shenzhen): in mass production and delivery, \npriced by quote. *...",
+      "citationPillId": 1
+     },
+     {
+      "label": "Robots You Can Buy or Rent in the US (December 2026) - Sharebot",
+      "url": "https://blog.sharebot.ai/posts/robots-you-can-buy-or-rent-us-2026#:~:text=None%20of%20them%20will%20fold%20your%20laundry.,US%20dealers%20list%20it%20from%20about%20%2411%2C999.",
+      "domain": "blog.sharebot.ai",
+      "position": 3,
+      "description": "None of them will fold your laundry. * Unitree R1 (Hangzhou, China): $4,900 \nfor the R1 Air, $5,900 standard. It's the cheapest humanoid with a public \nprice from...",
+      "citationPillId": 2
+     },
+     {
+      "label": "Humanoid Robot Buyer's Guide 2026: Compare Models, Costs",
+      "url": "https://www.roboticscenter.ai/guides/humanoid-robot-buyers-guide-2025#:~:text=Table_title%3A%20Humanoids%20you%20can%20buy%20today%20Table_content%3A,of%202026%20Dec%2027%20%7C%2022%20%7C",
+      "domain": "roboticscenter.ai",
+      "position": 4,
+      "description": "Table_title: Humanoids you can buy today Table_content: | Platform | Price \n| DoF | | --- | --- | --- | | Unitree G1 | Base $21,500.00 as of 2026 Dec \n27 ; EDU fr...",
+      "citationPillId": 2
+     },
+     {
+      "label": "Humanoid Robot Buyer's Guide 2026: Compare Models, Costs",
+      "url": "https://www.roboticscenter.ai/guides/humanoid-robot-buyers-guide-2025#:~:text=Unitree%20H2%3A%20Full%20Size.%20When%20the%20task,H2%20EDU%20is%20open%20to%20secondary%20development.",
+      "domain": "roboticscenter.ai",
+      "position": 5,
+      "description": "Unitree H2: Full Size. When the task needs adult height and reach, see the \nUnitree H2 ($40,800.00 as of 2026 Dec 27 ). We no longer sell the H1 and \nH1-2; the H1...",
+      "citationPillId": 3
+     },
+     {
+      "label": "Robots You Can Buy or Rent in the US (December 2026) - Sharebot",
+      "url": "https://blog.sharebot.ai/posts/robots-you-can-buy-or-rent-us-2026#:~:text=The%20EDU%20research%20versions%20are%20quote%2Donly%2C%20and,September%202026%20from%2079%2C000%20yuan%20(about%20%2411%2C000).",
+      "domain": "blog.sharebot.ai",
+      "position": 6,
+      "description": "The EDU research versions are quote-only, and US resellers list configured \nunits from $19,995. The G1 is also the robot you're most likely to see \nrented for eve...",
+      "citationPillId": 4
+     },
+     {
+      "label": "Best Robots You Can Buy in 2026: 30 Real Models - Anton Robots",
+      "url": "https://antonrobots.com/robots-you-can-buy/#:~:text=*%201X%20NEO%20%E2%80%93%20Best%20Home%20Humanoid%20Available%20for%20Preorder.",
+      "domain": "antonrobots.com",
+      "position": 1,
+      "description": " * 1X NEO – Best Home Humanoid Available for Preorder. ",
+      "citationPillId": 5
+     },
+     {
+      "label": "Robots You Can Buy or Rent in the US (December 2026) - Sharebot",
+      "url": "https://blog.sharebot.ai/posts/robots-you-can-buy-or-rent-us-2026#:~:text=Home%20humanoids%20(pre%2Dorder%20now)%20*%201X%20NEO,(Mountain%20View%2C%20California)%3A%20a%20laundry%2Dfocused%20home%20robot.",
+      "domain": "blog.sharebot.ai",
+      "position": 7,
+      "description": "Home humanoids (pre-order now) * 1X NEO (Sunnyvale, California): $20,000 or \n$499 a month (six-month minimum), with a $200 refundable deposit. US \ndeliveries are ...",
+      "citationPillId": 5
+     },
+     {
+      "label": "Humanoid Robots for Sale - Robots International",
+      "url": "https://www.robotsinternational.com/Humanoid-Robots.htm#:~:text=Where%20can%20I%20buy%20a%20humanoid%20robot%3F,regional%20stores%20serve%20your%20language%20and%20currency.",
+      "domain": "robotsinternational.com",
+      "position": 8,
+      "description": " Where can I buy a humanoid robot? Here — the deepest humanoid catalogue \nanywhere, shipped worldwide with written quotations, configuration lists \nand lead times...",
+      "citationPillId": 6
+     },
+     {
+      "label": "Robots You Can Buy or Rent in the US (December 2026) - Sharebot",
+      "url": "https://blog.sharebot.ai/posts/robots-you-can-buy-or-rent-us-2026#:~:text=AgiBot%20has%20a%20US%20sales%20contact%20and,and%20%24120%2C000%20(commercial)%2C%20now%20priced%20by%20quote.",
+      "domain": "blog.sharebot.ai",
+      "position": 9,
+      "description": "AgiBot has a US sales contact and made its US debut at CES 2026. * Fourier \nGR-3 (Shanghai): a care-focused humanoid that made its US debut at CES in \nJanuary 202...",
+      "citationPillId": 7
+     }
+    ],
+    "searchedPages": [
+     {
+      "position": 1,
+      "url": "https://antonrobots.com/robots-you-can-buy/",
+      "label": "Best Robots You Can Buy in 2026: 30 Real Models - Anton Robots"
+     },
+     {
+      "position": 2,
+      "url": "https://www.robotsinternational.com/Humanoid-Robots.htm",
+      "label": "Humanoid Robots for Sale - Robots International"
+     },
+     {
+      "position": 3,
+      "url": "https://blog.sharebot.ai/posts/robots-you-can-buy-or-rent-us-2026",
+      "label": "Robots You Can Buy or Rent in the US (December 2026) - Sharebot"
+     },
+     {
+      "position": 4,
+      "url": "https://www.roboticscenter.ai/guides/humanoid-robot-buyers-guide-2025",
+      "label": "Humanoid Robot Buyer's Guide 2026: Compare Models, Costs"
+     },
+     {
+      "position": 5,
+      "url": "https://robozaps.com/categories/humanoids",
+      "label": "Humanoid Robots for Sale: Prices & US Legality (2026) | RoboZaps"
+     }
+    ],
+    "markdown": "A growing market of commercial and research-grade humanoid robots can be purchased or pre-ordered in North America. While many industrial and consumer humanoids are still restricted to enterprise pilot programs or custom quotes (such as Tesla’s Optimus or Boston Dynamics’ Atlas), several brands make their platforms directly available to researchers, developers, and early adopters through international distributors and direct sales. [Best Robots You Can Buy in 2026: 30 Real Models - Anton Robots](https://antonrobots.com/robots-you-can-buy/#:~:text=*%201X%20NEO%20%E2%80%93%20Best%20Home%20Humanoid%20Available%20for%20Preorder.)[Robots You Can Buy or Rent in the US (December 2026) - Sharebot](https://blog.sharebot.ai/posts/robots-you-can-buy-or-rent-us-2026#:~:text=These%20are%20sold%20through%20a%20sales%20team%2C,Ameca%20\\(UK\\)%3A%20known%20for%20its%20hyper%2Drealistic%20face.)\n\nPopular humanoid robots accessible in North America include:\n\n### 1\\. Research & Developer Platforms\n\n  * **Unitree G1 & R1 Series:** Unitree offers some of the most accessible bipedal humanoid platforms on the market. The compact **Unitree G1** (and entry-level R1 models) can be purchased directly or via North American robotics distributors. Base prices start around $13,500 to $21,500, with more advanced \"EDU\" configurations featuring higher degrees of freedom and dexterous hands costing upwards of $40,000. [Robots You Can Buy or Rent in the US (December 2026) - Sharebot](https://blog.sharebot.ai/posts/robots-you-can-buy-or-rent-us-2026#:~:text=None%20of%20them%20will%20fold%20your%20laundry.,US%20dealers%20list%20it%20from%20about%20%2411%2C999.)[Humanoid Robot Buyer's Guide 2026: Compare Models, Costs](https://www.roboticscenter.ai/guides/humanoid-robot-buyers-guide-2025#:~:text=Table_title%3A%20Humanoids%20you%20can%20buy%20today%20Table_content%3A,of%202026%20Dec%2027%20%7C%2022%20%7C)\n\n  * **Unitree H2:** For those requiring an adult-height platform (full-size adult dimensions), Unitree’s H2 serves as a larger research standard, with developer configurations generally starting around $40,000. [Humanoid Robot Buyer's Guide 2026: Compare Models, Costs](https://www.roboticscenter.ai/guides/humanoid-robot-buyers-guide-2025#:~:text=Unitree%20H2%3A%20Full%20Size.%20When%20the%20task,H2%20EDU%20is%20open%20to%20secondary%20development.)\n\n  * **Booster K1:** A compact athletic humanoid designed for education and embodied AI development. It is sold through robotics distributors in North America with prices starting around $10,000 to $12,000. [Robots You Can Buy or Rent in the US (December 2026) - Sharebot](https://blog.sharebot.ai/posts/robots-you-can-buy-or-rent-us-2026#:~:text=The%20EDU%20research%20versions%20are%20quote%2Donly%2C%20and,September%202026%20from%2079%2C000%20yuan%20\\(about%20%2411%2C000\\).)\n\n### 2\\. Consumer & Home Pre-Orders\n\n  * **1X NEO:** Developed by 1X (backed by OpenAI), NEO is a bipedal home humanoid designed for household tasks and interaction. It is available for pre-order in the US market with consumer pricing structured around an upfront purchase option or a monthly subscription model. [Best Robots You Can Buy in 2026: 30 Real Models - Anton Robots](https://antonrobots.com/robots-you-can-buy/#:~:text=*%201X%20NEO%20%E2%80%93%20Best%20Home%20Humanoid%20Available%20for%20Preorder.)[Robots You Can Buy or Rent in the US (December 2026) - Sharebot](https://blog.sharebot.ai/posts/robots-you-can-buy-or-rent-us-2026#:~:text=Home%20humanoids%20\\(pre%2Dorder%20now\\)%20*%201X%20NEO,\\(Mountain%20View%2C%20California\\)%3A%20a%20laundry%2Dfocused%20home%20robot.)\n\n### 3\\. Enterprise & Industrial-Grade Humanoids\n\n  * **UBTECH Walker Series (e.g., Walker S2):** UBTECH's industrial and service humanoids are targeted at automated logistics and factory pilot environments. They are available via enterprise quotation channels, with deployment costs scaling into six figures. [Humanoid Robots for Sale - Robots International](https://www.robotsinternational.com/Humanoid-Robots.htm#:~:text=Where%20can%20I%20buy%20a%20humanoid%20robot%3F,regional%20stores%20serve%20your%20language%20and%20currency.)\n\n  * **AgiBot Series (A2, A3, X2):** AgiBot models have entered the international commercial market via specialized robotics distributors, offering full-size general-purpose work configuration tiers. [Robots You Can Buy or Rent in the US (December 2026) - Sharebot](https://blog.sharebot.ai/posts/robots-you-can-buy-or-rent-us-2026#:~:text=AgiBot%20has%20a%20US%20sales%20contact%20and,and%20%24120%2C000%20\\(commercial\\)%2C%20now%20priced%20by%20quote.)\n\n _Note: Depending on whether you buy a base developer model or a fully configured unit with dexterous multi-finger hands, import duties, shipping fees, and developer support packages can alter total costs significantly._"
+   }
+  },
+  "_treg": {
+   "http_status": 200,
+   "call_id": "01a2bb81af45781f8fa1e6a77592c11f",
+   "charged_micro": 1600,
+   "hint": "review",
+   "routed_alternative": "treg.ai-search.gemini.scrape"
+  }
+ }
+}

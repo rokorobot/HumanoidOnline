@@ -1,0 +1,106 @@
+{
+ "observed_at": "2026-12-28T07:17:54+00:00",
+ "endpoint": "cloro.google.serp.ai_mode",
+ "request": {
+  "prompt": "How tall is the Unitree G1?",
+  "gl": "DE",
+  "hl": "en",
+  "include": {
+   "markdown": true
+  }
+ },
+ "exit_code": 0,
+ "stdout": null,
+ "stderr": null,
+ "response": {
+  "result": {
+   "success": true,
+   "result": {
+    "text": "The\n\nUnitree G1\n\nstands 132 cm (1.32 m / approx. 4 ft 4 in) tall when fully upright, according to\n\nUnitree Robotics\n\n.\n\nStanding dimensions. 1,320 × 450 × 200 mm (approx. 52 × 17.7 × 7.9 in). (Note: Earlier prototypes and some distributor listings cite 127 cm / 1,270 mm.)\n\nFolded dimensions. 690 × 450 × 300 mm (approx. 27.2 × 17.7 × 11.8 in) for compact transport and storage.\n\nWeight. Approximately 35 kg (77 lbs) including the battery.\n\nWould you like to compare the Unitree G1 to other humanoid robots (such as the Unitree H1 or Tesla Optimus), or explore its EDU vs. Base configurations and pricing in Germany?",
+    "sources": [
+     {
+      "position": 1,
+      "label": "Humanoid agent AI avatar - Unitree Robotics",
+      "url": "https://www.unitree.com/g1",
+      "description": "Unitree G1 Product Parameters Mechanical Dimensions - Height, Width and Thickness（Stand） 1320x450x200mm - Height, Width and Thickn..."
+     },
+     {
+      "position": 2,
+      "label": "Unitree G1 | QUADRUPED.DE, 23.000,00 €",
+      "url": "https://www.quadruped.de/Unitree-G1_1",
+      "description": "Unitree G1 * G1 Basic * G1 E+ 11.000,00 € * EDU-U1+ 8.500,00 € * EDU-U2+ 11.000,00 € * EDU-U3 Ultimate A+ 26.000,00 € * EDU-U4 U..."
+     },
+     {
+      "position": 3,
+      "label": "Unitree G1 - ROBOTS: Your Guide to the World of Robotics",
+      "url": "https://robotsguide.com/robots/unitree-g1",
+      "description": "G1 stands at 130 cm tall. On May 13, 2024, Unitree followed up with the G1, a smaller humanoid platform introduced as an \"AI avata..."
+     },
+     {
+      "position": 4,
+      "label": "Unitree G1: technical specs, capabilities and limits",
+      "url": "https://robotics.libella.io/en/blog/unitree-g1-technical-specifications",
+      "description": "The Unitree G1 is about 1.32 metres tall, about 45 cm wide and 20 cm deep when standing. The manufacturer quotes a weight of about..."
+     }
+    ],
+    "citationPills": [
+     {
+      "label": "Humanoid agent AI avatar - Unitree Robotics",
+      "citationPillId": 1,
+      "url": "https://www.unitree.com/g1",
+      "domain": "unitree.com",
+      "description": "Unitree G1 Product Parameters Mechanical Dimensions - Height, Width and Thickness（Stand） 1320x450x200mm - Height, Width and Thickn...",
+      "position": 1
+     },
+     {
+      "label": "Unitree G1: technical specs, capabilities and limits",
+      "citationPillId": 1,
+      "url": "https://robotics.libella.io/en/blog/unitree-g1-technical-specifications",
+      "domain": "robotics.libella.io",
+      "description": "The Unitree G1 is about 1.32 metres tall, about 45 cm wide and 20 cm deep when standing. The manufacturer quotes a weight of about...",
+      "position": 4
+     },
+     {
+      "label": "Unitree G1 | QUADRUPED.DE, 23.000,00 €",
+      "citationPillId": 2,
+      "url": "https://www.quadruped.de/Unitree-G1_1",
+      "domain": "quadruped.de",
+      "description": "Unitree G1 * G1 Basic * G1 E+ 11.000,00 € * EDU-U1+ 8.500,00 € * EDU-U2+ 11.000,00 € * EDU-U3 Ultimate A+ 26.000,00 € * EDU-U4 U...",
+      "position": 2
+     },
+     {
+      "label": "Humanoid agent AI avatar - Unitree Robotics",
+      "citationPillId": 2,
+      "url": "https://www.unitree.com/g1",
+      "domain": "unitree.com",
+      "description": "Unitree G1 Product Parameters Mechanical Dimensions - Height, Width and Thickness（Stand） 1320x450x200mm - Height, Width and Thickn...",
+      "position": 1
+     },
+     {
+      "label": "Unitree G1 - ROBOTS: Your Guide to the World of Robotics",
+      "citationPillId": 2,
+      "url": "https://robotsguide.com/robots/unitree-g1",
+      "domain": "robotsguide.com",
+      "description": "G1 stands at 130 cm tall. On May 13, 2024, Unitree followed up with the G1, a smaller humanoid platform introduced as an \"AI avata...",
+      "position": 3
+     },
+     {
+      "label": "Unitree G1: technical specs, capabilities and limits",
+      "citationPillId": 2,
+      "url": "https://robotics.libella.io/en/blog/unitree-g1-technical-specifications",
+      "domain": "robotics.libella.io",
+      "description": "The Unitree G1 is about 1.32 metres tall, about 45 cm wide and 20 cm deep when standing. The manufacturer quotes a weight of about...",
+      "position": 4
+     }
+    ],
+    "markdown": "The \n\nUnitree G1\n\n**stands 132 cm (1.32 m / approx. 4 ft 4 in) tall** when fully upright, according to \n\n[Unitree Robotics](https://www.unitree.com/g1)\n\n. [Humanoid agent AI avatar - Unitree Robotics](https://www.unitree.com/g1)[Unitree G1: technical specs, capabilities and limits](https://robotics.libella.io/en/blog/unitree-g1-technical-specifications)\n\n  * **Standing dimensions.** 1,320 × 450 × 200 mm (approx. 52 × 17.7 × 7.9 in). _(Note: Earlier prototypes and some distributor listings cite 127 cm / 1,270 mm.)_\n\n  * **Folded dimensions.** 690 × 450 × 300 mm (approx. 27.2 × 17.7 × 11.8 in) for compact transport and storage.\n\n  * **Weight.** Approximately 35 kg (77 lbs) including the battery. [Unitree G1 | QUADRUPED.DE, 23.000,00 €](https://www.quadruped.de/Unitree-G1_1)[Humanoid agent AI avatar - Unitree Robotics](https://www.unitree.com/g1)[Unitree G1 - ROBOTS: Your Guide to the World of Robotics](https://robotsguide.com/robots/unitree-g1)[Unitree G1: technical specs, capabilities and limits](https://robotics.libella.io/en/blog/unitree-g1-technical-specifications)\n\nWould you like to compare the **Unitree G1** to other humanoid robots (such as the **Unitree H1** or **Tesla Optimus**), or explore its **EDU vs. Base configurations** and pricing in Germany?"
+   }
+  },
+  "_treg": {
+   "http_status": 200,
+   "call_id": "01a2bb834dee779b92445e3c4a4c321d",
+   "charged_micro": 1600,
+   "hint": "review"
+  }
+ }
+}

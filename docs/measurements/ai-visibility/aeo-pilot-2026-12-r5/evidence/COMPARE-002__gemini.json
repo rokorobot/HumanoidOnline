@@ -1,0 +1,311 @@
+{
+ "observed_at": "2026-12-28T07:17:31+00:00",
+ "endpoint": "cloro.ai-search.gemini.scrape",
+ "request": {
+  "prompt": "Unitree G1 vs Booster K1.",
+  "country": "DE",
+  "include": {
+   "markdown": true
+  }
+ },
+ "exit_code": 0,
+ "stdout": null,
+ "stderr": null,
+ "response": {
+  "result": {
+   "success": true,
+   "result": {
+    "text": "The Unitree G1 and the Booster Robotics K1 (often cited alongside its variants like the K1 Geek) are both prominent, compact humanoid robots aimed at researchers, developers, and tech enthusiasts. However, they occupy slightly different size classes, price tiers, and design philosophies.\n\nA head-to-head comparison highlights how they differ across key categories:\n\n1. Size, Weight, and Form Factor\n\nUnitree G1: Stands taller at approximately 1.32 meters (about 4 ft 4 in) and weighs around 35 kg (77 lbs). It features a foldable design (collapsing down to roughly 690 x 450 x 300 mm), making it relatively easy to transport.\n\nBooster K1: Significantly smaller and lighter, standing at about 95 cm (3.1 feet) tall and weighing roughly 19.5 kg (43 lbs). Its smaller stature makes it highly portable, classroom-friendly, and less intimidating in tight spaces.\n\n2. Mobility and Performance\n\nUnitree G1: Built for high agility, featuring faster locomotion (walking speeds up to roughly 2 m/s), robust balance recovery, and dynamic movement capabilities (including running, jumping, and manipulation tasks depending on the version).\n\nBooster K1: Known for its competitive pedigree (associated with RoboCup platforms). It is optimized for stable walking, vision-led navigation, and human-robot interaction, though it operates at a more compact, moderate scale.\n\n3. Degrees of Freedom (DoF) and Hardware\n\nUnitree G1: Typically features 23+ degrees of freedom in its standard layout (with variants like the G1+ adding a multi-joint neck). It can be equipped with advanced sensor suites, including depth cameras and LiDAR.\n\nBooster K1: Generally features around 22 axes/degrees of freedom, balancing joints across its limbs to keep weight down while allowing for flexible movement.\n\n4. Software Access, Development, and Pricing\n\nUnitree G1:\n\nBase Model: Retails around $13,500, but importantly does not support secondary development or SDK coding out of the box (it acts primarily as an advanced pre-programmed or teleoperated platform).\n\nEDU Version: Required for true software development and custom control algorithms, though pricing shifts to quote-only (often scaling significantly higher depending on hands and compute additions).\n\nBooster K1 / K1 Geek: Positioned aggressively as an open-development platform starting around the $5,000 to $6,000 mark. Booster explicitly emphasizes support for secondary development, making it an accessible entry point for labs and schools looking to code and test custom reinforcement learning or perception algorithms without paying enterprise EDU prices.\n\nSummary: Which one fits best?\n\nChoose the Unitree G1 if you want a larger, more mature ecosystem with higher speed, greater payload capability, and proven hardware, keeping in mind that you will need the higher-tier EDU version if you plan to write custom code.\n\nChoose the Booster K1 if you are looking for a more affordable, highly portable, open-development platform that is well-suited for classroom research, reinforcement learning, and software experimentation on a tighter budget.",
+    "sources": [
+     {
+      "position": 1,
+      "label": "7 Best Unitree G1 Alternatives in 2026 (Compared) - RoboZaps Blog",
+      "url": "https://blog.robozaps.com/b/unitree-g1-alternatives#:~:text=The%20standard%20warranty%20is%20also%20only%20three,Source%3A%20Booster%20K1%20specifications%20and%20current%20price.",
+      "description": "The standard warranty is also only three months. Choose the K1 Geek over \nthe G1 if: your priority is affordable, portable humanoid development \nrather than full-..."
+     },
+     {
+      "position": 2,
+      "label": "7 Best Unitree G1 Alternatives in 2026 (Compared) - RoboZaps Blog",
+      "url": "https://blog.robozaps.com/b/unitree-g1-alternatives#:~:text=It%20has%2031%20degrees%20of%20freedom%2C%20two,the%20Unitree%20R1%20better%20than%20the%20G1%3F",
+      "description": "It has 31 degrees of freedom, two hours of stated walking time and a higher \nupper-body payload. Its price is quote-only, so the G1 EDU remains the \nsafer all-rou..."
+     },
+     {
+      "position": 3,
+      "label": "G1 vs Booster K1 - HumanoidRoster",
+      "url": "https://www.humanoidroster.com/compare?a=g1&b=booster-k1#:~:text=Head%20to%20head.%20Choose%20robots%20to%20compare%2C,Home%2Dfirst%20soft%20robotics%20versus%20warehouse%2Dfirst%20biped%20logistics.",
+      "description": "Head to head. Choose robots to compare, or use the roster picker below. \nSpec-for-spec diff, Reality Score side-by-side, shareable URL. Start with a \nguided match..."
+     },
+     {
+      "position": 4,
+      "label": "Unitree G1 Robot: Price, Specs & Review 2026 - Humanoza",
+      "url": "https://humanoza.com/robots/unitree-g1#:~:text=The%20report%20gives%20no%20humanoid%20unit%20count%2C,Unitree%20could%20price%20it%20where%20it%20did.",
+      "description": "The report gives no humanoid unit count, so G1 volumes remain an estimate. \n* What is the Unitree G1 and what does it do out of the box? The G1 is a \ncompact bipe..."
+     },
+     {
+      "position": 5,
+      "label": "Unitree G1 Robot: Price, Specs & Review 2026 - Humanoza",
+      "url": "https://humanoza.com/robots/unitree-g1#:~:text=The%20G1%20is%20a%20compact%20bipedal%20humanoid%3A,with%20no%20hands%2C%20just%20fixed%20end%20effectors.",
+      "description": "The G1 is a compact bipedal humanoid: 1.32 m tall standing, folding down to \nabout 0.69 m, weighing roughly 35 kg with battery. That size is deliberate, \nand it m..."
+     },
+     {
+      "position": 6,
+      "label": "7 Best Unitree G1 Alternatives in 2026 (Compared) - RoboZaps Blog",
+      "url": "https://blog.robozaps.com/b/unitree-g1-alternatives#:~:text=At%20%245%2C999%2C%20the%20Booster%20K1%20Geek%20is,onboard%20AI%20compute%20in%20the%20Geek%20edition.",
+      "description": "At $5,999, the Booster K1 Geek is a more honest budget development option \nthan the cheap base versions of the G1 or R1. Booster explicitly supports \nsecondary de..."
+     },
+     {
+      "position": 7,
+      "label": "7 Best Unitree G1 Alternatives in 2026 (Compared) - RoboZaps Blog",
+      "url": "https://blog.robozaps.com/b/unitree-g1-alternatives#:~:text=Unitree%20reserves%20secondary%20development%20for%20its%20EDU,student%20projects.%20Its%20limits%20are%20equally%20clear.",
+      "description": "Unitree reserves secondary development for its EDU configurations. The K1 \nis much smaller: 95 cm tall and 19.5 kg, with 22 degrees of freedom and 48 \nTOPS of onb..."
+     },
+     {
+      "position": 8,
+      "label": "Unitree G1 Robot: Price, Specs & Review 2026 - Humanoza",
+      "url": "https://humanoza.com/robots/unitree-g1#:~:text=The%20base%20unit%20has%2023%20degrees%20of,you%20tell%20it%20to%20do%20in%20code.",
+      "description": "The base unit has 23 degrees of freedom - six per leg, five per arm, one at \nthe waist - with no hands, just fixed end effectors. It walks at about 2 \nm/s, balanc..."
+     },
+     {
+      "position": 9,
+      "label": "Booster Robotics Launches K1: A RoboCup-Winning Humanoid for",
+      "url": "https://www.humanoidsdaily.com/news/booster-robotics-launches-k1-robocup-champion-platform#:~:text=Reports%2C%20including%20one%20from%20RoboHub%2C%20pin%20the,%E2%96%BA%201%20m%20tall%2C%2019%20kg%20weight.",
+      "description": "Reports, including one from RoboHub, pin the K1's starting price at $4,999 \nUSD. This places it as a highly competitive option in the growing market \nfor research..."
+     },
+     {
+      "position": 10,
+      "label": "Unitree G1 Robot: Price, Specs & Review 2026 - Humanoza",
+      "url": "https://humanoza.com/robots/unitree-g1#:~:text=On%2014%20September%202026%20Unitree%20launched%20the,Those%20are%20company%20figures%2C%20not%20test%20results.",
+      "description": "On 14 September 2026 Unitree launched the G1+, priced at $15,000 before tax \nand shipping on its product page, or 95,000 yuan in China. It adds a \ntwo-axis neck f..."
+     },
+     {
+      "position": 11,
+      "label": "Booster Robotics K1 vs Unitree G1: Price and Specs Compared",
+      "url": "https://robotcosts.com/compare/booster-robotics-k1-vs-unitree-g1/#:~:text=950%20mmwww.booster.tech%20%C2%B7%20Dec%2022%2C%202026.%201%2C320,2%20hwww.unitree.com%20%C2%B7%20Sep%203%2C%202026.%20Differs.",
+      "description": "950 mmwww.booster.tech · Dec 22, 2026. 1,320 mmwww.unitree.com · Sep 3, \n2026. Differs. Weight. 19.5 kgwww.booster.tech · Dec 22, 2026. 35 \nkgwww.unitree.com · Se..."
+     },
+     {
+      "position": 12,
+      "label": "Unitree G1 Price 2026: From $13,500, EDU Cost & Full Specs",
+      "url": "https://blog.robozaps.com/b/unitree-g1-review#:~:text=The%20%2416%2C000%20figure%20still%20circulating%20is%20the,Is%20the%20%2413%2C500%20Unitree%20G1%20programmable%3F%20No.",
+      "description": " The $16,000 figure still circulating is the 2024 launch price. How much is \nthe Unitree G1+? Unitree lists the G1+ at $15,000 before tax and shipping. \nLaunched ..."
+     },
+     {
+      "position": 13,
+      "label": "7 Best Unitree G1 Alternatives in 2026 (Compared) - RoboZaps Blog",
+      "url": "https://blog.robozaps.com/b/unitree-g1-alternatives#:~:text=Booster%20has%20a%20live%20buy%2Finquiry%20path%2C%20but,examples%20and%20a%20clearer%20international%20buying%20path.",
+      "description": "Booster has a live buy/inquiry path, but it does not publish the T2's \nprice, standard warranty package or regional service coverage. The G1 has a \nlarger install..."
+     }
+    ],
+    "citationPills": [
+     {
+      "label": "7 Best Unitree G1 Alternatives in 2026 (Compared) - RoboZaps Blog",
+      "url": "https://blog.robozaps.com/b/unitree-g1-alternatives#:~:text=The%20standard%20warranty%20is%20also%20only%20three,Source%3A%20Booster%20K1%20specifications%20and%20current%20price.",
+      "domain": "blog.robozaps.com",
+      "position": 1,
+      "description": "The standard warranty is also only three months. Choose the K1 Geek over \nthe G1 if: your priority is affordable, portable humanoid development \nrather than full-...",
+      "citationPillId": 1
+     },
+     {
+      "label": "7 Best Unitree G1 Alternatives in 2026 (Compared) - RoboZaps Blog",
+      "url": "https://blog.robozaps.com/b/unitree-g1-alternatives#:~:text=It%20has%2031%20degrees%20of%20freedom%2C%20two,the%20Unitree%20R1%20better%20than%20the%20G1%3F",
+      "domain": "blog.robozaps.com",
+      "position": 2,
+      "description": "It has 31 degrees of freedom, two hours of stated walking time and a higher \nupper-body payload. Its price is quote-only, so the G1 EDU remains the \nsafer all-rou...",
+      "citationPillId": 1
+     },
+     {
+      "label": "G1 vs Booster K1 - HumanoidRoster",
+      "url": "https://www.humanoidroster.com/compare?a=g1&b=booster-k1#:~:text=Head%20to%20head.%20Choose%20robots%20to%20compare%2C,Home%2Dfirst%20soft%20robotics%20versus%20warehouse%2Dfirst%20biped%20logistics.",
+      "domain": "humanoidroster.com",
+      "position": 3,
+      "description": "Head to head. Choose robots to compare, or use the roster picker below. \nSpec-for-spec diff, Reality Score side-by-side, shareable URL. Start with a \nguided match...",
+      "citationPillId": 2
+     },
+     {
+      "label": "Unitree G1 Robot: Price, Specs & Review 2026 - Humanoza",
+      "url": "https://humanoza.com/robots/unitree-g1#:~:text=The%20report%20gives%20no%20humanoid%20unit%20count%2C,Unitree%20could%20price%20it%20where%20it%20did.",
+      "domain": "humanoza.com",
+      "position": 4,
+      "description": "The report gives no humanoid unit count, so G1 volumes remain an estimate. \n* What is the Unitree G1 and what does it do out of the box? The G1 is a \ncompact bipe...",
+      "citationPillId": 3
+     },
+     {
+      "label": "Unitree G1 Robot: Price, Specs & Review 2026 - Humanoza",
+      "url": "https://humanoza.com/robots/unitree-g1#:~:text=The%20G1%20is%20a%20compact%20bipedal%20humanoid%3A,with%20no%20hands%2C%20just%20fixed%20end%20effectors.",
+      "domain": "humanoza.com",
+      "position": 5,
+      "description": "The G1 is a compact bipedal humanoid: 1.32 m tall standing, folding down to \nabout 0.69 m, weighing roughly 35 kg with battery. That size is deliberate, \nand it m...",
+      "citationPillId": 3
+     },
+     {
+      "label": "7 Best Unitree G1 Alternatives in 2026 (Compared) - RoboZaps Blog",
+      "url": "https://blog.robozaps.com/b/unitree-g1-alternatives#:~:text=At%20%245%2C999%2C%20the%20Booster%20K1%20Geek%20is,onboard%20AI%20compute%20in%20the%20Geek%20edition.",
+      "domain": "blog.robozaps.com",
+      "position": 6,
+      "description": "At $5,999, the Booster K1 Geek is a more honest budget development option \nthan the cheap base versions of the G1 or R1. Booster explicitly supports \nsecondary de...",
+      "citationPillId": 4
+     },
+     {
+      "label": "7 Best Unitree G1 Alternatives in 2026 (Compared) - RoboZaps Blog",
+      "url": "https://blog.robozaps.com/b/unitree-g1-alternatives#:~:text=Unitree%20reserves%20secondary%20development%20for%20its%20EDU,student%20projects.%20Its%20limits%20are%20equally%20clear.",
+      "domain": "blog.robozaps.com",
+      "position": 7,
+      "description": "Unitree reserves secondary development for its EDU configurations. The K1 \nis much smaller: 95 cm tall and 19.5 kg, with 22 degrees of freedom and 48 \nTOPS of onb...",
+      "citationPillId": 4
+     },
+     {
+      "label": "Unitree G1 Robot: Price, Specs & Review 2026 - Humanoza",
+      "url": "https://humanoza.com/robots/unitree-g1#:~:text=The%20base%20unit%20has%2023%20degrees%20of,you%20tell%20it%20to%20do%20in%20code.",
+      "domain": "humanoza.com",
+      "position": 8,
+      "description": "The base unit has 23 degrees of freedom - six per leg, five per arm, one at \nthe waist - with no hands, just fixed end effectors. It walks at about 2 \nm/s, balanc...",
+      "citationPillId": 5
+     },
+     {
+      "label": "Booster Robotics Launches K1: A RoboCup-Winning Humanoid for",
+      "url": "https://www.humanoidsdaily.com/news/booster-robotics-launches-k1-robocup-champion-platform#:~:text=Reports%2C%20including%20one%20from%20RoboHub%2C%20pin%20the,%E2%96%BA%201%20m%20tall%2C%2019%20kg%20weight.",
+      "domain": "humanoidsdaily.com",
+      "position": 9,
+      "description": "Reports, including one from RoboHub, pin the K1's starting price at $4,999 \nUSD. This places it as a highly competitive option in the growing market \nfor research...",
+      "citationPillId": 6
+     },
+     {
+      "label": "7 Best Unitree G1 Alternatives in 2026 (Compared) - RoboZaps Blog",
+      "url": "https://blog.robozaps.com/b/unitree-g1-alternatives#:~:text=Unitree%20reserves%20secondary%20development%20for%20its%20EDU,student%20projects.%20Its%20limits%20are%20equally%20clear.",
+      "domain": "blog.robozaps.com",
+      "position": 7,
+      "description": "Unitree reserves secondary development for its EDU configurations. The K1 \nis much smaller: 95 cm tall and 19.5 kg, with 22 degrees of freedom and 48 \nTOPS of onb...",
+      "citationPillId": 6
+     },
+     {
+      "label": "Unitree G1 Robot: Price, Specs & Review 2026 - Humanoza",
+      "url": "https://humanoza.com/robots/unitree-g1#:~:text=On%2014%20September%202026%20Unitree%20launched%20the,Those%20are%20company%20figures%2C%20not%20test%20results.",
+      "domain": "humanoza.com",
+      "position": 10,
+      "description": "On 14 September 2026 Unitree launched the G1+, priced at $15,000 before tax \nand shipping on its product page, or 95,000 yuan in China. It adds a \ntwo-axis neck f...",
+      "citationPillId": 7
+     },
+     {
+      "label": "Unitree G1 Robot: Price, Specs & Review 2026 - Humanoza",
+      "url": "https://humanoza.com/robots/unitree-g1#:~:text=The%20base%20unit%20has%2023%20degrees%20of,you%20tell%20it%20to%20do%20in%20code.",
+      "domain": "humanoza.com",
+      "position": 8,
+      "description": "The base unit has 23 degrees of freedom - six per leg, five per arm, one at \nthe waist - with no hands, just fixed end effectors. It walks at about 2 \nm/s, balanc...",
+      "citationPillId": 7
+     },
+     {
+      "label": "Booster Robotics K1 vs Unitree G1: Price and Specs Compared",
+      "url": "https://robotcosts.com/compare/booster-robotics-k1-vs-unitree-g1/#:~:text=950%20mmwww.booster.tech%20%C2%B7%20Dec%2022%2C%202026.%201%2C320,2%20hwww.unitree.com%20%C2%B7%20Sep%203%2C%202026.%20Differs.",
+      "domain": "robotcosts.com",
+      "position": 11,
+      "description": "950 mmwww.booster.tech · Dec 22, 2026. 1,320 mmwww.unitree.com · Sep 3, \n2026. Differs. Weight. 19.5 kgwww.booster.tech · Dec 22, 2026. 35 \nkgwww.unitree.com · Se...",
+      "citationPillId": 8
+     },
+     {
+      "label": "Unitree G1 Price 2026: From $13,500, EDU Cost & Full Specs",
+      "url": "https://blog.robozaps.com/b/unitree-g1-review#:~:text=The%20%2416%2C000%20figure%20still%20circulating%20is%20the,Is%20the%20%2413%2C500%20Unitree%20G1%20programmable%3F%20No.",
+      "domain": "blog.robozaps.com",
+      "position": 12,
+      "description": " The $16,000 figure still circulating is the 2024 launch price. How much is \nthe Unitree G1+? Unitree lists the G1+ at $15,000 before tax and shipping. \nLaunched ...",
+      "citationPillId": 9
+     },
+     {
+      "label": "Unitree G1 Price 2026: From $13,500, EDU Cost & Full Specs",
+      "url": "https://blog.robozaps.com/b/unitree-g1-review#:~:text=The%20%2416%2C000%20figure%20still%20circulating%20is%20the,Is%20the%20%2413%2C500%20Unitree%20G1%20programmable%3F%20No.",
+      "domain": "blog.robozaps.com",
+      "position": 12,
+      "description": " The $16,000 figure still circulating is the 2024 launch price. How much is \nthe Unitree G1+? Unitree lists the G1+ at $15,000 before tax and shipping. \nLaunched ...",
+      "citationPillId": 10
+     },
+     {
+      "label": "7 Best Unitree G1 Alternatives in 2026 (Compared) - RoboZaps Blog",
+      "url": "https://blog.robozaps.com/b/unitree-g1-alternatives#:~:text=It%20has%2031%20degrees%20of%20freedom%2C%20two,the%20Unitree%20R1%20better%20than%20the%20G1%3F",
+      "domain": "blog.robozaps.com",
+      "position": 2,
+      "description": "It has 31 degrees of freedom, two hours of stated walking time and a higher \nupper-body payload. Its price is quote-only, so the G1 EDU remains the \nsafer all-rou...",
+      "citationPillId": 11
+     },
+     {
+      "label": "7 Best Unitree G1 Alternatives in 2026 (Compared) - RoboZaps Blog",
+      "url": "https://blog.robozaps.com/b/unitree-g1-alternatives#:~:text=At%20%245%2C999%2C%20the%20Booster%20K1%20Geek%20is,onboard%20AI%20compute%20in%20the%20Geek%20edition.",
+      "domain": "blog.robozaps.com",
+      "position": 6,
+      "description": "At $5,999, the Booster K1 Geek is a more honest budget development option \nthan the cheap base versions of the G1 or R1. Booster explicitly supports \nsecondary de...",
+      "citationPillId": 11
+     },
+     {
+      "label": "7 Best Unitree G1 Alternatives in 2026 (Compared) - RoboZaps Blog",
+      "url": "https://blog.robozaps.com/b/unitree-g1-alternatives#:~:text=Booster%20has%20a%20live%20buy%2Finquiry%20path%2C%20but,examples%20and%20a%20clearer%20international%20buying%20path.",
+      "domain": "blog.robozaps.com",
+      "position": 13,
+      "description": "Booster has a live buy/inquiry path, but it does not publish the T2's \nprice, standard warranty package or regional service coverage. The G1 has a \nlarger install...",
+      "citationPillId": 12
+     },
+     {
+      "label": "7 Best Unitree G1 Alternatives in 2026 (Compared) - RoboZaps Blog",
+      "url": "https://blog.robozaps.com/b/unitree-g1-alternatives#:~:text=Unitree%20reserves%20secondary%20development%20for%20its%20EDU,student%20projects.%20Its%20limits%20are%20equally%20clear.",
+      "domain": "blog.robozaps.com",
+      "position": 7,
+      "description": "Unitree reserves secondary development for its EDU configurations. The K1 \nis much smaller: 95 cm tall and 19.5 kg, with 22 degrees of freedom and 48 \nTOPS of onb...",
+      "citationPillId": 13
+     }
+    ],
+    "searchedPages": [
+     {
+      "position": 1,
+      "url": "https://robofy.world/compare/booster-robotics-k1-vs-unitree-g1",
+      "label": "Booster Robotics K1 vs Unitree G1 - Robofy"
+     },
+     {
+      "position": 2,
+      "url": "https://www.humanoidroster.com/compare?a=g1&b=booster-k1",
+      "label": "G1 vs Booster K1 - HumanoidRoster"
+     },
+     {
+      "position": 3,
+      "url": "https://robotcosts.com/compare/booster-robotics-k1-vs-unitree-g1/",
+      "label": "Booster Robotics K1 vs Unitree G1: Price and Specs Compared"
+     },
+     {
+      "position": 4,
+      "url": "https://www.roboticscenter.ai/fr/learn/humanoid-robot-comparison-2026",
+      "label": "Humanoid Robot Comparison (2026)"
+     },
+     {
+      "position": 5,
+      "url": "https://blog.robozaps.com/b/unitree-g1-alternatives",
+      "label": "7 Best Unitree G1 Alternatives in 2026 (Compared) - RoboZaps Blog"
+     },
+     {
+      "position": 6,
+      "url": "https://blog.robozaps.com/b/unitree-g1-review",
+      "label": "Unitree G1 Price 2026: From $13,500, EDU Cost & Full Specs"
+     },
+     {
+      "position": 7,
+      "url": "https://www.humanoidsdaily.com/news/booster-robotics-launches-k1-robocup-champion-platform",
+      "label": "Booster Robotics Launches K1: A RoboCup-Winning Humanoid for"
+     },
+     {
+      "position": 8,
+      "url": "https://theresarobotforthat.com/blog/unitree-g1-price/",
+      "label": "Unitree G1 Price and Specs: The Complete 2026 Profile"
+     },
+     {
+      "position": 9,
+      "url": "https://humanoza.com/robots/unitree-g1",
+      "label": "Unitree G1 Robot: Price, Specs & Review 2026 - Humanoza"
+     }
+    ],
+    "markdown": "The **Unitree G1** and the **Booster Robotics K1** (often cited alongside its variants like the K1 Geek) are both prominent, compact humanoid robots aimed at researchers, developers, and tech enthusiasts. However, they occupy slightly different size classes, price tiers, and design philosophies. [7 Best Unitree G1 Alternatives in 2026 (Compared) - RoboZaps Blog](https://blog.robozaps.com/b/unitree-g1-alternatives#:~:text=The%20standard%20warranty%20is%20also%20only%20three,Source%3A%20Booster%20K1%20specifications%20and%20current%20price.)[7 Best Unitree G1 Alternatives in 2026 (Compared) - RoboZaps Blog](https://blog.robozaps.com/b/unitree-g1-alternatives#:~:text=It%20has%2031%20degrees%20of%20freedom%2C%20two,the%20Unitree%20R1%20better%20than%20the%20G1%3F)\n\nA head-to-head comparison highlights how they differ across key categories: [G1 vs Booster K1 - HumanoidRoster](https://www.humanoidroster.com/compare?a=g1&b=booster-k1#:~:text=Head%20to%20head.%20Choose%20robots%20to%20compare%2C,Home%2Dfirst%20soft%20robotics%20versus%20warehouse%2Dfirst%20biped%20logistics.)\n\n### 1\\. Size, Weight, and Form Factor\n\n  * **Unitree G1:** Stands taller at approximately **1.32 meters (about 4 ft 4 in)** and weighs around **35 kg (77 lbs)**. It features a foldable design (collapsing down to roughly 690 x 450 x 300 mm), making it relatively easy to transport. [Unitree G1 Robot: Price, Specs & Review 2026 - Humanoza](https://humanoza.com/robots/unitree-g1#:~:text=The%20report%20gives%20no%20humanoid%20unit%20count%2C,Unitree%20could%20price%20it%20where%20it%20did.)[Unitree G1 Robot: Price, Specs & Review 2026 - Humanoza](https://humanoza.com/robots/unitree-g1#:~:text=The%20G1%20is%20a%20compact%20bipedal%20humanoid%3A,with%20no%20hands%2C%20just%20fixed%20end%20effectors.)\n\n  * **Booster K1:** Significantly smaller and lighter, standing at about **95 cm (3.1 feet)** tall and weighing roughly **19.5 kg (43 lbs)**. Its smaller stature makes it highly portable, classroom-friendly, and less intimidating in tight spaces. [7 Best Unitree G1 Alternatives in 2026 (Compared) - RoboZaps Blog](https://blog.robozaps.com/b/unitree-g1-alternatives#:~:text=At%20%245%2C999%2C%20the%20Booster%20K1%20Geek%20is,onboard%20AI%20compute%20in%20the%20Geek%20edition.)[7 Best Unitree G1 Alternatives in 2026 (Compared) - RoboZaps Blog](https://blog.robozaps.com/b/unitree-g1-alternatives#:~:text=Unitree%20reserves%20secondary%20development%20for%20its%20EDU,student%20projects.%20Its%20limits%20are%20equally%20clear.)\n\n### 2\\. Mobility and Performance\n\n  * **Unitree G1:** Built for high agility, featuring faster locomotion (walking speeds up to roughly 2 m/s), robust balance recovery, and dynamic movement capabilities (including running, jumping, and manipulation tasks depending on the version). [Unitree G1 Robot: Price, Specs & Review 2026 - Humanoza](https://humanoza.com/robots/unitree-g1#:~:text=The%20base%20unit%20has%2023%20degrees%20of,you%20tell%20it%20to%20do%20in%20code.)\n\n  * **Booster K1:** Known for its competitive pedigree (associated with RoboCup platforms). It is optimized for stable walking, vision-led navigation, and human-robot interaction, though it operates at a more compact, moderate scale. [Booster Robotics Launches K1: A RoboCup-Winning Humanoid for](https://www.humanoidsdaily.com/news/booster-robotics-launches-k1-robocup-champion-platform#:~:text=Reports%2C%20including%20one%20from%20RoboHub%2C%20pin%20the,%E2%96%BA%201%20m%20tall%2C%2019%20kg%20weight.)[7 Best Unitree G1 Alternatives in 2026 (Compared) - RoboZaps Blog](https://blog.robozaps.com/b/unitree-g1-alternatives#:~:text=Unitree%20reserves%20secondary%20development%20for%20its%20EDU,student%20projects.%20Its%20limits%20are%20equally%20clear.)\n\n### 3\\. Degrees of Freedom (DoF) and Hardware\n\n  * **Unitree G1:** Typically features **23+ degrees of freedom** in its standard layout (with variants like the G1+ adding a multi-joint neck). It can be equipped with advanced sensor suites, including depth cameras and LiDAR. [Unitree G1 Robot: Price, Specs & Review 2026 - Humanoza](https://humanoza.com/robots/unitree-g1#:~:text=On%2014%20September%202026%20Unitree%20launched%20the,Those%20are%20company%20figures%2C%20not%20test%20results.)[Unitree G1 Robot: Price, Specs & Review 2026 - Humanoza](https://humanoza.com/robots/unitree-g1#:~:text=The%20base%20unit%20has%2023%20degrees%20of,you%20tell%20it%20to%20do%20in%20code.)\n\n  * **Booster K1:** Generally features around **22 axes/degrees of freedom**, balancing joints across its limbs to keep weight down while allowing for flexible movement. [Booster Robotics K1 vs Unitree G1: Price and Specs Compared](https://robotcosts.com/compare/booster-robotics-k1-vs-unitree-g1/#:~:text=950%20mmwww.booster.tech%20%C2%B7%20Dec%2022%2C%202026.%201%2C320,2%20hwww.unitree.com%20%C2%B7%20Sep%203%2C%202026.%20Differs.)\n\n### 4\\. Software Access, Development, and Pricing\n\n  * **Unitree G1:**\n\n * _Base Model:_ Retails around **$13,500**, but importantly **does not support secondary development or SDK coding out of the box** (it acts primarily as an advanced pre-programmed or teleoperated platform). [Unitree G1 Price 2026: From $13,500, EDU Cost & Full Specs](https://blog.robozaps.com/b/unitree-g1-review#:~:text=The%20%2416%2C000%20figure%20still%20circulating%20is%20the,Is%20the%20%2413%2C500%20Unitree%20G1%20programmable%3F%20No.)\n\n *  _EDU Version:_ Required for true software development and custom control algorithms, though pricing shifts to quote-only (often scaling significantly higher depending on hands and compute additions). [Unitree G1 Price 2026: From $13,500, EDU Cost & Full Specs](https://blog.robozaps.com/b/unitree-g1-review#:~:text=The%20%2416%2C000%20figure%20still%20circulating%20is%20the,Is%20the%20%2413%2C500%20Unitree%20G1%20programmable%3F%20No.)\n\n  * **Booster K1 / K1 Geek:** Positioned aggressively as an open-development platform starting around the **$5,000 to $6,000** mark. Booster explicitly emphasizes support for secondary development, making it an accessible entry point for labs and schools looking to code and test custom reinforcement learning or perception algorithms without paying enterprise EDU prices. [7 Best Unitree G1 Alternatives in 2026 (Compared) - RoboZaps Blog](https://blog.robozaps.com/b/unitree-g1-alternatives#:~:text=It%20has%2031%20degrees%20of%20freedom%2C%20two,the%20Unitree%20R1%20better%20than%20the%20G1%3F)[7 Best Unitree G1 Alternatives in 2026 (Compared) - RoboZaps Blog](https://blog.robozaps.com/b/unitree-g1-alternatives#:~:text=At%20%245%2C999%2C%20the%20Booster%20K1%20Geek%20is,onboard%20AI%20compute%20in%20the%20Geek%20edition.)\n\n### Summary: Which one fits best?\n\n  * Choose the **Unitree G1** if you want a larger, more mature ecosystem with higher speed, greater payload capability, and proven hardware, keeping in mind that you will need the higher-tier EDU version if you plan to write custom code. [7 Best Unitree G1 Alternatives in 2026 (Compared) - RoboZaps Blog](https://blog.robozaps.com/b/unitree-g1-alternatives#:~:text=Booster%20has%20a%20live%20buy%2Finquiry%20path%2C%20but,examples%20and%20a%20clearer%20international%20buying%20path.)\n\n  * Choose the **Booster K1** if you are looking for a more affordable, highly portable, open-development platform that is well-suited for classroom research, reinforcement learning, and software experimentation on a tighter budget. [7 Best Unitree G1 Alternatives in 2026 (Compared) - RoboZaps Blog](https://blog.robozaps.com/b/unitree-g1-alternatives#:~:text=Unitree%20reserves%20secondary%20development%20for%20its%20EDU,student%20projects.%20Its%20limits%20are%20equally%20clear.)"
+   }
+  },
+  "_treg": {
+   "http_status": 200,
+   "call_id": "01a2bb82f57f70358090d0fa6b66643b",
+   "charged_micro": 1600,
+   "hint": "review",
+   "routed_alternative": "treg.ai-search.gemini.scrape"
+  }
+ }
+}

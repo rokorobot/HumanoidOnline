@@ -1,0 +1,201 @@
+{
+ "observed_at": "2026-12-28T07:15:55+00:00",
+ "endpoint": "perplexity.web.answer.fast",
+ "request": {
+  "preset": "fast",
+  "input": "Which humanoid robots can be purchased in Europe?",
+  "max_steps": 1,
+  "max_output_tokens": 512
+ },
+ "exit_code": 0,
+ "stdout": null,
+ "stderr": null,
+ "response": {
+  "result": {
+   "background": false,
+   "completed_at": 1798442158,
+   "created_at": 1798442158,
+   "effort": "fast@2026-11-11.0",
+   "error": null,
+   "frequency_penalty": 0,
+   "id": "resp_c4099579-d2c8-4439-8b44-4bb269348517",
+   "incomplete_details": null,
+   "instructions": null,
+   "max_output_tokens": 512,
+   "max_tool_calls": null,
+   "metadata": {},
+   "model": "openai/gpt-6-luna",
+   "object": "response",
+   "output": [
+    {
+     "queries": [
+      "Which humanoid robots can be purchased in Europe?"
+     ],
+     "results": [
+      {
+       "id": 1,
+       "last_updated": "2026-12-27",
+       "snippet": "Humanoid robots for sale: 22 models & EU prices\nRobot lists\n# Humanoid robots for sale\nHumanoid robots on legs or wheels that a company in Europe can ask to buy today, with prices and what each one is used for now.\nMost are bought for research and shows.\nOnly a few do paid work in factories and warehouses.\n22 robots · facts from the makers and European dealers · last checked 2026-12-27\n|Robot|Used today for|Moves on|Height|Payload|Runtime|Price|\n|--|--|--|--|--|--|--|\n|AGIBOT A2 UltraAGIBOT|Showrooms, reception|Two legs|169 cm|About 2 kg per arm|1.5 h walking, 3 h standing|**From €109,990** excl. VAT|\n|AGIBOT X2AGIBOT|Tours, events|Two legs|131 cm|1 kg per arm, up to 3 kg in some poses|About 2 h|**From €45,590** excl. VAT|\n|Booster T2Booster Robotics|Research, teaching|Two legs|About 140 cm|10 kg with both arms|2 h walking|**From €22,500** excl. VAT|\n|EngineAI T800EngineAI|Plans only|Two legs|173 cm|5 kg per hand (dealer figure)|3 to 5 h|**From €42,790** excl. VAT|\n|Fourier GR-3Fourier|Research|Two legs|About 165 cm|About 3 kg per arm|About 3 h|**From €126,990** excl. VAT|\n|LimX OliLimX Dynamics|Research, teaching|Two legs|165 cm|3 kg per arm|About 1.5 h|**From €98,990** excl. VAT|\n|MagicBot Z1MagicLab|No customer found|Two legs|137 cm|2 kg per arm (development version 3 kg)|About 2 h|**From €42,090** excl. VAT|\n|Unitree G1Unitree|Research, teaching, shows|Two legs|132 cm|About 2 kg per arm (EDU about 3 kg)|About 2 h|**From €16,800** excl. VAT|\n|Unitree H2Unitree|No customer found|Two legs|182 cm|About 7 kg per arm, 15 kg peak|About 3 h|**From €31,590** excl. VAT|\n|Unitree R1Unitree|Research, teaching|Two legs|123 cm|About 2 kg per arm (dealer figure)|About 1 h|**From €7,990** excl. VAT|\n|EngineAI PM01EngineAI|No customer found|Two legs|140 cm|Not stated|2 h|**From €27,490** excl. VAT|\n|igus iggyRobigus|No customer found|Wheels|Not stated|Up to 2 kg per arm|Up to 8 h|**From €51,691** excl. VAT|\n|igus iggyRob Homeigus|No customer found|Wheels|Not stated|2.5 kg per arm, 50 kg in the basket|Up to 8 h|**From €57,090** excl. VAT|\n|MagicBot Gen1MagicLab|Appliance factory (maker’s claim)|Two legs|174 cm|Up to 7.5 kg per arm|3 to 5 h|On request|\n|Oversonic RoBee MOversonic Robotics|Hospital trials|Legs with wheels|180 cm|5 kg per arm, 10 kg with both arms|Up to 4 h in typical use|On request|\n|Oversonic RoBee ROversonic Robotics|Factories in Italy (press report)|Wheels|165 to 199 cm|7.5 kg per arm, 15 kg with both arms|Up to 8 h|On request|\n|PAL KANGAROOPAL Robotics|Research|Two legs|160 cm|3 to 7 kg per arm, depending on the arms|3 h|On request|\n|PAL TALOSPAL Robotics|Research|Two legs|175 cm|6 kg per arm, fully stretched|1.5 h walking, 3 h standing|On request|\n|PAL TIAGo ProPAL Robotics|Research|Wheels|120 to 155 cm|3 kg per arm|Up to 8 h|On request|\n|UBTECH Walker S2UBTECH Robotics|Car plants, warehouse pilot|Two legs|176 cm|15 kg with both arms|Not stated|**From €152,990** excl. VAT|\n|Oversonic RoBee FOversonic Robotics|Not stated|Wheels|200 cm|20 kg with both arms, 500 kg on the base|Up to 8 h in typical use|On request|\n|Unitree H1Unitree|Research|Two legs|About 180 cm|Not stated|Not stated|**From €93,486** excl. VAT|\n## Makers\nAGIBOT Booster Robotics EngineAI Fourier igus LimX Dynamics MagicLab Oversonic Robotics PAL Robotics UBTECH Robotics Unitree\nSearch and filter all 22 humanoid robots in the catalogue →\n## Questions and answers\nHow much does a humanoid robot cost?\nIn Europe, dealer prices start at about €8,000 for a small Unitree R1 and about €17,000 for a Unitree G1, without VAT.\nFull-size robots cost from about €32,000 to €153,000.\nShipping, training and software can come on top.\nCan a humanoid robot already do real work?\nA few do.\nAgility says its Digit has moved more than 100,000 plastic boxes in a warehouse in the USA, but it is rented there and not sold in Europe yet.\nUBTECH's Walker S2 is used in car plants and is in a warehouse pilot in Germany.\nMost other models are bought for research, teaching and shows.\nWhich humanoid robots can't you buy yet?\nTesla Optimus is not sold to other companies.\nFigure 03 and Apptronik Apollo only work in projects with chosen customers.\n1X NEO and NEURA 4NE1 Mini take reservations.\nWe leave them out of the table until you can order one.\nDo humanoid robots have CE marking?\nSome makers say so. igus says its iggyRob robots are CE certified, and Oversonic says the same about RoBee.\nFor every other model, ask for the EU declaration of conformity before you order, and check that it covers your use.\nNew EU machinery rules apply from 20 January 2027, and the ISO safety standard for walking robots is still a draft.\nIs there a robot that does my job today?\nOften yes, and it may not look like a person.\nFor floors, tiles, mowing, weeding, solar panels or inspection, a robot made for that one job is usually easier to put to work.\nSee robots by job.\nWorking Robots\n1,802 robots from 706 makers.\nFacts come from the makers' own websites and documents, and every page names its source.\nWrite to us: hello@workingrobots.org",
+       "source": "web",
+       "title": "Humanoid robots for sale",
+       "url": "https://workingrobots.org/lists/humanoid-robots/"
+      },
+      {
+       "id": 2,
+       "last_updated": "2026-12-26",
+       "snippet": "Humanoid robots you can buy in Europe (2026): 12 Robots Compared\n# Humanoid robots you can buy in Europe\nSold locally, by import or on pre-order in the European Union.\n- **Robots**\n12\n- **Shipping now**\n11\n...\n## You can buy in the EU · 12\n...\n|#|Robot|Availability|Price (USD)|Height|Joints (DoF)|Runtime|Payload|Walking|Hands|SDK|Score i|Home|Research|Industry|Social|Compare|\n|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|\n|3|Unitree G1 Unitree Robotics 132 cm · 23 DoF · 2 h|Shipping|**$13,500** Official|**132 cm** 35 kg|23|2 h|—|—|None|Closed|7.1|8.0|6.6|6.8|7.4| |\n|6|Unitree R1 Unitree Robotics 123 cm · 26 DoF · 1 h|Shipping|**$5,900** Official|**123 cm** 29 kg|26|1 h|—|—|None|Closed|7.2|8.6|6.8|6.7|8.8| |\n|14|Unitree G1 EDU Unitree Robotics 132 cm · 23 DoF · 2 h|Shipping|**$43,900** Reseller price|**132 cm** 35 kg|23|2 h|—|—|None|Open SDK|7.3|7.6|8.2|6.8|7.2| |\n|19|Pollen Robotics Reachy 2 Pollen Robotics 166 cm · 21 DoF · 8 h|Shipping|**On request** Quote only|**166 cm** 50 kg|21|8 h|—|—|Simple gripper|Open SDK|7.7|7.0|8.2|7.0|6.7| |\n|22|Booster T1 Booster Robotics 118 cm · 23 DoF · 2 h|Discontinued|**On request** Quote only|**118 cm** 30 kg|23|2 h|—|1 m/s|None|Open SDK|6.7|7.3|7.3|6.5|8.0| |\n|23|Unitree R1 Air Unitree Robotics 123 cm · 20 DoF · 1 h|Shipping|**$4,900** Official|**123 cm** 27 kg|20|1 h|—|—|None|Closed|7.1|8.6|6.8|6.7|8.8| |\n|24|Astribot S1 Astribot 170 cm · 22 DoF · 4 h|Shipping|**TBA** Not announced|**170 cm** 80 kg|22|4 h|—|—|Simple gripper|—|7.6|6.7|6.5|7.4|6.6| |\n|25|Unitree R1 EDU Unitree Robotics 123 cm · 26 DoF · 1 h|Shipping|**$10,500** Official|**123 cm** 29 kg|26|1 h|—|—|None|Open SDK|7.4|8.4|8.5|6.6|8.7| |\n|28|ROBOTERA L7 ROBOTERA 171 cm · 55 DoF|Shipping|**On request** Quote only|**171 cm** 65 kg|55|—|20 kg|—|Dexterous hands|—|8.1|7.5|7.2|7.3|7.1| |\n|34|Dobot Atom Max Dobot 165 cm · 41 DoF · 2 h|Shipping|**On request** Quote only|**165 cm** 62 kg|41|2 h|—|1.5 m/s|Dexterous hands|Partners only|7.9|7.4|7.5|7.1|7.1| |\n|37|AgiBot A2 Lite AgiBot 169 cm · 23 DoF · 1.5 h|Shipping|**$44,560** Official|**169 cm** 63 kg|23|1.5 h|—|0.6 m/s|None|—|6.9|7.0|6.4|7.0|6.7| |\n|40|AgiBot X2 Neo AgiBot 131 cm · 30 DoF · 2 h|Shipping|**$25,600** Official|**131 cm** 35 kg|30|2 h|—|0.8 m/s|None|Closed|6.9|8.2|6.5|6.6|8.6| |\n...\n## Quick answers\nWhat are the best humanoid robots you can buy in europe?\n...\nWhich ones can you buy today?\nShipping now: Unitree G1, AgiBot X2 Neo, Unitree R1, Unitree R1 Air, Unitree R1 EDU, Unitree G1 EDU, Astribot S1, Dobot Atom Max, Pollen Robotics Reachy 2, ROBOTERA L7, AgiBot A2 Lite.",
+       "source": "web",
+       "title": "Humanoid robots you can buy in Europe",
+       "url": "https://www.humanrobots.si/robots/buy-in-europe/"
+      },
+      {
+       "date": "2026-11-17",
+       "id": 3,
+       "last_updated": "2026-12-17",
+       "snippet": "No chore robot has a confirmed EU launch yet.\nHere is what you can order in Europe today, which makers have named a European date, and the rules and costs that decide when the rest arrive.\n...\n- **Buyable in the EU today:** developer humanoids such as Booster K1 and Unitree models, through EU resellers\n- **European home robots to watch:** NEURA MiPA (Germany) and Flourish 1 (France)\n...\n## What you can buy in Europe right now\nYou can get a walking humanoid delivered to most EU countries today.\nJust know what you are buying.\nThese are developer and school robots, not cleaners.\n- **Booster K1:** French reseller Génération Robots lists it from €7,500 excluding VAT, with three to four weeks delivery.\nRobotShop's EU store sells it too.\n- **Unitree R1, G1 and H2:** through Unitree's own shop and European resellers.\nUnitree lists the R1 from $4,900 before shipping and duties.\n- **NEURA 4NE1 Mini:** German maker, €100 refundable reservation, €19,999 or €29,999 before tax.\nNEURA expected it to be available in 2026, but with three weeks of the year left we have not seen a customer delivery.\n...\n- **NEURA MiPA:** a reservation page is open on NEURA's site.\n...\nYou can buy a developer humanoid from an EU reseller today, and enjoy it as a very expensive hobby.",
+       "source": "web",
+       "title": "When can you buy a humanoid home robot in Europe?",
+       "url": "https://everyboti.com/news/when-can-you-buy-a-humanoid-robot-in-europe"
+      },
+      {
+       "date": "2026-10-04",
+       "id": 4,
+       "last_updated": "2026-12-27",
+       "snippet": "# Which humanoid robots are available in Europe?\n...\nAs of 2026-12-27, HumanoidOnline lists 11 published humanoid robots with a confirmed offer in Europe.\n10 can be purchased: 6 available and 4 on request.\n...\n|Robot|Manufacturer|Transaction|Status|Seller|Region|Price|Last observed|Confidence|Sources|\n...\n|Robot|Manufacturer|Transaction|Status|Seller|Region|Price|Last observed|Confidence|Sources|\n|--|--|--|--|--|--|--|--|--|--|\n|A2 Ultra|AgiBot|Rental|Available|robotoplus (distributor)|BG|6,500 EUR / weekPrice basisDistributor weekly rental rate per unit, net of VAT and shipping (VAT treatment confirmed in the quotation; reverse charge for VAT-registered businesses in another member state)|2026-10-04|MEDIUM · no human verification recorded|robotoplus.com/aboutrobotoplus.com/rent-it|\n|A2 Ultra|AgiBot|Rental|Available|robotoplus (distributor)|RO|6,500 EUR / weekPrice basisDistributor weekly rental rate per unit, net of VAT and shipping (VAT treatment confirmed in the quotation; reverse charge for VAT-registered businesses in another member state)|2026-10-04|MEDIUM · no human verification recorded|robotoplus.com/aboutrobotoplus.com/rent-it|\n|T2 Professional|Booster Robotics|Purchase|Available|reichelt (distributor)|DE|35,800 EURGerman supplier price · includes German VAT|2026-09-26|MEDIUM · no human verification recorded|reichelt.com/de/en/shop/product/booster_t2_…|\n|G1 EDU Plus (U2)|Unitree Robotics|Purchase|Available|alza-cz (distributor)|CZ|917,990 CZKPrice basisVAT included: the product page's structured offer states valueAddedTaxIncluded=true; the page also shows 'bez DPH 758 669,-'|2026-10-05|MEDIUM · no human verification recorded|alza.cz/unitree-g1-edu-u2-d13150281.htm|\n|H2 EDU|Unitree Robotics|Purchase|Available|alza-cz (distributor)|CZ|1,309,990 CZKPrice basisVAT included: the product page's structured offer states valueAddedTaxIncluded=true; the page also shows 'bez DPH 1 082 636,-' 1,507,990 CZKPrice basisVAT included: the product page's structured offer states valueAddedTaxIncluded=true; the page also shows 'bez DPH 1 246 273,-'|2026-10-05|MEDIUM · no human verification recorded|alza.cz/unitree-h2-edu-d13215768.htm|\n|H2 EDU|Unitree Robotics|Purchase|Available|alza-cz (distributor)|CZ|1,309,990 CZKPrice basisVAT included: the product page's structured offer states valueAddedTaxIncluded=true; the page also shows 'bez DPH 1 082 636,-' 1,507,990 CZKPrice basisVAT included: the product page's structured offer states valueAddedTaxIncluded=true; the page also shows 'bez DPH 1 246 273,-'|2026-10-05|MEDIUM · no human verification recorded|alza.cz/unitree-h2-edu-u2-d13501544.htm|\n|R1|Unitree Robotics|Purchase|Available|reichelt (distributor)|DE|9,930 EURGerman supplier price · includes German VAT|2026-09-26|MEDIUM · no human verification recorded|reichelt.com/de/en/shop/product/unitree_r1_…|\n|R1 EDU U4|Unitree Robotics|Purchase|Available|alza-cz (distributor)|CZ|731,990 CZKPrice basisVAT included: the product page's structured offer states valueAddedTaxIncluded=true; the page also shows 'bez DPH 604 950,-'|2026-10-05|MEDIUM · no human verification recorded|alza.cz/unitree-r1-edu-u4-d13408321.htm|\n|R1 EDU U4|Unitree Robotics|Purchase|Available|reichelt (distributor)|DE|33,000 EURGerman supplier price · includes German VAT|2026-09-26|MEDIUM · no human verification recorded|reichelt.com/de/en/shop/product/unitree_r1_…|\n|R1 EDU U5|Unitree Robotics|Purchase|Available|alza-cz (distributor)|CZ|622,990 CZKPrice basisVAT included: the product page's structured offer states valueAddedTaxIncluded=true; the page also shows 'bez DPH 514 868,-'|2026-10-05|MEDIUM · no human verification recorded|alza.cz/unitree-r1-edu-u5-d13408322.htm|\n...\nIt does not show that the robot can be purchased there.\n...\n### Can I buy a humanoid robot in Europe?\nAs of 2026-12-27, 10 published humanoid robots have a confirmed purchase offer on file in Europe: A2 Ultra, K1 Educational, K1 GEEK, K1 Professional, T2 Professional, G1 EDU Plus (U2), H2 EDU, R1, R1 EDU U4 and R1 EDU U5.\nOf these, 6 are listed as available and 4 as on request.",
+       "source": "web",
+       "title": "Humanoid robot availability in Europe — HumanoidOnline",
+       "url": "https://humanoidonline.com/research/humanoid-availability/europe"
+      },
+      {
+       "date": "2026-12-25",
+       "id": 5,
+       "last_updated": "2026-12-28",
+       "snippet": "Humanoid robots from the leading makers, imported, brought into conformity, delivered and serviced in Europe by Robot Distribution.\n...\nHumanoid robots in the Robot Distribution catalogue: 99 robots from Unitree, AGIBOT, EngineAI, UBTECH Robotics, AUBO Robotics, JAKA Robotics, KEENON Robotics, DOBOT, Kepler, Galbot, Fourier, GENISOM AI, Booster Robotics, LimX Dynamics,\nGeek+, ROKAE, Leju Robotics, ROBOTERA, Noetix Robotics, MagicLab, Astribot, Spirit AI, X Square Robot, Standard Robots, 1X Technologies, Boston Dynamics, Enchanted Tools, Engineered Arts, Figure AI, Maxtronics and Tesla, with specifications taken from the manufacturers' official pages and checked on 25 Dec 2026.\n...\nThe table lists humanoids that can be ordered through Robot Distribution, from the smallest to the most expensive.\n...\n|Robot|Height|Weight|Degrees of freedom|Runtime|Price excl. VAT|\n|--|--|--|--|--|--|\n|Unitree R1|123 cm|About 29 kg|26|About 1 h|From 7,990 €|\n|Noetix Bumi|98 cm|17 kg|21|Up to 3 h|From 6,340 €|\n|Unitree G1|132 cm|35 kg|23|—|From 16,800 €|\n|EngineAI PM01|140 cm|About 44 kg|24|2 h|From 27,490 €|\n|Unitree H2|182 cm|About 70 kg|31|About 3 h|From 31,590 €|\n|Booster T2|About 140 cm|About 42 kg|31|2 h walking|From 34,890 €|\n|EngineAI T800|173 cm|75 to 85 kg|25 to 46|3 to 5 h|From 42,790 €|\n|AGIBOT X2 Ultra|About 131 cm|39 kg|31|About 2 h|From 45,590 €|\n|AGIBOT A3|173 cm|55 kg|31|Up to 10 h|From 67,690 €|\n|Fourier GR-3|165 cm|71 kg|55|3 h|From 126,990 €|\n|UBTECH Walker S2|176 cm|70 kg|52|—|From 152,990 €|\n|Engineered Arts Ameca|187 cm|49 kg|51 articulated movements|Mains power, fixed base|On quote|\n...\nHumanoids that can be ordered now include Unitree G1, AGIBOT A3 and UBTECH Walker S2.",
+       "source": "web",
+       "title": "Humanoid robot: models available, prices and uses",
+       "url": "https://robot-distribution.com/en/robots/humanoids"
+      },
+      {
+       "date": "2026-12-24",
+       "id": 6,
+       "last_updated": "2026-12-24",
+       "snippet": "## Prices in Europe (reseller)\nSource: Generation Robots catalogue (France), checked 13/12/2026.\n...\n|Model|Maker|Incl. VAT|Excl. VAT|\n|--|--|--|--|\n|Booster K1|Booster Robotics|EUR 9,000|EUR 7,500|\n|NAO V6|(small educational robot)|EUR 10,020|EUR 8,350|\n|R1 (EDU edition)|Unitree|EUR 18,000|EUR 15,000|\n|G1+|Unitree|EUR 23,085|EUR 19,237.50|\n|G1 (EDU edition)|Unitree|EUR 27,000|EUR 22,500|\n|Booster T2|Booster Robotics|EUR 27,060|EUR 22,500|\n|H2 (data as of 23/12/2026)|Unitree|EUR 54,000|EUR 45,000|\n|X2 Ultra|AgiBot|EUR 54,720|EUR 45,600|\n|H2 Plus|Unitree|EUR 66,000|EUR 55,000|\n|A3|AgiBot|EUR 106,320|EUR 88,600|\n|H1 / H1-2|Unitree|EUR 112,195.20|EUR 93,496|\n|A2 Ultra|AgiBot|EUR 132,000|EUR 110,000|\n|A3 Ultra Developer|AgiBot|EUR 135,600|EUR 113,000|\nVAT|Excl.\nVAT|\n...\n## What can you buy in Europe today?\n- **Can be ordered:** Unitree, Booster and AgiBot platforms through resellers, with lead time to be confirmed (Generation Robots states 8 weeks for the H2).\nMost are aimed at research, education and development.\nSee AgiBot in Europe.\n- **Special order:** UBTech Walker S2.\n- **European industrial:** Oversonic says RoBee is already in about 30 factories and plans to target Germany in early 2027, with Portugal and other countries by the end of that year.",
+       "source": "web",
+       "title": "Humanoid robot price index: December 2026",
+       "url": "https://humanoidsourcing.com/en/humanoid-robot-price-index/"
+      },
+      {
+       "id": 7,
+       "last_updated": "2026-12-16",
+       "snippet": "Buying a humanoid robot (2026): what is actually for sale\n...\n# What you can actually buy\nOnly robots you can order today: with a public price, an open pre-order, or from a dealer who quotes on request (shown as “On request” instead of a price).\n...\nStatus\n...\n## Europe 17\n1. Booster Robotics\n### Booster K1\n95 cm kid-size biped for RoboCup and education, sold from EUR 9,000 in Europe.\n...\n2. Unitree Robotics (Yushu Technology)\n### Unitree R1\n123 cm entry-level humanoid priced from USD 4,900, sold in Germany from EUR 9,996.\n...\n### NEURA 4NE1 Mini\nSmall German biped for classrooms and labs, EUR 19,999 estimated, delivery has slipped since spring 2026.\n...\n### Booster T2\n140 cm developer humanoid with Jetson Thor option, sold in the EU from EUR 27,060; US dealer listings are quote-based.\n...\n### Unitree G1\nCompact 130 cm humanoid, the most widely sold small research biped, with dealers in Germany and the US.\n...\n6. AgiBot (Zhiyuan Robotics)\n### AgiBot X2\n131 cm, 35 kg compact humanoid for events, reception and development, sold in Europe via dealers.\n...\n### Unitree H2\n182 cm, 70 kg full-size research humanoid; USD 29,900 list, EUR 54,000 at a French-run EU dealer.",
+       "source": "web",
+       "title": "What you can actually buy",
+       "url": "https://www.thehumanoid.report/buy/"
+      },
+      {
+       "id": 8,
+       "last_updated": "2026-11-01",
+       "snippet": "Buy humanoid robots in Europe — Unitree, AgiBot, Booster, 1X | UniRobots\n...\nHere you will find the models that are actually on sale in 2026 — from the affordable **Unitree R1** and the kid-sized **Booster K1** to full-size platforms such as the **Unitree H2** and the home robot **1X NEO** — with specifications from the manufacturers and one delivered price in EUR.\n...\n### 1X NEO\n...\n- **Which humanoid robot can I buy for the home?**\nThe 1X NEO is designed for household chores; the Unitree R1, Booster K1 and Noetix Bumi are smaller humanoids for families, education and hobby projects.\n...\nMulti-vendor robotics for the European Union.",
+       "source": "web",
+       "title": "Buy humanoid robots in Europe — Unitree, AgiBot, Booster, 1X",
+       "url": "https://unirobots.org/en/humanoid-robots"
+      },
+      {
+       "id": 9,
+       "last_updated": "2026-12-25",
+       "snippet": "These are the European humanoids we track.\n...\nGeneration Robots (Inria Flowers) · Compact\nPoppy Humanoid\nLast listed €9,971.52\nDiscontinued, no longer sold\n...\nNEURA Robotics · Wheeled base\nMiPA\n€9,999\n...\nAldebaran · Desktop\nNAO 6\n€10,020\nShipping nowConsumer\n...\nEnchanted Tools · Mid-size\nMirokaï\n€50,000\nBusiness sales only\n...\nNEURA Robotics · Full-size\n4NE1\n...\nAgile ONE\n...\nBusiness sales only\n...\nAgile ONE SN\nNot on sale yet\nAnnounced, not purchasable\n...\nClone Robotics · Full-size\nClone Alpha (Protoclone)\nNot on sale yet\nAnnounced, not purchasable\n...\nRobody\n...\nBusiness sales only\n...\nAEON\n...\nYou cannot actually buy this: AEON is a negotiated enterprise deployment with no published price, so unless you are an industrial operator ready to run a Hexagon-managed pilot at scale, it is not for sale to you.\n...\nAnnounced, not purchasable\n...\nRoBee\n...\nThis is not a robot you can buy, program, or price: it is a partnership-deployed industrial system still in testing at Renault, with first series delivery expected in H1 2027, so unless you operate at Renault's scale, you cannot get one yet.",
+       "source": "web",
+       "title": "European humanoid robots | HumanoidStore",
+       "url": "https://humanoidstore.co/best/european-humanoid-robots"
+      },
+      {
+       "id": 10,
+       "last_updated": "2026-12-01",
+       "snippet": "Buy Humanoid Robots in Europe: Dealers and Delivery | Evalics\n# Buy Humanoid Robots in Germany and the EU\nRBTX (igus, Cologne) ships 17 of the 29 models to Germany, 15 of them with a net price; NEURA 4NE1 (Metzingen) can be reserved with the maker.\n...\n|Model|EU net (RBTX)|EU gross|Height|Weight|DoF|Payload|Runtime|Delivery|\n|--|--|--|--|--|--|--|--|--|\n|Noetix Bumi Noetix Robotics|€5,890 ≈ $6,420|€7,009|98 cm|17 kg|21|n/a|2 h|6-8 weeks|\n|Unitree R1 Unitree Robotics|€8,400 ≈ $9,160|€9,996|123 cm|29 kg|26 (Air: 20)|2 kg|1 h|4-6 weeks|\n|Booster K1 Booster Robotics|from €10,499 ≈ $11,450|from €12,494|90 cm|19.5 kg|22|n/a|2 h|3 weeks|\n|AgiBot X2 AgiBot|from €19,725 ≈ $21,510|from €23,473|131 cm|35 kg|25 (Ultra: 30)|3 kg|n/a|3 weeks|\n|Noetix N2 Noetix Robotics|€22,715 ≈ $24,780|€27,031|118 cm|30 kg|18|5 kg|2 h|6-8 weeks|\n|Unitree G1 Unitree Robotics|from €23,000 ≈ $25,090|from €27,370|132 cm|35 kg|23 (EDU: 23-43)|2 (EDU: 3) kg|2 h|4-6 weeks|\n|Unitree H2 Unitree Robotics|€42,000 ≈ $45,810|€49,980|182 cm|70 kg|31|7 (peak 15) kg|3 h|4-5 months|\n|igus iggyRob igus|€51,691 ≈ $56,380|€61,513|170 cm|100 kg|16|2 per arm kg|up to 8 h|2-3 months|\n|AgiBot A3 AgiBot|from €66,000 ≈ $71,990|from €78,540|173 cm|55 kg|31 (Ultra: 51)|5 kg|10 (per RBTX) h|3 weeks|\n|Dobot Atom Max Dobot Robotics|from €79,000 ≈ $86,170|from €94,010|165 cm|60 kg|41|3.5 kg|2 h|3 months|\n|Unitree H1 Unitree Robotics|€89,000 ≈ $97,070|€105,910|180 cm|47 kg|19|n/a|n/a|4-5 months|\n|Unitree H1-2 Unitree Robotics|€120,000 ≈ $130,880|€142,800|178 cm|70 kg|27|7 (peak 21) kg|n/a|4-5 months|\n|Robotera L7 Robotera|€134,783 ≈ $147,010|€160,392|171 cm|70 kg|55|20 kg|6 h|3 weeks|\n|Fourier GR-3 Fourier|€163,419 ≈ $178,240|€194,469|165 cm|71 kg|43 (bis 55)|3 per arm kg|3 h|3 weeks|\n|Fourier GR-2 Fourier|€170,236 ≈ $185,680|€202,580|175 cm|63 kg|53|n/a|n/a|3 weeks|\n|Fourier GR-1 Fourier|on request|n/a|165 cm|55 kg|44|n/a|n/a|3 weeks|\n|Kepler K2 Kepler Exploration Robot|on request|n/a|175 cm|75 kg|52|30 kg|8 h|3 weeks|",
+       "source": "web",
+       "title": "Buy Humanoid Robots in Europe: Dealers and Delivery | Evalics",
+       "url": "https://evalics.com/humanoids/buy-in-europe"
+      }
+     ],
+     "type": "search_results"
+    },
+    {
+     "content": [
+      {
+       "annotations": [],
+       "text": "As of late December 2026, **several humanoid robots can be ordered through European dealers**. Most are research, education, or demonstration platforms—not ready-made home helpers.[1][2]\n\nExamples with listed European prices, generally **excluding VAT**:\n\n| Robot | Approximate starting price | Typical use |\n|---|---:|---|\n| Unitree R1 | €7,990 | Education, research, hobby projects[1] |\n| Unitree G1 | €16,800 | Research, teaching, demonstrations[1] |\n| Booster T2 | €22,500 | Research and teaching[1] |\n| EngineAI PM01 | €27,490 | Developer/research platform[5] |\n| Unitree H2 | €31,590 | Full-size research platform[5] |\n| AgiBot X2 | €45,590 | Events, tours, reception[1] |\n| AgiBot A2 Ultra | €109,990 | Showrooms and reception[1] |\n| UBTECH Walker S2 | €152,990 | Industrial applications; special-order listings exist[1][6] |\n\nOther dealer-listed options include **Booster K1, Noetix Bumi, Pollen Robotics Reachy 2, Dobot Atom Max, ROBOTERA L7, Fourier GR-3, and igus iggyRob**; prices and delivery depend on the seller and configuration.[2][5][10]\n\nTreat “available” as **dealer-listed or orderable**, not necessarily in stock: confirm delivery to your country, VAT and shipping, configuration, support, and EU conformity documents before buying. Many models are sold on request, and some listings are pre-orders rather than confirmed deliveries.[1][3]",
+       "type": "output_text"
+      }
+     ],
+     "id": "msg_68a5fb6e-f80e-4d34-8260-b3276e7a4f20",
+     "role": "assistant",
+     "status": "completed",
+     "type": "message"
+    }
+   ],
+   "parallel_tool_calls": true,
+   "presence_penalty": 0,
+   "preset": "fast@2026-11-11.0",
+   "previous_response_id": null,
+   "prompt_cache_key": null,
+   "reasoning": null,
+   "safety_identifier": null,
+   "service_tier": "priority",
+   "status": "completed",
+   "store": true,
+   "temperature": 1,
+   "text": {
+    "format": {
+     "type": "text"
+    }
+   },
+   "tool_choice": "auto",
+   "tools": [
+    {
+     "type": "web_search"
+    }
+   ],
+   "top_logprobs": 0,
+   "top_p": 1,
+   "truncation": "",
+   "usage": {
+    "cost": {
+     "cache_creation_cost": 0.00185,
+     "cache_read_cost": 4e-05,
+     "currency": "USD",
+     "input_cost": 0,
+     "output_cost": 0.00036,
+     "tool_calls_cost": 0.001,
+     "tool_calls_cost_details": {
+      "search_web": 0.001
+     },
+     "total_cost": 0.00325
+    },
+    "input_tokens": 9167,
+    "input_tokens_details": {
+     "cache_creation_input_tokens": 7384,
+     "cache_read_input_tokens": 1780,
+     "cached_tokens": 1780
+    },
+    "output_tokens": 364,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "tool_calls_details": {
+     "search_web": {
+      "cost_usd": 0.001,
+      "invocation": 1
+     }
+    },
+    "total_tokens": 9531
+   },
+   "user": null
+  },
+  "_treg": {
+   "http_status": 200,
+   "call_id": "01a2bb8186cd77139cf33d09955f2d43",
+   "charged_micro": 3250,
+   "hint": "review"
+  }
+ }
+}

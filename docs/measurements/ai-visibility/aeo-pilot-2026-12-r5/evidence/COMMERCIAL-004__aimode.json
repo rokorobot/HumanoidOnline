@@ -1,0 +1,536 @@
+{
+ "observed_at": "2026-12-28T07:16:12+00:00",
+ "endpoint": "cloro.google.serp.ai_mode",
+ "request": {
+  "prompt": "Which humanoid robots can be purchased in North America?",
+  "gl": "DE",
+  "hl": "en",
+  "include": {
+   "markdown": true
+  }
+ },
+ "exit_code": 0,
+ "stdout": null,
+ "stderr": "treg: this answer is 35 KB; to keep it whole send it to a file (> a.json 2> a.err) and read the parts you need with jq (start with jq 'keys' a.json)\n",
+ "response": {
+  "result": {
+   "success": true,
+   "result": {
+    "text": "In North America, you can purchase several research, commercial, and early-access consumer humanoid robots directly online or through authorized U.S. and Canadian distributors, though flagship industrial models remain restricted to enterprise B2B contracts.\n\nDirect-Purchase Research & Developer Humanoids\n\nThese models are available to individuals, universities, and companies via manufacturer storefronts or North American distributors like RobotShop and US Robot Store:\n\nUnitree R1\n\nPrimary Use: Ultra-budget entry-level robotics, education, and basic research.\nApproximate Price: Around $4,900 to $6,900 depending on the configuration (R1 Air vs. standard R1).\nKey Specs: Compact ~123 cm frame weighing ~25–29 kg; SDK-enabled EDU editions require contacting sales.\nConsiderations: Base retail versions lack full secondary-development access.\n\nUnitree G1\n\nPrimary Use: University labs, embodied-AI development, and live demonstrations.\nApproximate Price: Starts around $13,500 for the base model, scaling past $43,000–$70,000 for programmable EDU editions with dexterous hands.\nKey Specs: 132 cm tall, 35 kg, 23 to 43 degrees of freedom, 3D LiDAR, depth camera, and ~2-hour battery life.\nConsiderations: The base model does not include open SDK support; research teams must order the quote-based EDU tier.\n\nUnitree H2\n\nPrimary Use: Full-size locomotion research, manipulation, and ROS 2 development.\nApproximate Price: Starts around $29,900 to $37,500; H2 Plus and EDU editions scale up to ~$100,000.\nKey Specs: 31 joints, ~3-hour walking battery life, and optional multi-finger dexterous hands.\n\nAgiBot X2\n\nPrimary Use: Full-stack open-source R&D, performances, and human-robot interaction.\nApproximate Price: Around $25,600 for the X2 Neo up to roughly $54,000 for the X2 Ultra.\nKey Specs: 131 cm tall, 39 kg, and 31 degrees of freedom.\n\nBooster K1 / T1\n\nPrimary Use: Academic research, developer workflows, and robotics competitions.\nApproximate Price: Around $10,000 to $15,000 for the compact K1.\nKey Specs: Bipedal research platform with ~2-hour walking battery life on the T1.\n\nConsumer Home Humanoids (Pre-Order)\n\n1X NEO\n\nPrimary Use: Domestic chores, household tidying, and personal assistance.\nApproximate Price: Around $20,000 for outright purchase or ~$499/month via subscription (reservable with a $200 refundable deposit).\nKey Specs: 168 cm tall, 30 kg, soft 3D lattice polymer body, 22–25 DoF tendon-driven hands, and 4-hour runtime.\nConsiderations: U.S. orders are open (with broader international rollouts scheduled for 2027), though customer deliveries remain in a staggered rollout and rely heavily on remote operator guidance while autonomy matures.\n\nEnterprise & Restricted Platforms\n\nSeveral prominent North American humanoids are not available for general consumer or walk-up commercial checkout and require formal corporate partnerships or Robotics-as-a-Service (RaaS) contracts:\n\nAgility Robotics Digit. Built in Oregon for warehouse logistics; available strictly to enterprise buyers via custom quotes (estimated $100,000–$300,000) or RaaS leases (~$10,000–$15,000/month).\n\nBoston Dynamics Electric Atlas. Allocated exclusively to select industrial and automotive partners without public pricing.\n\nFigure 02 / Figure 03. Deployed through commercial fleet partnerships (such as automotive manufacturing) with no public order page.\n\nTesla Optimus. Currently restricted to internal factory deployments and not available for public purchase.\n\nNorth American Buying Considerations\n\nImport Duties & Shipping. Direct orders from overseas manufacturers (such as Unitree or AgiBot) exclude international freight, customs clearance, and import tariffs, which typically add 10% to 25%+ to the base price.\n\nU.S. FCC Compliance. In July 2026, the FCC added newly authorized foreign-produced mobile robots to its Covered List; previously authorized models (like existing Unitree platforms) remain legal to import and operate in the U.S., though buyers should verify the exact FCC ID before ordering newer variants.\n\nIf you'd like to narrow down the options, let me know:\n\nYour primary use case (academic research, commercial events, warehouse logistics, or home use)\nYour approximate budget\nWhether you are purchasing from the United States, Canada, or Mexico\n\nI can recommend the best matching model and local distributor.",
+    "sources": [
+     {
+      "position": 1,
+      "label": "Professional Humanoid Robots - RobotShop",
+      "url": "https://www.robotshop.com/collections/professional-humanoid-robots",
+      "description": "Professional Humanoid Robots (RobotShop): 116 listings ($0.00–$495,000.00); supports research and development, education, entertai..."
+     },
+     {
+      "position": 2,
+      "label": "Humanoid Robots for Sale - Robots International",
+      "url": "https://www.robotsinternational.com/Humanoid-Robots.htm",
+      "description": "Humanoid Robots * Free Shipping AgiBot X2 Ultra 131 cm, 39 kg, 31 DoF Full-Stack Open Source Humanoid Robot $53,999.00 Add to Ca..."
+     },
+     {
+      "position": 3,
+      "label": "Humanoid Robots You Can Buy Today: Prices (2026)",
+      "url": "https://theroboticlife.com/humanoid-robots-you-can-buy/",
+      "description": "From $4,900 for the R1 Air; G1 | $13,500 for the standard. AgiBot X2 Neo | $25,600; AgiBot A2 Lite | $44,560; $20,000 early-access..."
+     },
+     {
+      "position": 4,
+      "label": "Humanoid Robot Buyer's Guide 2026: Compare Models ...",
+      "url": "https://www.roboticscenter.ai/guides/humanoid-robot-buyers-guide-2025",
+      "description": "For every humanoid we sell, including AGIBOT's full-size models, Fourier, EngineAI, LimX and others, see the humanoid price guide."
+     },
+     {
+      "position": 5,
+      "label": "Where to Buy Humanoid Robot in the US: Full 2026 Guide",
+      "url": "https://www.zmprobots.com/blog/where-to-buy-humanoid-robot-us/",
+      "description": "The Unitree G1 is the only capable humanoid robot available for commercial purchase in the US in 2026. You buy direct from Unitree..."
+     },
+     {
+      "position": 6,
+      "label": "Unitree G1 Humanoid Robot |23-43 DoF, 100 TOPs",
+      "url": "https://www.usrobotstore.com/products/unitree-g1",
+      "description": "Call us at 1-626-680-0077 Official U.S. distributor of Unitree Business collaborations: support@usrobotstore.com"
+     },
+     {
+      "position": 7,
+      "label": "Unitree Price List 2026 (US): Live G1, R1, H2, Go2 Prices",
+      "url": "https://www.roboticscenter.ai/blog/unitree-price-list-2026",
+      "description": "The entry EDU configuration, which is the version open to secondary development, is the EDU-U1 (current store price: $43,800.00 as..."
+     },
+     {
+      "position": 8,
+      "label": "Humanoid Robot Buying Guide 2026: Prices & Availability",
+      "url": "https://humanoid.press/shopping-guide/",
+      "description": "$4,900–$5,900 | Ultra-budget / Entry | Shipping now / In stock … $40,500+ (Basic) G1 is a flat $13,500, runs roughly $300–$1,200 d..."
+     },
+     {
+      "position": 9,
+      "label": "Humanoid agent AI avatar - Unitree Robotics",
+      "url": "https://www.unitree.com/g1",
+      "description": "Price from $13.5K Extra large joint movement angle space, 23~43 joint motors … has 3 active degrees of freedom;"
+     },
+     {
+      "position": 10,
+      "label": "6 Humanoids You Can Actually Buy in 2026!",
+      "url": "https://www.youtube.com/watch?v=EqYqxR-ADT8&t=301",
+      "description": "The Unitree G1 democratizes humanoid robotics with a starting price of $13,500 for the basic model, scaling up to $73,900 for the ..."
+     },
+     {
+      "position": 11,
+      "label": "Humanoid Robot Price Guide 2026: 30 Models Compared",
+      "url": "https://antonrobots.com/humanoid-robot-prices-2026/",
+      "description": "University research, embodied AI, demonstrations and developer teams. Dynamic locomotion, research and large-scale demonstrations."
+     },
+     {
+      "position": 12,
+      "label": "Unitree G1 Price and Specs: The Complete 2026 Profile",
+      "url": "https://theresarobotforthat.com/blog/unitree-g1-price/",
+      "description": "Basic model with fixed hands | $17,900. Base (official) $13,500 * Street price ~$16,000 * Fixed hands $17,900 * AliExpress ~$19,00..."
+     },
+     {
+      "position": 13,
+      "label": "Unitree Robotics",
+      "url": "https://shop.unitree.com/?srsltid=AY6E963tPppwJR3SX8_RA57D7icKZVR1jre2YjFOIzo1-ZBjdiSMj9Ym",
+      "description": "Unitree H2. $29,900.00 USD · Unitree H2 Plus. Unitree H2 Plus. $100,000.00 USD. Unitree H1(Contact us for the real price) R1-A/R1-"
+     },
+     {
+      "position": 14,
+      "label": "Order NEO - 1X Tech",
+      "url": "https://www.1x.tech/order",
+      "description": "Standard $499/moSubscription … $20,000Ownership - Ownership with 3-Year Warranty - Premium $200 Deposit Due Today Fully Refundable..."
+     },
+     {
+      "position": 15,
+      "label": "1X NEO Home Robot | Order Today",
+      "url": "https://www.1x.tech/discover/neo-home-robot",
+      "description": "consumer-ready humanoid robot for home chores and personalized assistance. Chores: schedules and executes tasks (folding laundry, ..."
+     },
+     {
+      "position": 16,
+      "label": "10 Humanoids You Can Actually Buy in 2026!",
+      "url": "https://www.youtube.com/watch?v=JYOng9mpTXM&t=278",
+      "description": "Neo operates with a 4-hour battery life and performs household tasks like tidying and basic assistance, improving its autonomy ove..."
+     },
+     {
+      "position": 17,
+      "label": "1X NEO Review: Price, Pre-Order & Release Date (2026)",
+      "url": "https://blog.robozaps.com/b/1x-neo-review",
+      "description": "1X NEO is the one home humanoid you can actually order: $20,000 or $499/month, reserved with a $200 refundable deposit, US first."
+     },
+     {
+      "position": 18,
+      "label": "1X NEO Price 2026 - RoboSelect360",
+      "url": "https://roboselect360.com/en/robots/1x-neo.html",
+      "description": "US deliveries announced for 2026. The price is real and published - $20,000 or $499 a month. Official fixed price of $20,000, open..."
+     },
+     {
+      "position": 19,
+      "label": "Humanoid Robots for Sale in 2026: Complete Buyers Guide",
+      "url": "https://theresarobotforthat.com/blog/humanoid-robots-for-sale/",
+      "description": "Boston Dynamics Atlas, Apptronik Apollo, Agility Digit and UBTech Walker S2, start at $499/month making humanoid robots accessible..."
+     },
+     {
+      "position": 20,
+      "label": "7 Humanoids You Can Actually Buy in 2026!",
+      "url": "https://www.youtube.com/watch?v=PNZVkieQLTI&t=5",
+      "description": "Seven commercially available or emerging humanoid robots in 2026 are highlighted, spanning companion, industrial, and athletic app..."
+     },
+     {
+      "position": 21,
+      "label": "Humanoid Robots You Can Buy in 2026",
+      "url": "https://www.youtube.com/watch?v=8TEXTngz9V0&vl=en",
+      "description": "Digit is an industrial humanoid built specifically for warehouse and logistics operations."
+     }
+    ],
+    "citationPills": [
+     {
+      "label": "Humanoid Robot Buyer's Guide 2026: Compare Models ...",
+      "citationPillId": 1,
+      "url": "https://www.roboticscenter.ai/guides/humanoid-robot-buyers-guide-2025",
+      "domain": "roboticscenter.ai",
+      "description": "For every humanoid we sell, including AGIBOT's full-size models, Fourier, EngineAI, LimX and others, see the humanoid price guide.",
+      "position": 4
+     },
+     {
+      "label": "Where to Buy Humanoid Robot in the US: Full 2026 Guide",
+      "citationPillId": 1,
+      "url": "https://www.zmprobots.com/blog/where-to-buy-humanoid-robot-us/",
+      "domain": "zmprobots.com",
+      "description": "The Unitree G1 is the only capable humanoid robot available for commercial purchase in the US in 2026. You buy direct from Unitree...",
+      "position": 5
+     },
+     {
+      "label": "Professional Humanoid Robots - RobotShop",
+      "citationPillId": 1,
+      "url": "https://www.robotshop.com/collections/professional-humanoid-robots",
+      "domain": "robotshop.com",
+      "description": "Professional Humanoid Robots (RobotShop): 116 listings ($0.00–$495,000.00); supports research and development, education, entertai...",
+      "position": 1
+     },
+     {
+      "label": "Humanoid Robots You Can Buy Today: Prices (2026)",
+      "citationPillId": 1,
+      "url": "https://theroboticlife.com/humanoid-robots-you-can-buy/",
+      "domain": "theroboticlife.com",
+      "description": "From $4,900 for the R1 Air; G1 | $13,500 for the standard. AgiBot X2 Neo | $25,600; AgiBot A2 Lite | $44,560; $20,000 early-access...",
+      "position": 3
+     },
+     {
+      "label": "Professional Humanoid Robots - RobotShop",
+      "citationPillId": 2,
+      "url": "https://www.robotshop.com/collections/professional-humanoid-robots",
+      "domain": "robotshop.com",
+      "description": "Professional Humanoid Robots (RobotShop): 116 listings ($0.00–$495,000.00); supports research and development, education, entertai...",
+      "position": 1
+     },
+     {
+      "label": "Unitree G1 Humanoid Robot |23-43 DoF, 100 TOPs",
+      "citationPillId": 2,
+      "url": "https://www.usrobotstore.com/products/unitree-g1",
+      "domain": "usrobotstore.com",
+      "description": "Call us at 1-626-680-0077 Official U.S. distributor of Unitree Business collaborations: support@usrobotstore.com",
+      "position": 6
+     },
+     {
+      "label": "Humanoid Robots You Can Buy Today: Prices (2026)",
+      "citationPillId": 2,
+      "url": "https://theroboticlife.com/humanoid-robots-you-can-buy/",
+      "domain": "theroboticlife.com",
+      "description": "From $4,900 for the R1 Air; G1 | $13,500 for the standard. AgiBot X2 Neo | $25,600; AgiBot A2 Lite | $44,560; $20,000 early-access...",
+      "position": 3
+     },
+     {
+      "label": "Humanoid Robots for Sale - Robots International",
+      "citationPillId": 3,
+      "url": "https://www.robotsinternational.com/Humanoid-Robots.htm",
+      "domain": "robotsinternational.com",
+      "description": "Humanoid Robots * Free Shipping AgiBot X2 Ultra 131 cm, 39 kg, 31 DoF Full-Stack Open Source Humanoid Robot $53,999.00 Add to Ca...",
+      "position": 2
+     },
+     {
+      "label": "Unitree Price List 2026 (US): Live G1, R1, H2, Go2 Prices",
+      "citationPillId": 3,
+      "url": "https://www.roboticscenter.ai/blog/unitree-price-list-2026",
+      "domain": "roboticscenter.ai",
+      "description": "The entry EDU configuration, which is the version open to secondary development, is the EDU-U1 (current store price: $43,800.00 as...",
+      "position": 7
+     },
+     {
+      "label": "Humanoid Robot Buying Guide 2026: Prices & Availability",
+      "citationPillId": 3,
+      "url": "https://humanoid.press/shopping-guide/",
+      "domain": "humanoid.press",
+      "description": "$4,900–$5,900 | Ultra-budget / Entry | Shipping now / In stock … $40,500+ (Basic) G1 is a flat $13,500, runs roughly $300–$1,200 d...",
+      "position": 8
+     },
+     {
+      "label": "Humanoid Robots You Can Buy Today: Prices (2026)",
+      "citationPillId": 3,
+      "url": "https://theroboticlife.com/humanoid-robots-you-can-buy/",
+      "domain": "theroboticlife.com",
+      "description": "From $4,900 for the R1 Air; G1 | $13,500 for the standard. AgiBot X2 Neo | $25,600; AgiBot A2 Lite | $44,560; $20,000 early-access...",
+      "position": 3
+     },
+     {
+      "label": "Humanoid agent AI avatar - Unitree Robotics",
+      "citationPillId": 4,
+      "url": "https://www.unitree.com/g1",
+      "domain": "unitree.com",
+      "description": "Price from $13.5K Extra large joint movement angle space, 23~43 joint motors … has 3 active degrees of freedom;",
+      "position": 9
+     },
+     {
+      "label": "Humanoid Robot Buyer's Guide 2026: Compare Models ...",
+      "citationPillId": 4,
+      "url": "https://www.roboticscenter.ai/guides/humanoid-robot-buyers-guide-2025",
+      "domain": "roboticscenter.ai",
+      "description": "For every humanoid we sell, including AGIBOT's full-size models, Fourier, EngineAI, LimX and others, see the humanoid price guide.",
+      "position": 4
+     },
+     {
+      "label": "Unitree Price List 2026 (US): Live G1, R1, H2, Go2 Prices",
+      "citationPillId": 4,
+      "url": "https://www.roboticscenter.ai/blog/unitree-price-list-2026",
+      "domain": "roboticscenter.ai",
+      "description": "The entry EDU configuration, which is the version open to secondary development, is the EDU-U1 (current store price: $43,800.00 as...",
+      "position": 7
+     },
+     {
+      "label": "6 Humanoids You Can Actually Buy in 2026!",
+      "citationPillId": 4,
+      "url": "https://www.youtube.com/watch?v=EqYqxR-ADT8&t=301",
+      "domain": "youtube.com",
+      "description": "The Unitree G1 democratizes humanoid robotics with a starting price of $13,500 for the basic model, scaling up to $73,900 for the ...",
+      "position": 10
+     },
+     {
+      "label": "Where to Buy Humanoid Robot in the US: Full 2026 Guide",
+      "citationPillId": 4,
+      "url": "https://www.zmprobots.com/blog/where-to-buy-humanoid-robot-us/",
+      "domain": "zmprobots.com",
+      "description": "The Unitree G1 is the only capable humanoid robot available for commercial purchase in the US in 2026. You buy direct from Unitree...",
+      "position": 5
+     },
+     {
+      "label": "Humanoid Robot Buying Guide 2026: Prices & Availability",
+      "citationPillId": 4,
+      "url": "https://humanoid.press/shopping-guide/",
+      "domain": "humanoid.press",
+      "description": "$4,900–$5,900 | Ultra-budget / Entry | Shipping now / In stock … $40,500+ (Basic) G1 is a flat $13,500, runs roughly $300–$1,200 d...",
+      "position": 8
+     },
+     {
+      "label": "Humanoid Robot Price Guide 2026: 30 Models Compared",
+      "citationPillId": 4,
+      "url": "https://antonrobots.com/humanoid-robot-prices-2026/",
+      "domain": "antonrobots.com",
+      "description": "University research, embodied AI, demonstrations and developer teams. Dynamic locomotion, research and large-scale demonstrations.",
+      "position": 11
+     },
+     {
+      "label": "Unitree G1 Price and Specs: The Complete 2026 Profile",
+      "citationPillId": 4,
+      "url": "https://theresarobotforthat.com/blog/unitree-g1-price/",
+      "domain": "theresarobotforthat.com",
+      "description": "Basic model with fixed hands | $17,900. Base (official) $13,500 * Street price ~$16,000 * Fixed hands $17,900 * AliExpress ~$19,00...",
+      "position": 12
+     },
+     {
+      "label": "Unitree Robotics",
+      "citationPillId": 5,
+      "url": "https://shop.unitree.com/?srsltid=AY6E963tPppwJR3SX8_RA57D7icKZVR1jre2YjFOIzo1-ZBjdiSMj9Ym",
+      "domain": "shop.unitree.com",
+      "description": "Unitree H2. $29,900.00 USD · Unitree H2 Plus. Unitree H2 Plus. $100,000.00 USD. Unitree H1(Contact us for the real price) R1-A/R1-",
+      "position": 13
+     },
+     {
+      "label": "Humanoid Robots for Sale - Robots International",
+      "citationPillId": 5,
+      "url": "https://www.robotsinternational.com/Humanoid-Robots.htm",
+      "domain": "robotsinternational.com",
+      "description": "Humanoid Robots * Free Shipping AgiBot X2 Ultra 131 cm, 39 kg, 31 DoF Full-Stack Open Source Humanoid Robot $53,999.00 Add to Ca...",
+      "position": 2
+     },
+     {
+      "label": "Humanoid Robot Buyer's Guide 2026: Compare Models ...",
+      "citationPillId": 5,
+      "url": "https://www.roboticscenter.ai/guides/humanoid-robot-buyers-guide-2025",
+      "domain": "roboticscenter.ai",
+      "description": "For every humanoid we sell, including AGIBOT's full-size models, Fourier, EngineAI, LimX and others, see the humanoid price guide.",
+      "position": 4
+     },
+     {
+      "label": "Unitree Price List 2026 (US): Live G1, R1, H2, Go2 Prices",
+      "citationPillId": 5,
+      "url": "https://www.roboticscenter.ai/blog/unitree-price-list-2026",
+      "domain": "roboticscenter.ai",
+      "description": "The entry EDU configuration, which is the version open to secondary development, is the EDU-U1 (current store price: $43,800.00 as...",
+      "position": 7
+     },
+     {
+      "label": "Humanoid Robot Price Guide 2026: 30 Models Compared",
+      "citationPillId": 5,
+      "url": "https://antonrobots.com/humanoid-robot-prices-2026/",
+      "domain": "antonrobots.com",
+      "description": "University research, embodied AI, demonstrations and developer teams. Dynamic locomotion, research and large-scale demonstrations.",
+      "position": 11
+     },
+     {
+      "label": "Humanoid Robots for Sale - Robots International",
+      "citationPillId": 6,
+      "url": "https://www.robotsinternational.com/Humanoid-Robots.htm",
+      "domain": "robotsinternational.com",
+      "description": "Humanoid Robots * Free Shipping AgiBot X2 Ultra 131 cm, 39 kg, 31 DoF Full-Stack Open Source Humanoid Robot $53,999.00 Add to Ca...",
+      "position": 2
+     },
+     {
+      "label": "Humanoid Robots You Can Buy Today: Prices (2026)",
+      "citationPillId": 6,
+      "url": "https://theroboticlife.com/humanoid-robots-you-can-buy/",
+      "domain": "theroboticlife.com",
+      "description": "From $4,900 for the R1 Air; G1 | $13,500 for the standard. AgiBot X2 Neo | $25,600; AgiBot A2 Lite | $44,560; $20,000 early-access...",
+      "position": 3
+     },
+     {
+      "label": "Humanoid Robots for Sale - Robots International",
+      "citationPillId": 7,
+      "url": "https://www.robotsinternational.com/Humanoid-Robots.htm",
+      "domain": "robotsinternational.com",
+      "description": "Humanoid Robots * Free Shipping AgiBot X2 Ultra 131 cm, 39 kg, 31 DoF Full-Stack Open Source Humanoid Robot $53,999.00 Add to Ca...",
+      "position": 2
+     },
+     {
+      "label": "Humanoid Robot Buyer's Guide 2026: Compare Models ...",
+      "citationPillId": 7,
+      "url": "https://www.roboticscenter.ai/guides/humanoid-robot-buyers-guide-2025",
+      "domain": "roboticscenter.ai",
+      "description": "For every humanoid we sell, including AGIBOT's full-size models, Fourier, EngineAI, LimX and others, see the humanoid price guide.",
+      "position": 4
+     },
+     {
+      "label": "Professional Humanoid Robots - RobotShop",
+      "citationPillId": 7,
+      "url": "https://www.robotshop.com/collections/professional-humanoid-robots",
+      "domain": "robotshop.com",
+      "description": "Professional Humanoid Robots (RobotShop): 116 listings ($0.00–$495,000.00); supports research and development, education, entertai...",
+      "position": 1
+     },
+     {
+      "label": "Order NEO - 1X Tech",
+      "citationPillId": 8,
+      "url": "https://www.1x.tech/order",
+      "domain": "1x.tech",
+      "description": "Standard $499/moSubscription … $20,000Ownership - Ownership with 3-Year Warranty - Premium $200 Deposit Due Today Fully Refundable...",
+      "position": 14
+     },
+     {
+      "label": "1X NEO Home Robot | Order Today",
+      "citationPillId": 8,
+      "url": "https://www.1x.tech/discover/neo-home-robot",
+      "domain": "1x.tech",
+      "description": "consumer-ready humanoid robot for home chores and personalized assistance. Chores: schedules and executes tasks (folding laundry, ...",
+      "position": 15
+     },
+     {
+      "label": "10 Humanoids You Can Actually Buy in 2026!",
+      "citationPillId": 8,
+      "url": "https://www.youtube.com/watch?v=JYOng9mpTXM&t=278",
+      "domain": "youtube.com",
+      "description": "Neo operates with a 4-hour battery life and performs household tasks like tidying and basic assistance, improving its autonomy ove...",
+      "position": 16
+     },
+     {
+      "label": "1X NEO Review: Price, Pre-Order & Release Date (2026)",
+      "citationPillId": 8,
+      "url": "https://blog.robozaps.com/b/1x-neo-review",
+      "domain": "blog.robozaps.com",
+      "description": "1X NEO is the one home humanoid you can actually order: $20,000 or $499/month, reserved with a $200 refundable deposit, US first.",
+      "position": 17
+     },
+     {
+      "label": "1X NEO Price 2026 - RoboSelect360",
+      "citationPillId": 8,
+      "url": "https://roboselect360.com/en/robots/1x-neo.html",
+      "domain": "roboselect360.com",
+      "description": "US deliveries announced for 2026. The price is real and published - $20,000 or $499 a month. Official fixed price of $20,000, open...",
+      "position": 18
+     },
+     {
+      "label": "Where to Buy Humanoid Robot in the US: Full 2026 Guide",
+      "citationPillId": 9,
+      "url": "https://www.zmprobots.com/blog/where-to-buy-humanoid-robot-us/",
+      "domain": "zmprobots.com",
+      "description": "The Unitree G1 is the only capable humanoid robot available for commercial purchase in the US in 2026. You buy direct from Unitree...",
+      "position": 5
+     },
+     {
+      "label": "Humanoid Robot Buyer's Guide 2026: Compare Models ...",
+      "citationPillId": 9,
+      "url": "https://www.roboticscenter.ai/guides/humanoid-robot-buyers-guide-2025",
+      "domain": "roboticscenter.ai",
+      "description": "For every humanoid we sell, including AGIBOT's full-size models, Fourier, EngineAI, LimX and others, see the humanoid price guide.",
+      "position": 4
+     },
+     {
+      "label": "Humanoid Robots for Sale in 2026: Complete Buyers Guide",
+      "citationPillId": 9,
+      "url": "https://theresarobotforthat.com/blog/humanoid-robots-for-sale/",
+      "domain": "theresarobotforthat.com",
+      "description": "Boston Dynamics Atlas, Apptronik Apollo, Agility Digit and UBTech Walker S2, start at $499/month making humanoid robots accessible...",
+      "position": 19
+     },
+     {
+      "label": "Humanoid Robot Price Guide 2026: 30 Models Compared",
+      "citationPillId": 10,
+      "url": "https://antonrobots.com/humanoid-robot-prices-2026/",
+      "domain": "antonrobots.com",
+      "description": "University research, embodied AI, demonstrations and developer teams. Dynamic locomotion, research and large-scale demonstrations.",
+      "position": 11
+     },
+     {
+      "label": "Humanoid Robot Buyer's Guide 2026: Compare Models ...",
+      "citationPillId": 10,
+      "url": "https://www.roboticscenter.ai/guides/humanoid-robot-buyers-guide-2025",
+      "domain": "roboticscenter.ai",
+      "description": "For every humanoid we sell, including AGIBOT's full-size models, Fourier, EngineAI, LimX and others, see the humanoid price guide.",
+      "position": 4
+     },
+     {
+      "label": "Where to Buy Humanoid Robot in the US: Full 2026 Guide",
+      "citationPillId": 10,
+      "url": "https://www.zmprobots.com/blog/where-to-buy-humanoid-robot-us/",
+      "domain": "zmprobots.com",
+      "description": "The Unitree G1 is the only capable humanoid robot available for commercial purchase in the US in 2026. You buy direct from Unitree...",
+      "position": 5
+     },
+     {
+      "label": "Humanoid Robot Buying Guide 2026: Prices & Availability",
+      "citationPillId": 10,
+      "url": "https://humanoid.press/shopping-guide/",
+      "domain": "humanoid.press",
+      "description": "$4,900–$5,900 | Ultra-budget / Entry | Shipping now / In stock … $40,500+ (Basic) G1 is a flat $13,500, runs roughly $300–$1,200 d...",
+      "position": 8
+     },
+     {
+      "label": "7 Humanoids You Can Actually Buy in 2026!",
+      "citationPillId": 10,
+      "url": "https://www.youtube.com/watch?v=PNZVkieQLTI&t=5",
+      "domain": "youtube.com",
+      "description": "Seven commercially available or emerging humanoid robots in 2026 are highlighted, spanning companion, industrial, and athletic app...",
+      "position": 20
+     },
+     {
+      "label": "Humanoid Robots You Can Buy in 2026",
+      "citationPillId": 10,
+      "url": "https://www.youtube.com/watch?v=8TEXTngz9V0&vl=en",
+      "domain": "youtube.com",
+      "description": "Digit is an industrial humanoid built specifically for warehouse and logistics operations.",
+      "position": 21
+     },
+     {
+      "label": "Humanoid Robot Buying Guide 2026: Prices & Availability",
+      "citationPillId": 11,
+      "url": "https://humanoid.press/shopping-guide/",
+      "domain": "humanoid.press",
+      "description": "$4,900–$5,900 | Ultra-budget / Entry | Shipping now / In stock … $40,500+ (Basic) G1 is a flat $13,500, runs roughly $300–$1,200 d...",
+      "position": 8
+     },
+     {
+      "label": "Humanoid Robots You Can Buy Today: Prices (2026)",
+      "citationPillId": 11,
+      "url": "https://theroboticlife.com/humanoid-robots-you-can-buy/",
+      "domain": "theroboticlife.com",
+      "description": "From $4,900 for the R1 Air; G1 | $13,500 for the standard. AgiBot X2 Neo | $25,600; AgiBot A2 Lite | $44,560; $20,000 early-access...",
+      "position": 3
+     },
+     {
+      "label": "Unitree Price List 2026 (US): Live G1, R1, H2, Go2 Prices",
+      "citationPillId": 12,
+      "url": "https://www.roboticscenter.ai/blog/unitree-price-list-2026",
+      "domain": "roboticscenter.ai",
+      "description": "The entry EDU configuration, which is the version open to secondary development, is the EDU-U1 (current store price: $43,800.00 as...",
+      "position": 7
+     },
+     {
+      "label": "Humanoid Robot Buyer's Guide 2026: Compare Models ...",
+      "citationPillId": 12,
+      "url": "https://www.roboticscenter.ai/guides/humanoid-robot-buyers-guide-2025",
+      "domain": "roboticscenter.ai",
+      "description": "For every humanoid we sell, including AGIBOT's full-size models, Fourier, EngineAI, LimX and others, see the humanoid price guide.",
+      "position": 4
+     }
+    ],
+    "markdown": "In North America, you can purchase several **research, commercial, and early-access consumer humanoid robots** directly online or through authorized U.S. and Canadian distributors, though flagship industrial models remain restricted to enterprise B2B contracts.\n\n[Humanoid Robot Buyer's Guide 2026: Compare Models](https://www.roboticscenter.ai/guides/humanoid-robot-buyers-guide-2025)[Where to Buy Humanoid Robot in the US: Full 2026 Guide](https://www.zmprobots.com/blog/where-to-buy-humanoid-robot-us/)[Professional Humanoid Robots - RobotShop](https://www.robotshop.com/collections/professional-humanoid-robots)[Humanoid Robots You Can Buy Today: Prices (2026)](https://theroboticlife.com/humanoid-robots-you-can-buy/)\n\nDirect-Purchase Research & Developer Humanoids\n\nThese models are available to individuals, universities, and companies via manufacturer storefronts or North American distributors like [RobotShop](https://www.robotshop.com/collections/professional-humanoid-robots) and [US Robot Store](https://www.usrobotstore.com/products/unitree-g1):\n\n[Professional Humanoid Robots - RobotShop](https://www.robotshop.com/collections/professional-humanoid-robots)[Unitree G1 Humanoid Robot |23-43 DoF, 100 TOPs](https://www.usrobotstore.com/products/unitree-g1)[Humanoid Robots You Can Buy Today: Prices (2026)](https://theroboticlife.com/humanoid-robots-you-can-buy/)\n\n  * **Unitree R1**\n    * **Primary Use:** Ultra-budget entry-level robotics, education, and basic research.\n    * **Approximate Price:** Around $4,900 to $6,900 depending on the configuration (R1 Air vs. standard R1).\n    * **Key Specs:** Compact ~123 cm frame weighing ~25–29 kg; SDK-enabled EDU editions require contacting sales.\n    * **Considerations:** Base retail versions lack full secondary-development access.\n\n[Humanoid Robots for Sale - Robots International](https://www.robotsinternational.com/Humanoid-Robots.htm)[Unitree Price List 2026 (US): Live G1, R1, H2, Go2 Prices](https://www.roboticscenter.ai/blog/unitree-price-list-2026)[Humanoid Robot Buying Guide 2026: Prices & Availability](https://humanoid.press/shopping-guide/)[Humanoid Robots You Can Buy Today: Prices (2026)](https://theroboticlife.com/humanoid-robots-you-can-buy/)\n\n  * **Unitree G1**\n    * **Primary Use:** University labs, embodied-AI development, and live demonstrations.\n    * **Approximate Price:** Starts around $13,500 for the base model, scaling past $43,000–$70,000 for programmable EDU editions with dexterous hands.\n    * **Key Specs:** 132 cm tall, 35 kg, 23 to 43 degrees of freedom, 3D LiDAR, depth camera, and ~2-hour battery life.\n    * **Considerations:** The base model does not include open SDK support; research teams must order the quote-based EDU tier.\n\n[Humanoid agent AI avatar - Unitree Robotics](https://www.unitree.com/g1)[Humanoid Robot Buyer's Guide 2026: Compare Models](https://www.roboticscenter.ai/guides/humanoid-robot-buyers-guide-2025)[Unitree Price List 2026 (US): Live G1, R1, H2, Go2 Prices](https://www.roboticscenter.ai/blog/unitree-price-list-2026)[6 Humanoids You Can Actually Buy in 2026!](https://www.youtube.com/watch?v=EqYqxR-ADT8&t=301)[Where to Buy Humanoid Robot in the US: Full 2026 Guide](https://www.zmprobots.com/blog/where-to-buy-humanoid-robot-us/)[Humanoid Robot Buying Guide 2026: Prices & Availability](https://humanoid.press/shopping-guide/)[Humanoid Robot Price Guide 2026: 30 Models Compared](https://antonrobots.com/humanoid-robot-prices-2026/)[Unitree G1 Price and Specs: The Complete 2026 Profile](https://theresarobotforthat.com/blog/unitree-g1-price/)\n\n  * **Unitree H2**\n    * **Primary Use:** Full-size locomotion research, manipulation, and ROS 2 development.\n    * **Approximate Price:** Starts around $29,900 to $37,500; H2 Plus and EDU editions scale up to ~$100,000.\n    * **Key Specs:** 31 joints, ~3-hour walking battery life, and optional multi-finger dexterous hands.\n\n[Unitree Robotics](https://shop.unitree.com/?srsltid=AY6E963tPppwJR3SX8_RA57D7icKZVR1jre2YjFOIzo1-ZBjdiSMj9Ym)[Humanoid Robots for Sale - Robots International](https://www.robotsinternational.com/Humanoid-Robots.htm)[Humanoid Robot Buyer's Guide 2026: Compare Models](https://www.roboticscenter.ai/guides/humanoid-robot-buyers-guide-2025)[Unitree Price List 2026 (US): Live G1, R1, H2, Go2 Prices](https://www.roboticscenter.ai/blog/unitree-price-list-2026)[Humanoid Robot Price Guide 2026: 30 Models Compared](https://antonrobots.com/humanoid-robot-prices-2026/)\n\n  * **AgiBot X2**\n    * **Primary Use:** Full-stack open-source R&D, performances, and human-robot interaction.\n    * **Approximate Price:** Around $25,600 for the X2 Neo up to roughly $54,000 for the X2 Ultra.\n    * **Key Specs:** 131 cm tall, 39 kg, and 31 degrees of freedom.\n\n[Humanoid Robots for Sale - Robots International](https://www.robotsinternational.com/Humanoid-Robots.htm)[Humanoid Robots You Can Buy Today: Prices (2026)](https://theroboticlife.com/humanoid-robots-you-can-buy/)\n\n  * **Booster K1 / T1**\n    * **Primary Use:** Academic research, developer workflows, and robotics competitions.\n    * **Approximate Price:** Around $10,000 to $15,000 for the compact K1.\n    * **Key Specs:** Bipedal research platform with ~2-hour walking battery life on the T1.\n\n[Humanoid Robots for Sale - Robots International](https://www.robotsinternational.com/Humanoid-Robots.htm)[Humanoid Robot Buyer's Guide 2026: Compare Models](https://www.roboticscenter.ai/guides/humanoid-robot-buyers-guide-2025)[Professional Humanoid Robots - RobotShop](https://www.robotshop.com/collections/professional-humanoid-robots)\n\nConsumer Home Humanoids (Pre-Order)\n\n  * **1X NEO**\n    * **Primary Use:** Domestic chores, household tidying, and personal assistance.\n    * **Approximate Price:** Around $20,000 for outright purchase or ~$499/month via subscription (reservable with a $200 refundable deposit).\n    * **Key Specs:** 168 cm tall, 30 kg, soft 3D lattice polymer body, 22–25 DoF tendon-driven hands, and 4-hour runtime.\n    * **Considerations:** U.S. orders are open (with broader international rollouts scheduled for 2027), though customer deliveries remain in a staggered rollout and rely heavily on remote operator guidance while autonomy matures.\n\n[Order NEO - 1X Tech](https://www.1x.tech/order)[1X NEO Home Robot | Order Today](https://www.1x.tech/discover/neo-home-robot)[10 Humanoids You Can Actually Buy in 2026!](https://www.youtube.com/watch?v=JYOng9mpTXM&t=278)[1X NEO Review: Price, Pre-Order & Release Date (2026)](https://blog.robozaps.com/b/1x-neo-review)[1X NEO Price 2026 - RoboSelect360](https://roboselect360.com/en/robots/1x-neo.html)\n\nEnterprise & Restricted Platforms\n\nSeveral prominent North American humanoids are **not available for general consumer or walk-up commercial checkout** and require formal corporate partnerships or Robotics-as-a-Service (RaaS) contracts:\n\n[Where to Buy Humanoid Robot in the US: Full 2026 Guide](https://www.zmprobots.com/blog/where-to-buy-humanoid-robot-us/)[Humanoid Robot Buyer's Guide 2026: Compare Models](https://www.roboticscenter.ai/guides/humanoid-robot-buyers-guide-2025)[Humanoid Robots for Sale in 2026: Complete Buyers Guide](https://theresarobotforthat.com/blog/humanoid-robots-for-sale/)\n\n  * **Agility Robotics Digit.** Built in Oregon for warehouse logistics; available strictly to enterprise buyers via custom quotes (estimated $100,000–$300,000) or RaaS leases (~$10,000–$15,000/month).\n\n  * **Boston Dynamics Electric Atlas.** Allocated exclusively to select industrial and automotive partners without public pricing.\n\n  * **Figure 02 / Figure 03.** Deployed through commercial fleet partnerships (such as automotive manufacturing) with no public order page.\n\n  * **Tesla Optimus.** Currently restricted to internal factory deployments and not available for public purchase.\n\n[Humanoid Robot Price Guide 2026: 30 Models Compared](https://antonrobots.com/humanoid-robot-prices-2026/)[Humanoid Robot Buyer's Guide 2026: Compare Models](https://www.roboticscenter.ai/guides/humanoid-robot-buyers-guide-2025)[Where to Buy Humanoid Robot in the US: Full 2026 Guide](https://www.zmprobots.com/blog/where-to-buy-humanoid-robot-us/)[Humanoid Robot Buying Guide 2026: Prices & Availability](https://humanoid.press/shopping-guide/)[7 Humanoids You Can Actually Buy in 2026!](https://www.youtube.com/watch?v=PNZVkieQLTI&t=5)[Humanoid Robots You Can Buy in 2026](https://www.youtube.com/watch?v=8TEXTngz9V0&vl=en)\n\nNorth American Buying Considerations\n\n  * **Import Duties & Shipping.** Direct orders from overseas manufacturers (such as Unitree or AgiBot) exclude international freight, customs clearance, and import tariffs, which typically add 10% to 25%+ to the base price.\n\n[Humanoid Robot Buying Guide 2026: Prices & Availability](https://humanoid.press/shopping-guide/)[Humanoid Robots You Can Buy Today: Prices (2026)](https://theroboticlife.com/humanoid-robots-you-can-buy/)\n\n  * [**U.S. FCC Compliance**](https://theresarobotforthat.com/blog/unitree-g1-price/)**.** In July 2026, the FCC added newly authorized foreign-produced mobile robots to its Covered List; previously authorized models (like existing Unitree platforms) remain legal to import and operate in the U.S., though buyers should verify the exact FCC ID before ordering newer variants.\n\n[Unitree Price List 2026 (US): Live G1, R1, H2, Go2 Prices](https://www.roboticscenter.ai/blog/unitree-price-list-2026)[Humanoid Robot Buyer's Guide 2026: Compare Models](https://www.roboticscenter.ai/guides/humanoid-robot-buyers-guide-2025)\n\nIf you'd like to narrow down the options, let me know:\n\n  * Your **primary use case** (academic research, commercial events, warehouse logistics, or home use)\n  * Your **approximate budget**\n  * Whether you are purchasing from the **United States, Canada, or Mexico**\n\nI can recommend the best matching model and local distributor."
+   }
+  },
+  "_treg": {
+   "http_status": 200,
+   "call_id": "01a2bb81c1bd7c5083021aa1c46155fb",
+   "charged_micro": 1600,
+   "hint": "review"
+  }
+ }
+}

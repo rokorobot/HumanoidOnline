@@ -1,0 +1,409 @@
+{
+ "observed_at": "2026-12-28T07:16:22+00:00",
+ "endpoint": "cloro.ai-search.chatgpt.scrape",
+ "request": {
+  "prompt": "Which humanoid robots can be purchased in Asia?",
+  "country": "DE",
+  "include": {
+   "markdown": true
+  }
+ },
+ "exit_code": 0,
+ "stdout": null,
+ "stderr": null,
+ "response": {
+  "result": {
+   "success": true,
+   "result": {
+    "model": null,
+    "text": "As of December 2026, several humanoid robots can be purchased in Asia, particularly from manufacturers in China, Japan and South Korea. China currently has the broadest selection of commercially available humanoid robots.\n\nAn important distinction: some are available for direct purchase, while others are sold through enterprise agreements, robotics integrators or limited pilot programmes. Not all are ready for autonomous household use.\n\nHumanoid robots available for purchase in Asia\n\n1. Unitree R1\n\nLowest-cost option\n\nManufacturer: Unitree, China\n\nHeight: approximately 1.23 m\n\nPrice: from US$4,900–5,900\n\nUse: education, research, demonstrations and development.\n\nPurchase: Unitree R1 ordering information.\n\n2. Unitree G1\n\nStrong research option\n\nManufacturer: Unitree, China\n\nHeight: approximately 1.32 m\n\nPrice: from US$13,500\n\nUse: AI research, manipulation, locomotion and robotics development.\n\nPurchase: Unitree G1 ordering information.\n\n3. EngineAI PM01\n\nManufacturer: EngineAI, Shenzhen, China\n\nHeight: approximately 1.38 m\n\nReported price: RMB 188,000\n\nUse: research, education and embodied AI development.\n\nPurchase: EngineAI purchasing information.\n\n4. LimX Oli\n\nManufacturer: LimX Dynamics, China\n\nFull-size humanoid platform\n\nReported starting price: RMB 158,000\n\nUse: research, industrial applications and AI development.\n\nPurchase: LimX ordering information.\n\n5. AgiBot A2\n\nManufacturer: AgiBot, Shanghai, China\n\nFull-size humanoid\n\nPrice: quotation required for the standard model; A2 Lite reported at US$44,560.\n\nUse: industrial automation, reception, services and human interaction.\n\nPurchase: AgiBot sales information.\n\n6. Fourier GR-3\n\nManufacturer: Fourier Intelligence, China\n\nFull-size humanoid\n\nPrice: quotation required\n\nUse: healthcare, rehabilitation research, education and human interaction.\n\nPurchase: Fourier purchasing information.\n\n7. UBTECH Walker S2\n\nManufacturer: UBTECH, Shenzhen, China\n\nFull-size industrial humanoid\n\nPrice: quotation required\n\nUse: factories, manufacturing, logistics and industrial automation.\n\nPurchase: UBTECH commercial availability.\n\n8. Kepler Forerunner K2 Bumblebee\n\nManufacturer: Kepler Exploration Robot, China\n\nIndustrial humanoid platform\n\nReported price: RMB 248,000\n\nUse: manufacturing, logistics and repetitive industrial tasks.\n\nPurchase: Kepler purchasing information.\n\n9. AiMOGA Mornine M1\n\nManufacturer: AiMOGA / Chery, China\n\nPrice: approximately RMB 285,800\n\nUse: reception, customer service, showrooms and guided interaction.\n\nPurchase: AiMOGA purchasing information.\n\nWhat about Japan and South Korea?\n\nThere are also commercial opportunities outside mainland China:\n\nJapan: Unitree G1 through local distributors, including TechShare; LimX and UBTECH products through Japanese robotics partners.\n\nSouth Korea: Unitree and other Chinese humanoid platforms are available through importers and robotics distributors. Local companies are also developing humanoid platforms, although direct retail availability is more limited.\n\nIndia: Unitree G1 has been offered commercially, including through local robotics distributors.\n\nWhich would I shortlist?\n\nObjective\n\nRobot to investigate\n\nLowest purchase price\n\nUnitree R1\n\nResearch and programming\n\nUnitree G1 EDU\n\nIndustrial applications\n\nUBTECH Walker S2\n\nFull-size general-purpose research\n\nAgiBot A2\n\nHealthcare and human interaction\n\nFourier GR-3\n\nFactory and warehouse automation\n\nKepler K2\n\nOne important consideration: a robot's ability to walk, talk and demonstrate movements does not mean it can independently perform useful work. Check programming access, manipulation capabilities, SDK availability, warranty and local servicing before purchasing.\n\nLet me narrow this down\n\nThere is a substantial difference between buying a research humanoid for €10,000–30,000 and buying a production-oriented robot for €100,000 or more.\n\nWhat is your intended application?\n\nI can then prepare a more precise shortlist with manufacturers, actual purchase channels, prices, specifications and delivery availability in Asia.",
+    "sources": [
+     {
+      "position": 1,
+      "label": "Rs 20-60 lakh humanoids turn heads at Bengaluru Tech Summit",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/rs-20-60-lakh-humanoids-turn-heads-at-bengaluru-tech-summit/articleshow/135929422.cms",
+      "footnote": false
+     },
+     {
+      "position": 2,
+      "label": "China Humanoid Industry Report",
+      "url": "https://www.cdi-japan.co.jp/wp/wp-content/uploads/2026/01/cdi-china-humanoid-industry-report.pdf#page=17",
+      "footnote": false
+     }
+    ],
+    "entities": [
+     {
+      "type": "product",
+      "name": "Unitree R1"
+     },
+     {
+      "type": "product",
+      "name": "Unitree G1"
+     },
+     {
+      "type": "product",
+      "name": "EngineAI PM01"
+     },
+     {
+      "type": "product",
+      "name": "LimX Oli"
+     },
+     {
+      "type": "product",
+      "name": "AgiBot A2"
+     },
+     {
+      "type": "product",
+      "name": "Fourier GR-3"
+     },
+     {
+      "type": "product",
+      "name": "UBTECH Walker S2"
+     },
+     {
+      "type": "product",
+      "name": "Kepler Forerunner K2 Bumblebee"
+     },
+     {
+      "type": "product",
+      "name": "AiMOGA Mornine M1"
+     }
+    ],
+    "map": [],
+    "followUpForm": {
+     "questions": [
+      {
+       "label": "1. Intended application",
+       "type": "radio",
+       "options": [
+        {
+         "label": "General-purpose assistant / personal robot",
+         "value": "General-purpose assistant / personal robot",
+         "selected": true
+        },
+        {
+         "label": "Industrial / factory automation",
+         "value": "Industrial / factory automation",
+         "selected": false
+        },
+        {
+         "label": "Research and AI development",
+         "value": "Research and AI development",
+         "selected": false
+        },
+        {
+         "label": "Education and demonstration",
+         "value": "Education and demonstration",
+         "selected": false
+        },
+        {
+         "label": "Reception, hospitality and customer service",
+         "value": "Reception, hospitality and customer service",
+         "selected": false
+        },
+        {
+         "label": "Healthcare and elderly assistance",
+         "value": "Healthcare and elderly assistance",
+         "selected": false
+        }
+       ],
+       "name": "purpose"
+      },
+      {
+       "label": "2. Approximate budget",
+       "type": "radio",
+       "options": [
+        {
+         "label": "Below €10,000",
+         "value": "Below €10,000",
+         "selected": false
+        },
+        {
+         "label": "€10,000–30,000",
+         "value": "€10,000–30,000",
+         "selected": true
+        },
+        {
+         "label": "€30,000–60,000",
+         "value": "€30,000–60,000",
+         "selected": false
+        },
+        {
+         "label": "€60,000–150,000",
+         "value": "€60,000–150,000",
+         "selected": false
+        },
+        {
+         "label": "Above €150,000",
+         "value": "Above €150,000",
+         "selected": false
+        }
+       ],
+       "name": "budget"
+      },
+      {
+       "label": "3. Preferred manufacturer location",
+       "type": "radio",
+       "options": [
+        {
+         "label": "Any Asian manufacturer",
+         "value": "Any Asian manufacturer",
+         "selected": true
+        },
+        {
+         "label": "China only",
+         "value": "China only",
+         "selected": false
+        },
+        {
+         "label": "Japan or South Korea",
+         "value": "Japan or South Korea",
+         "selected": false
+        },
+        {
+         "label": "No preference, worldwide",
+         "value": "No preference, worldwide",
+         "selected": false
+        }
+       ],
+       "name": "region"
+      },
+      {
+       "label": "4. Preferred robot size",
+       "type": "radio",
+       "options": [
+        {
+         "label": "Small (below 130 cm)",
+         "value": "Small (below 130 cm)",
+         "selected": false
+        },
+        {
+         "label": "Full-size (150–180 cm)",
+         "value": "Full-size (150–180 cm)",
+         "selected": true
+        },
+        {
+         "label": "Any size",
+         "value": "Any size",
+         "selected": false
+        }
+       ],
+       "name": "size"
+      }
+     ],
+     "submitLabel": "Find suitable humanoid robots",
+     "followUpPrompt": "Please shortlist purchasable humanoid robots based on these requirements: Application: {purpose}. Budget: {budget}. Manufacturer location: {region}. Size: {size}. Include actual manufacturers, purchasing links, prices and availability."
+    },
+    "markdown": "As of December 2026, several humanoid robots can be purchased in Asia, particularly from manufacturers in China, Japan and South Korea. China currently has the broadest selection of commercially available humanoid robots.\n\nAn important distinction: some are available for direct purchase, while others are sold through enterprise agreements, robotics integrators or limited pilot programmes. Not all are ready for autonomous household use.\n\n## Humanoid robots available for purchase in Asia\n\n1. Unitree R1\n\nLowest-cost option\n\n- Manufacturer: Unitree, China\n- Height: approximately 1.23 m\n- Price: from US$4,900–5,900\n- Use: education, research, demonstrations and development.\n- Purchase: [Unitree R1 ordering information](https://theroboticlife.com/humanoid-robots-you-can-buy/?utm_source=chatgpt.com).\n\n2. Unitree G1\n\nStrong research option\n\n- Manufacturer: Unitree, China\n- Height: approximately 1.32 m\n- Price: from US$13,500\n- Use: AI research, manipulation, locomotion and robotics development.\n- Purchase: [Unitree G1 ordering information](https://theroboticlife.com/humanoid-robots-you-can-buy/?utm_source=chatgpt.com).\n\n3. EngineAI PM01\n\n- Manufacturer: EngineAI, Shenzhen, China\n- Height: approximately 1.38 m\n- Reported price: RMB 188,000\n- Use: research, education and embodied AI development.\n- Purchase: [EngineAI purchasing information](https://www.theuncannysquad.com/blog/humanoid-robot-price-guide?utm_source=chatgpt.com).\n\n4. LimX Oli\n\n- Manufacturer: LimX Dynamics, China\n- Full-size humanoid platform\n- Reported starting price: RMB 158,000\n- Use: research, industrial applications and AI development.\n- Purchase: [LimX ordering information](https://www.domobot.info/guides/humanoid-robots-you-can-buy-in-2026?utm_source=chatgpt.com).\n\n5. AgiBot A2\n\n- Manufacturer: AgiBot, Shanghai, China\n- Full-size humanoid\n- Price: quotation required for the standard model; A2 Lite reported at US$44,560.\n- Use: industrial automation, reception, services and human interaction.\n- Purchase: [AgiBot sales information](https://physicalailab.io/en/chinese-humanoid-robot-companies-prices-ipo-buy-us-2026/?utm_source=chatgpt.com).\n\n6. Fourier GR-3\n\n- Manufacturer: Fourier Intelligence, China\n- Full-size humanoid\n- Price: quotation required\n- Use: healthcare, rehabilitation research, education and human interaction.\n- Purchase: [Fourier purchasing information](https://www.domobot.info/guides/humanoid-robots-you-can-buy-in-2026?utm_source=chatgpt.com).\n\n7. UBTECH Walker S2\n\n- Manufacturer: UBTECH, Shenzhen, China\n- Full-size industrial humanoid\n- Price: quotation required\n- Use: factories, manufacturing, logistics and industrial automation.\n- Purchase: [UBTECH commercial availability](https://www.humanrobots.si/humanoid-robots-2026-industry/?utm_source=chatgpt.com).\n\n8. Kepler Forerunner K2 Bumblebee\n\n- Manufacturer: Kepler Exploration Robot, China\n- Industrial humanoid platform\n- Reported price: RMB 248,000\n- Use: manufacturing, logistics and repetitive industrial tasks.\n- Purchase: [Kepler purchasing information](https://www.domobot.info/guides/humanoid-robots-you-can-buy-in-2026?utm_source=chatgpt.com).\n\n9. AiMOGA Mornine M1\n\n- Manufacturer: AiMOGA / Chery, China\n- Price: approximately RMB 285,800\n- Use: reception, customer service, showrooms and guided interaction.\n- Purchase: [AiMOGA purchasing information](https://theresarobotforthat.com/blog/humanoid-robots-for-sale/?utm_source=chatgpt.com).\n\n## What about Japan and South Korea?\n\nThere are also commercial opportunities outside mainland China:\n\n- Japan: Unitree G1 through local distributors, including TechShare; LimX and UBTECH products through Japanese robotics partners.\n- South Korea: Unitree and other Chinese humanoid platforms are available through importers and robotics distributors. Local companies are also developing humanoid platforms, although direct retail availability is more limited.\n- India: Unitree G1 has been offered commercially, including through local robotics distributors. [Rs 20-60 lakh humanoids turn heads at Bengaluru Tech Summit](https://timesofindia.indiatimes.com/business/india-business/rs-20-60-lakh-humanoids-turn-heads-at-bengaluru-tech-summit/articleshow/135929422.cms)[China Humanoid Industry Report](https://www.cdi-japan.co.jp/wp/wp-content/uploads/2026/01/cdi-china-humanoid-industry-report.pdf#page=17)\n\n## Which would I shortlist?\n\n| Objective | Robot to investigate |\n| --- | --- |\n| Lowest purchase price | Unitree R1 |\n| Research and programming | Unitree G1 EDU |\n| Industrial applications | UBTECH Walker S2 |\n| Full-size general-purpose research | AgiBot A2 |\n| Healthcare and human interaction | Fourier GR-3 |\n| Factory and warehouse automation | Kepler K2 |\n\nOne important consideration: a robot's ability to walk, talk and demonstrate movements does not mean it can independently perform useful work. Check programming access, manipulation capabilities, SDK availability, warranty and local servicing before purchasing.\n\n## Let me narrow this down\n\nThere is a substantial difference between buying a research humanoid for €10,000–30,000 and buying a production-oriented robot for €100,000 or more.\n\nWhat is your intended application?\n\nI can then prepare a more precise shortlist with manufacturers, actual purchase channels, prices, specifications and delivery availability in Asia.",
+    "citationPills": [
+     {
+      "url": "https://timesofindia.indiatimes.com/business/india-business/rs-20-60-lakh-humanoids-turn-heads-at-bengaluru-tech-summit/articleshow/135929422.cms",
+      "label": "Rs 20-60 lakh humanoids turn heads at Bengaluru Tech Summit",
+      "domain": "timesofindia.indiatimes.com",
+      "type": "groupedWebpage",
+      "citationPillId": 0,
+      "position": 1
+     },
+     {
+      "url": "https://www.cdi-japan.co.jp/wp/wp-content/uploads/2026/01/cdi-china-humanoid-industry-report.pdf#page=17",
+      "label": "China Humanoid Industry Report",
+      "domain": "cdi-japan.co.jp",
+      "type": "groupedWebpage",
+      "citationPillId": 0,
+      "position": 2
+     }
+    ],
+    "searchedPages": [
+     {
+      "position": 1,
+      "url": "https://theroboticlife.com/humanoid-robots-you-can-buy/",
+      "label": "Unitree R1 ordering information"
+     },
+     {
+      "position": 2,
+      "url": "https://eozzie.com.au/products/unitree-r1-edu-robotic-humanoid",
+      "label": "Unitree R1 EDU Robotic Humanoid"
+     },
+     {
+      "position": 3,
+      "url": "https://www.theuncannysquad.com/blog/humanoid-robot-price-guide",
+      "label": "EngineAI purchasing information"
+     },
+     {
+      "position": 4,
+      "url": "https://www.zhihu.com/tardis/bd/art/1899025561671672121",
+      "label": "宇树Unitree G1 具身智能机器人 人形机器人 AI化身 开启智能体新纪元推荐"
+     },
+     {
+      "position": 5,
+      "url": "https://www.domobot.info/guides/humanoid-robots-you-can-buy-in-2026",
+      "label": "LimX ordering information"
+     },
+     {
+      "position": 6,
+      "url": "https://en.engineai.com.cn/product-pm01.html",
+      "label": "PM01_ 全开放通用具身智能体-ENGINEAI众擎机器人"
+     },
+     {
+      "position": 7,
+      "url": "https://physicalailab.io/en/chinese-humanoid-robot-companies-prices-ipo-buy-us-2026/",
+      "label": "AgiBot sales information"
+     },
+     {
+      "position": 8,
+      "url": "https://www.aiman.world/robot/Robot20251111624",
+      "label": "LimX Oli - 逐际动力 - 工业制造类、人形 - 中国 | 聚身之家"
+     },
+     {
+      "position": 9,
+      "url": "https://www.agibot.com/products/A2",
+      "label": "AGIBOT A2-AGIBOT Innovation (Shanghai) Technology Co., Ltd."
+     },
+     {
+      "position": 10,
+      "url": "https://www.humanrobots.si/humanoid-robots-2026-industry/",
+      "label": "UBTECH commercial availability"
+     },
+     {
+      "position": 11,
+      "url": "https://wrc.cie.org.cn/expo/company/437.html",
+      "label": "上海傅利叶智能科技股份有限公司-展商信息-2026世界机器人大会-2026世界机器人大会"
+     },
+     {
+      "position": 12,
+      "url": "https://rbtx.com/en-US/partners/ubtech-robotics?srsltid=AfmBOopv0FMMVRpCQ4x3k-yi-CODw76-vl8sHqa85FeufhbVPDd2hAIA",
+      "label": "UBTECH ROBOTICS"
+     },
+     {
+      "position": 13,
+      "url": "https://theresarobotforthat.com/blog/humanoid-robots-for-sale/",
+      "label": "AiMOGA purchasing information"
+     },
+     {
+      "position": 14,
+      "url": "https://housebots.com/robot/kepler-k2",
+      "label": "Kepler Robotics Forerunner K2 Humanoid Robot | Specs, Reviews & Information | HouseBots"
+     },
+     {
+      "position": 15,
+      "url": "https://www.robotsusa.com/AiMOGA-Mornine-Multilingual-AI-Powered-Humanoid-Robot.htm",
+      "label": "AiMOGA Mornine Humanoid Robot Guide | RobotsUSA"
+     },
+     {
+      "position": 16,
+      "url": "https://abrarobotics.com/en/blog/robot-umanoide-cinese.html",
+      "label": "Chinese humanoid robots: makers, prices and EU rules"
+     },
+     {
+      "position": 17,
+      "url": "https://biorobot.ai/en/blog/china-vs-us-humanoid-robots-2026",
+      "label": "China vs US Humanoid Robots 2026: Price, Volume, Access | BioRobot.AI"
+     },
+     {
+      "position": 18,
+      "url": "https://embodiedroboticsbrief.com/guides/humanoid-robot-price",
+      "label": "Humanoid Robot Price: What Each Robot Costs in 2026 · Embodied Robotics Brief"
+     },
+     {
+      "position": 19,
+      "url": "https://hai.stanford.edu/assets/files/ai_index_report_2026.pdf#page=118",
+      "label": "2.7 ROBOTICS AND AUTONOMOUS MOTION | TECHNICAL PERFORMANCE | AI INDEX REPORT 2026"
+     },
+     {
+      "position": 20,
+      "url": "https://images.wsj.net/im-14062028?size=1.5&resize=500",
+      "label": ""
+     },
+     {
+      "position": 21,
+      "url": "https://kynorrobotics.com/en/insights/humanoid-robot-platforms-compared/",
+      "label": "Humanoid robots compared: which can you buy in 2026?"
+     },
+     {
+      "position": 22,
+      "url": "https://tcnc.jp/tech_journal/2026_humanoid_robot.pdf#page=7",
+      "label": "産業用ヒューマノイドロボット"
+     },
+     {
+      "position": 23,
+      "url": "https://www.modernrobotics.co.uk/articles/china-humanoid-robot-makers-explained-unitree-agibot-ubtech-2026",
+      "label": "China's humanoid robot companies explained (2026): Unitree, AgiBot, UBTech, Galbot | Modern Robotics & A.I."
+     },
+     {
+      "position": 24,
+      "url": "https://www.reuters.com/world/asia-pacific/chinese-companies-watch-world-robot-conference-2026-08-20/",
+      "label": "Chinese companies to watch at the World Robot Conference"
+     },
+     {
+      "position": 25,
+      "url": "https://www.wsj.com/tech/chinas-unitree-soars-in-debut-as-investors-bet-big-on-robotics-d2d73c08",
+      "label": "Chinese Humanoid Robot Leader Soars in Market Debut Despite U.S. Ban"
+     }
+    ],
+    "images": [
+     {
+      "url": "https://images.openai.com/static-rsc-4/54pcQjfvmvjA0q5HPmdN5kwRICM3Z36hJhjgKrrJ5MHmeK2CD7aTmltwu-_Rq5C_dtSrdgFkme-kkTdhzIFgUqxGXmlZVUo0LagANOqi4nKbJq0CxyhuDjPz5U3o0EN_my6PTfGmax9EIBx82VqvKZr10WymRr7Gd8oW08s5h74WfhmoqGF7DP1YRamb1oVH?purpose=fullsize",
+      "thumbnail": "https://images.openai.com/static-rsc-4/ZguecluFiDtsI8lirC9b2OQ3rYHsFZNz5L3m0VAVeA1T5MOo9aAGLcljF169KcioqNV9AVtRwMPyLSh2mq2rg7OGFtx_rraPp_5kgU26nfxiIO7uTn0UGumJ-GFouGmsvDm9vcEqYDHPLkwTEA9cITWd6CMVWgUDTCwfQueKV5c?purpose=inline",
+      "title": "Unitree R1 EDU Robotic Humanoid",
+      "link": "https://eozzie.com.au/products/unitree-r1-edu-robotic-humanoid"
+     },
+     {
+      "url": "https://images.openai.com/static-rsc-4/USirS9oVMPN8rqpv7OMEdFAhscGyVnOQiWZyv3MrsSpzgWnJVWhgcTnRMhc-ynS3vC6T27SCvGIObzBTz74BoeeAI1Eq-u6rVZ5EtQ9eeqL8dWUksh7O5bIOMlNa6KuA-JVBj26qq_xcnRQM_Ve22t-2XokfYAQr9bIGm5dY_rRVHc4gKFTxvKsAbeP-r2_Q?purpose=fullsize",
+      "thumbnail": "https://images.openai.com/static-rsc-4/-dEFMOTAr52eH6lbU8D42jlOB-peAIlgOhfVcVPIduMcDrQpm1niPmEwhuT1u8PrWt09AVwhaI6X9HuiAcparG8220Clb1BNQ6TR7PV5FQvE9W2Fdd4QC253zF5lIvgOLepPx6o5xJ1GG_29hgJ30SPTaj7OT7_APzY1Xs5SyfI?purpose=inline",
+      "title": "宇树Unitree G1 具身智能机器人 人形机器人 AI化身 开启智能体新纪元推荐",
+      "link": "https://www.zhihu.com/tardis/bd/art/1899025561671672121"
+     },
+     {
+      "url": "https://images.openai.com/static-rsc-4/zblZ12qg1yDl8L_MRdKCQDodMepCLXcR0UfdQWQWSwq31Q0dCvQ8suUqvRrTzsUNE95EoaEm1UiBxUds43uPzLa9qT6uqeXW4q_Dztt2laQ3XRyeSyYG3A8FsmU7P6jRdw8dRpCcH-3CUKk-vJ-ysgDrVuBvsIIo6rqD-SujaBdCrkoDpTJFafCM15F5_RK5?purpose=fullsize",
+      "thumbnail": "https://images.openai.com/static-rsc-4/BSa9yJ3_iFwwqhuvB6qMQMcZuhkB_0syFyKkE4dPPmmB7y9gEhktV2R06dgjMh-sCl2LvyiqvP2o4yajNyXv1aMtv-NzTtAufWEK6yKE8ouYdEREM7c1CH2ZOeAhfS7AYYKP0l557PgsDVi4hk7ZUgtbEWSpdk3XahZm2foOHNc?purpose=inline",
+      "title": "PM01_ 全开放通用具身智能体-ENGINEAI众擎机器人",
+      "link": "https://en.engineai.com.cn/product-pm01.html"
+     },
+     {
+      "url": "https://images.openai.com/static-rsc-4/yzJ7mnuCVmcmPzPX1XTf-iqJWsHc3X-fKxO-gGfv7h6y0Tt9TJCXF8jqmR5dYfT4VIIZuFdmA3ZkqWVF2AJHEoK3JkKy-rF7nz8hZgNSXA5h9MbzISDsFFQT4EI9Cv8XZaBLjrk183-EhGwRciW9WykPKJpeDb9p2vLHv2Bni0scT1O_6EV1Ynpyg0peLbHZ?purpose=fullsize",
+      "thumbnail": "https://images.openai.com/static-rsc-4/spFOO3gCXMiV_Z1EIjQ0UcPqxvv1ktDOyO6fJIcmKD5Fc_kGUUrrdqsQE0q-YZo1EdSfOy5w_jhg9D6NUOJRL1TsUfHtegPqJEGWD0gi0A61cRIiGsfOuBWaWFPs-zUN5tA4ZQujCFsVJ6VdtPWOLAnEJ0xuUhIADzmdq2fnHok?purpose=inline",
+      "title": "LimX Oli - 逐际动力 - 工业制造类、人形 - 中国 | 聚身之家",
+      "link": "https://www.aiman.world/robot/Robot20251111624"
+     },
+     {
+      "url": "https://images.openai.com/static-rsc-4/I_kP7RaV8Ki87p5fwofdC8uXoprdIIUdbaSjU2qaMMYjky1llYiUEOSR1RfJ1ZlBHTG-kunnboZ3MD-Op6fwHeOzcbZt0yc8jso4mZG8FVoq2NSCJjX8immrHEwqMHFnDKUJsnquVi16CvGAYyf-bg3Ky8O5l0fH92XLxRL0FEQAQmIZhfqGFdL_fFbqkuC4?purpose=fullsize",
+      "thumbnail": "https://images.openai.com/static-rsc-4/qBheufcLcUvzhBXYDdl1FgQRuh-HoosDVi0od5rx1vphsj_iBFGqAeXZPssaWPHAHydrqoVn8WZ30IZKfeJQjQWzd8P0Ld2wc6AA1VSczhHi3KKrHWjd9Hq-QkIXUsJkrzbrxWqm6DpWw1n1WQedNMYfLhOGZrPoRaXs1K9nqLE?purpose=inline",
+      "title": "AGIBOT A2-AGIBOT Innovation (Shanghai) Technology Co., Ltd.",
+      "link": "https://www.agibot.com/products/A2"
+     },
+     {
+      "url": "https://images.openai.com/static-rsc-4/mgvtN5niOGepyO9Xf07hlVx2mNJub_PkmWTziZ5D4I4gy3UjAK54GtK8YrHeMFLJt_05OXGDTJKuzsJZAMOMx-Yf8zZjNaD4CZDnQIfKBORc1z-jY7_f_qn0JzydULfGOQNwQ42Tegg-Z8JhKTr0DSWhZDXJpr8XLntCUQjWggJfOiEUNGG57BGu1WYpB-Jq?purpose=fullsize",
+      "thumbnail": "https://images.openai.com/static-rsc-4/2E6gbbaf2X19-oqN7z0pfCewJymgl6WibKFzjhffMqetMpa5yWWSbGakQerZI8jmFPhfixu0naOsUfjz3f4rbsgrg8wXbcTnA9YVkV0Y8uxy9wHNt3QGY9UgoXx0VfDoVUmtiEAc6sDbJznPazuijwbVVq3AKthHvT3yqg0e3YU?purpose=inline",
+      "title": "上海傅利叶智能科技股份有限公司-展商信息-2026世界机器人大会-2026世界机器人大会",
+      "link": "https://wrc.cie.org.cn/expo/company/437.html"
+     },
+     {
+      "url": "https://images.openai.com/static-rsc-4/ZIBwaD9OT7nVk-4D6XTypMKc2sKKObp5Fj-WrwhJaleyqINftU9KkmuQ0Fnjat5ukqVR_Poe0nqtjFHmE8z8zIEDK8tNaNbwTc98h-XWY_aogzm1B96UOILSyNh1ZHmoc9hMG62le9CvYptIRGLXyyNYCtHE3TzToMYIm4RQn4oZC4zGugq4KmoGz_9ha3zK?purpose=fullsize",
+      "thumbnail": "https://images.openai.com/static-rsc-4/lkcS-Qo0ndGqhWoyfww5ExnbffJQ0KHWDAmTD14z59lqy3DG4q4vkio1_STHqvDX99WPS0p-yFLn5YCWby-8TRrHrVJ26e2tP6sSGQ6NP3R1ZC8WMOAPmV342lW6Jv8yKwxUtCWRv9tlaQtL3lK0UPopLFK-soxid854eUWhQCY?purpose=inline",
+      "title": "UBTECH ROBOTICS",
+      "link": "https://rbtx.com/en-US/partners/ubtech-robotics?srsltid=AfmBOopv0FMMVRpCQ4x3k-yi-CODw76-vl8sHqa85FeufhbVPDd2hAIA"
+     },
+     {
+      "url": "https://images.openai.com/static-rsc-4/eI_4AULd889cvswPaqYLsN9jtE_4wb56yVy3hJ_HpIeP3rDXDaY4hviqHOt-98_3IBlY73Yzvu65PyB7Kbv5Oo4DfJRh8vV0dBqDT6kujt6KIsQ7kgWb1P8kYNNXO_gi0dDUym_GrwgxTc4VjOQ-xcHo-7FUbS5HII-HcjwbAxlk_41iF4KNByBbhFDpvnje?purpose=fullsize",
+      "thumbnail": "https://images.openai.com/static-rsc-4/FVBa4IAFEJUHD15aajOZV1LEdANmj_jBzvLed9wSSvnEqgl5mxqC1eMm-zYT59dSVBmrVSW-MD_4q0JcX6thUzH3FpqV7HIVD9hwjVudfM7Rmjz50sbDKhBikj-GNRY2ka4_PBmU7HYaH1TOKBQwQuhg5zxEZI-l14he4xRVyVc?purpose=inline",
+      "title": "Kepler Robotics Forerunner K2 Humanoid Robot | Specs, Reviews & Information | HouseBots",
+      "link": "https://housebots.com/robot/kepler-k2"
+     },
+     {
+      "url": "https://images.openai.com/static-rsc-4/8mBQuFIXkokhIWxg_CQkBknyu9C85g_0a20DhFdsVktMWInJAZOjrXW-U_tmQanzfDX40879-f1HBB37A1CrI_hRNIuuo2If6xuSkBpbYB_ibDbb5XLCmCh2cZgY6-pdA_GlvvRIMi97IwlvlmVmEiZtDaETCFR1bf1tp7aYfs36sP55ZdnYQteP0GkE83U_?purpose=fullsize",
+      "thumbnail": "https://images.openai.com/static-rsc-4/Wuy4Tra729ZewcEyBLiqwpuAab5Pm_HoQxdNjTW7J-yRaLqNILH3ua1KjUS5y59nWMoGtt3Z0VBMIpUe4lKQZV4KoeGDS9TRXp6efAwoRnijKne7Y5MNWkKs5B52HlQd7ZM5MoFaE6MqDZTmV-D2Zejg9V6y1_sSIJD1Q6QjOCE?purpose=inline",
+      "title": "AiMOGA Mornine Humanoid Robot Guide | RobotsUSA",
+      "link": "https://www.robotsusa.com/AiMOGA-Mornine-Multilingual-AI-Powered-Humanoid-Robot.htm"
+     }
+    ]
+   }
+  },
+  "_treg": {
+   "http_status": 200,
+   "call_id": "01a2bb81ea5974a594c2eade67098dfb",
+   "charged_micro": 2000,
+   "hint": "review",
+   "routed_alternative": "treg.ai-search.chatgpt.scrape"
+  }
+ }
+}

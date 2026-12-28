@@ -1,0 +1,532 @@
+{
+ "observed_at": "2026-12-28T07:15:55+00:00",
+ "endpoint": "cloro.google.serp.ai_mode",
+ "request": {
+  "prompt": "Which humanoid robots can be purchased in Europe?",
+  "gl": "DE",
+  "hl": "en",
+  "include": {
+   "markdown": true
+  }
+ },
+ "exit_code": 0,
+ "stdout": null,
+ "stderr": "treg: this answer is 35 KB; to keep it whole send it to a file (> a.json 2> a.err) and read the parts you need with jq (start with jq 'keys' a.json)\n",
+ "response": {
+  "result": {
+   "success": true,
+   "result": {
+    "text": "Over 45 commercial, research, and educational humanoid robot models can be directly purchased or ordered in Europe through authorized local distributors (such as\n\nRBTX Marketplace\n\n,\n\nQUADRUPED.DE\n\n,\n\nUnchained Robotics\n\n, and\n\nRobotShop Europe\n\n).\n\nNote that prominent US models like Tesla Optimus,\n\nFigure 02/03\n\n, and Boston Dynamics Atlas are not available for general purchase in Europe.\n\nCompact & Entry-Level Humanoids (Under €35,000)\n\nThese models are primarily used for AI research, university education, software prototyping, and tech demonstrations.\n\nUnitree R1\n\nHeight & Weight: 123 cm tall, 29 kg.\nCapabilities: 20–26 degrees of freedom (DOF). Available in Base and programmable EDU versions for AI development.\nApproximate Cost: Around €8,000 to €15,000 depending on configuration.\n\nBooster K1\n\nHeight & Mobility: 95 cm tall with 22 joints.\nCapabilities: Available in Geek and Pro EDU variants featuring NVIDIA Jetson Orin compute modules for robotics research.\nApproximate Cost: Around €10,500 to €15,000.\n\nUnitree G1\n\nHeight & Weight: 132 cm tall, 35 kg.\nCapabilities: 23+ DOF, widely used in European labs for locomotion and manipulation research (programmable via EDU versions).\nApproximate Cost: Starting around €17,000 to €31,500.\n\nNAO V6\n\nHeight & Mobility: 58 cm compact bipedal platform.\nCapabilities: CE-marked educational standard programmable via Python and visual block coding.\nApproximate Cost: Around €10,000.\n\nFull-Size Research & Commercial Humanoids (€30,000 – €100,000)\n\nDesigned for advanced embodied AI research, customer interaction, hospitality, and light logistics.\n\nUnitree H2\n\nHeight & Weight: 182 cm tall, 70 kg.\nCapabilities: 31 DOF full-size platform built for whole-body control, material handling, and industrial R&D.\nApproximate Cost: Starting around €31,500 to €38,000.\n\nEngineAI T800\n\nConfigurations: Offered in Basic, Pro, Max, and open-source EDU editions.\nCapabilities: Full-size dynamic humanoid engineered for physical AI training and commercial deployment.\nApproximate Cost: Around €39,000 to €76,000.\n\nigus iggyRob\n\nOrigin: German-engineered humanoid service platform from igus.\nCapabilities: Built with lubrication-free polymer components for service tasks and workplace assistance.\nApproximate Cost: Around €52,000 to €57,000.\n\nAGIBOT A3\n\nHeight & Runtime: 173 cm tall with up to 10 hours of runtime.\nCapabilities: 31 to 51 DOF (Ultra variant) with dual-battery support for interactive service and commercial tasks.\nApproximate Cost: Around €66,000 to €79,000.\n\nDobot Atom Max\n\nCapabilities: 41 DOF full-scale humanoid available with or without dexterous hands for embodied AI and industrial automation.\nApproximate Cost: Around €79,000 to €86,000.\n\nHeavy-Duty Industrial & Enterprise Humanoids (€100,000+)\n\nBuilt for factory floors, automotive assembly, healthcare assistance, and high-payload manipulation.\n\nFourier GR-2 & GR-3\n\nHeight & Weight: 165–175 cm tall, 65–71 kg.\nCapabilities: Up to 53–55 DOF with 12-DOF tactile dexterous hands; GR-2 targets industrial tasks while GR-3 focuses on care and rehabilitation.\nApproximate Cost: Around €94,000 to €170,000 depending on model and European distributor.\n\nUBTECH Walker S2\n\nHeight & Payload: 176 cm tall, 15 kg payload capacity.\nCapabilities: 52 DOF industrial humanoid designed for assembly lines and logistics.\nApproximate Cost: Starting around €153,000.\n\nAgile ONE\n\nOrigin: Developed in Germany by Munich-based\n\nAgile Robots\n\n.\nCapabilities: Full-size industrial humanoid built for precision manufacturing, logistics, and human-robot collaboration.\nAvailability: Available via direct enterprise inquiry/quote.\n\nNEURA Robotics\n\n4NE1\n\nOrigin: Developed in Germany by NEURA Robotics.\nCapabilities: 180 cm cognitive humanoid built for industrial and domestic workflows; a smaller\n\n4NE1 Mini\n\nis also open for reservation.\nApproximate Cost: 4NE1 Mini starts around €20,000 (reservation); full-size 4NE1 is priced via enterprise quote.\n\nKey Buying Considerations in Europe\n\nVAT & Import Costs. European distributor listings often display prices excluding VAT (e.g., 19% in Germany). Buying from an EU-based reseller handles customs clearance and CE compliance documentation, whereas ordering directly from Asian manufacturers may require separate import handling.\n\nBase vs. EDU Versions. Many lower-priced models (such as the Unitree R1 and G1) restrict low-level motor access on their base tiers; you must purchase the EDU or Pro developer editions if you intend to write custom AI or ROS 2 code.\n\nRobots-as-a-Service (RaaS). Several European suppliers (such as\n\nRobot Distribution\n\n) offer 36-month leasing starting around €180–€490/month for compact models, which includes maintenance and software support.\n\nIf you share your intended use case (academic research, industrial automation, or events/education) and approximate budget, I can narrow this down to the best-fitting models and specific European distributors.",
+    "sources": [
+     {
+      "position": 1,
+      "label": "Humanoid robot prices in Europe, 2026 barometer",
+      "url": "https://robot-distribution.com/en/guides/humanoid-robot-prices-europe",
+      "description": "The barometer covers the 46 humanoid robots of the Robot Distribution catalogue. In Europe, from 4,540 € excl. a median of 48,340 ..."
+     },
+     {
+      "position": 2,
+      "label": "Professional Humanoid Robots - RobotShop",
+      "url": "https://www.robotshop.com/collections/professional-humanoid-robots?srsltid=AY6E960VJpknbEohh8a2DR9LAwhEqtn3NSskjhR4YaoZFEZzBszB0z1Q",
+      "description": "Browse our range of professional humanoid robots for research, PR, and entertainment, featuring advanced models like Sophia, Peppe..."
+     },
+     {
+      "position": 3,
+      "label": "Humanoid Robots | RBTX Marketplace",
+      "url": "https://rbtx.de/en-GB/components/humanoid",
+      "description": "Looking for a humanoid robot for research, industrial innovation or commercial applications? Explore the latest AI robotics soluti..."
+     },
+     {
+      "position": 4,
+      "label": "Unitree H1 / G1 Crane | QUADRUPED.DE, 1.399,00 €",
+      "url": "https://www.quadruped.de/Unitree-H1-G1-Crane",
+      "description": "The Unitree H1 / G1 Crane is Unitree's universal protective and debugging bracket for the G1 and H1 humanoid robots. Ideal for res..."
+     },
+     {
+      "position": 5,
+      "label": "Unitree Humanoide - RobotShop | Robot Store",
+      "url": "https://eu.robotshop.com/de/collections/unitree-humanoide",
+      "description": "Die Humanoiden von Unitree werden in zwei Hauptserien angeboten – G1 und H1. EDU-Plus-Varianten, die speziell für Bildungseinricht..."
+     },
+     {
+      "position": 6,
+      "label": "Humanoid and Quad Robots - Online Shop - Unchained Robotics",
+      "url": "https://unchainedrobotics.de/en/category/humanoid-robots-quadrupedal-robots",
+      "description": "Humanoid and quadrupedal robots are mobile robotic systems characterized by a human-like or animal-like form. Basic €30,300.00 exc..."
+     },
+     {
+      "position": 7,
+      "label": "Humanoid Robots | Roboterly GmbH",
+      "url": "https://www.roboterly.com/en/humanoid-robots/",
+      "description": "US premium brands such as. Boston Dynamics (Atlas) and Tesla (Optimus) are not available through Roboterly today — none of them ar..."
+     },
+     {
+      "position": 8,
+      "label": "Humanoid robots for industry - Terra-Robotics",
+      "url": "https://terra-robotics.de/en/pages/humanoide-roboter",
+      "description": "Models such as Unitree H1, H1/2, G1, and G1-Edu work autonomously, respond to their environment, and adapt flexibly to complex tas..."
+     },
+     {
+      "position": 9,
+      "label": "Humanoid under EUR 15,000: what you can buy in Europe | Bybotix",
+      "url": "https://bybotix.com/en/blog/humanoid-robot-under-15000-euros-europe-november-2026",
+      "description": "A safe choice for teaching, programmable in Python. Designed for research and competition. - Small educational robots: UBTech Yans..."
+     },
+     {
+      "position": 10,
+      "label": "The Humanoids of Europe: Built by Their Customers",
+      "url": "https://www.humanoidsdaily.com/features/the-humanoids-of-europe",
+      "description": "Humanoid leads commercially with wheels, Calvin handling tires on an automotive floor. the same factory floor from different direc..."
+     },
+     {
+      "position": 11,
+      "label": "Humanoid Robot Fourier GR-2 | RBTX Marketplace",
+      "url": "https://rbtx.de/en-GB/components/humanoid/fourier-gr2-humanoid-robot-53-dof",
+      "description": "The Fourier GR‐2 is a 175 cm humanoid for strength dexterity and autonomy tasks. With 53DOF and FSA20 orchestrates dynamic mobilit..."
+     },
+     {
+      "position": 12,
+      "label": "Fourier – GR-3, GR-2 & GRx Humanoid Robots for Sale",
+      "url": "https://www.robotsinternational.com/Fourier.htm",
+      "description": "Care-Bot Humanoid Robot $99,870.00 … $75,313.00. GR-2's full-scale enterprise muscle,"
+     },
+     {
+      "position": 13,
+      "label": "Fourier Intelligence GR-2 Specs & Price | Humanoid.guide",
+      "url": "https://humanoid.guide/product/gr-2/",
+      "description": "Standing 175 cm tall and weighing 65 kg, the Fourier GR-2 humanoid robot delivers enhanced agility, precision, and dexterity with ..."
+     },
+     {
+      "position": 14,
+      "label": "Fourier in Deutschland kaufen - Robotix Market",
+      "url": "https://robotixmarket.de/collections/fourier",
+      "description": "Fourier GR-1 Humanoid Robot — ab €122.200. Fourier GR-2 Humanoid Robot — ab €117.550. Fourier GR-3 Humanoid Robot — ab €93.950."
+     },
+     {
+      "position": 15,
+      "label": "Buy Humanoid Robots: Models Compared - MegaRobotics",
+      "url": "https://www.megarobotics.de/pages/humanoid-robots",
+      "description": "Models from Agile Robots, LimX Dynamics, MagicLab and SEER Robotics for production, research and public venues. Humanoid robots, o..."
+     },
+     {
+      "position": 16,
+      "label": "Humanoid Robot Price Guide 2026: 30 Models Compared",
+      "url": "https://antonrobots.com/humanoid-robot-prices-2026/",
+      "description": "European Compact Humanoid with Reservation Pricing - Estimated price: €19,999 Standard or €29,999 Pro, excluding tax and shipping."
+     },
+     {
+      "position": 17,
+      "label": "Humanoid robots you can buy in 2026 - MERA Robotics",
+      "url": "https://merarobotics.com/blog/humanoids/list/available-to-buy-2026",
+      "description": "Humanoid robots you can buy in 2026 ・ 72 humanoid robot models that are shipping or on pre-order: Compare two models and request s..."
+     },
+     {
+      "position": 18,
+      "label": "Unitree G1 | QUADRUPED.DE, 23.000,00 €",
+      "url": "https://www.quadruped.de/Unitree-G1_1",
+      "description": "33.499,00 € from 23.000,00 € excl. 19% VAT , plus shipping costs"
+     },
+     {
+      "position": 19,
+      "label": "Fourier GR-1 Humanoid Robot - Sonny Robotics",
+      "url": "https://sonnyrobotics.com/products/fourier-gr-1",
+      "description": "Ships from Hong KongInsured and. Used, powered-on and custom orders are final sale. Import taxes, duties and VAT are paid by the b..."
+     },
+     {
+      "position": 20,
+      "label": "Unitree H1 (Humanoid Robot) | MYBOTSHOP.DE",
+      "url": "https://www.mybotshop.de/Unitree-H1-Humanoid-Robot_2",
+      "description": "Available in different versions: Base, EDU - Programmable only from the EDU version - Available from early 2025 Price on request"
+     },
+     {
+      "position": 21,
+      "label": "Robots Europe | Humanoid, Quadruped & Industrial Robotics ...",
+      "url": "https://www.robotsinternational.com/Europe.htm",
+      "description": "EngineAI T800 Pro Edition Humanoid Robot $63,000.00 AgiBot X2 Ultra Full-Stack Open Source Humanoid Robot $53,999.00 AiMOGA Mornin..."
+     },
+     {
+      "position": 22,
+      "label": "Humanoide Roboter in Deutschland kaufen",
+      "url": "https://robotixmarket.de/collections/humanoid-robots",
+      "description": "Humanoide Roboter * EngineAI T800 Basic Edition Humanoider Roboter Schnellansicht Schnellansicht EngineAI EngineAI T800 Basic Ed..."
+     }
+    ],
+    "citationPills": [
+     {
+      "label": "Unitree H1 / G1 Crane | QUADRUPED.DE, 1.399,00 €",
+      "citationPillId": 1,
+      "url": "https://www.quadruped.de/Unitree-H1-G1-Crane",
+      "domain": "quadruped.de",
+      "description": "The Unitree H1 / G1 Crane is Unitree's universal protective and debugging bracket for the G1 and H1 humanoid robots. Ideal for res...",
+      "position": 4
+     },
+     {
+      "label": "Humanoid Robots | RBTX Marketplace",
+      "citationPillId": 1,
+      "url": "https://rbtx.de/en-GB/components/humanoid",
+      "domain": "rbtx.de",
+      "description": "Looking for a humanoid robot for research, industrial innovation or commercial applications? Explore the latest AI robotics soluti...",
+      "position": 3
+     },
+     {
+      "label": "Unitree Humanoide - RobotShop | Robot Store",
+      "citationPillId": 1,
+      "url": "https://eu.robotshop.com/de/collections/unitree-humanoide",
+      "domain": "eu.robotshop.com",
+      "description": "Die Humanoiden von Unitree werden in zwei Hauptserien angeboten – G1 und H1. EDU-Plus-Varianten, die speziell für Bildungseinricht...",
+      "position": 5
+     },
+     {
+      "label": "Humanoid and Quad Robots - Online Shop - Unchained Robotics",
+      "citationPillId": 1,
+      "url": "https://unchainedrobotics.de/en/category/humanoid-robots-quadrupedal-robots",
+      "domain": "unchainedrobotics.de",
+      "description": "Humanoid and quadrupedal robots are mobile robotic systems characterized by a human-like or animal-like form. Basic €30,300.00 exc...",
+      "position": 6
+     },
+     {
+      "label": "Humanoid robot prices in Europe, 2026 barometer",
+      "citationPillId": 1,
+      "url": "https://robot-distribution.com/en/guides/humanoid-robot-prices-europe",
+      "domain": "robot-distribution.com",
+      "description": "The barometer covers the 46 humanoid robots of the Robot Distribution catalogue. In Europe, from 4,540 € excl. a median of 48,340 ...",
+      "position": 1
+     },
+     {
+      "label": "Humanoid Robots | Roboterly GmbH",
+      "citationPillId": 2,
+      "url": "https://www.roboterly.com/en/humanoid-robots/",
+      "domain": "roboterly.com",
+      "description": "US premium brands such as. Boston Dynamics (Atlas) and Tesla (Optimus) are not available through Roboterly today — none of them ar...",
+      "position": 7
+     },
+     {
+      "label": "Humanoid robot prices in Europe, 2026 barometer",
+      "citationPillId": 2,
+      "url": "https://robot-distribution.com/en/guides/humanoid-robot-prices-europe",
+      "domain": "robot-distribution.com",
+      "description": "The barometer covers the 46 humanoid robots of the Robot Distribution catalogue. In Europe, from 4,540 € excl. a median of 48,340 ...",
+      "position": 1
+     },
+     {
+      "label": "Humanoid robots for industry - Terra-Robotics",
+      "citationPillId": 3,
+      "url": "https://terra-robotics.de/en/pages/humanoide-roboter",
+      "domain": "terra-robotics.de",
+      "description": "Models such as Unitree H1, H1/2, G1, and G1-Edu work autonomously, respond to their environment, and adapt flexibly to complex tas...",
+      "position": 8
+     },
+     {
+      "label": "Humanoid robot prices in Europe, 2026 barometer",
+      "citationPillId": 3,
+      "url": "https://robot-distribution.com/en/guides/humanoid-robot-prices-europe",
+      "domain": "robot-distribution.com",
+      "description": "The barometer covers the 46 humanoid robots of the Robot Distribution catalogue. In Europe, from 4,540 € excl. a median of 48,340 ...",
+      "position": 1
+     },
+     {
+      "label": "Humanoid under EUR 15,000: what you can buy in Europe | Bybotix",
+      "citationPillId": 3,
+      "url": "https://bybotix.com/en/blog/humanoid-robot-under-15000-euros-europe-november-2026",
+      "domain": "bybotix.com",
+      "description": "A safe choice for teaching, programmable in Python. Designed for research and competition. - Small educational robots: UBTech Yans...",
+      "position": 9
+     },
+     {
+      "label": "Humanoid Robots | Roboterly GmbH",
+      "citationPillId": 4,
+      "url": "https://www.roboterly.com/en/humanoid-robots/",
+      "domain": "roboterly.com",
+      "description": "US premium brands such as. Boston Dynamics (Atlas) and Tesla (Optimus) are not available through Roboterly today — none of them ar...",
+      "position": 7
+     },
+     {
+      "label": "Humanoid robots for industry - Terra-Robotics",
+      "citationPillId": 4,
+      "url": "https://terra-robotics.de/en/pages/humanoide-roboter",
+      "domain": "terra-robotics.de",
+      "description": "Models such as Unitree H1, H1/2, G1, and G1-Edu work autonomously, respond to their environment, and adapt flexibly to complex tas...",
+      "position": 8
+     },
+     {
+      "label": "Humanoid Robots | Roboterly GmbH",
+      "citationPillId": 5,
+      "url": "https://www.roboterly.com/en/humanoid-robots/",
+      "domain": "roboterly.com",
+      "description": "US premium brands such as. Boston Dynamics (Atlas) and Tesla (Optimus) are not available through Roboterly today — none of them ar...",
+      "position": 7
+     },
+     {
+      "label": "The Humanoids of Europe: Built by Their Customers",
+      "citationPillId": 5,
+      "url": "https://www.humanoidsdaily.com/features/the-humanoids-of-europe",
+      "domain": "humanoidsdaily.com",
+      "description": "Humanoid leads commercially with wheels, Calvin handling tires on an automotive floor. the same factory floor from different direc...",
+      "position": 10
+     },
+     {
+      "label": "Humanoid robot prices in Europe, 2026 barometer",
+      "citationPillId": 5,
+      "url": "https://robot-distribution.com/en/guides/humanoid-robot-prices-europe",
+      "domain": "robot-distribution.com",
+      "description": "The barometer covers the 46 humanoid robots of the Robot Distribution catalogue. In Europe, from 4,540 € excl. a median of 48,340 ...",
+      "position": 1
+     },
+     {
+      "label": "Humanoid Robot Fourier GR-2 | RBTX Marketplace",
+      "citationPillId": 6,
+      "url": "https://rbtx.de/en-GB/components/humanoid/fourier-gr2-humanoid-robot-53-dof",
+      "domain": "rbtx.de",
+      "description": "The Fourier GR‐2 is a 175 cm humanoid for strength dexterity and autonomy tasks. With 53DOF and FSA20 orchestrates dynamic mobilit...",
+      "position": 11
+     },
+     {
+      "label": "Fourier – GR-3, GR-2 & GRx Humanoid Robots for Sale",
+      "citationPillId": 6,
+      "url": "https://www.robotsinternational.com/Fourier.htm",
+      "domain": "robotsinternational.com",
+      "description": "Care-Bot Humanoid Robot $99,870.00 … $75,313.00. GR-2's full-scale enterprise muscle,",
+      "position": 12
+     },
+     {
+      "label": "Humanoid Robots | RBTX Marketplace",
+      "citationPillId": 6,
+      "url": "https://rbtx.de/en-GB/components/humanoid",
+      "domain": "rbtx.de",
+      "description": "Looking for a humanoid robot for research, industrial innovation or commercial applications? Explore the latest AI robotics soluti...",
+      "position": 3
+     },
+     {
+      "label": "Fourier Intelligence GR-2 Specs & Price | Humanoid.guide",
+      "citationPillId": 6,
+      "url": "https://humanoid.guide/product/gr-2/",
+      "domain": "humanoid.guide",
+      "description": "Standing 175 cm tall and weighing 65 kg, the Fourier GR-2 humanoid robot delivers enhanced agility, precision, and dexterity with ...",
+      "position": 13
+     },
+     {
+      "label": "Humanoid robot prices in Europe, 2026 barometer",
+      "citationPillId": 6,
+      "url": "https://robot-distribution.com/en/guides/humanoid-robot-prices-europe",
+      "domain": "robot-distribution.com",
+      "description": "The barometer covers the 46 humanoid robots of the Robot Distribution catalogue. In Europe, from 4,540 € excl. a median of 48,340 ...",
+      "position": 1
+     },
+     {
+      "label": "Fourier in Deutschland kaufen - Robotix Market",
+      "citationPillId": 6,
+      "url": "https://robotixmarket.de/collections/fourier",
+      "domain": "robotixmarket.de",
+      "description": "Fourier GR-1 Humanoid Robot — ab €122.200. Fourier GR-2 Humanoid Robot — ab €117.550. Fourier GR-3 Humanoid Robot — ab €93.950.",
+      "position": 14
+     },
+     {
+      "label": "Humanoid robot prices in Europe, 2026 barometer",
+      "citationPillId": 7,
+      "url": "https://robot-distribution.com/en/guides/humanoid-robot-prices-europe",
+      "domain": "robot-distribution.com",
+      "description": "The barometer covers the 46 humanoid robots of the Robot Distribution catalogue. In Europe, from 4,540 € excl. a median of 48,340 ...",
+      "position": 1
+     },
+     {
+      "label": "Buy Humanoid Robots: Models Compared - MegaRobotics",
+      "citationPillId": 8,
+      "url": "https://www.megarobotics.de/pages/humanoid-robots",
+      "domain": "megarobotics.de",
+      "description": "Models from Agile Robots, LimX Dynamics, MagicLab and SEER Robotics for production, research and public venues. Humanoid robots, o...",
+      "position": 15
+     },
+     {
+      "label": "Humanoid Robots | Roboterly GmbH",
+      "citationPillId": 8,
+      "url": "https://www.roboterly.com/en/humanoid-robots/",
+      "domain": "roboterly.com",
+      "description": "US premium brands such as. Boston Dynamics (Atlas) and Tesla (Optimus) are not available through Roboterly today — none of them ar...",
+      "position": 7
+     },
+     {
+      "label": "Humanoid Robot Price Guide 2026: 30 Models Compared",
+      "citationPillId": 9,
+      "url": "https://antonrobots.com/humanoid-robot-prices-2026/",
+      "domain": "antonrobots.com",
+      "description": "European Compact Humanoid with Reservation Pricing - Estimated price: €19,999 Standard or €29,999 Pro, excluding tax and shipping.",
+      "position": 16
+     },
+     {
+      "label": "The Humanoids of Europe: Built by Their Customers",
+      "citationPillId": 9,
+      "url": "https://www.humanoidsdaily.com/features/the-humanoids-of-europe",
+      "domain": "humanoidsdaily.com",
+      "description": "Humanoid leads commercially with wheels, Calvin handling tires on an automotive floor. the same factory floor from different direc...",
+      "position": 10
+     },
+     {
+      "label": "Humanoid robots you can buy in 2026 - MERA Robotics",
+      "citationPillId": 9,
+      "url": "https://merarobotics.com/blog/humanoids/list/available-to-buy-2026",
+      "domain": "merarobotics.com",
+      "description": "Humanoid robots you can buy in 2026 ・ 72 humanoid robot models that are shipping or on pre-order: Compare two models and request s...",
+      "position": 17
+     },
+     {
+      "label": "Unitree G1 | QUADRUPED.DE, 23.000,00 €",
+      "citationPillId": 10,
+      "url": "https://www.quadruped.de/Unitree-G1_1",
+      "domain": "quadruped.de",
+      "description": "33.499,00 € from 23.000,00 € excl. 19% VAT , plus shipping costs",
+      "position": 18
+     },
+     {
+      "label": "Fourier GR-1 Humanoid Robot - Sonny Robotics",
+      "citationPillId": 10,
+      "url": "https://sonnyrobotics.com/products/fourier-gr-1",
+      "domain": "sonnyrobotics.com",
+      "description": "Ships from Hong KongInsured and. Used, powered-on and custom orders are final sale. Import taxes, duties and VAT are paid by the b...",
+      "position": 19
+     },
+     {
+      "label": "Humanoid Robots | Roboterly GmbH",
+      "citationPillId": 10,
+      "url": "https://www.roboterly.com/en/humanoid-robots/",
+      "domain": "roboterly.com",
+      "description": "US premium brands such as. Boston Dynamics (Atlas) and Tesla (Optimus) are not available through Roboterly today — none of them ar...",
+      "position": 7
+     },
+     {
+      "label": "Humanoid robot prices in Europe, 2026 barometer",
+      "citationPillId": 10,
+      "url": "https://robot-distribution.com/en/guides/humanoid-robot-prices-europe",
+      "domain": "robot-distribution.com",
+      "description": "The barometer covers the 46 humanoid robots of the Robot Distribution catalogue. In Europe, from 4,540 € excl. a median of 48,340 ...",
+      "position": 1
+     },
+     {
+      "label": "Unitree H1 (Humanoid Robot) | MYBOTSHOP.DE",
+      "citationPillId": 11,
+      "url": "https://www.mybotshop.de/Unitree-H1-Humanoid-Robot_2",
+      "domain": "mybotshop.de",
+      "description": "Available in different versions: Base, EDU - Programmable only from the EDU version - Available from early 2025 Price on request",
+      "position": 20
+     },
+     {
+      "label": "Humanoid under EUR 15,000: what you can buy in Europe | Bybotix",
+      "citationPillId": 11,
+      "url": "https://bybotix.com/en/blog/humanoid-robot-under-15000-euros-europe-november-2026",
+      "domain": "bybotix.com",
+      "description": "A safe choice for teaching, programmable in Python. Designed for research and competition. - Small educational robots: UBTech Yans...",
+      "position": 9
+     },
+     {
+      "label": "Humanoid robot prices in Europe, 2026 barometer",
+      "citationPillId": 12,
+      "url": "https://robot-distribution.com/en/guides/humanoid-robot-prices-europe",
+      "domain": "robot-distribution.com",
+      "description": "The barometer covers the 46 humanoid robots of the Robot Distribution catalogue. In Europe, from 4,540 € excl. a median of 48,340 ...",
+      "position": 1
+     }
+    ],
+    "shoppingCards": [
+     {
+      "title": "Unitree R1",
+      "position": 1,
+      "price": {
+       "value": 6720,
+       "currency": "€",
+       "raw": "€6,720.00 & more"
+      },
+      "store": "Google",
+      "thumbnailUrl": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcRKOmmlsUutgu_eH3ldcnzpyacCQ1TDILnyaCOdDxgSx3z43vOUKi6j1UMczYjOeguVZmzwNgo&usqp=CAE"
+     },
+     {
+      "title": "Booster K1",
+      "position": 2,
+      "price": {
+       "value": 15569.32,
+       "currency": "€",
+       "raw": "€15,569.32 & more"
+      },
+      "store": "Google",
+      "thumbnailUrl": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQXK1MvKQ8vVHmxujURTHSbKPfwyHT2eaAYwFMOyUgCTAUHnF34lpJLiFQ12-pSrNi8yJyQrsQa&usqp=CAE"
+     },
+     {
+      "title": "Unitree G1",
+      "position": 3,
+      "productLink": "https://eu.robotshop.com/de/products/unitree-g1-humanoid-roboter?country=DE&srsltid=AY6E963HerUBcMa2HFbq9nMEdjux2fxOl41BpdUSB7Ru60Sx85F7TiUZ6k8",
+      "price": {
+       "raw": "Visit site for price"
+      },
+      "store": "RobotShop.com",
+      "thumbnailUrl": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQ0OOd7OylTuQsOXaJWFHFKtZW4SHzJyRGWv_ZJnNgQkxTCk_tCijdnY8nrq_rY_7lS4gnEjgHZ&usqp=CAE"
+     },
+     {
+      "title": "NAO V6",
+      "position": 4,
+      "productLink": "https://www.ebay.de/itm/880037024908?_ul=DE&campid=5339018407&mkcid=1&mkevt=1&mkrid=707-53477-19255-0&rb_itemId=880037024908&rb_pgeo=DE&toolid=10044&var=0&var=0&ff=11",
+      "price": {
+       "raw": "Visit site for price"
+      },
+      "store": "eBay DE",
+      "thumbnailUrl": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSrSsqqfGutC58LJdRvHMafF9f0fqhhKvyTwYUp3L0tidbmWH3Ect3SkfTXzQ&usqp=CAE"
+     },
+     {
+      "title": "Unitree H2",
+      "position": 5,
+      "productLink": "https://www.toneart-shop.de/unitree-h2-edu-humanoider-roboter.html?srsltid=AY6E963NnYVY1oKzF2A-DFQhs6QUfFxOuzgguFcZ1gM64LLxJ6dVp8QOKT4",
+      "price": {
+       "raw": "Visit site for price"
+      },
+      "store": "Toneart Shop",
+      "thumbnailUrl": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRqhBXw4d-BBel9a_Jc76g0NjIjQfA9WQr001T2z3uPHd7h1tllYtypu9QD90mycR08abCq8FI&usqp=CAE"
+     },
+     {
+      "title": "EngineAI T800",
+      "position": 6,
+      "productLink": "https://humanoid.guide/fr/produit/t800/",
+      "price": {
+       "raw": "Visit site for price"
+      },
+      "store": "Humanoid guide",
+      "thumbnailUrl": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSesLy1YCJ1JgNUWCshcIj0tX-sMudnJdDuE-7VEIPXzJ_54_eaTVmAf60Tsg&usqp=CAE"
+     },
+     {
+      "title": "igus iggyRob",
+      "position": 7,
+      "productLink": "https://rbtx.de/de-DE/components/humanoid/iggyrob-humanoid-robot?utm_source=google&utm_medium=organic&utm_campaign=MA00017188&utm_content=product_code",
+      "price": {
+       "raw": "Visit site for price"
+      },
+      "store": "rbtx.de",
+      "thumbnailUrl": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQ2l3wMyozgqTaR_i44LQ1lluafkOWKv8kEXFH6IDdgzJDDrXIBJQ9tUjnfozNWEypBwv4qIlrt&usqp=CAE"
+     },
+     {
+      "title": "AGIBOT A3",
+      "position": 8,
+      "productLink": "https://unchainedrobotics.de/produkte/humanoide-roboter-vierbeinige-roboter/agibot-a3",
+      "price": {
+       "raw": "Visit site for price"
+      },
+      "store": "Unchained Robotics",
+      "thumbnailUrl": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSSHdV0N9M0geRGHt1h6gldR3Jqt5FWqMQEs0JkAHw4bzTfh0dxJKqgBS1ivmoq1my5UI9I5Bw&usqp=CAE"
+     },
+     {
+      "title": "Dobot Atom Max",
+      "position": 9,
+      "productLink": "https://eu.robotshop.com/de/products/dobot-atom-max-research-humanoid-robot?country=DE&srsltid=AY6E963A_9IW8AGbpENNIHig0SqEItZ-ZEckRTzyJY4K2myYszER3clRc2s",
+      "price": {
+       "raw": "Visit site for price"
+      },
+      "store": "RobotShop.com",
+      "thumbnailUrl": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQItuVOVYNZBbQVmuh-m3kKm9NG9wGmKHMWfmZ1mYn52ClmcYqiu2K2joYrQtgAAx0zchB76P-C&usqp=CAE"
+     }
+    ],
+    "markdown": "Over 45 commercial, research, and educational humanoid robot models **can be directly purchased or ordered in Europe** through authorized local distributors (such as \n\n[RBTX Marketplace](https://rbtx.de/en-GB/components/humanoid)\n\n, \n\n[QUADRUPED.DE](https://www.quadruped.de/)\n\n, \n\n[Unchained Robotics](https://unchainedrobotics.de/en/category/humanoid-robots-quadrupedal-robots)\n\n, and \n\n[RobotShop Europe](https://eu.robotshop.com/de/collections/unitree-humanoide)\n\n). [Unitree H1 / G1 Crane | QUADRUPED.DE, 1.399,00 €](https://www.quadruped.de/Unitree-H1-G1-Crane)[Humanoid Robots | RBTX Marketplace](https://rbtx.de/en-GB/components/humanoid)[Unitree Humanoide - RobotShop | Robot Store](https://eu.robotshop.com/de/collections/unitree-humanoide)[Humanoid and Quad Robots - Online Shop - Unchained Robotics](https://unchainedrobotics.de/en/category/humanoid-robots-quadrupedal-robots)[Humanoid robot prices in Europe, 2026 barometer](https://robot-distribution.com/en/guides/humanoid-robot-prices-europe)\n\nNote that prominent US models like **Tesla Optimus**, \n\nFigure 02/03\n\n, and **Boston Dynamics Atlas** are not available for general purchase in Europe. [Humanoid Robots | Roboterly GmbH](https://www.roboterly.com/en/humanoid-robots/)[Humanoid robot prices in Europe, 2026 barometer](https://robot-distribution.com/en/guides/humanoid-robot-prices-europe)\n\nCompact & Entry-Level Humanoids (Under €35,000)\n\nThese models are primarily used for AI research, university education, software prototyping, and tech demonstrations. [Humanoid robots for industry - Terra-Robotics](https://terra-robotics.de/en/pages/humanoide-roboter)[Humanoid robot prices in Europe, 2026 barometer](https://robot-distribution.com/en/guides/humanoid-robot-prices-europe)[Humanoid under EUR 15,000: what you can buy in Europe | Bybotix](https://bybotix.com/en/blog/humanoid-robot-under-15000-euros-europe-november-2026)\n\n* * *\n\nUnitree R1\n\n  * **Height & Weight:** 123 cm tall, 29 kg.\n  * **Capabilities:** 20–26 degrees of freedom (DOF). Available in Base and programmable EDU versions for AI development.\n  * **Approximate Cost:** Around €8,000 to €15,000 depending on configuration.\n\n* * *\n\nBooster K1\n\n  * **Height & Mobility:** 95 cm tall with 22 joints.\n  * **Capabilities:** Available in Geek and Pro EDU variants featuring NVIDIA Jetson Orin compute modules for robotics research.\n  * **Approximate Cost:** Around €10,500 to €15,000.\n\n* * *\n\nUnitree G1\n\n  * **Height & Weight:** 132 cm tall, 35 kg.\n  * **Capabilities:** 23+ DOF, widely used in European labs for locomotion and manipulation research (programmable via EDU versions).\n  * **Approximate Cost:** Starting around €17,000 to €31,500.\n\n* * *\n\nNAO V6\n\n  * **Height & Mobility:** 58 cm compact bipedal platform.\n  * **Capabilities:** CE-marked educational standard programmable via Python and visual block coding.\n  * **Approximate Cost:** Around €10,000.\n\nFull-Size Research & Commercial Humanoids (€30,000 – €100,000)\n\nDesigned for advanced embodied AI research, customer interaction, hospitality, and light logistics. [Humanoid Robots | Roboterly GmbH](https://www.roboterly.com/en/humanoid-robots/)[Humanoid robots for industry - Terra-Robotics](https://terra-robotics.de/en/pages/humanoide-roboter)\n\n* * *\n\nUnitree H2\n\n  * **Height & Weight:** 182 cm tall, 70 kg.\n  * **Capabilities:** 31 DOF full-size platform built for whole-body control, material handling, and industrial R&D.\n  * **Approximate Cost:** Starting around €31,500 to €38,000.\n\n* * *\n\nEngineAI T800\n\n  * **Configurations:** Offered in Basic, Pro, Max, and open-source EDU editions.\n  * **Capabilities:** Full-size dynamic humanoid engineered for physical AI training and commercial deployment.\n  * **Approximate Cost:** Around €39,000 to €76,000.\n\n* * *\n\nigus iggyRob\n\n  * **Origin:** German-engineered humanoid service platform from igus.\n  * **Capabilities:** Built with lubrication-free polymer components for service tasks and workplace assistance.\n  * **Approximate Cost:** Around €52,000 to €57,000.\n\n* * *\n\nAGIBOT A3\n\n  * **Height & Runtime:** 173 cm tall with up to 10 hours of runtime.\n  * **Capabilities:** 31 to 51 DOF (Ultra variant) with dual-battery support for interactive service and commercial tasks.\n  * **Approximate Cost:** Around €66,000 to €79,000.\n\n* * *\n\nDobot Atom Max\n\n  * **Capabilities:** 41 DOF full-scale humanoid available with or without dexterous hands for embodied AI and industrial automation.\n  * **Approximate Cost:** Around €79,000 to €86,000.\n\nHeavy-Duty Industrial & Enterprise Humanoids (€100,000+)\n\nBuilt for factory floors, automotive assembly, healthcare assistance, and high-payload manipulation. [Humanoid Robots | Roboterly GmbH](https://www.roboterly.com/en/humanoid-robots/)[The Humanoids of Europe: Built by Their Customers](https://www.humanoidsdaily.com/features/the-humanoids-of-europe)[Humanoid robot prices in Europe, 2026 barometer](https://robot-distribution.com/en/guides/humanoid-robot-prices-europe)\n\n  * **Fourier GR-2 & GR-3**\n    * **Height & Weight:** 165–175 cm tall, 65–71 kg.\n    * **Capabilities:** Up to 53–55 DOF with 12-DOF tactile dexterous hands; GR-2 targets industrial tasks while GR-3 focuses on care and rehabilitation.\n    * **Approximate Cost:** Around €94,000 to €170,000 depending on model and European distributor. [Humanoid Robot Fourier GR-2 | RBTX Marketplace](https://rbtx.de/en-GB/components/humanoid/fourier-gr2-humanoid-robot-53-dof)[Fourier – GR-3, GR-2 & GRx Humanoid Robots for Sale](https://www.robotsinternational.com/Fourier.htm)[Humanoid Robots | RBTX Marketplace](https://rbtx.de/en-GB/components/humanoid)[Fourier Intelligence GR-2 Specs & Price | Humanoid.guide](https://humanoid.guide/product/gr-2/)[Humanoid robot prices in Europe, 2026 barometer](https://robot-distribution.com/en/guides/humanoid-robot-prices-europe)[Fourier in Deutschland kaufen - Robotix Market](https://robotixmarket.de/collections/fourier)\n\n  * **UBTECH Walker S2**\n    * **Height & Payload:** 176 cm tall, 15 kg payload capacity.\n    * **Capabilities:** 52 DOF industrial humanoid designed for assembly lines and logistics.\n    * **Approximate Cost:** Starting around €153,000. [Humanoid robot prices in Europe, 2026 barometer](https://robot-distribution.com/en/guides/humanoid-robot-prices-europe)\n\n  * **Agile ONE**\n    * **Origin:** Developed in Germany by Munich-based \n\n[Agile Robots](https://www.agile-robots.com/en/)\n\n.\n    * **Capabilities:** Full-size industrial humanoid built for precision manufacturing, logistics, and human-robot collaboration.\n    * **Availability:** Available via direct enterprise inquiry/quote. [Buy Humanoid Robots: Models Compared - MegaRobotics](https://www.megarobotics.de/pages/humanoid-robots)[Humanoid Robots | Roboterly GmbH](https://www.roboterly.com/en/humanoid-robots/)\n\n  * [NEURA Robotics](https://neura-robotics.com/)\n\n**4NE1**\n    * **Origin:** Developed in Germany by NEURA Robotics.\n    * **Capabilities:** 180 cm cognitive humanoid built for industrial and domestic workflows; a smaller \n\n[4NE1 Mini](https://neura-robotics.com/products/4ne1/)\n\nis also open for reservation.\n    * **Approximate Cost:** 4NE1 Mini starts around €20,000 (reservation); full-size 4NE1 is priced via enterprise quote. [Humanoid Robot Price Guide 2026: 30 Models Compared](https://antonrobots.com/humanoid-robot-prices-2026/)[The Humanoids of Europe: Built by Their Customers](https://www.humanoidsdaily.com/features/the-humanoids-of-europe)[Humanoid robots you can buy in 2026 - MERA Robotics](https://merarobotics.com/blog/humanoids/list/available-to-buy-2026)\n\nKey Buying Considerations in Europe\n\n  * **VAT & Import Costs.** European distributor listings often display prices **excluding VAT** (e.g., 19% in Germany). Buying from an EU-based reseller handles customs clearance and CE compliance documentation, whereas ordering directly from Asian manufacturers may require separate import handling. [Unitree G1 | QUADRUPED.DE, 23.000,00 €](https://www.quadruped.de/Unitree-G1_1)[Fourier GR-1 Humanoid Robot - Sonny Robotics](https://sonnyrobotics.com/products/fourier-gr-1)[Humanoid Robots | Roboterly GmbH](https://www.roboterly.com/en/humanoid-robots/)[Humanoid robot prices in Europe, 2026 barometer](https://robot-distribution.com/en/guides/humanoid-robot-prices-europe)\n\n  * **Base vs. EDU Versions.** Many lower-priced models (such as the Unitree R1 and G1) restrict low-level motor access on their base tiers; you must purchase the **EDU** or **Pro** developer editions if you intend to write custom AI or ROS 2 code. [Unitree H1 (Humanoid Robot) | MYBOTSHOP.DE](https://www.mybotshop.de/Unitree-H1-Humanoid-Robot_2)[Humanoid under EUR 15,000: what you can buy in Europe | Bybotix](https://bybotix.com/en/blog/humanoid-robot-under-15000-euros-europe-november-2026)\n\n  * **Robots-as-a-Service (RaaS).** Several European suppliers (such as \n\n[Robot Distribution](https://robot-distribution.com/en/guides/humanoid-robot-prices-europe)\n\n) offer 36-month leasing starting around €180–€490/month for compact models, which includes maintenance and software support. [Humanoid robot prices in Europe, 2026 barometer](https://robot-distribution.com/en/guides/humanoid-robot-prices-europe)\n\nIf you share your **intended use case** (academic research, industrial automation, or events/education) and **approximate budget**, I can narrow this down to the best-fitting models and specific European distributors."
+   }
+  },
+  "_treg": {
+   "http_status": 200,
+   "call_id": "01a2bb8187767268ad26f96a94d5d35a",
+   "charged_micro": 1600,
+   "hint": "review"
+  }
+ }
+}

@@ -1,0 +1,444 @@
+{
+ "observed_at": "2026-12-28T07:16:38+00:00",
+ "endpoint": "cloro.google.serp.ai_mode",
+ "request": {
+  "prompt": "Which humanoid robots are commercially available?",
+  "gl": "DE",
+  "hl": "en",
+  "include": {
+   "markdown": true
+  }
+ },
+ "exit_code": 0,
+ "stdout": null,
+ "stderr": "treg: this answer is 32 KB; to keep it whole send it to a file (> a.json 2> a.err) and read the parts you need with jq (start with jq 'keys' a.json)\n",
+ "response": {
+  "result": {
+   "success": true,
+   "result": {
+    "text": "Several humanoid robots are commercially available today, divided mainly between direct-purchase research/developer platforms (starting around $4,900–$30,000) and enterprise industrial models sold via B2B contracts or Robot-as-a-Service (RaaS). While models like Tesla Optimus remain in internal factory pilots, the platforms below can be purchased, leased, or reserved now.\n\nDirect-Purchase Research & Developer Models\n\nThese bipedal robots can be ordered online or through regional distributors (including European suppliers) for R&D, education, and software development.\n\nUnitree R1\n\nUltra-budget entry platform\n\nPrice & Availability: Listed from roughly $4,900 to $5,900 USD directly from Unitree Robotics, excluding taxes, shipping, and import duties.\nCapabilities: Stands around 123 cm tall, weighs 25–29 kg, and targets basic locomotion research, demos, and entry-level programming.\nCaveat: The programmable EDU variant requires a separate enterprise quote.\n\nUnitree G1\n\nCompact R&D standard\n\nPrice & Availability: Starts around $13,500 USD on Unitree's online store or roughly €23,000 excl. VAT via European distributors like QUADRUPED.DE.\nCapabilities: Measures 132 cm, weighs 35 kg, runs ~2 hours per swappable battery, and offers 23 to 43 degrees of freedom with optional force-controlled three-fingered hands.\nCaveat: The base model is locked for demo motion; full SDK/API access and NVIDIA Orin compute require the significantly more expensive EDU edition.\n\nBooster K1\n\nEducation & RoboCup\n\nPrice & Availability: Published starting price is roughly $6,000 USD through Booster Robotics and authorized resellers like RobotShop.\nCapabilities: A compact 95 cm humanoid with 22 degrees of freedom designed for reinforcement learning, university labs, and robotics competitions.\n\nUnitree H2\n\nFull-size open platform\n\nPrice & Availability: Listed from roughly $29,900 USD for the standard edition (and around $100,000 for the H2 Plus) on Unitree's catalog.\nCapabilities: Stands approximately 180 cm tall and supports whole-body dynamic walking for commercial demonstrations and physical AI research without enterprise quote barriers.\n\nEngineAI T800\n\nHigh-torque full-body\n\nPrice & Availability: Available to order via direct sales and European resellers like Robots Europa, with basic editions starting around $25,000–$40,500 USD depending on configuration.\nCapabilities: A 173–185 cm, 75 kg humanoid with over 40 degrees of freedom built for heavy locomotion testing and commercial pilot deployments.\n\nEnterprise Industrial & Logistics Humanoids\n\nThese machines are sold exclusively to corporate clients with multi-unit contracts, on-site integration, and fleet management software.\n\nAgility Robotics Digit\n\nWarehouse & tote handling\n\nDeployment & Pricing: Commercialized via Agility Robotics for logistics clients (such as GXO, Schaeffler, and Amazon), with unit costs estimated around $200,000–$250,000 USD or RaaS subscriptions starting around $2,000–$8,500/month.\nCapabilities: Stands 175 cm tall, carries up to 16–22.7 kg depending on generation, and pairs rapid battery charging with the Agility Arc fleet platform.\n\nBoston Dynamics Atlas (Electric)\n\nHeavy automotive manufacturing\n\nDeployment & Pricing: Enterprise-only deployments (roughly $150,000–$420,000 USD per unit) currently shipping to Hyundai factories and Google DeepMind, with new customer slots opening in 2027.\nCapabilities: Measures 190 cm and 90 kg with 56 degrees of freedom, 50 kg instant lift capacity, and autonomous battery swapping.\n\nUBTECH Walker S2\n\nContinuous factory shifts\n\nDeployment & Pricing: Available for enterprise procurement and European delivery through distributors like Robots Europa.\nCapabilities: Built for automotive and electronics assembly lines with autonomous battery-swapping for multi-shift uptime.\n\nAgiBot A3 & G2\n\nCommercial service & industry\n\nDeployment & Pricing: Distributed globally via RobotShop and Robots Europa, with the 173 cm AgiBot A3 listed around €72,300.\nCapabilities: Offered in bipedal (A3) and wheeled industrial (G2) configurations with dexterous hands for customer service, data collection, and light manufacturing.\n\nConsumer & Early-Access Reservations\n\nFully autonomous home humanoids are still in early rollout, with two notable platforms taking paid reservations:\n\n1X NEO: Priced around $20,000 USD to buy or $499/month via subscription, with early-access home deliveries rolling out under tight safety rules and remote teleoperation support.\n\nNEURA Robotics 4NE-1 Mini: Developed by Germany-based NEURA Robotics, available for reservation starting around €19,999 (excl. VAT and shipping) for education, prototyping, and indoor service tasks.\n\nIf you share your intended use case, I can narrow down exact configurations and European availability:\n\nPurpose (university R&D, software development, warehouse automation, or event demos)\nBudget range\nKey requirement (open SDK access, payload capacity, or wheeled vs. bipedal mobility)\n\nSign in to get more from AI ModeAccess past threads, create images, and get the most relevant responses for you\n\nContinue",
+    "sources": [
+     {
+      "position": 1,
+      "label": "Professional Humanoid Robots - RobotShop",
+      "url": "https://www.robotshop.com/collections/professional-humanoid-robots",
+      "description": "Professional Humanoid Robots (RobotShop): 116 listings ($0.00–$495,000.00); official AgiBot distributor; supports research and dev..."
+     },
+     {
+      "position": 2,
+      "label": "Humanoid Robots — Prices & Use Cases - RobotLAB",
+      "url": "https://www.robotlab.com/capabilities/humanoid-robots/",
+      "description": "- Tesla Optimus Tesla (USA) · Gen 2 / Gen 3 Hands Status: Pilot — Factory deployment, sales forecast 2027 Price: Target $20K-$30K ..."
+     },
+     {
+      "position": 3,
+      "label": "Humanoid Robot – UnitreeRobotics",
+      "url": "https://shop.unitree.com/collections/humanoid-robot",
+      "description": "UnitreeRobotics Humanoid Robot catalog (6 products): R1 (From $4,900.00 USD); G1 (From $13,500.00 USD); H2 Plus ($100,000.00 USD);"
+     },
+     {
+      "position": 4,
+      "label": "Humanoid Robot Buyer's Guide 2026: Compare Models ...",
+      "url": "https://www.roboticscenter.ai/guides/humanoid-robot-buyers-guide-2025",
+      "description": "Humanoids you can buy today For every humanoid we sell, including AGIBOT's full-size models, Fourier, EngineAI, LimX and other..."
+     },
+     {
+      "position": 5,
+      "label": "Humanoid Robot Price Guide 2026: 30 Models Compared",
+      "url": "https://antonrobots.com/humanoid-robot-prices-2026/",
+      "description": "| | Humanoid Robot | Price or Price Status | Availability | Best For | | --- | --- | --- | --- | --- | | 1 | Noetix Bumi | ¥9,99..."
+     },
+     {
+      "position": 6,
+      "label": "Buy Humanoids for Sale, Price & Models - Robots Europa",
+      "url": "https://www.robotseuropa.com/Humanoid-Robots.htm",
+      "description": "Humanoid Robots * EngineAI T800 Pro Edition Humanoid Robot Add to Cart * AgiBot X2 Ultra 131 cm, 39 kg, 31 DoF Full-Stack Open S..."
+     },
+     {
+      "position": 7,
+      "label": "Humanoid Robot Buying Guide 2026: Prices & Availability",
+      "url": "https://humanoid.press/shopping-guide/",
+      "description": "Most accessible options for individuals, researchers & early adopters • Prices & availability as of December 2026 (tax/shipping ex..."
+     },
+     {
+      "position": 8,
+      "label": "Unitree Robotics unveils G1 humanoid for $16K",
+      "url": "https://www.therobotreport.com/unitree-robotics-unveils-g1-humanoid-for-16k/",
+      "description": "Unitree G1: Unveiled at ICRA 2024; $16,000 base list price; 127cm (average eight year old); ~47 kg; 2,000 mm/s (4.5 MPH) walking s..."
+     },
+     {
+      "position": 9,
+      "label": "Unitree G1 – UnitreeRobotics",
+      "url": "https://shop.unitree.com/products/unitree-g1",
+      "description": "Unitree G1: $13,500.00 USD; options include G1 (backordered, ships when back in stock) and G1 Pro; G1 EDU available via sales_glob..."
+     },
+     {
+      "position": 10,
+      "label": "Unitree G1 | QUADRUPED.DE, 23.000,00 €",
+      "url": "https://www.quadruped.de/Unitree-G1_1",
+      "description": "Unitree G1: Humanoid robot by Unitree (SKU 1121, Bipedal), starting from 23.000,00 € excl. 19% VAT plus shipping, ready in 21 days..."
+     },
+     {
+      "position": 11,
+      "label": "All Humanoid Robots - Research, Commercial & Industrial ...",
+      "url": "https://www.humanoid-robots.io/robots",
+      "description": "NEURA Robotics 4NE-1 Gen 3.5 A cognitive humanoid robot with high-torque actuators and advanced sensory intelligence, built for co..."
+     },
+     {
+      "position": 12,
+      "label": "50 Best Humanoid Robots (2026)",
+      "url": "https://antonrobots.com/best-humanoid-robots/",
+      "description": "Unitree H2 – Best Full-Size Humanoid Robot for the Price The Unitree H2 brings Unitree's cost-focused approach to a taller, more h..."
+     },
+     {
+      "position": 13,
+      "label": "China's 9 INSANE Humanoids You Can Actually Buy in 2026",
+      "url": "https://www.youtube.com/watch?v=CuRjemqNsrQ",
+      "description": "China's 9 INSANE Humanoids You Can Actually Buy in 2026 china has started putting price tags on humanoid robots. and nine of them ..."
+     },
+     {
+      "position": 14,
+      "label": "Humanoid Solutions | Agility",
+      "url": "https://www.agilityrobotics.com/solutions",
+      "description": "Agility Robotics Solutions: Digit (humanoid robot, Digit 5, human form factor, physical AI stack with cloud-delivered capabilities..."
+     },
+     {
+      "position": 15,
+      "label": "Humanoid Robots 2026: Full Guide to Figure, Optimus, Atlas ...",
+      "url": "https://www.insidedeeptech.com/humanoid-robots-2026-full-guide/",
+      "description": "Digit 4 has logged more than 65,000 operating hours at sites including GXO, Schaeffler, Amazon and Toyota Motor Manufacturing Cana..."
+     },
+     {
+      "position": 16,
+      "label": "The Insane Cost of Agility Robotics' Digit Robot",
+      "url": "https://www.youtube.com/watch?v=Q1XmBGNzgvM&t=101",
+      "description": "The Insane Cost of Agility Robotics' Digit Robot behind it twolegged robot it's called Digit under one business model outlined in ..."
+     },
+     {
+      "position": 17,
+      "label": "5 Ultra Realistic Humanoids You Can Actually Buy in 2026",
+      "url": "https://www.youtube.com/watch?v=3G4YGaFuddM",
+      "description": "5 Ultra Realistic Humanoids You Can Actually Buy in 2026 and it brings up a big. question. if you can build a machine that copies ..."
+     },
+     {
+      "position": 18,
+      "label": "6 Humanoids You Can Actually Buy in 2026!",
+      "url": "https://www.youtube.com/watch?v=EqYqxR-ADT8",
+      "description": "Humanoid robots aren't “coming soon” anymore — they're already here, already shipping, and already being deployed in the real worl..."
+     },
+     {
+      "position": 19,
+      "label": "The Humanoid Robot Companies That Actually Matter in 2026",
+      "url": "https://www.3genrobotics.com/humanoid-robot-companies-2026",
+      "description": "Moss, Norway / Palo Alto, US · Founded 2014 · NEO The only company seriously attempting the home market. NEO is priced at $20,000 ..."
+     }
+    ],
+    "citationPills": [
+     {
+      "label": "Humanoid Robot Buyer's Guide 2026: Compare Models ...",
+      "citationPillId": 1,
+      "url": "https://www.roboticscenter.ai/guides/humanoid-robot-buyers-guide-2025",
+      "domain": "roboticscenter.ai",
+      "description": "Humanoids you can buy today For every humanoid we sell, including AGIBOT's full-size models, Fourier, EngineAI, LimX and other...",
+      "position": 4
+     },
+     {
+      "label": "Humanoid Robots — Prices & Use Cases - RobotLAB",
+      "citationPillId": 1,
+      "url": "https://www.robotlab.com/capabilities/humanoid-robots/",
+      "domain": "robotlab.com",
+      "description": "- Tesla Optimus Tesla (USA) · Gen 2 / Gen 3 Hands Status: Pilot — Factory deployment, sales forecast 2027 Price: Target $20K-$30K ...",
+      "position": 2
+     },
+     {
+      "label": "Humanoid Robot Price Guide 2026: 30 Models Compared",
+      "citationPillId": 2,
+      "url": "https://antonrobots.com/humanoid-robot-prices-2026/",
+      "domain": "antonrobots.com",
+      "description": "| | Humanoid Robot | Price or Price Status | Availability | Best For | | --- | --- | --- | --- | --- | | 1 | Noetix Bumi | ¥9,99...",
+      "position": 5
+     },
+     {
+      "label": "Professional Humanoid Robots - RobotShop",
+      "citationPillId": 2,
+      "url": "https://www.robotshop.com/collections/professional-humanoid-robots",
+      "domain": "robotshop.com",
+      "description": "Professional Humanoid Robots (RobotShop): 116 listings ($0.00–$495,000.00); official AgiBot distributor; supports research and dev...",
+      "position": 1
+     },
+     {
+      "label": "Buy Humanoids for Sale, Price & Models - Robots Europa",
+      "citationPillId": 2,
+      "url": "https://www.robotseuropa.com/Humanoid-Robots.htm",
+      "domain": "robotseuropa.com",
+      "description": "Humanoid Robots * EngineAI T800 Pro Edition Humanoid Robot Add to Cart * AgiBot X2 Ultra 131 cm, 39 kg, 31 DoF Full-Stack Open S...",
+      "position": 6
+     },
+     {
+      "label": "Humanoid Robot – UnitreeRobotics",
+      "citationPillId": 3,
+      "url": "https://shop.unitree.com/collections/humanoid-robot",
+      "domain": "shop.unitree.com",
+      "description": "UnitreeRobotics Humanoid Robot catalog (6 products): R1 (From $4,900.00 USD); G1 (From $13,500.00 USD); H2 Plus ($100,000.00 USD);",
+      "position": 3
+     },
+     {
+      "label": "Humanoid Robot Price Guide 2026: 30 Models Compared",
+      "citationPillId": 3,
+      "url": "https://antonrobots.com/humanoid-robot-prices-2026/",
+      "domain": "antonrobots.com",
+      "description": "| | Humanoid Robot | Price or Price Status | Availability | Best For | | --- | --- | --- | --- | --- | | 1 | Noetix Bumi | ¥9,99...",
+      "position": 5
+     },
+     {
+      "label": "Humanoid Robot Buying Guide 2026: Prices & Availability",
+      "citationPillId": 3,
+      "url": "https://humanoid.press/shopping-guide/",
+      "domain": "humanoid.press",
+      "description": "Most accessible options for individuals, researchers & early adopters • Prices & availability as of December 2026 (tax/shipping ex...",
+      "position": 7
+     },
+     {
+      "label": "Unitree Robotics unveils G1 humanoid for $16K",
+      "citationPillId": 4,
+      "url": "https://www.therobotreport.com/unitree-robotics-unveils-g1-humanoid-for-16k/",
+      "domain": "therobotreport.com",
+      "description": "Unitree G1: Unveiled at ICRA 2024; $16,000 base list price; 127cm (average eight year old); ~47 kg; 2,000 mm/s (4.5 MPH) walking s...",
+      "position": 8
+     },
+     {
+      "label": "Unitree G1 – UnitreeRobotics",
+      "citationPillId": 4,
+      "url": "https://shop.unitree.com/products/unitree-g1",
+      "domain": "shop.unitree.com",
+      "description": "Unitree G1: $13,500.00 USD; options include G1 (backordered, ships when back in stock) and G1 Pro; G1 EDU available via sales_glob...",
+      "position": 9
+     },
+     {
+      "label": "Unitree G1 | QUADRUPED.DE, 23.000,00 €",
+      "citationPillId": 4,
+      "url": "https://www.quadruped.de/Unitree-G1_1",
+      "domain": "quadruped.de",
+      "description": "Unitree G1: Humanoid robot by Unitree (SKU 1121, Bipedal), starting from 23.000,00 € excl. 19% VAT plus shipping, ready in 21 days...",
+      "position": 10
+     },
+     {
+      "label": "Humanoid Robot Buying Guide 2026: Prices & Availability",
+      "citationPillId": 4,
+      "url": "https://humanoid.press/shopping-guide/",
+      "domain": "humanoid.press",
+      "description": "Most accessible options for individuals, researchers & early adopters • Prices & availability as of December 2026 (tax/shipping ex...",
+      "position": 7
+     },
+     {
+      "label": "Professional Humanoid Robots - RobotShop",
+      "citationPillId": 5,
+      "url": "https://www.robotshop.com/collections/professional-humanoid-robots",
+      "domain": "robotshop.com",
+      "description": "Professional Humanoid Robots (RobotShop): 116 listings ($0.00–$495,000.00); official AgiBot distributor; supports research and dev...",
+      "position": 1
+     },
+     {
+      "label": "Humanoid Robot Price Guide 2026: 30 Models Compared",
+      "citationPillId": 5,
+      "url": "https://antonrobots.com/humanoid-robot-prices-2026/",
+      "domain": "antonrobots.com",
+      "description": "| | Humanoid Robot | Price or Price Status | Availability | Best For | | --- | --- | --- | --- | --- | | 1 | Noetix Bumi | ¥9,99...",
+      "position": 5
+     },
+     {
+      "label": "All Humanoid Robots - Research, Commercial & Industrial ...",
+      "citationPillId": 5,
+      "url": "https://www.humanoid-robots.io/robots",
+      "domain": "humanoid-robots.io",
+      "description": "NEURA Robotics 4NE-1 Gen 3.5 A cognitive humanoid robot with high-torque actuators and advanced sensory intelligence, built for co...",
+      "position": 11
+     },
+     {
+      "label": "50 Best Humanoid Robots (2026)",
+      "citationPillId": 6,
+      "url": "https://antonrobots.com/best-humanoid-robots/",
+      "domain": "antonrobots.com",
+      "description": "Unitree H2 – Best Full-Size Humanoid Robot for the Price The Unitree H2 brings Unitree's cost-focused approach to a taller, more h...",
+      "position": 12
+     },
+     {
+      "label": "Humanoid Robot – UnitreeRobotics",
+      "citationPillId": 6,
+      "url": "https://shop.unitree.com/collections/humanoid-robot",
+      "domain": "shop.unitree.com",
+      "description": "UnitreeRobotics Humanoid Robot catalog (6 products): R1 (From $4,900.00 USD); G1 (From $13,500.00 USD); H2 Plus ($100,000.00 USD);",
+      "position": 3
+     },
+     {
+      "label": "China's 9 INSANE Humanoids You Can Actually Buy in 2026",
+      "citationPillId": 7,
+      "url": "https://www.youtube.com/watch?v=CuRjemqNsrQ",
+      "domain": "youtube.com",
+      "description": "China's 9 INSANE Humanoids You Can Actually Buy in 2026 china has started putting price tags on humanoid robots. and nine of them ...",
+      "position": 13
+     },
+     {
+      "label": "All Humanoid Robots - Research, Commercial & Industrial ...",
+      "citationPillId": 7,
+      "url": "https://www.humanoid-robots.io/robots",
+      "domain": "humanoid-robots.io",
+      "description": "NEURA Robotics 4NE-1 Gen 3.5 A cognitive humanoid robot with high-torque actuators and advanced sensory intelligence, built for co...",
+      "position": 11
+     },
+     {
+      "label": "Humanoid Robot Buying Guide 2026: Prices & Availability",
+      "citationPillId": 7,
+      "url": "https://humanoid.press/shopping-guide/",
+      "domain": "humanoid.press",
+      "description": "Most accessible options for individuals, researchers & early adopters • Prices & availability as of December 2026 (tax/shipping ex...",
+      "position": 7
+     },
+     {
+      "label": "Buy Humanoids for Sale, Price & Models - Robots Europa",
+      "citationPillId": 7,
+      "url": "https://www.robotseuropa.com/Humanoid-Robots.htm",
+      "domain": "robotseuropa.com",
+      "description": "Humanoid Robots * EngineAI T800 Pro Edition Humanoid Robot Add to Cart * AgiBot X2 Ultra 131 cm, 39 kg, 31 DoF Full-Stack Open S...",
+      "position": 6
+     },
+     {
+      "label": "Humanoid Robots — Prices & Use Cases - RobotLAB",
+      "citationPillId": 8,
+      "url": "https://www.robotlab.com/capabilities/humanoid-robots/",
+      "domain": "robotlab.com",
+      "description": "- Tesla Optimus Tesla (USA) · Gen 2 / Gen 3 Hands Status: Pilot — Factory deployment, sales forecast 2027 Price: Target $20K-$30K ...",
+      "position": 2
+     },
+     {
+      "label": "50 Best Humanoid Robots (2026)",
+      "citationPillId": 8,
+      "url": "https://antonrobots.com/best-humanoid-robots/",
+      "domain": "antonrobots.com",
+      "description": "Unitree H2 – Best Full-Size Humanoid Robot for the Price The Unitree H2 brings Unitree's cost-focused approach to a taller, more h...",
+      "position": 12
+     },
+     {
+      "label": "Humanoid Solutions | Agility",
+      "citationPillId": 8,
+      "url": "https://www.agilityrobotics.com/solutions",
+      "domain": "agilityrobotics.com",
+      "description": "Agility Robotics Solutions: Digit (humanoid robot, Digit 5, human form factor, physical AI stack with cloud-delivered capabilities...",
+      "position": 14
+     },
+     {
+      "label": "Humanoid Robots — Prices & Use Cases - RobotLAB",
+      "citationPillId": 9,
+      "url": "https://www.robotlab.com/capabilities/humanoid-robots/",
+      "domain": "robotlab.com",
+      "description": "- Tesla Optimus Tesla (USA) · Gen 2 / Gen 3 Hands Status: Pilot — Factory deployment, sales forecast 2027 Price: Target $20K-$30K ...",
+      "position": 2
+     },
+     {
+      "label": "Humanoid Robots 2026: Full Guide to Figure, Optimus, Atlas ...",
+      "citationPillId": 9,
+      "url": "https://www.insidedeeptech.com/humanoid-robots-2026-full-guide/",
+      "domain": "insidedeeptech.com",
+      "description": "Digit 4 has logged more than 65,000 operating hours at sites including GXO, Schaeffler, Amazon and Toyota Motor Manufacturing Cana...",
+      "position": 15
+     },
+     {
+      "label": "The Insane Cost of Agility Robotics' Digit Robot",
+      "citationPillId": 9,
+      "url": "https://www.youtube.com/watch?v=Q1XmBGNzgvM&t=101",
+      "domain": "youtube.com",
+      "description": "The Insane Cost of Agility Robotics' Digit Robot behind it twolegged robot it's called Digit under one business model outlined in ...",
+      "position": 16
+     },
+     {
+      "label": "5 Ultra Realistic Humanoids You Can Actually Buy in 2026",
+      "citationPillId": 10,
+      "url": "https://www.youtube.com/watch?v=3G4YGaFuddM",
+      "domain": "youtube.com",
+      "description": "5 Ultra Realistic Humanoids You Can Actually Buy in 2026 and it brings up a big. question. if you can build a machine that copies ...",
+      "position": 17
+     },
+     {
+      "label": "Humanoid Robots — Prices & Use Cases - RobotLAB",
+      "citationPillId": 10,
+      "url": "https://www.robotlab.com/capabilities/humanoid-robots/",
+      "domain": "robotlab.com",
+      "description": "- Tesla Optimus Tesla (USA) · Gen 2 / Gen 3 Hands Status: Pilot — Factory deployment, sales forecast 2027 Price: Target $20K-$30K ...",
+      "position": 2
+     },
+     {
+      "label": "6 Humanoids You Can Actually Buy in 2026!",
+      "citationPillId": 10,
+      "url": "https://www.youtube.com/watch?v=EqYqxR-ADT8",
+      "domain": "youtube.com",
+      "description": "Humanoid robots aren't “coming soon” anymore — they're already here, already shipping, and already being deployed in the real worl...",
+      "position": 18
+     },
+     {
+      "label": "50 Best Humanoid Robots (2026)",
+      "citationPillId": 11,
+      "url": "https://antonrobots.com/best-humanoid-robots/",
+      "domain": "antonrobots.com",
+      "description": "Unitree H2 – Best Full-Size Humanoid Robot for the Price The Unitree H2 brings Unitree's cost-focused approach to a taller, more h...",
+      "position": 12
+     },
+     {
+      "label": "Buy Humanoids for Sale, Price & Models - Robots Europa",
+      "citationPillId": 11,
+      "url": "https://www.robotseuropa.com/Humanoid-Robots.htm",
+      "domain": "robotseuropa.com",
+      "description": "Humanoid Robots * EngineAI T800 Pro Edition Humanoid Robot Add to Cart * AgiBot X2 Ultra 131 cm, 39 kg, 31 DoF Full-Stack Open S...",
+      "position": 6
+     },
+     {
+      "label": "Professional Humanoid Robots - RobotShop",
+      "citationPillId": 12,
+      "url": "https://www.robotshop.com/collections/professional-humanoid-robots",
+      "domain": "robotshop.com",
+      "description": "Professional Humanoid Robots (RobotShop): 116 listings ($0.00–$495,000.00); official AgiBot distributor; supports research and dev...",
+      "position": 1
+     },
+     {
+      "label": "Buy Humanoids for Sale, Price & Models - Robots Europa",
+      "citationPillId": 12,
+      "url": "https://www.robotseuropa.com/Humanoid-Robots.htm",
+      "domain": "robotseuropa.com",
+      "description": "Humanoid Robots * EngineAI T800 Pro Edition Humanoid Robot Add to Cart * AgiBot X2 Ultra 131 cm, 39 kg, 31 DoF Full-Stack Open S...",
+      "position": 6
+     },
+     {
+      "label": "All Humanoid Robots - Research, Commercial & Industrial ...",
+      "citationPillId": 13,
+      "url": "https://www.humanoid-robots.io/robots",
+      "domain": "humanoid-robots.io",
+      "description": "NEURA Robotics 4NE-1 Gen 3.5 A cognitive humanoid robot with high-torque actuators and advanced sensory intelligence, built for co...",
+      "position": 11
+     },
+     {
+      "label": "Humanoid Robot Price Guide 2026: 30 Models Compared",
+      "citationPillId": 13,
+      "url": "https://antonrobots.com/humanoid-robot-prices-2026/",
+      "domain": "antonrobots.com",
+      "description": "| | Humanoid Robot | Price or Price Status | Availability | Best For | | --- | --- | --- | --- | --- | | 1 | Noetix Bumi | ¥9,99...",
+      "position": 5
+     },
+     {
+      "label": "The Humanoid Robot Companies That Actually Matter in 2026",
+      "citationPillId": 13,
+      "url": "https://www.3genrobotics.com/humanoid-robot-companies-2026",
+      "domain": "3genrobotics.com",
+      "description": "Moss, Norway / Palo Alto, US · Founded 2014 · NEO The only company seriously attempting the home market. NEO is priced at $20,000 ...",
+      "position": 19
+     }
+    ],
+    "markdown": "Several humanoid robots are **commercially available** today, divided mainly between **direct-purchase research/developer platforms (starting around $4,900–$30,000) and enterprise industrial models sold via B2B contracts or Robot-as-a-Service (RaaS)**. While models like Tesla Optimus remain in internal factory pilots, the platforms below can be purchased, leased, or reserved now.\n\n[Humanoid Robot Buyer's Guide 2026: Compare Models](https://www.roboticscenter.ai/guides/humanoid-robot-buyers-guide-2025)[Humanoid Robots — Prices & Use Cases - RobotLAB](https://www.robotlab.com/capabilities/humanoid-robots/)\n\nDirect-Purchase Research & Developer Models\n\nThese bipedal robots can be ordered online or through regional distributors (including European suppliers) for R&D, education, and software development.\n\n[Humanoid Robot Price Guide 2026: 30 Models Compared](https://antonrobots.com/humanoid-robot-prices-2026/)[Professional Humanoid Robots - RobotShop](https://www.robotshop.com/collections/professional-humanoid-robots)[Buy Humanoids for Sale, Price & Models - Robots Europa](https://www.robotseuropa.com/Humanoid-Robots.htm)\n\nUnitree R1\n\nUltra-budget entry platform\n\n  * **Price & Availability:** Listed from roughly $4,900 to $5,900 USD directly from [Unitree Robotics](https://shop.unitree.com/collections/humanoid-robot), excluding taxes, shipping, and import duties.\n  * **Capabilities:** Stands around 123 cm tall, weighs 25–29 kg, and targets basic locomotion research, demos, and entry-level programming.\n  * **Caveat:** The programmable EDU variant requires a separate enterprise quote.\n\n[Humanoid Robot – UnitreeRobotics](https://shop.unitree.com/collections/humanoid-robot)[Humanoid Robot Price Guide 2026: 30 Models Compared](https://antonrobots.com/humanoid-robot-prices-2026/)[Humanoid Robot Buying Guide 2026: Prices & Availability](https://humanoid.press/shopping-guide/)\n\n* * *\n\nUnitree G1\n\nCompact R&D standard\n\n  * **Price & Availability:** Starts around $13,500 USD on [Unitree's online store](https://shop.unitree.com/products/unitree-g1) or roughly €23,000 excl. VAT via European distributors like [QUADRUPED.DE](https://www.quadruped.de/Unitree-G1_1).\n  * **Capabilities:** Measures 132 cm, weighs 35 kg, runs ~2 hours per swappable battery, and offers 23 to 43 degrees of freedom with optional force-controlled three-fingered hands.\n  * **Caveat:** The base model is locked for demo motion; full SDK/API access and NVIDIA Orin compute require the significantly more expensive EDU edition.\n\n[Unitree Robotics unveils G1 humanoid for $16K](https://www.therobotreport.com/unitree-robotics-unveils-g1-humanoid-for-16k/)[Unitree G1 – UnitreeRobotics](https://shop.unitree.com/products/unitree-g1)[Unitree G1 | QUADRUPED.DE, 23.000,00 €](https://www.quadruped.de/Unitree-G1_1)[Humanoid Robot Buying Guide 2026: Prices & Availability](https://humanoid.press/shopping-guide/)\n\n* * *\n\nBooster K1\n\nEducation & RoboCup\n\n  * **Price & Availability:** Published starting price is roughly $6,000 USD through Booster Robotics and authorized resellers like [RobotShop](https://www.robotshop.com/collections/professional-humanoid-robots).\n  * **Capabilities:** A compact 95 cm humanoid with 22 degrees of freedom designed for reinforcement learning, university labs, and robotics competitions.\n\n[Professional Humanoid Robots - RobotShop](https://www.robotshop.com/collections/professional-humanoid-robots)[Humanoid Robot Price Guide 2026: 30 Models Compared](https://antonrobots.com/humanoid-robot-prices-2026/)[All Humanoid Robots - Research, Commercial & Industrial](https://www.humanoid-robots.io/robots)\n\n* * *\n\nUnitree H2\n\nFull-size open platform\n\n  * **Price & Availability:** Listed from roughly $29,900 USD for the standard edition (and around $100,000 for the H2 Plus) on [Unitree's catalog](https://shop.unitree.com/collections/humanoid-robot).\n  * **Capabilities:** Stands approximately 180 cm tall and supports whole-body dynamic walking for commercial demonstrations and physical AI research without enterprise quote barriers.\n\n[50 Best Humanoid Robots (2026)](https://antonrobots.com/best-humanoid-robots/)[Humanoid Robot – UnitreeRobotics](https://shop.unitree.com/collections/humanoid-robot)\n\n* * *\n\nEngineAI T800\n\nHigh-torque full-body\n\n  * **Price & Availability:** Available to order via direct sales and European resellers like [Robots Europa](https://www.robotseuropa.com/Humanoid-Robots.htm), with basic editions starting around $25,000–$40,500 USD depending on configuration.\n  * **Capabilities:** A 173–185 cm, 75 kg humanoid with over 40 degrees of freedom built for heavy locomotion testing and commercial pilot deployments.\n\n[China's 9 INSANE Humanoids You Can Actually Buy in 2026](https://www.youtube.com/watch?v=CuRjemqNsrQ)[All Humanoid Robots - Research, Commercial & Industrial](https://www.humanoid-robots.io/robots)[Humanoid Robot Buying Guide 2026: Prices & Availability](https://humanoid.press/shopping-guide/)[Buy Humanoids for Sale, Price & Models - Robots Europa](https://www.robotseuropa.com/Humanoid-Robots.htm)\n\nEnterprise Industrial & Logistics Humanoids\n\nThese machines are sold exclusively to corporate clients with multi-unit contracts, on-site integration, and fleet management software.\n\n[Humanoid Robots — Prices & Use Cases - RobotLAB](https://www.robotlab.com/capabilities/humanoid-robots/)[50 Best Humanoid Robots (2026)](https://antonrobots.com/best-humanoid-robots/)[Humanoid Solutions | Agility](https://www.agilityrobotics.com/solutions)\n\nAgility Robotics Digit\n\nWarehouse & tote handling\n\n  * **Deployment & Pricing:** Commercialized via [Agility Robotics](https://www.agilityrobotics.com/) for logistics clients (such as GXO, Schaeffler, and Amazon), with unit costs estimated around $200,000–$250,000 USD or RaaS subscriptions starting around $2,000–$8,500/month.\n  * **Capabilities:** Stands 175 cm tall, carries up to 16–22.7 kg depending on generation, and pairs rapid battery charging with the Agility Arc fleet platform.\n\n[Humanoid Robots — Prices & Use Cases - RobotLAB](https://www.robotlab.com/capabilities/humanoid-robots/)[Humanoid Robots 2026: Full Guide to Figure, Optimus, Atlas](https://www.insidedeeptech.com/humanoid-robots-2026-full-guide/)[The Insane Cost of Agility Robotics' Digit Robot](https://www.youtube.com/watch?v=Q1XmBGNzgvM&t=101)\n\n* * *\n\nBoston Dynamics Atlas (Electric)\n\nHeavy automotive manufacturing\n\n  * **Deployment & Pricing:** Enterprise-only deployments (roughly $150,000–$420,000 USD per unit) currently shipping to Hyundai factories and Google DeepMind, with new customer slots opening in 2027.\n  * **Capabilities:** Measures 190 cm and 90 kg with 56 degrees of freedom, 50 kg instant lift capacity, and autonomous battery swapping.\n\n[5 Ultra Realistic Humanoids You Can Actually Buy in 2026](https://www.youtube.com/watch?v=3G4YGaFuddM)[Humanoid Robots — Prices & Use Cases - RobotLAB](https://www.robotlab.com/capabilities/humanoid-robots/)[6 Humanoids You Can Actually Buy in 2026!](https://www.youtube.com/watch?v=EqYqxR-ADT8)\n\n* * *\n\nUBTECH Walker S2\n\nContinuous factory shifts\n\n  * **Deployment & Pricing:** Available for enterprise procurement and European delivery through distributors like Robots Europa.\n  * **Capabilities:** Built for automotive and electronics assembly lines with autonomous battery-swapping for multi-shift uptime.\n\n[50 Best Humanoid Robots (2026)](https://antonrobots.com/best-humanoid-robots/)[Buy Humanoids for Sale, Price & Models - Robots Europa](https://www.robotseuropa.com/Humanoid-Robots.htm)\n\n* * *\n\nAgiBot A3 & G2\n\nCommercial service & industry\n\n  * **Deployment & Pricing:** Distributed globally via RobotShop and Robots Europa, with the 173 cm AgiBot A3 listed around €72,300.\n  * **Capabilities:** Offered in bipedal (A3) and wheeled industrial (G2) configurations with dexterous hands for customer service, data collection, and light manufacturing.\n\n[Professional Humanoid Robots - RobotShop](https://www.robotshop.com/collections/professional-humanoid-robots)[Buy Humanoids for Sale, Price & Models - Robots Europa](https://www.robotseuropa.com/Humanoid-Robots.htm)\n\nConsumer & Early-Access Reservations\n\nFully autonomous home humanoids are still in early rollout, with two notable platforms taking paid reservations:\n\n  * **1X NEO:** Priced around $20,000 USD to buy or $499/month via subscription, with early-access home deliveries rolling out under tight safety rules and remote teleoperation support.\n\n  * **NEURA Robotics 4NE-1 Mini:** Developed by Germany-based NEURA Robotics, available for reservation starting around €19,999 (excl. VAT and shipping) for education, prototyping, and indoor service tasks.\n\n[All Humanoid Robots - Research, Commercial & Industrial](https://www.humanoid-robots.io/robots)[Humanoid Robot Price Guide 2026: 30 Models Compared](https://antonrobots.com/humanoid-robot-prices-2026/)[The Humanoid Robot Companies That Actually Matter in 2026](https://www.3genrobotics.com/humanoid-robot-companies-2026)\n\nIf you share your intended use case, I can narrow down exact configurations and European availability:\n\n  * **Purpose** (university R&D, software development, warehouse automation, or event demos)\n  * **Budget range**\n  * **Key requirement** (open SDK access, payload capacity, or wheeled vs. bipedal mobility)\n\nSign in to get more from AI ModeAccess past threads, create images, and get the most relevant responses for you\n\nContinue"
+   }
+  },
+  "_treg": {
+   "http_status": 200,
+   "call_id": "01a2bb822647778ca66354900f42bb3e",
+   "charged_micro": 1600,
+   "hint": "review"
+  }
+ }
+}

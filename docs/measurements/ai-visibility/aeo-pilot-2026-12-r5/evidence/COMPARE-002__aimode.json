@@ -1,0 +1,326 @@
+{
+ "observed_at": "2026-12-28T07:17:37+00:00",
+ "endpoint": "cloro.google.serp.ai_mode",
+ "request": {
+  "prompt": "Unitree G1 vs Booster K1.",
+  "gl": "DE",
+  "hl": "en",
+  "include": {
+   "markdown": true
+  }
+ },
+ "exit_code": 0,
+ "stdout": null,
+ "stderr": null,
+ "response": {
+  "result": {
+   "success": true,
+   "result": {
+    "text": "I would choose the Booster K1 for classroom teaching, RoboCup competitions, and budget-conscious AI prototyping, while the Unitree G1 is the better pick for advanced manipulation research and larger-scale locomotion.\n\nSide-by-Side Comparison\n\nFeature\nUnitree G1\nBooster K1\nHeight & Weight\n~132 cm, ~35 kg\n~95 cm, ~19.5 kg\nDegrees of Freedom\n23 (Base) up to 43 (EDU)\n22 across all editions\nMax Torque\n90 N·m (Base) / 120 N·m (EDU)\n60 N·m (knee joint)\nManipulation\n2–3 kg arm payload; optional 3-finger hands\nNo hands/grippers; 4-DoF arms\nOnboard Compute\n8-core CPU (Base); Jetson Orin ~100 TOPS (EDU)\n48 TOPS (Geek), 117 TOPS (EDU), 200 TOPS (Pro)\nSensors\n3D LiDAR + RealSense depth camera\nStereo RGBD depth camera (no LiDAR)\nBattery & Runtime\n~2 hours (9,000 mAh quick-release)\n~20–30 min (Geek 2Ah); ~70–80 min (EDU/Pro 5Ah)\nApprox. Price\nAround $13,500+ (Base) to ~$43,900+ (EDU)\nAround €7,200–€9,000+ (~$5,000–$20,000 by tier)\n\nKey Differences & Trade-offs\n\nPortability vs. Physical Capability. Weighing just 19.5 kg, the Booster K1 can be carried by one person, fits in a suitcase, and poses a much lower damage risk when falling. The Unitree G1 is taller (132 cm) and heavier (35 kg), giving it double the peak knee torque (up to 120 N·m) and a longer runtime of roughly two hours.\n\nManipulation vs. Locomotion. The Booster K1 does not include hands or grippers, making it strictly a locomotion, vision, and voice-interaction platform (widely used in RoboCup leagues). The Unitree G1 supports up to a 3 kg arm payload and can be outfitted with force-controlled three-fingered dexterous hands (Dex3-1) for grasping and object manipulation.\n\nCompute Tiers vs. Ecosystem. Booster includes high-end AI compute (up to 200 TOPS via NVIDIA Jetson AGX Orin on the Pro edition) even at lower price points. Unitree locks secondary development (SDK/ROS 2 access and Jetson Orin compute) behind its much pricier G1 EDU variant, though it compensates with a built-in 3D LiDAR and the largest open-source research community.\n\nWhich One Should You Pick?\n\nChoose the Booster K1 if: You need a safe, portable robot for university or high school classrooms, want high onboard AI compute (117–200 TOPS) without spending over $40,000, or are competing in bipedal locomotion/soccer leagues.\n\nChoose the Unitree G1 (EDU) if: Your research requires object manipulation with dexterous hands, 3D LiDAR navigation, higher joint torque for dynamic parkour/recovery, and access to Unitree's extensive ROS 2 and Isaac Sim ecosystem.\n\nIf you tell me:\n\nYour primary use case (classroom teaching, AI/RL research, manipulation, or competitions)\nYour approximate budget\n\nI can recommend the exact edition (e.g., K1 EDU vs. Pro, or G1 Base vs. EDU) that fits best.",
+    "sources": [
+     {
+      "position": 1,
+      "label": "Choosing an Educational Humanoid Platform: G1 EDU vs ...",
+      "url": "https://community.robotshop.com/blog/show/choosing-an-educational-humanoid-platform-g1-edu-vs-booster-k1",
+      "description": "the K1 Educational is the most defensible choice in this group: 80 minutes of runtime, 117 TOPS, a 12 month warranty, and a price ..."
+     },
+     {
+      "position": 2,
+      "label": "Booster K1 vs Unitree R1 | Small Humanoid Robot Comparison",
+      "url": "https://www.robotlar.org/en/comparison/booster-k1-vs-unitree-r1",
+      "description": "the K1's light body and long lesson time are practical advantages; middle-size humanoid categories. lessons such as football and d..."
+     },
+     {
+      "position": 3,
+      "label": "Humanoid agent AI avatar - Unitree Robotics",
+      "url": "https://www.unitree.com/g1",
+      "description": "Unitree G1 Humanoid agent AI avatar Price from $13.5K Extra large joint movement angle space, 23~43 joint motors Combined with for..."
+     },
+     {
+      "position": 4,
+      "label": "Humanoid Robot Buyer's Guide 2026: Compare Models ...",
+      "url": "https://www.roboticscenter.ai/guides/humanoid-robot-buyers-guide-2025",
+      "description": "The Unitree G1 is the humanoid most research labs start with. The Booster T1 is a 1.2 m, 30 kg humanoid that Booster Robotics call..."
+     },
+     {
+      "position": 5,
+      "label": "Unitree Robotics G1 Specs & Price | Humanoid.guide",
+      "url": "https://humanoid.guide/product/g1/",
+      "description": "Standing at approximately 1. 27meters tall and weighing around 35 kg, the G1 is designed to be both compact and highly functional."
+     },
+     {
+      "position": 6,
+      "label": "Booster K1 - Humanoid Robots",
+      "url": "https://www.humanoid-robots.io/robot/booster-k1-by-booster-robotics",
+      "description": "Lightweight 19.5 kg frame that fits in a suitcase for easy lab-to-classroom transport. 19.5 kg aluminum alloy body at 95 cm height..."
+     },
+     {
+      "position": 7,
+      "label": "Booster K1 Humanoid | Specs | Official Distributor in Turkey",
+      "url": "https://www.robotlar.org/en/humanoid-robots/booster-k1",
+      "description": "It stands 95 cm and weighs approximately 19.5 kg, light enough for one person to carry. It has 22 degrees of freedom in total: six..."
+     },
+     {
+      "position": 8,
+      "label": "Unitree G1 - ROBOTS: Your Guide to the World of Robotics",
+      "url": "https://robotsguide.com/robots/unitree-g1",
+      "description": "Height 130 cm Length 20 cm Weight 35 kg Speed 7.2 km/h … 90 Nm maximum knee joint. 8-core high-performance CPU. 2 hours of operati..."
+     },
+     {
+      "position": 9,
+      "label": "Booster Robotics K1 vs Unitree G1",
+      "url": "https://robofy.world/compare/booster-robotics-k1-vs-unitree-g1",
+      "description": "No integrated gripper or manipulation capability Payload up to 2 kg * Unknown up to 2 m/s (7.2 km/h) * ~40 minutes active mode"
+     },
+     {
+      "position": 10,
+      "label": "Unitree G1 Capabilities, Specs & Price 2026 | OriginOfBots",
+      "url": "https://www.originofbots.com/robot/unitree-g1-by-unitree-robotics-details-specifications-rating",
+      "description": "Unitree G1 is a humanoid robot made by Unitree Robotics built for high-speed bipedal running, 360° ground recovery, and dynamic ba..."
+     },
+     {
+      "position": 11,
+      "label": "K1 Humanoid by Booster Robotics Specs & Price 2026",
+      "url": "https://www.originofbots.com/robot/k1-humanoid-by-booster-robotics-details-specifications-rating",
+      "description": "The K1 Humanoid by Booster Robotics is a 95 cm, 19.5 kg biped … a 2-DoF head, 4-DoF arms without hands, and 6-DoF legs, and it is ..."
+     },
+     {
+      "position": 12,
+      "label": "Unitree G1 Humanoid Robot: Price, Specs, Quote - Robotlar.org",
+      "url": "https://www.robotlar.org/en/humanoid-robots/unitree-g1",
+      "description": "Unitree G1 is Unitree Robotics' compact humanoid robot. With 35 … designed for researchers, developers, and industrial users."
+     },
+     {
+      "position": 13,
+      "label": "Unitree G1 Price and Specs: The Complete 2026 Profile",
+      "url": "https://theresarobotforthat.com/blog/unitree-g1-price/",
+      "description": "- The official Unitree G1 price is US $13,500 on Unitree's own store, and a second variant, the G1 Pro, lists at US $21,500 on the..."
+     },
+     {
+      "position": 14,
+      "label": "Unitree G1 – UnitreeRobotics",
+      "url": "https://shop.unitree.com/products/unitree-g1",
+      "description": "Unitree G1: $13,500.00 USD; options include G1 (backordered, ships when back in stock) and G1 Pro; G1 EDU available via sales_glob..."
+     },
+     {
+      "position": 15,
+      "label": "Robot Booster K1 - Delta Robots",
+      "url": "https://shop.deltarobots.com/en-en/products/robot-booster-k1",
+      "description": "Robot Booster K1 Regular price €7.241,72 K1 Geek K1 Geek Upgrade Package K1 EDU K1 PRO Get to know Booster K1, a next-generation h..."
+     },
+     {
+      "position": 16,
+      "label": "Booster K1: Price, Specs and Height | Humanoid Arena",
+      "url": "https://humanoidarena.ai/robots/booster-k1",
+      "description": "Integrated sensors include stereo depth camera, 9-axis IMU, microphone array, speaker, and tactile sensors (distributor). Official..."
+     },
+     {
+      "position": 17,
+      "label": "Booster Robotics Launches K1: A RoboCup-Winning Humanoid for $5,000 | Humanoids Daily",
+      "url": "https://www.humanoidsdaily.com/news/booster-robotics-launches-k1-robocup-champion-platform",
+      "description": "Booster K1: Beijing-based Booster Robotics humanoid robot (~95 cm, 19.5 kg, ~$4,999 USD+ starting price) for education, research, ..."
+     },
+     {
+      "position": 18,
+      "label": "Unitree G1: technical specs, capabilities and limits",
+      "url": "https://robotics.libella.io/en/blog/unitree-g1-technical-specifications",
+      "description": "The Unitree G1 is a bipedal humanoid robot standing about 1.32 m tall and weighing 35 kg. Depending on its configuration, it has 2..."
+     }
+    ],
+    "citationPills": [
+     {
+      "label": "Choosing an Educational Humanoid Platform: G1 EDU vs ...",
+      "citationPillId": 1,
+      "url": "https://community.robotshop.com/blog/show/choosing-an-educational-humanoid-platform-g1-edu-vs-booster-k1",
+      "domain": "community.robotshop.com",
+      "description": "the K1 Educational is the most defensible choice in this group: 80 minutes of runtime, 117 TOPS, a 12 month warranty, and a price ...",
+      "position": 1
+     },
+     {
+      "label": "Booster K1 vs Unitree R1 | Small Humanoid Robot Comparison",
+      "citationPillId": 1,
+      "url": "https://www.robotlar.org/en/comparison/booster-k1-vs-unitree-r1",
+      "domain": "robotlar.org",
+      "description": "the K1's light body and long lesson time are practical advantages; middle-size humanoid categories. lessons such as football and d...",
+      "position": 2
+     },
+     {
+      "label": "Humanoid Robot Buyer's Guide 2026: Compare Models ...",
+      "citationPillId": 1,
+      "url": "https://www.roboticscenter.ai/guides/humanoid-robot-buyers-guide-2025",
+      "domain": "roboticscenter.ai",
+      "description": "The Unitree G1 is the humanoid most research labs start with. The Booster T1 is a 1.2 m, 30 kg humanoid that Booster Robotics call...",
+      "position": 4
+     },
+     {
+      "label": "Unitree Robotics G1 Specs & Price | Humanoid.guide",
+      "citationPillId": 2,
+      "url": "https://humanoid.guide/product/g1/",
+      "domain": "humanoid.guide",
+      "description": "Standing at approximately 1. 27meters tall and weighing around 35 kg, the G1 is designed to be both compact and highly functional.",
+      "position": 5
+     },
+     {
+      "label": "Booster K1 - Humanoid Robots",
+      "citationPillId": 2,
+      "url": "https://www.humanoid-robots.io/robot/booster-k1-by-booster-robotics",
+      "domain": "humanoid-robots.io",
+      "description": "Lightweight 19.5 kg frame that fits in a suitcase for easy lab-to-classroom transport. 19.5 kg aluminum alloy body at 95 cm height...",
+      "position": 6
+     },
+     {
+      "label": "Booster K1 Humanoid | Specs | Official Distributor in Turkey",
+      "citationPillId": 2,
+      "url": "https://www.robotlar.org/en/humanoid-robots/booster-k1",
+      "domain": "robotlar.org",
+      "description": "It stands 95 cm and weighs approximately 19.5 kg, light enough for one person to carry. It has 22 degrees of freedom in total: six...",
+      "position": 7
+     },
+     {
+      "label": "Unitree G1 - ROBOTS: Your Guide to the World of Robotics",
+      "citationPillId": 2,
+      "url": "https://robotsguide.com/robots/unitree-g1",
+      "domain": "robotsguide.com",
+      "description": "Height 130 cm Length 20 cm Weight 35 kg Speed 7.2 km/h … 90 Nm maximum knee joint. 8-core high-performance CPU. 2 hours of operati...",
+      "position": 8
+     },
+     {
+      "label": "Humanoid agent AI avatar - Unitree Robotics",
+      "citationPillId": 3,
+      "url": "https://www.unitree.com/g1",
+      "domain": "unitree.com",
+      "description": "Unitree G1 Humanoid agent AI avatar Price from $13.5K Extra large joint movement angle space, 23~43 joint motors Combined with for...",
+      "position": 3
+     },
+     {
+      "label": "Booster K1 vs Unitree R1 | Small Humanoid Robot Comparison",
+      "citationPillId": 3,
+      "url": "https://www.robotlar.org/en/comparison/booster-k1-vs-unitree-r1",
+      "domain": "robotlar.org",
+      "description": "the K1's light body and long lesson time are practical advantages; middle-size humanoid categories. lessons such as football and d...",
+      "position": 2
+     },
+     {
+      "label": "Booster Robotics K1 vs Unitree G1",
+      "citationPillId": 3,
+      "url": "https://robofy.world/compare/booster-robotics-k1-vs-unitree-g1",
+      "domain": "robofy.world",
+      "description": "No integrated gripper or manipulation capability Payload up to 2 kg * Unknown up to 2 m/s (7.2 km/h) * ~40 minutes active mode",
+      "position": 9
+     },
+     {
+      "label": "Unitree G1 Capabilities, Specs & Price 2026 | OriginOfBots",
+      "citationPillId": 3,
+      "url": "https://www.originofbots.com/robot/unitree-g1-by-unitree-robotics-details-specifications-rating",
+      "domain": "originofbots.com",
+      "description": "Unitree G1 is a humanoid robot made by Unitree Robotics built for high-speed bipedal running, 360° ground recovery, and dynamic ba...",
+      "position": 10
+     },
+     {
+      "label": "K1 Humanoid by Booster Robotics Specs & Price 2026",
+      "citationPillId": 3,
+      "url": "https://www.originofbots.com/robot/k1-humanoid-by-booster-robotics-details-specifications-rating",
+      "domain": "originofbots.com",
+      "description": "The K1 Humanoid by Booster Robotics is a 95 cm, 19.5 kg biped … a 2-DoF head, 4-DoF arms without hands, and 6-DoF legs, and it is ...",
+      "position": 11
+     },
+     {
+      "label": "Humanoid Robot Buyer's Guide 2026: Compare Models ...",
+      "citationPillId": 4,
+      "url": "https://www.roboticscenter.ai/guides/humanoid-robot-buyers-guide-2025",
+      "domain": "roboticscenter.ai",
+      "description": "The Unitree G1 is the humanoid most research labs start with. The Booster T1 is a 1.2 m, 30 kg humanoid that Booster Robotics call...",
+      "position": 4
+     },
+     {
+      "label": "Choosing an Educational Humanoid Platform: G1 EDU vs ...",
+      "citationPillId": 4,
+      "url": "https://community.robotshop.com/blog/show/choosing-an-educational-humanoid-platform-g1-edu-vs-booster-k1",
+      "domain": "community.robotshop.com",
+      "description": "the K1 Educational is the most defensible choice in this group: 80 minutes of runtime, 117 TOPS, a 12 month warranty, and a price ...",
+      "position": 1
+     },
+     {
+      "label": "Booster K1 - Humanoid Robots",
+      "citationPillId": 4,
+      "url": "https://www.humanoid-robots.io/robot/booster-k1-by-booster-robotics",
+      "domain": "humanoid-robots.io",
+      "description": "Lightweight 19.5 kg frame that fits in a suitcase for easy lab-to-classroom transport. 19.5 kg aluminum alloy body at 95 cm height...",
+      "position": 6
+     },
+     {
+      "label": "Unitree G1 - ROBOTS: Your Guide to the World of Robotics",
+      "citationPillId": 4,
+      "url": "https://robotsguide.com/robots/unitree-g1",
+      "domain": "robotsguide.com",
+      "description": "Height 130 cm Length 20 cm Weight 35 kg Speed 7.2 km/h … 90 Nm maximum knee joint. 8-core high-performance CPU. 2 hours of operati...",
+      "position": 8
+     },
+     {
+      "label": "Booster K1 vs Unitree R1 | Small Humanoid Robot Comparison",
+      "citationPillId": 5,
+      "url": "https://www.robotlar.org/en/comparison/booster-k1-vs-unitree-r1",
+      "domain": "robotlar.org",
+      "description": "the K1's light body and long lesson time are practical advantages; middle-size humanoid categories. lessons such as football and d...",
+      "position": 2
+     },
+     {
+      "label": "Choosing an Educational Humanoid Platform: G1 EDU vs ...",
+      "citationPillId": 5,
+      "url": "https://community.robotshop.com/blog/show/choosing-an-educational-humanoid-platform-g1-edu-vs-booster-k1",
+      "domain": "community.robotshop.com",
+      "description": "the K1 Educational is the most defensible choice in this group: 80 minutes of runtime, 117 TOPS, a 12 month warranty, and a price ...",
+      "position": 1
+     },
+     {
+      "label": "Booster K1 Humanoid | Specs | Official Distributor in Turkey",
+      "citationPillId": 5,
+      "url": "https://www.robotlar.org/en/humanoid-robots/booster-k1",
+      "domain": "robotlar.org",
+      "description": "It stands 95 cm and weighs approximately 19.5 kg, light enough for one person to carry. It has 22 degrees of freedom in total: six...",
+      "position": 7
+     },
+     {
+      "label": "Unitree G1 - ROBOTS: Your Guide to the World of Robotics",
+      "citationPillId": 6,
+      "url": "https://robotsguide.com/robots/unitree-g1",
+      "domain": "robotsguide.com",
+      "description": "Height 130 cm Length 20 cm Weight 35 kg Speed 7.2 km/h … 90 Nm maximum knee joint. 8-core high-performance CPU. 2 hours of operati...",
+      "position": 8
+     },
+     {
+      "label": "Humanoid Robot Buyer's Guide 2026: Compare Models ...",
+      "citationPillId": 6,
+      "url": "https://www.roboticscenter.ai/guides/humanoid-robot-buyers-guide-2025",
+      "domain": "roboticscenter.ai",
+      "description": "The Unitree G1 is the humanoid most research labs start with. The Booster T1 is a 1.2 m, 30 kg humanoid that Booster Robotics call...",
+      "position": 4
+     },
+     {
+      "label": "Unitree G1 Humanoid Robot: Price, Specs, Quote - Robotlar.org",
+      "citationPillId": 6,
+      "url": "https://www.robotlar.org/en/humanoid-robots/unitree-g1",
+      "domain": "robotlar.org",
+      "description": "Unitree G1 is Unitree Robotics' compact humanoid robot. With 35 … designed for researchers, developers, and industrial users.",
+      "position": 12
+     },
+     {
+      "label": "Unitree G1 Capabilities, Specs & Price 2026 | OriginOfBots",
+      "citationPillId": 6,
+      "url": "https://www.originofbots.com/robot/unitree-g1-by-unitree-robotics-details-specifications-rating",
+      "domain": "originofbots.com",
+      "description": "Unitree G1 is a humanoid robot made by Unitree Robotics built for high-speed bipedal running, 360° ground recovery, and dynamic ba...",
+      "position": 10
+     }
+    ],
+    "markdown": "I would choose the **Booster K1** for classroom teaching, RoboCup competitions, and budget-conscious AI prototyping, while the **Unitree G1** is the better pick for advanced manipulation research and larger-scale locomotion. [Choosing an Educational Humanoid Platform: G1 EDU vs](https://community.robotshop.com/blog/show/choosing-an-educational-humanoid-platform-g1-edu-vs-booster-k1)[Booster K1 vs Unitree R1 | Small Humanoid Robot Comparison](https://www.robotlar.org/en/comparison/booster-k1-vs-unitree-r1)[Humanoid Robot Buyer's Guide 2026: Compare Models](https://www.roboticscenter.ai/guides/humanoid-robot-buyers-guide-2025)\n\nSide-by-Side Comparison\n\n| Feature                | Unitree G1                                      | Booster K1                                      |\n|------------------------|-------------------------------------------------|-------------------------------------------------|\n| **Height & Weight**    | ~132 cm, ~35 kg                                 | ~95 cm, ~19.5 kg                                |\n| **Degrees of Freedom** |  23 (Base) up to 43 (EDU)                       | 22 across all editions                          |\n| **Max Torque**         |  90 N·m (Base) / 120 N·m (EDU)                  | 60 N·m (knee joint)                             |\n| **Manipulation**       |  2–3 kg arm payload; optional 3-finger hands    | No hands/grippers; 4-DoF arms                   |\n| **Onboard Compute**    |  8-core CPU (Base); Jetson Orin ~100 TOPS (EDU) | 48 TOPS (Geek), 117 TOPS (EDU), 200 TOPS (Pro)  |\n| **Sensors**            |  3D LiDAR + RealSense depth camera              | Stereo RGBD depth camera (no LiDAR)             |\n| **Battery & Runtime**  | ~2 hours (9,000 mAh quick-release)              | ~20–30 min (Geek 2Ah); ~70–80 min (EDU/Pro 5Ah) |\n| **Approx. Price**      |  Around $13,500+ (Base) to ~$43,900+ (EDU)      | Around €7,200–€9,000+ (~$5,000–$20,000 by tier) |\n\nKey Differences & Trade-offs\n\n  * **Portability vs. Physical Capability.** Weighing just 19.5 kg, the [Booster K1](https://www.booster.tech/booster-k1/) can be carried by one person, fits in a suitcase, and poses a much lower damage risk when falling. The [Unitree G1](https://www.unitree.com/g1) is taller (132 cm) and heavier (35 kg), giving it double the peak knee torque (up to 120 N·m) and a longer runtime of roughly two hours. [Unitree Robotics G1 Specs & Price | Humanoid.guide](https://humanoid.guide/product/g1/)[Booster K1 - Humanoid Robots](https://www.humanoid-robots.io/robot/booster-k1-by-booster-robotics)[Booster K1 Humanoid | Specs | Official Distributor in Turkey](https://www.robotlar.org/en/humanoid-robots/booster-k1)[Unitree G1 - ROBOTS: Your Guide to the World of Robotics](https://robotsguide.com/robots/unitree-g1)\n\n  * **Manipulation vs. Locomotion.** The Booster K1 does not include hands or grippers, making it strictly a locomotion, vision, and voice-interaction platform (widely used in RoboCup leagues). The Unitree G1 supports up to a 3 kg arm payload and can be outfitted with force-controlled three-fingered dexterous hands (Dex3-1) for grasping and object manipulation. [Humanoid agent AI avatar - Unitree Robotics](https://www.unitree.com/g1)[Booster K1 vs Unitree R1 | Small Humanoid Robot Comparison](https://www.robotlar.org/en/comparison/booster-k1-vs-unitree-r1)[Booster Robotics K1 vs Unitree G1](https://robofy.world/compare/booster-robotics-k1-vs-unitree-g1)[Unitree G1 Capabilities, Specs & Price 2026 | OriginOfBots](https://www.originofbots.com/robot/unitree-g1-by-unitree-robotics-details-specifications-rating)[K1 Humanoid by Booster Robotics Specs & Price 2026](https://www.originofbots.com/robot/k1-humanoid-by-booster-robotics-details-specifications-rating)\n\n  * **Compute Tiers vs. Ecosystem.** Booster includes high-end AI compute (up to 200 TOPS via NVIDIA Jetson AGX Orin on the Pro edition) even at lower price points. Unitree locks secondary development (SDK/ROS 2 access and Jetson Orin compute) behind its much pricier **G1 EDU** variant, though it compensates with a built-in 3D LiDAR and the largest open-source research community. [Humanoid Robot Buyer's Guide 2026: Compare Models](https://www.roboticscenter.ai/guides/humanoid-robot-buyers-guide-2025)[Choosing an Educational Humanoid Platform: G1 EDU vs](https://community.robotshop.com/blog/show/choosing-an-educational-humanoid-platform-g1-edu-vs-booster-k1)[Booster K1 - Humanoid Robots](https://www.humanoid-robots.io/robot/booster-k1-by-booster-robotics)[Unitree G1 - ROBOTS: Your Guide to the World of Robotics](https://robotsguide.com/robots/unitree-g1)\n\nWhich One Should You Pick?\n\n  * **Choose the Booster K1 if:** You need a safe, portable robot for university or high school classrooms, want high onboard AI compute (117–200 TOPS) without spending over $40,000, or are competing in bipedal locomotion/soccer leagues. [Booster K1 vs Unitree R1 | Small Humanoid Robot Comparison](https://www.robotlar.org/en/comparison/booster-k1-vs-unitree-r1)[Choosing an Educational Humanoid Platform: G1 EDU vs](https://community.robotshop.com/blog/show/choosing-an-educational-humanoid-platform-g1-edu-vs-booster-k1)[Booster K1 Humanoid | Specs | Official Distributor in Turkey](https://www.robotlar.org/en/humanoid-robots/booster-k1)\n\n  * **Choose the Unitree G1 (EDU) if:** Your research requires object manipulation with dexterous hands, 3D LiDAR navigation, higher joint torque for dynamic parkour/recovery, and access to Unitree's extensive ROS 2 and Isaac Sim ecosystem. [Unitree G1 - ROBOTS: Your Guide to the World of Robotics](https://robotsguide.com/robots/unitree-g1)[Humanoid Robot Buyer's Guide 2026: Compare Models](https://www.roboticscenter.ai/guides/humanoid-robot-buyers-guide-2025)[Unitree G1 Humanoid Robot: Price, Specs, Quote - Robotlar.org](https://www.robotlar.org/en/humanoid-robots/unitree-g1)[Unitree G1 Capabilities, Specs & Price 2026 | OriginOfBots](https://www.originofbots.com/robot/unitree-g1-by-unitree-robotics-details-specifications-rating)\n\nIf you tell me:\n\n  * Your **primary use case** (classroom teaching, AI/RL research, manipulation, or competitions)\n  * Your **approximate budget**\n\nI can recommend the exact **edition** (e.g., K1 EDU vs. Pro, or G1 Base vs. EDU) that fits best."
+   }
+  },
+  "_treg": {
+   "http_status": 200,
+   "call_id": "01a2bb830ebc7e2f992901cbad808ff1",
+   "charged_micro": 1600,
+   "hint": "review"
+  }
+ }
+}

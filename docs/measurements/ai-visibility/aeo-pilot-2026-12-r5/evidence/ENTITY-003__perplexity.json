@@ -1,0 +1,206 @@
+{
+ "observed_at": "2026-12-28T07:17:56+00:00",
+ "endpoint": "perplexity.web.answer.fast",
+ "request": {
+  "preset": "fast",
+  "input": "How tall is the Unitree G1?",
+  "max_steps": 1,
+  "max_output_tokens": 512
+ },
+ "exit_code": 0,
+ "stdout": null,
+ "stderr": null,
+ "response": {
+  "result": {
+   "background": false,
+   "completed_at": 1798442276,
+   "created_at": 1798442276,
+   "effort": "fast@2026-11-11.0",
+   "error": null,
+   "frequency_penalty": 0,
+   "id": "resp_1bea41e2-2ab1-4785-b8e2-18994a021b14",
+   "incomplete_details": null,
+   "instructions": null,
+   "max_output_tokens": 512,
+   "max_tool_calls": null,
+   "metadata": {},
+   "model": "openai/gpt-6-luna",
+   "object": "response",
+   "output": [
+    {
+     "queries": [
+      "How tall is the Unitree G1?"
+     ],
+     "results": [
+      {
+       "date": "2026-12-11",
+       "id": 1,
+       "last_updated": "2026-12-24",
+       "snippet": "How tall is the Unitree G1?\n| HomeBotRadar\nData Freshness\n93%\nLast Signal\nDec 24, 2026\n⌕⌘K\nTracked (0) Compare (0)\n← Capabilities\n# How tall is the Unitree G1?\nCapabilities\nUpdated Dec 11, 2026\nSummary\nThe Unitree G1 is 132 cm tall standing and 69 cm folded, and it weighs about 35 kg with its battery.\nNEO Gamma is a full-height humanoid at about 168 cm.\nBuild\nUnitree G1HumanoidHeight132 cmWeight35 kg NEO GammaHumanoidHeight168 cmWeight30 kg\nThe Unitree G1 is a small humanoid on purpose.\nUnitree's spec table lists it at 1,320 mm tall, 450 mm wide and 200 mm deep when it stands.\nThat is about 4 ft 4 in, close to the height of a child in second or third grade.\nThe table above shows the G1 next to NEO Gamma with the height and weight from each catalog row.\n## 01 The folded size\nThe number that surprises most people is the folded one.\nThe G1 folds its legs and drops to 690 mm tall, 450 mm wide and 300 mm deep.\nThat is about the size of a large suitcase on its side.\nUnitree designed it that way so the robot can be carried between a lab, a classroom and a car trunk.\nFor a home buyer, it means the G1 can live in a closet when it is not in use, which a full-height humanoid cannot.\n## 02 Weight and reach\nUnitree lists the weight at about 35 kg with the battery fitted, a little more on the EDU version.\nTwo adults can lift it, but one person should not carry it up stairs.\nThe legs are short: calf plus thigh is 0.6 m.\nThe arm span is about 0.45 m, and each arm handles roughly 2 kg on the base model and 3 kg on the EDU model.\nThat short reach is the real trade.\nA 1.32 m robot with short arms cannot get a plate down from an upper kitchen cabinet or reach the back of a high shelf.\nIt works at table height and below.\nThe battery runs about two hours per charge on both versions.\n## 03 The taller NEO Gamma\nNEO Gamma, from 1X, is built to the scale of an adult.\nThe 1X order page lists it at 5 ft 6 in, about 168 cm, and 66 lb, about 30 kg.\nSo NEO Gamma is roughly 36 cm taller than the G1 and still a few kilograms lighter.\n1X also lists a carry of 55 lb and a lift of 154 lb, and a quiet 22 dB, because it is meant to move around people in a home.\nThe two robots answer different needs.\nThe G1 is a compact developer platform that you can buy now and program.\nNEO Gamma is a pre-order aimed at household chores, with US deliveries starting in 2026.\nHeight is a good first filter: a robot that has to reach counters and shelves made for adults needs to be close to adult height.\nThe full spec comparison is at NEO Gamma vs Unitree G1.\n## 04 Stairs, shelves and the rest\nHeight is only one part of moving through a home.\nStairs are their own problem, covered in Which home robots climb stairs?.\nEvery humanoid in the catalog, ranked with its status, is on Best Humanoid Robots 2026: Prices & Which You Can Buy.\nMore questions about what robots can physically do are grouped under Capabilities.\nConclusion\nThe Unitree G1 stands 1,320 mm tall, about 4 ft 4 in, which is roughly the height of an eight-year-old.\nIt folds down to 690 mm and weighs about 35 kg with its battery.\nThat makes it a short humanoid next to NEO Gamma, which 1X lists at 5 ft 6 in.\nNEO Gamma vs Unitree G1 Best Humanoid Robots 2026: Prices & Which You Can Buy\n## More in Capabilities\n### Which home robots climb stairs?\nDec 17, 2026\nBuying Price Shipping\n## Sources\n1. 01Unitree G1 specificationsunitree.com\n2. 021X NEO order page1x.tech\nData Freshness\n93%\nLast Signal\nDec 24, 2026",
+       "source": "web",
+       "title": "How tall is the Unitree G1?",
+       "url": "https://homebotradar.com/knowledge/how-tall-is-the-unitree-g1/"
+      },
+      {
+       "date": "2026-09-17",
+       "id": 2,
+       "last_updated": "2026-12-22",
+       "snippet": "# Robot specifications\n|model|G1|G1-EDU|\n|--|--|--|\n|Height, Width and Thickness (Stand)|1320x450x200mm|1320x450x200mm|\n|Height, Width and Thickness (Fold)|690x450x300mm|690x450x300mm|\n|Weight (With Battery)|About 35kg|About 35kg|\n|Total Degrees of Freedom (Joint Freedom）|23|23~43|\n|Single Leg Degrees of Freedom|6|6|\n|Waist Degrees of Freedom|1|1+ (Optional 2 additional waist degrees of freedom)|\n|Single Arm Degrees of Freedom|5|5|\n|Single Hand Degrees of Freedom|/|**7**（Optional Force control of three-fingered hand）+**2**(Optional 2 additional wrist degrees of freedom)|\n|Joint output bearing|Industrial grade crossed roller bearings (high precision, high load capacity)|Industrial grade crossed roller bearings (high precision, high load capacity)|\n|Joint motor|Low inertia high-speed internal rotor PMSM(permanent magnet synchronous motor,better response speed and heat dissipation)|Low inertia high-speed internal rotor PMSM(permanent magnet synchronous motor,better response speed and heat dissipation)|\n|Maximum Torque of Knee Joint[1]|90N.m|120N.m|\n|Arm Maximum Load[2]|About 2Kg|About 3Kg|\n|Calf + Thigh Length|0.6M|0.6M|\n|Arm Span|About 0.45M|About.45M|\n|Extra Large Joint Movement Space|Waist joint：Z±155° Knee joint：0~165° Hip joint：P±154°、R-30~+170°、Y±158°|Waist joint：Z±155°、X±30°、Y±30° Knee joint：0~165° Hip joint：P±154°、R-30~+170°、Y±158° Wrist joint：P±92.5°、Y±92.5°|\n|Full Joint Hollow Electrical Routing|YES|YES|\n|Joint Encode|Dual encoder|Dual encoder|\n|Cooling System|Local air cooling|Local air cooling|\n|Power Supply|13 string lithium battery|13 string lithium battery|\n|Basic Computing Power|8-core high-performance CPU|8-core high-performance CPU|\n|Sensing Sensor|Depth Camera+3D LiDAR|Depth Camera+3D LiDAR|\n|4 Microphone Array|YES|YES|\n|5W Speaker|YES|YES|\n|WiFi 6 、Bluetooth 5.2|YES|YES|\n|High Computing Power Module|/|NVIDIA Jetson Orin|\n|Smart Battery (Quick Release)|9000mAh|9000mAh|\n|Charger|54V 5A|54V 5A|\n|Manual Controller|YES|YES|\n|Battery Life|About 2h|About 2h|\n|Upgraded Intelligent OTA|YES|YES|\n|Secondary Development[3]|/|YES|",
+       "source": "web",
+       "title": "About G1 - 宇树文档中心 - Unitree Robotics",
+       "url": "https://support.unitree.com/home/en/G1_developer/about_G1"
+      },
+      {
+       "date": "2026-11-01",
+       "id": 3,
+       "last_updated": "2026-12-27",
+       "snippet": "# Unitree G1\n## G1 specifications: standard and EDU\nThe standard G1 stands 1.32 metres tall and weighs about 35 kg with its battery.\n...\nTwo heights circulate in accounts of G1.\nUnitree’s 2024 conference report described it as about 1.27 m tall.\nThe current product sheet gives 1.32 m standing.\n...\n## Key specifications\n- **Standing dimensions**\n**132 × 45 × 20 cm** Standard G1 and G1 EDU; height × width × thicknessManufacturer claim ↗ · Checked November 1, 2026",
+       "source": "web",
+       "title": "Unitree G1: Specs, Price and What the EDU Edition Adds | The Humanoidist",
+       "url": "https://thehumanoidist.com/robots/unitree-g1/"
+      },
+      {
+       "id": 4,
+       "last_updated": "2026-12-16",
+       "snippet": "Humanoid robot G1_Humanoid Robot Functions_Humanoid Robot Price | Unitree Robotics\nUnitree G1\n...\nUnitree G1 Parameter\nMechanical Dimensions\n- Model\nG1\nG1 EDU\n- Height, Width and Thickness（Stand）\n1320x450x200mm\n1320x450x200mm\n- Height, Width and Thickness（Fold）\n690x450x300mm\n690x450x300mm\n- Weight (With Battery)\n...\n- Total Degrees of Freedom（Joint Freedom）",
+       "source": "web",
+       "title": "Humanoid robot G1_Humanoid Robot Functions_Humanoid Robot Price | Unitree Robotics",
+       "url": "https://www.unitree.com/g1/"
+      },
+      {
+       "date": "2026-10-14",
+       "id": 5,
+       "last_updated": "2026-12-20",
+       "snippet": "# Unitree G1\n132cm4′4″Source\n...\n- **Degrees of freedom**\n...\n- **Top speed**\n...\n## How big is Unitree G1?\nUnitree G1 stands **132 cm (4 ft 4 in)** and weighs **35 kg (77 lb)**, 43 cm shorter than a 175 cm adult.\n...\n## Unitree G1 specs\n|Height|132 cm (4 ft 4 in)source|\n|--|--|\n|Weight|35 kg (77 lb)source|\n|Payload|2 kg (4 lb)source|\n|Runtime|2 hsource|\n|Degrees of freedom|23 DoFsource|\n|Hand DoF|7 DoFsource|\n|Top speed|2 m/s (7.2 km/h)source|\n|Hands|Base G1 listing has no dexterous hand; EDU options include Dex3-1, a 7-DoF three-finger hand, with optional tactile arrays.|\n|Sensors|depth camera, 3D LiDAR, four-microphone array, speaker, Wi-Fi 6, Bluetooth 5.2|\n|Compute|Official page lists secondary development and NVIDIA Jetson Orin for EDU configurations; base model does not include secondary development according to the product table.|\n...\n## Unitree G1 FAQ\n### How tall is the Unitree G1?\nThe Unitree G1 is 132 cm (4 ft 4 in) tall according to Unitree Robotics's published specs.",
+       "source": "web",
+       "title": "Unitree G1: Price, Specs and Height | Humanoid Arena",
+       "url": "https://humanoidarena.ai/robots/unitree-g1"
+      },
+      {
+       "date": "2026-05-29",
+       "id": 6,
+       "last_updated": "2026-11-27",
+       "snippet": "The G1D complete machine is divided into the upper body, column, and chassis.\n...\n|Category|Item|G1-D Standard Version|G1-D Flagship Version|\n|--|--|--|--|\n|Mechanical Dimensions|Model|G1-D Standard Version|G1-D Flagship Version|\n|Mechanical Dimensions|Overall dimensions, column at lowest height|Approx. 1260 × 500 × 500 mm|Approx. 1260 × 525 × 570 mm|\n|Mechanical Dimensions|Overall dimensions, column at highest height|Approx. 1680 × 500 × 500 mm|Approx. 1680 × 525 × 570 mm|\n|Mechanical Dimensions|Overall weight, including battery|Approx. 50 kg|Approx. 80 kg|\n|Mechanical Dimensions|Total degrees of freedom, excluding end effector|17|19|\n|Mechanical Dimensions|Single-arm degrees of freedom, excluding end effector|7|7|\n|Mechanical Dimensions|Maximum payload per arm|Approx. 3 kg|Approx. 3 kg|\n|Mechanical Dimensions|End-effector configuration|Optional two-finger gripper / three-finger dexterous hand without tactile sensing / three-finger dexterous hand with tactile sensing / five-finger dexterous hand|Optional two-finger gripper / three-finger dexterous hand without tactile sensing / three-finger dexterous hand with tactile sensing / five-finger dexterous hand|\n|Mechanical Dimensions|Waist degrees of freedom|2|2|\n|Mechanical Dimensions|Waist joint range of motion|Z ±155°, Y -2.5° to +135°|Z ±155°, Y -2.5° to +135°|\n|Mechanical Dimensions|Column lifting speed|Approx. 60 mm/s|Approx. 60 mm/s|\n|Chassis Parameters|Chassis movement speed|/|Max. 1.5 m/s|\n|Chassis Parameters|Chassis drive type|/|Two-wheel differential drive, supports 360° in-place rotation|\n|Chassis Parameters|Sensors|/|Chassis LiDAR ×1 + chassis depth cameras ×2 + chassis physical collision sensors ×2 + chassis low-obstacle detection sensors ×2|\n|Electrical Characteristics|Basic computing power|8-core high-performance CPU|8-core high-performance CPU|\n|Electrical Characteristics|Perception sensors|Head HD binocular camera ×1 + wrist HD cameras ×2|Head HD binocular camera ×1 + wrist HD cameras ×2|\n|Electrical Characteristics|Wi-Fi 6, Bluetooth 5.2|Available|Available|\n|Accessories|High-computing-power module|NVIDIA Jetson Orin NX 16GB, 100 TOPS computing power|NVIDIA Jetson Orin NX 16GB, 100 TOPS computing power|\n|Accessories|Battery|Upper-body battery, quick-release: 9 Ah|Chassis battery, built-in: 30 Ah|\n|Accessories|Handheld remote controller|Available|Available|\n|Accessories|Visualization computer|Available|Available|\n|Other|Battery life|Approx. 2 hours|Approx. 6 hours|\n|Other|Smart OTA upgrade|Available|Available|\n|Other|Secondary development|Available|Available|\n...\n|**Item**|**Specification**|\n|--|--|\n|Chassis dimensions, L × W|557 × 525 mm|\n|Rotation diameter|666 mm|\n|Body height, excluding LiDAR|215 mm|\n|Net weight|63 kg|\n|Rated payload|40 kg|\n|Maximum payload, flat concrete road surface|60 kg|",
+       "source": "web",
+       "title": "Component Names - 宇树文档中心 - Unitree Robotics",
+       "url": "https://support.unitree.com/home/en/G1D_Developer/about"
+      },
+      {
+       "date": "2026-12-26",
+       "id": 7,
+       "last_updated": "2026-12-18",
+       "snippet": "G1 humanoid robot | Unitree Robotics\n...\n# Unitree G1 humanoid robot\n...\n## A compact humanoid platform for research, manipulation and robotics experimentation\n### Key points\n- **Compact format**: approx. **1.30 m** tall, weighing around **35 kg**.\n...\n## Technical specifications of the Unitree G1 Edu humanoid robot\n|**Model**|Unitree G1 Edu|\n|--|--|\n|**Standing dimensions**|1270 × 450 × 200 mm|\n|**Folded dimensions**|690 × 450 × 300 mm|\n|**Weight with battery**|Approx. 35 kg+|\n|**Travel speed**|Up to 2 m/s|\n|**Total number of degrees of freedom**|23 to 43 depending on the version|\n|**Degrees of freedom per leg**|6|\n|**Waist degrees of freedom**|1 + optional 2 additional degrees of freedom|\n|**Degrees of freedom per arm**|5|\n|**Max. arm payload**|Approx. 3 kg|\n|**Max. knee joint torque**|120 N·m|\n|**Joint output bearings**|Industrial-grade crossed roller bearings|\n|**Joint motors**|High-speed, low-inertia internal rotor PMSM|\n|**Joint encoders**|Dual encoder|\n|**Cooling**|Local air cooling|\n|**Sensors**|Depth camera + 3D LiDAR|\n|**Microphone array**|4 microphones|\n|**Speaker**|5 W|\n|**Base computing power**|High-performance 8-core CPU|\n|**High-performance computing module**|NVIDIA Jetson Orin|\n|**Power supply**|13S lithium battery|\n|**Smart battery**|9000 mAh, quick release|\n|**Charger**|54 V / 5 A|\n|**Battery life**|Approx. 2 h|\n|**Connectivity**|Wi-Fi 6 / Bluetooth 5.2|\n|**Manual controller**|Yes|\n|**OTA updates**|Yes|\n|**Secondary development**|Yes|",
+       "source": "web",
+       "title": "G1 humanoid robot | Unitree Robotics",
+       "url": "https://static.generation-robots.com/en/404241-g1-humanoid-robot.html"
+      },
+      {
+       "date": "2026-09-23",
+       "id": 8,
+       "last_updated": "2026-12-27",
+       "snippet": "Unitree Robotics G1 humanoid robot: specs and sources · embodied.guide\n...\n175 cm68.9 in\n2. Height 132 cm52 in\n...\nHeight**132** cm**52** inOur conversion from 132 cm.\nThe manufacturer does not state an imperial figure itself, so the conversion has no source of its own.A*\n**Source and note: Height** **A** unitree.com/g1 · Retrieved 23 September 2026**Caveat.** Unitree states one triplet, “Height, Width and Thickness (Stand): 1320x450x200mm” (G1 column): height 1320mm, width 450mm, and thickness (front-to-back depth) 200mm.\nFolded dimensions are 690x450x300mm.×\n...\nHeight **132** cm**52** in Weight approx.**35** kgapprox.**77.2** lb Degrees of freedom **23** DoF Runtime approx.**120** min Indicative price **13,500** USD\n...\n**132** cm**52** inOur conversion from 132 cm.",
+       "source": "web",
+       "title": "Unitree Robotics G1 humanoid robot: specs and sources · embodied.guide",
+       "url": "https://embodied.guide/robots/unitree-g1/"
+      },
+      {
+       "date": "2026-10-12",
+       "id": 9,
+       "last_updated": "2026-12-24",
+       "snippet": "# Unitree G1: full technical specifications, real capabilities and limits\nThe Unitree G1 is a bipedal humanoid robot standing about 1.32 m tall and weighing 35 kg.\n...\n## 1. Unitree G1: the main technical specifications\n|Specification|Unitree G1|\n|--|--|\n|Standing height|About 1,320 mm|\n|Width|About 450 mm|\n|Depth|About 200 mm|\n|Weight with battery|About 35 kg|\n|Degrees of freedom|23 on the G1; up to 43 depending on EDU configuration|\n|Degrees of freedom per leg|6|\n|Degrees of freedom per arm|5|\n|Maximum knee torque|Up to 90 N·m on the G1; up to 120 N·m depending on EDU configuration|\n|Battery|9,000 mAh lithium, removable|\n|Manufacturer's battery life|About 2 hours|\n|Perception|3D LiDAR and depth camera|\n|Onboard computing|High-performance 8-core CPU|\n|Connectivity|Wi-Fi 6 and Bluetooth 5.2|\n|Audio|4 microphones and a 5 W speaker|\n...\n## Frequently asked questions\nHow tall is the Unitree G1?\nThe Unitree G1 is about 1.32 metres tall, about 45 cm wide and 20 cm deep when standing.",
+       "source": "web",
+       "title": "Unitree G1: full technical specifications, real capabilities and limits",
+       "url": "https://robotics.libella.io/en/blog/unitree-g1-technical-specifications"
+      },
+      {
+       "date": "2026-10-30",
+       "id": 10,
+       "last_updated": "2026-12-26",
+       "snippet": "Unitree G1 is a 132 cm, 35 kg compact bipedal humanoid from Hangzhou's Unitree Robotics, sold in a base version for demos and events.\n...\n- **Height**\n132 cm\n...\n- **Height**\n132 cm 1,320 mm standing\n...\nHow tall is the Unitree G1?\nThe Unitree G1 is 132 cm (4′4″) tall and weighs 35 kg (77 lb).",
+       "source": "web",
+       "title": "Unitree G1: Price, Specs & Availability",
+       "url": "https://www.humanrobots.si/robots/unitree-g1/"
+      }
+     ],
+     "type": "search_results"
+    },
+    {
+     "content": [
+      {
+       "annotations": [],
+       "text": "The Unitree G1 is **132 cm (about 4 ft 4 in) tall when standing**. It folds down to 69 cm.[2]",
+       "type": "output_text"
+      }
+     ],
+     "id": "msg_78d02799-cd32-470f-b76e-a97d35e737d9",
+     "role": "assistant",
+     "status": "completed",
+     "type": "message"
+    }
+   ],
+   "parallel_tool_calls": true,
+   "presence_penalty": 0,
+   "preset": "fast@2026-11-11.0",
+   "previous_response_id": null,
+   "prompt_cache_key": null,
+   "reasoning": null,
+   "safety_identifier": null,
+   "service_tier": "priority",
+   "status": "completed",
+   "store": true,
+   "temperature": 1,
+   "text": {
+    "format": {
+     "type": "text"
+    }
+   },
+   "tool_choice": "auto",
+   "tools": [
+    {
+     "type": "web_search"
+    }
+   ],
+   "top_logprobs": 0,
+   "top_p": 1,
+   "truncation": "",
+   "usage": {
+    "cost": {
+     "cache_creation_cost": 0.00113,
+     "cache_read_cost": 4e-05,
+     "currency": "USD",
+     "input_cost": 0,
+     "output_cost": 4e-05,
+     "tool_calls_cost": 0.001,
+     "tool_calls_cost_details": {
+      "search_web": 0.001
+     },
+     "total_cost": 0.00221
+    },
+    "input_tokens": 6284,
+    "input_tokens_details": {
+     "cache_creation_input_tokens": 4501,
+     "cache_read_input_tokens": 1780,
+     "cached_tokens": 1780
+    },
+    "output_tokens": 37,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "tool_calls_details": {
+     "search_web": {
+      "cost_usd": 0.001,
+      "invocation": 1
+     }
+    },
+    "total_tokens": 6321
+   },
+   "user": null
+  },
+  "_treg": {
+   "http_status": 200,
+   "call_id": "01a2bb83569a7d278fb18b3f418abb53",
+   "charged_micro": 2210,
+   "hint": "review"
+  }
+ }
+}

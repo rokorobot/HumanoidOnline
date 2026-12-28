@@ -1,0 +1,43 @@
+{
+  "robot_slug": "faraday-future-ff-master-mini",
+  "assessed_on": "2026-12-28",
+  "assessed_by": "Claude (Sonnet 5.6) in a session initiated by Robert Konecny. Not human-verified.",
+  "method": "Evaluation against all categories in use_cases.json from the manufacturer information at https://robotics.ff.com/us/ff-master-mini/.",
+  "categories": {
+    "warehouse-logistics": {
+      "status": "NO_BASIS",
+      "basis": "Nothing recorded links the robot to this category. Suitability is unknown, not negative."
+    },
+    "manufacturing": {
+      "status": "NO_BASIS",
+      "basis": "Nothing recorded links the robot to this category. Suitability is unknown, not negative."
+    },
+    "research-education": {
+      "status": "FIT",
+      "sources": [
+        "https://robotics.ff.com/us/ff-master-mini/"
+      ],
+      "basis": "'Embodied-AI humanoid robot for education'; classroom, development and research tiers. Score NULL, confidence LOW."
+    },
+    "home": {
+      "status": "NO_BASIS",
+      "basis": "Nothing recorded links the robot to this category. Suitability is unknown, not negative."
+    },
+    "events-entertainment": {
+      "status": "UNSUPPORTED_POSSIBILITY",
+      "basis": "The page shows athletic competition, dancing and 'The stage', but states no event or audience-facing use."
+    },
+    "retail-service": {
+      "status": "NO_BASIS",
+      "basis": "Nothing recorded links the robot to this category. Suitability is unknown, not negative."
+    },
+    "healthcare-rehabilitation": {
+      "status": "NO_BASIS",
+      "basis": "Nothing recorded links the robot to this category. Suitability is unknown, not negative."
+    },
+    "security-inspection": {
+      "status": "NO_BASIS",
+      "basis": "Nothing recorded links the robot to this category. Suitability is unknown, not negative."
+    }
+  }
+}

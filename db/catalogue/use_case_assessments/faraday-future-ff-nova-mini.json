@@ -1,0 +1,46 @@
+{
+  "robot_slug": "faraday-future-ff-nova-mini",
+  "assessed_on": "2026-12-28",
+  "assessed_by": "Claude (Sonnet 5.6) in a session initiated by Robert Konecny. Not human-verified.",
+  "method": "Evaluation against all categories in use_cases.json from the manufacturer information at https://robotics.ff.com/us/nova-mini/.",
+  "categories": {
+    "warehouse-logistics": {
+      "status": "NO_BASIS",
+      "basis": "Nothing recorded links the robot to this category. Suitability is unknown, not negative."
+    },
+    "manufacturing": {
+      "status": "NO_BASIS",
+      "basis": "Nothing recorded links the robot to this category. Suitability is unknown, not negative."
+    },
+    "research-education": {
+      "status": "FIT",
+      "sources": [
+        "https://robotics.ff.com/us/nova-mini/"
+      ],
+      "basis": "'The entry-level educational humanoid robot for Physical AI'. Score NULL, confidence LOW."
+    },
+    "home": {
+      "status": "FIT",
+      "sources": [
+        "https://robotics.ff.com/us/nova-mini/"
+      ],
+      "basis": "'Companionship and family play: a smart new member of the family'. Score NULL, confidence LOW."
+    },
+    "events-entertainment": {
+      "status": "UNSUPPORTED_POSSIBILITY",
+      "basis": "Robot dance performances are part of the curriculum, but no event use is stated."
+    },
+    "retail-service": {
+      "status": "NO_BASIS",
+      "basis": "Nothing recorded links the robot to this category. Suitability is unknown, not negative."
+    },
+    "healthcare-rehabilitation": {
+      "status": "NO_BASIS",
+      "basis": "Nothing recorded links the robot to this category. Suitability is unknown, not negative."
+    },
+    "security-inspection": {
+      "status": "NO_BASIS",
+      "basis": "Nothing recorded links the robot to this category. Suitability is unknown, not negative."
+    }
+  }
+}

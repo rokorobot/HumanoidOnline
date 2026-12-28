@@ -1,0 +1,167 @@
+{
+  "slug": "faraday-future-ff-nova",
+  "name": "FF Nova",
+  "manufacturer_slug": "faraday-future",
+  "model_code": null,
+  "summary": "Faraday Future describes FF Nova as an entry-level mini embodied-AI humanoid robot for developers and educators, 49.7 cm and 2.8 kg, with bipedal walking and a detachable wheeled base.",
+  "announced_year": null,
+  "commercial_status": "UNKNOWN",
+  "is_published": false,
+  "specs": {
+    "height_cm": 49.7,
+    "weight_kg": 2.8,
+    "arm_span_cm": null,
+    "reach_cm": null,
+    "payload_kg": null,
+    "walk_speed_ms": 0.1,
+    "runtime_minutes": null,
+    "battery_wh": null,
+    "mobility": "BIPEDAL",
+    "degrees_of_freedom": 20,
+    "hand_type": null,
+    "hand_dof": null,
+    "autonomy": null,
+    "has_manipulation": null,
+    "has_teleoperation": null,
+    "has_vision": true,
+    "has_language_ui": true,
+    "has_sdk": true,
+    "has_api": null,
+    "ros_support": null,
+    "developer_edition": null,
+    "simulation_support": true
+  },
+  "specs_note": "OWNER-APPROVED 2026-12-28 (Robert Konecny, in thread, PR #276); unpublished, publication is a separate decision. Values from https://robotics.ff.com/us/nova/ (observed 2026-12-28). Page: 'first wave of Preorder units is expected to ship around January 2027'. commercial_status left UNKNOWN: the page states no status word to map.",
+  "official_url": "https://robotics.ff.com/us/nova/",
+  "commercial_status_evidence": [],
+  "variants": [],
+  "pricing_offers": [
+    {
+      "transaction_type": "PURCHASE",
+      "price_type": "FROM",
+      "currency": "USD",
+      "price": 2490,
+      "price_min": null,
+      "price_max": null,
+      "billing_period": "ONE_TIME",
+      "region_code": "US",
+      "provider_slug": null,
+      "variant_slug": null,
+      "note": "Menu price; the page comparison table states $2,490.",
+      "evidence": [
+        {
+          "source_url": "https://robotics.ff.com/us/nova/",
+          "source_type": "MANUFACTURER_SITE",
+          "source_title": "FF Nova - FF EAI Robotics",
+          "excerpt": "FF Nova From $2,490",
+          "published_at": null,
+          "observed_at": "2026-12-28",
+          "verified_at": null,
+          "confidence": "HIGH",
+          "note": "RETRIEVAL: AGENT_ASSISTED_RESEARCH (docs/26) - page rendered in a real browser and read 2026-12-28 by Claude (Sonnet 5.6) in a session initiated by Robert Konecny. Not a MANUAL_BOOTSTRAP reading. Not human-verified. Menu price; the page comparison table states $2,490."
+        }
+      ]
+    }
+  ],
+  "availability_offers": [
+    {
+      "transaction_type": "PURCHASE",
+      "availability_status": "PREORDER",
+      "region_code": "US",
+      "provider_slug": null,
+      "variant_slug": null,
+      "lead_time_days": null,
+      "available_from": null,
+      "note": "The first wave of Preorder units is expected to ship around January 2027.",
+      "evidence": [
+        {
+          "source_url": "https://robotics.ff.com/us/nova/",
+          "source_type": "MANUFACTURER_SITE",
+          "source_title": "FF Nova - FF EAI Robotics",
+          "excerpt": "Nova is now open for Preorder to everyone.",
+          "published_at": null,
+          "observed_at": "2026-12-28",
+          "verified_at": null,
+          "confidence": "HIGH",
+          "note": "RETRIEVAL: AGENT_ASSISTED_RESEARCH (docs/26) - page rendered in a real browser and read 2026-12-28 by Claude (Sonnet 5.6) in a session initiated by Robert Konecny. Not a MANUAL_BOOTSTRAP reading. Not human-verified. The first wave of Preorder units is expected to ship around January 2027."
+        }
+      ]
+    }
+  ],
+  "deployments": [],
+  "capabilities": [],
+  "use_case_fits": [
+    {
+      "use_case_slug": "research-education",
+      "fit_score": null,
+      "is_primary": true,
+      "commercial_readiness": null,
+      "notes": "'Built for developers and educators'; university research and STEM education listed.",
+      "limitations": "Manufacturer positioning only; no deployment is recorded.",
+      "confidence": "LOW"
+    }
+  ],
+  "images": [],
+  "extended_specs": [
+    {
+      "key": "joint_breakdown",
+      "value": "Head 2 + arms 6 + legs 12",
+      "source_label": "FF Nova page",
+      "source_url": "https://robotics.ff.com/us/nova/",
+      "source_kind": "MANUFACTURER",
+      "edition_scope": "THIS_EDITION",
+      "observed_at": "2026-12-28"
+    },
+    {
+      "key": "compute_ai",
+      "value": "10 TOPS",
+      "source_label": "FF Nova page",
+      "source_url": "https://robotics.ff.com/us/nova/",
+      "source_kind": "MANUFACTURER",
+      "edition_scope": "THIS_EDITION",
+      "observed_at": "2026-12-28"
+    },
+    {
+      "key": "lidar",
+      "value": "2D LiDAR",
+      "source_label": "FF Nova page",
+      "source_url": "https://robotics.ff.com/us/nova/",
+      "source_kind": "MANUFACTURER",
+      "edition_scope": "THIS_EDITION",
+      "observed_at": "2026-12-28"
+    },
+    {
+      "key": "cameras",
+      "value": "Wide-angle camera of about 4 MP; 3D ToF sensor",
+      "source_label": "FF Nova page",
+      "source_url": "https://robotics.ff.com/us/nova/",
+      "source_kind": "MANUFACTURER",
+      "edition_scope": "THIS_EDITION",
+      "observed_at": "2026-12-28"
+    },
+    {
+      "key": "audio",
+      "value": "3-Mic Array",
+      "source_label": "FF Nova page",
+      "source_url": "https://robotics.ff.com/us/nova/",
+      "source_kind": "MANUFACTURER",
+      "edition_scope": "THIS_EDITION",
+      "observed_at": "2026-12-28"
+    },
+    {
+      "key": "connectivity",
+      "value": "Wi-Fi 6 and BLE 5.4",
+      "source_label": "FF Nova page",
+      "source_url": "https://robotics.ff.com/us/nova/",
+      "source_kind": "MANUFACTURER",
+      "edition_scope": "THIS_EDITION",
+      "observed_at": "2026-12-28"
+    }
+  ],
+  "spec_caveats": [
+    {
+      "field": "walk_speed_ms",
+      "text": "0.1 m/s is the bipedal speed; the detachable wheeled base is stated at 0.8 m/s."
+    }
+  ]
+}

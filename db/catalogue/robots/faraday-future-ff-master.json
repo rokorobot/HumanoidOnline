@@ -1,0 +1,262 @@
+{
+  "slug": "faraday-future-ff-master",
+  "name": "FF Master",
+  "manufacturer_slug": "faraday-future",
+  "model_code": null,
+  "summary": "Faraday Future describes FF Master as an athletic embodied-AI humanoid robot, 131 cm tall, sold as Classic Edu and Classic Ultra editions.",
+  "announced_year": null,
+  "commercial_status": "UNKNOWN",
+  "is_published": false,
+  "specs": {
+    "height_cm": 131,
+    "weight_kg": null,
+    "arm_span_cm": null,
+    "reach_cm": null,
+    "payload_kg": null,
+    "walk_speed_ms": null,
+    "runtime_minutes": 120,
+    "battery_wh": null,
+    "mobility": null,
+    "degrees_of_freedom": null,
+    "hand_type": null,
+    "hand_dof": null,
+    "autonomy": null,
+    "has_manipulation": null,
+    "has_teleoperation": null,
+    "has_vision": true,
+    "has_language_ui": true,
+    "has_sdk": null,
+    "has_api": null,
+    "ros_support": null,
+    "developer_edition": null,
+    "simulation_support": null
+  },
+  "specs_note": "OWNER-APPROVED 2026-12-28 (Robert Konecny, in thread, PR #276); unpublished, publication is a separate decision. Values from https://robotics.ff.com/us/ff-master/ (observed 2026-12-28). The page's JSON-LD also states a price of 19,990 USD, which conflicts with both on-page prices and is NOT recorded. commercial_status left UNKNOWN: the page states no status word to map.",
+  "official_url": "https://robotics.ff.com/us/ff-master/",
+  "commercial_status_evidence": [],
+  "variants": [
+    {
+      "slug": "ff-master-classic-edu",
+      "name": "FF Master Classic Edu",
+      "is_developer": false
+    },
+    {
+      "slug": "ff-master-classic-ultra",
+      "name": "FF Master Classic Ultra",
+      "is_developer": false
+    }
+  ],
+  "pricing_offers": [
+    {
+      "transaction_type": "PURCHASE",
+      "price_type": "PUBLIC",
+      "currency": "USD",
+      "price": 29990,
+      "price_min": null,
+      "price_max": null,
+      "billing_period": "ONE_TIME",
+      "region_code": "US",
+      "provider_slug": null,
+      "variant_slug": "ff-master-classic-edu",
+      "note": "Year-end sale price; the struck-through list price is $37,990.",
+      "evidence": [
+        {
+          "source_url": "https://robotics.ff.com/us/ff-master/",
+          "source_type": "MANUFACTURER_SITE",
+          "source_title": "FF Master - FF EAI Robotics",
+          "excerpt": "FF Master Classic Edu $37,990 $29,990",
+          "published_at": null,
+          "observed_at": "2026-12-28",
+          "verified_at": null,
+          "confidence": "HIGH",
+          "note": "RETRIEVAL: AGENT_ASSISTED_RESEARCH (docs/26) - page rendered in a real browser and read 2026-12-28 by Claude (Sonnet 5.6) in a session initiated by Robert Konecny. Not a MANUAL_BOOTSTRAP reading. Not human-verified. Year-end sale price; the struck-through list price is $37,990."
+        }
+      ]
+    },
+    {
+      "transaction_type": "PURCHASE",
+      "price_type": "PUBLIC",
+      "currency": "USD",
+      "price": 44990,
+      "price_min": null,
+      "price_max": null,
+      "billing_period": "ONE_TIME",
+      "region_code": "US",
+      "provider_slug": null,
+      "variant_slug": "ff-master-classic-ultra",
+      "note": "Year-end sale price; the struck-through list price is $64,990.",
+      "evidence": [
+        {
+          "source_url": "https://robotics.ff.com/us/ff-master/",
+          "source_type": "MANUFACTURER_SITE",
+          "source_title": "FF Master - FF EAI Robotics",
+          "excerpt": "FF Master Classic Ultra $64,990 $44,990",
+          "published_at": null,
+          "observed_at": "2026-12-28",
+          "verified_at": null,
+          "confidence": "HIGH",
+          "note": "RETRIEVAL: AGENT_ASSISTED_RESEARCH (docs/26) - page rendered in a real browser and read 2026-12-28 by Claude (Sonnet 5.6) in a session initiated by Robert Konecny. Not a MANUAL_BOOTSTRAP reading. Not human-verified. Year-end sale price; the struck-through list price is $64,990."
+        }
+      ]
+    }
+  ],
+  "availability_offers": [
+    {
+      "transaction_type": "PURCHASE",
+      "availability_status": "PREORDER",
+      "region_code": "US",
+      "provider_slug": null,
+      "variant_slug": null,
+      "lead_time_days": null,
+      "available_from": null,
+      "note": "Page offers 'Order Now'; JSON-LD availability is schema.org PreOrder. No delivery date stated.",
+      "evidence": [
+        {
+          "source_url": "https://robotics.ff.com/us/ff-master/",
+          "source_type": "MANUFACTURER_SITE",
+          "source_title": "FF Master - FF EAI Robotics",
+          "excerpt": "Order Now (availability: https://schema.org/PreOrder)",
+          "published_at": null,
+          "observed_at": "2026-12-28",
+          "verified_at": null,
+          "confidence": "HIGH",
+          "note": "RETRIEVAL: AGENT_ASSISTED_RESEARCH (docs/26) - page rendered in a real browser and read 2026-12-28 by Claude (Sonnet 5.6) in a session initiated by Robert Konecny. Not a MANUAL_BOOTSTRAP reading. Not human-verified. Page offers 'Order Now'; JSON-LD availability is schema.org PreOrder. No delivery date stated."
+        }
+      ]
+    }
+  ],
+  "deployments": [],
+  "capabilities": [],
+  "use_case_fits": [
+    {
+      "use_case_slug": "research-education",
+      "fit_score": null,
+      "is_primary": true,
+      "commercial_readiness": null,
+      "notes": "'A teaching platform for STEM and humanoid physical AI'.",
+      "limitations": "Manufacturer positioning only; no deployment is recorded.",
+      "confidence": "LOW"
+    },
+    {
+      "use_case_slug": "events-entertainment",
+      "fit_score": null,
+      "is_primary": false,
+      "commercial_readiness": null,
+      "notes": "'Performance & Marketing: all-round dancer'.",
+      "limitations": "Manufacturer positioning only; no deployment is recorded.",
+      "confidence": "LOW"
+    },
+    {
+      "use_case_slug": "retail-service",
+      "fit_score": null,
+      "is_primary": false,
+      "commercial_readiness": null,
+      "notes": "'Multilingual greeting and guided tours for business and public service'.",
+      "limitations": "Manufacturer positioning only; no deployment is recorded.",
+      "confidence": "LOW"
+    },
+    {
+      "use_case_slug": "home",
+      "fit_score": null,
+      "is_primary": false,
+      "commercial_readiness": null,
+      "notes": "'Home & Companionship: an everyday companion'.",
+      "limitations": "Manufacturer positioning only; no deployment is recorded.",
+      "confidence": "LOW"
+    }
+  ],
+  "images": [],
+  "extended_specs": [
+    {
+      "key": "joint_breakdown",
+      "value": "25 DOF",
+      "variant_slug": "ff-master-classic-edu",
+      "source_label": "FF Master page",
+      "source_url": "https://robotics.ff.com/us/ff-master/",
+      "source_kind": "MANUFACTURER",
+      "edition_scope": "THIS_EDITION",
+      "observed_at": "2026-12-28"
+    },
+    {
+      "key": "joint_breakdown",
+      "value": "30 DOF (expandable with dexterous hands)",
+      "variant_slug": "ff-master-classic-ultra",
+      "source_label": "FF Master page",
+      "source_url": "https://robotics.ff.com/us/ff-master/",
+      "source_kind": "MANUFACTURER",
+      "edition_scope": "THIS_EDITION",
+      "observed_at": "2026-12-28"
+    },
+    {
+      "key": "max_speed",
+      "value": "1.8 m/s",
+      "variant_slug": "ff-master-classic-edu",
+      "source_label": "FF Master page",
+      "source_url": "https://robotics.ff.com/us/ff-master/",
+      "source_kind": "MANUFACTURER",
+      "edition_scope": "THIS_EDITION",
+      "observed_at": "2026-12-28"
+    },
+    {
+      "key": "max_speed",
+      "value": "2 m/s",
+      "variant_slug": "ff-master-classic-ultra",
+      "source_label": "FF Master page",
+      "source_url": "https://robotics.ff.com/us/ff-master/",
+      "source_kind": "MANUFACTURER",
+      "edition_scope": "THIS_EDITION",
+      "observed_at": "2026-12-28"
+    },
+    {
+      "key": "compute_ai",
+      "value": "NVIDIA Orin, 150 TOPS",
+      "variant_slug": "ff-master-classic-ultra",
+      "source_label": "FF Master page",
+      "source_url": "https://robotics.ff.com/us/ff-master/",
+      "source_kind": "MANUFACTURER",
+      "edition_scope": "THIS_EDITION",
+      "observed_at": "2026-12-28"
+    },
+    {
+      "key": "secondary_development",
+      "value": "Support secondary development",
+      "source_label": "FF Master page",
+      "source_url": "https://robotics.ff.com/us/ff-master/",
+      "source_kind": "MANUFACTURER",
+      "edition_scope": "THIS_EDITION",
+      "observed_at": "2026-12-28"
+    },
+    {
+      "key": "peak_joint_torque_nm",
+      "value": 120,
+      "source_label": "FF Master page",
+      "source_url": "https://robotics.ff.com/us/ff-master/",
+      "source_kind": "MANUFACTURER",
+      "edition_scope": "THIS_EDITION",
+      "observed_at": "2026-12-28"
+    },
+    {
+      "key": "connectivity",
+      "value": "Wi-Fi / Bluetooth",
+      "source_label": "FF Master page",
+      "source_url": "https://robotics.ff.com/us/ff-master/",
+      "source_kind": "MANUFACTURER",
+      "edition_scope": "THIS_EDITION",
+      "observed_at": "2026-12-28"
+    }
+  ],
+  "spec_caveats": [
+    {
+      "field": "weight_kg",
+      "text": "Editions differ: Classic Edu 35 kg, Classic Ultra 39 kg."
+    },
+    {
+      "field": "degrees_of_freedom",
+      "text": "Editions differ: Classic Edu 25, Classic Ultra 30."
+    },
+    {
+      "field": "walk_speed_ms",
+      "text": "Editions differ: 1.8 m/s and 2 m/s."
+    }
+  ]
+}

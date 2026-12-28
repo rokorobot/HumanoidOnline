@@ -1,0 +1,262 @@
+{
+  "slug": "faraday-future-ff-master-mini",
+  "name": "FF Master Mini",
+  "manufacturer_slug": "faraday-future",
+  "model_code": null,
+  "summary": "Faraday Future describes FF Master Mini as a compact embodied-AI humanoid robot for education and athletic competition, 95 cm and about 19.5 kg, with 22 degrees of freedom.",
+  "announced_year": null,
+  "commercial_status": "UNKNOWN",
+  "is_published": false,
+  "specs": {
+    "height_cm": 95,
+    "weight_kg": 19.5,
+    "arm_span_cm": null,
+    "reach_cm": null,
+    "payload_kg": null,
+    "walk_speed_ms": null,
+    "runtime_minutes": null,
+    "battery_wh": null,
+    "mobility": "BIPEDAL",
+    "degrees_of_freedom": 22,
+    "hand_type": null,
+    "hand_dof": null,
+    "autonomy": null,
+    "has_manipulation": null,
+    "has_teleoperation": null,
+    "has_vision": true,
+    "has_language_ui": true,
+    "has_sdk": null,
+    "has_api": null,
+    "ros_support": null,
+    "developer_edition": null,
+    "simulation_support": null
+  },
+  "specs_note": "OWNER-APPROVED 2026-12-28 (Robert Konecny, in thread, PR #276); unpublished, publication is a separate decision. Values from https://robotics.ff.com/us/ff-master-mini/ (observed 2026-12-28).  commercial_status left UNKNOWN: the page states no status word to map.",
+  "official_url": "https://robotics.ff.com/us/ff-master-mini/",
+  "commercial_status_evidence": [],
+  "variants": [
+    {
+      "slug": "ff-master-mini-entry",
+      "name": "Master Mini",
+      "is_developer": false
+    },
+    {
+      "slug": "ff-master-mini-pro",
+      "name": "Master Mini Pro",
+      "is_developer": false
+    },
+    {
+      "slug": "ff-master-mini-ultra",
+      "name": "Master Mini Ultra",
+      "is_developer": false
+    }
+  ],
+  "pricing_offers": [
+    {
+      "transaction_type": "PURCHASE",
+      "price_type": "FROM",
+      "currency": "USD",
+      "price": 8990,
+      "price_min": null,
+      "price_max": null,
+      "billing_period": "ONE_TIME",
+      "region_code": "US",
+      "provider_slug": null,
+      "variant_slug": "ff-master-mini-entry",
+      "note": "Year-end sale price; the struck-through list price is $9,990.",
+      "evidence": [
+        {
+          "source_url": "https://robotics.ff.com/us/ff-master-mini/",
+          "source_type": "MANUFACTURER_SITE",
+          "source_title": "FF Master Mini - FF EAI Robotics",
+          "excerpt": "From $9,990 $8,990",
+          "published_at": null,
+          "observed_at": "2026-12-28",
+          "verified_at": null,
+          "confidence": "HIGH",
+          "note": "RETRIEVAL: AGENT_ASSISTED_RESEARCH (docs/26) - page rendered in a real browser and read 2026-12-28 by Claude (Sonnet 5.6) in a session initiated by Robert Konecny. Not a MANUAL_BOOTSTRAP reading. Not human-verified. Year-end sale price; the struck-through list price is $9,990."
+        }
+      ]
+    },
+    {
+      "transaction_type": "PURCHASE",
+      "price_type": "FROM",
+      "currency": "USD",
+      "price": 10990,
+      "price_min": null,
+      "price_max": null,
+      "billing_period": "ONE_TIME",
+      "region_code": "US",
+      "provider_slug": null,
+      "variant_slug": "ff-master-mini-pro",
+      "note": "Year-end sale price; the struck-through list price is $12,990.",
+      "evidence": [
+        {
+          "source_url": "https://robotics.ff.com/us/ff-master-mini/",
+          "source_type": "MANUFACTURER_SITE",
+          "source_title": "FF Master Mini - FF EAI Robotics",
+          "excerpt": "From $12,990 $10,990",
+          "published_at": null,
+          "observed_at": "2026-12-28",
+          "verified_at": null,
+          "confidence": "HIGH",
+          "note": "RETRIEVAL: AGENT_ASSISTED_RESEARCH (docs/26) - page rendered in a real browser and read 2026-12-28 by Claude (Sonnet 5.6) in a session initiated by Robert Konecny. Not a MANUAL_BOOTSTRAP reading. Not human-verified. Year-end sale price; the struck-through list price is $12,990."
+        }
+      ]
+    },
+    {
+      "transaction_type": "PURCHASE",
+      "price_type": "FROM",
+      "currency": "USD",
+      "price": 14990,
+      "price_min": null,
+      "price_max": null,
+      "billing_period": "ONE_TIME",
+      "region_code": "US",
+      "provider_slug": null,
+      "variant_slug": "ff-master-mini-ultra",
+      "note": "Year-end sale price; the struck-through list price is $17,990.",
+      "evidence": [
+        {
+          "source_url": "https://robotics.ff.com/us/ff-master-mini/",
+          "source_type": "MANUFACTURER_SITE",
+          "source_title": "FF Master Mini - FF EAI Robotics",
+          "excerpt": "From $17,990 $14,990",
+          "published_at": null,
+          "observed_at": "2026-12-28",
+          "verified_at": null,
+          "confidence": "HIGH",
+          "note": "RETRIEVAL: AGENT_ASSISTED_RESEARCH (docs/26) - page rendered in a real browser and read 2026-12-28 by Claude (Sonnet 5.6) in a session initiated by Robert Konecny. Not a MANUAL_BOOTSTRAP reading. Not human-verified. Year-end sale price; the struck-through list price is $17,990."
+        }
+      ]
+    }
+  ],
+  "availability_offers": [],
+  "deployments": [],
+  "capabilities": [],
+  "use_case_fits": [
+    {
+      "use_case_slug": "research-education",
+      "fit_score": null,
+      "is_primary": true,
+      "commercial_readiness": null,
+      "notes": "'Embodied-AI humanoid robot for education'; classroom, development and research tiers.",
+      "limitations": "Manufacturer positioning only; no deployment is recorded.",
+      "confidence": "LOW"
+    }
+  ],
+  "images": [],
+  "extended_specs": [
+    {
+      "key": "standing_dimensions_mm",
+      "value": "950 × 400 × 180 mm",
+      "source_label": "FF Master Mini page",
+      "source_url": "https://robotics.ff.com/us/ff-master-mini/",
+      "source_kind": "MANUFACTURER",
+      "edition_scope": "THIS_EDITION",
+      "observed_at": "2026-12-28"
+    },
+    {
+      "key": "joint_breakdown",
+      "value": "Legs 6×2 · Arms 4×2 · Head 2",
+      "source_label": "FF Master Mini page",
+      "source_url": "https://robotics.ff.com/us/ff-master-mini/",
+      "source_kind": "MANUFACTURER",
+      "edition_scope": "THIS_EDITION",
+      "observed_at": "2026-12-28"
+    },
+    {
+      "key": "compute_ai",
+      "value": "48 TOPS",
+      "variant_slug": "ff-master-mini-entry",
+      "source_label": "FF Master Mini page",
+      "source_url": "https://robotics.ff.com/us/ff-master-mini/",
+      "source_kind": "MANUFACTURER",
+      "edition_scope": "THIS_EDITION",
+      "observed_at": "2026-12-28"
+    },
+    {
+      "key": "compute_ai",
+      "value": "117 TOPS",
+      "variant_slug": "ff-master-mini-pro",
+      "source_label": "FF Master Mini page",
+      "source_url": "https://robotics.ff.com/us/ff-master-mini/",
+      "source_kind": "MANUFACTURER",
+      "edition_scope": "THIS_EDITION",
+      "observed_at": "2026-12-28"
+    },
+    {
+      "key": "compute_ai",
+      "value": "200 TOPS",
+      "variant_slug": "ff-master-mini-ultra",
+      "source_label": "FF Master Mini page",
+      "source_url": "https://robotics.ff.com/us/ff-master-mini/",
+      "source_kind": "MANUFACTURER",
+      "edition_scope": "THIS_EDITION",
+      "observed_at": "2026-12-28"
+    },
+    {
+      "key": "operating_time",
+      "value": "30 minutes walking at 0.4 m/s",
+      "variant_slug": "ff-master-mini-entry",
+      "source_label": "FF Master Mini page",
+      "source_url": "https://robotics.ff.com/us/ff-master-mini/",
+      "source_kind": "MANUFACTURER",
+      "edition_scope": "THIS_EDITION",
+      "observed_at": "2026-12-28"
+    },
+    {
+      "key": "operating_time",
+      "value": "80 minutes walking at 0.4 m/s",
+      "variant_slug": "ff-master-mini-pro",
+      "source_label": "FF Master Mini page",
+      "source_url": "https://robotics.ff.com/us/ff-master-mini/",
+      "source_kind": "MANUFACTURER",
+      "edition_scope": "THIS_EDITION",
+      "observed_at": "2026-12-28"
+    },
+    {
+      "key": "operating_time",
+      "value": "80 minutes walking at 0.4 m/s",
+      "variant_slug": "ff-master-mini-ultra",
+      "source_label": "FF Master Mini page",
+      "source_url": "https://robotics.ff.com/us/ff-master-mini/",
+      "source_kind": "MANUFACTURER",
+      "edition_scope": "THIS_EDITION",
+      "observed_at": "2026-12-28"
+    },
+    {
+      "key": "audio",
+      "value": "3-mic circular array + speaker",
+      "source_label": "FF Master Mini page",
+      "source_url": "https://robotics.ff.com/us/ff-master-mini/",
+      "source_kind": "MANUFACTURER",
+      "edition_scope": "THIS_EDITION",
+      "observed_at": "2026-12-28"
+    },
+    {
+      "key": "connectivity",
+      "value": "Wi-Fi · Bluetooth",
+      "source_label": "FF Master Mini page",
+      "source_url": "https://robotics.ff.com/us/ff-master-mini/",
+      "source_kind": "MANUFACTURER",
+      "edition_scope": "THIS_EDITION",
+      "observed_at": "2026-12-28"
+    },
+    {
+      "key": "peak_joint_torque_nm",
+      "value": 60,
+      "source_label": "FF Master Mini page",
+      "source_url": "https://robotics.ff.com/us/ff-master-mini/",
+      "source_kind": "MANUFACTURER",
+      "edition_scope": "THIS_EDITION",
+      "observed_at": "2026-12-28"
+    }
+  ],
+  "spec_caveats": [
+    {
+      "field": "runtime_minutes",
+      "text": "Editions differ: 30 minutes (Master Mini), 80 minutes (Pro, Ultra)."
+    }
+  ]
+}

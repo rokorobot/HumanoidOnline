@@ -1,0 +1,102 @@
+{
+  "slug": "faraday-future-ff-nova-mini",
+  "name": "FF Nova Mini",
+  "manufacturer_slug": "faraday-future",
+  "model_code": null,
+  "summary": "Faraday Future describes FF Nova Mini as an entry-level educational bipedal humanoid robot, 34.9 cm and 0.94 kg, with 17 joints.",
+  "announced_year": null,
+  "commercial_status": "UNKNOWN",
+  "is_published": false,
+  "specs": {
+    "height_cm": 34.9,
+    "weight_kg": 0.94,
+    "arm_span_cm": null,
+    "reach_cm": null,
+    "payload_kg": null,
+    "walk_speed_ms": null,
+    "runtime_minutes": null,
+    "battery_wh": null,
+    "mobility": "BIPEDAL",
+    "degrees_of_freedom": 17,
+    "hand_type": null,
+    "hand_dof": null,
+    "autonomy": null,
+    "has_manipulation": null,
+    "has_teleoperation": null,
+    "has_vision": null,
+    "has_language_ui": null,
+    "has_sdk": null,
+    "has_api": null,
+    "ros_support": null,
+    "developer_edition": null,
+    "simulation_support": null
+  },
+  "specs_note": "OWNER-APPROVED 2026-12-28 (Robert Konecny, in thread, PR #276); unpublished, publication is a separate decision. Values from https://robotics.ff.com/us/nova-mini/ (observed 2026-12-28). Page offers 'Order Now' without stating stock or delivery, so no availability offer is recorded. commercial_status left UNKNOWN: the page states no status word to map.",
+  "official_url": "https://robotics.ff.com/us/nova-mini/",
+  "commercial_status_evidence": [],
+  "variants": [],
+  "pricing_offers": [
+    {
+      "transaction_type": "PURCHASE",
+      "price_type": "PUBLIC",
+      "currency": "USD",
+      "price": 299,
+      "price_min": null,
+      "price_max": null,
+      "billing_period": "ONE_TIME",
+      "region_code": "US",
+      "provider_slug": null,
+      "variant_slug": null,
+      "note": "Robot price; the $499 curriculum is a separate product.",
+      "evidence": [
+        {
+          "source_url": "https://robotics.ff.com/us/nova-mini/",
+          "source_type": "MANUFACTURER_SITE",
+          "source_title": "FF Nova Mini - FF EAI Robotics",
+          "excerpt": "FF Nova Mini ... $299",
+          "published_at": null,
+          "observed_at": "2026-12-28",
+          "verified_at": null,
+          "confidence": "HIGH",
+          "note": "RETRIEVAL: AGENT_ASSISTED_RESEARCH (docs/26) - page rendered in a real browser and read 2026-12-28 by Claude (Sonnet 5.6) in a session initiated by Robert Konecny. Not a MANUAL_BOOTSTRAP reading. Not human-verified. Robot price; the $499 curriculum is a separate product."
+        }
+      ]
+    }
+  ],
+  "availability_offers": [],
+  "deployments": [],
+  "capabilities": [],
+  "use_case_fits": [
+    {
+      "use_case_slug": "research-education",
+      "fit_score": null,
+      "is_primary": true,
+      "commercial_readiness": null,
+      "notes": "'The entry-level educational humanoid robot for Physical AI'.",
+      "limitations": "Manufacturer positioning only; no deployment is recorded.",
+      "confidence": "LOW"
+    },
+    {
+      "use_case_slug": "home",
+      "fit_score": null,
+      "is_primary": false,
+      "commercial_readiness": null,
+      "notes": "'Companionship and family play: a smart new member of the family'.",
+      "limitations": "Manufacturer positioning only; no deployment is recorded.",
+      "confidence": "LOW"
+    }
+  ],
+  "images": [],
+  "extended_specs": [
+    {
+      "key": "joint_breakdown",
+      "value": "1 in the head, 3 per arm, 5 per leg",
+      "source_label": "FF Nova Mini page",
+      "source_url": "https://robotics.ff.com/us/nova-mini/",
+      "source_kind": "MANUFACTURER",
+      "edition_scope": "THIS_EDITION",
+      "observed_at": "2026-12-28"
+    }
+  ],
+  "spec_caveats": []
+}

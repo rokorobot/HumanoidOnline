@@ -1,0 +1,119 @@
+{
+ "observed_at": "2026-12-28T07:16:48+00:00",
+ "endpoint": "cloro.ai-search.chatgpt.scrape",
+ "request": {
+  "prompt": "How much does the Unitree G1 cost?",
+  "country": "DE",
+  "include": {
+   "markdown": true
+  }
+ },
+ "exit_code": 0,
+ "stdout": null,
+ "stderr": null,
+ "response": {
+  "result": {
+   "success": true,
+   "result": {
+    "model": null,
+    "text": "The Unitree G1 humanoid robot costs approximately €16,900–€27,400 for the basic model in Germany, depending on the retailer. The more advanced research and programmable versions cost considerably more.\n\nUnitree G1 prices (December 2026)\n\nUnitree G1 Basic\n\n€16,899\n\nJoybuy\n\nBasic movement and demonstration functions.\n\nNo SDK/API according to the listing.\n\nUnitree G1 Base\n\n€27,220\n\nReichelt\n\n23 degrees of freedom.\n\nNot freely programmable.\n\nUnitree G1 EDU-U1\n\n€37,485\n\nTONEART\n\nProgrammable research version.\n\nSuitable for robotics development.\n\nG1 EDU advanced configurations\n\n€40,000–€60,000+\n\nDepending on configuration\n\nAdvanced hands and manipulation.\n\nAdditional degrees of freedom and research hardware.\n\nSee configurations\n\nThe manufacturer itself advertises the standard G1 starting at $13,500, excluding shipping and taxes.\n\nImportant difference\n\nIf you want to experiment with AI, program your own movements, develop robotics software or integrate your own AI models, you should look at the G1 EDU, not the cheapest G1 Basic.\n\nWhat would you like to use it for?\n\nI can help identify the right configuration:\n\nAI experiments and autonomous behaviour\n\nProgramming and robotics development\n\nHousehold tasks and human interaction\n\nBusiness demonstrations\n\nJust buying one to experiment with\n\nThe distinction matters because spending €17,000 on the basic model might not give you the development capabilities you're expecting.",
+    "sources": [
+     {
+      "position": 1,
+      "label": "Humanoid robot G1_Humanoid Robot Functions_Humanoid Robot Price",
+      "url": "https://www.unitree.com/mobile/g1/",
+      "footnote": false
+     },
+     {
+      "position": 2,
+      "label": "Unitree G1 kaufen 2026: Preis, Varianten & Ausstattung",
+      "url": "https://www.drohnen.de/97666/unitree-g1-kaufen/",
+      "footnote": false
+     }
+    ],
+    "entities": [],
+    "map": [],
+    "followUpForm": null,
+    "markdown": "The Unitree G1 humanoid robot costs approximately €16,900–€27,400 for the basic model in Germany, depending on the retailer. The more advanced research and programmable versions cost considerably more.\n\n## Unitree G1 prices (December 2026)\n\nUnitree G1 Basic\n\n# €16,899\n\nJoybuy\n\n- Basic movement and demonstration functions.\n- No SDK/API according to the listing.\n\nUnitree G1 Base\n\n# €27,220\n\nReichelt\n\n- 23 degrees of freedom.\n- Not freely programmable.\n\nUnitree G1 EDU-U1\n\n# €37,485\n\nTONEART\n\n- Programmable research version.\n- Suitable for robotics development.\n\nG1 EDU advanced configurations\n\n# €40,000–€60,000+\n\nDepending on configuration\n\n- Advanced hands and manipulation.\n- Additional degrees of freedom and research hardware.\n\n  [See configurations](https://www.toneart-shop.de/unitree-g1-base.html?utm_source=chatgpt.com)\n\nThe manufacturer itself advertises the standard G1 starting at $13,500, excluding shipping and taxes. [Humanoid robot G1\\_Humanoid Robot Functions\\_Humanoid Robot Price](https://www.unitree.com/mobile/g1/)[Unitree G1 kaufen 2026: Preis, Varianten & Ausstattung](https://www.drohnen.de/97666/unitree-g1-kaufen/)\n\n## Important difference\n\nIf you want to experiment with AI, program your own movements, develop robotics software or integrate your own AI models, you should look at the G1 EDU, not the cheapest G1 Basic.\n\n## What would you like to use it for?\n\nI can help identify the right configuration:\n\n- AI experiments and autonomous behaviour\n- Programming and robotics development\n- Household tasks and human interaction\n- Business demonstrations\n- Just buying one to experiment with\n\nThe distinction matters because spending €17,000 on the basic model might not give you the development capabilities you're expecting.",
+    "citationPills": [
+     {
+      "url": "https://www.unitree.com/mobile/g1/",
+      "label": "Humanoid robot G1_Humanoid Robot Functions_Humanoid Robot Price",
+      "domain": "unitree.com",
+      "type": "groupedWebpage",
+      "citationPillId": 0,
+      "position": 1
+     },
+     {
+      "url": "https://www.drohnen.de/97666/unitree-g1-kaufen/",
+      "label": "Unitree G1 kaufen 2026: Preis, Varianten & Ausstattung",
+      "domain": "drohnen.de",
+      "type": "groupedWebpage",
+      "citationPillId": 0,
+      "position": 2
+     }
+    ],
+    "searchedPages": [
+     {
+      "position": 1,
+      "url": "https://www.toneart-shop.de/robots/unitree-g1.html",
+      "label": "Unitree G1 – Der humanoide Roboter für Forschung, Bildung & kreative Anwendungen"
+     },
+     {
+      "position": 2,
+      "url": "https://unitree.ru/products/g1/",
+      "label": "Робот Unitree G1: гуманоид basic, edu, обзор что умеет"
+     },
+     {
+      "position": 3,
+      "url": "https://www.toneart-shop.de/unitree-g1-base.html",
+      "label": "See configurations"
+     },
+     {
+      "position": 4,
+      "url": "https://www.peter-ebike.com/product-page/unitree-g1-edu",
+      "label": "UNITREE - G1 EDU | PETER E-BIKE"
+     },
+     {
+      "position": 5,
+      "url": "https://www.reichelt.com/ie/en/shop/product/unitree_g1_edu_-_humanoid_robot_u1_standard_version-416843",
+      "label": "UNITREE G1 EDU - Humanoid Robot, U1 EDU Standard | Humanoid Robots / Bipedal at very favourable prices | reichelt elektronik"
+     }
+    ],
+    "images": [
+     {
+      "url": "https://images.openai.com/static-rsc-4/HHDQ045rsJJ-HQyleffGcXN0eChq05S-8iMkc2-1t2K2urhpQNboUcVSnJUqsJxeeKH2oOLbuEaASiGUqoBmOUYi2x1nmwiLGGdJhitT2XvUTfdhyWAh9aoHgjiQ7pTtOwINaJdBCFk_OFVYF6VZEMTgPn96adArR7F4nFQcc3t13lv2pji3mFnw82jM0WHT?purpose=fullsize",
+      "thumbnail": "https://images.openai.com/static-rsc-4/hFGMgJ23JMOVJTwdzrZIJ6Rh3YwB6TAsjFDyb9VTPYgkpOXQ4l7mMvdhdXT1LwwwkuHw2HjbyewfmJtrjajHN2AHAagKBoLwSdim2RltcyDNFbG6pzdG0Xs0f8otKETycCcZ0_84f1zMDbL3rC_mxkIUAOJ9zTMedl1Amq-A3Zg?purpose=inline",
+      "title": "Unitree G1 – Der humanoide Roboter für Forschung, Bildung & kreative Anwendungen",
+      "link": "https://www.toneart-shop.de/robots/unitree-g1.html"
+     },
+     {
+      "url": "https://images.openai.com/static-rsc-4/QHUmQgrAVMOBg19H90YlSeJnC-n_vx0JRgf06YNxSwLvUl8fQT90ZOL-JSoiDfnGhx_KwPyUvnhxlOk1MHAhiD4iyRhJJzwwoRadCNZ6EvF2pNwuzWQ6pJYkBKyEoWafEyDjIxx91NPOo2hD_QFSVHlv6OlbdJh3UqleRTGhPT3g3eDedusL1rila9v05suY?purpose=fullsize",
+      "thumbnail": "https://images.openai.com/static-rsc-4/qrPAqx8EGFvtyJaupZcFuBieUWjnymBeSd26J7Ia2sQGx3FWFcgeHUwvfnF0QIUi2Ifq0cqu_DiE5OF6IDe2gxNT8t1oWyJOqTykwDtvDLFBlYDp3wbxOa9JY02-HYRHkw1_B7CsQfC41L_IWYoVXZWVLjHZtY8NXlIHVZji4Mc?purpose=inline",
+      "title": "Робот Unitree G1: гуманоид basic, edu, обзор что умеет",
+      "link": "https://unitree.ru/products/g1/"
+     },
+     {
+      "url": "https://images.openai.com/static-rsc-4/2ASTz5Cxg8kw7rPnCuxi65sdBk23Ik5AELmtT7Ac-gGxrYl8UDtzGN3jSrFU2KCd3wsJPZv7JM-xSJMY2aopF18bJCfii2CrO2TEfz6Kz1f6blEf4Si-Lq-3mvOzcbjolmtghUJTW_B2tO5_VQ4kChPyyxkfJcvm-fVG7Y4Mz956Gj84pk2RfXba9D2VMv0Y?purpose=fullsize",
+      "thumbnail": "https://images.openai.com/static-rsc-4/FFSdVqcmNQndQn5AvGvAXGXui4ZzYIwZQLU9_u4AcD45NqV9ufpqNUDTAQxA4N84Ts6D-TVE6ygbdiMMVC2Q8JEcK36jMk7bAaW8x-fimHXpiGKeFsmREhxDFS40HpfGFFn8MrowlvlkojhXsQ57hAB6Dwsh5Owcj16mCO01Yeg?purpose=inline",
+      "title": "UNITREE - G1 EDU | PETER E-BIKE",
+      "link": "https://www.peter-ebike.com/product-page/unitree-g1-edu"
+     },
+     {
+      "url": "https://images.openai.com/static-rsc-4/oCdFl8rrJ-AP2SBc8CYh6uG0SsL0ieO5zshg7rRgQfImV0tVvolnTKyNg2T_ZvItXytJUEw8qxHPW0bP4mExApNV-fZFBCOyq9M0WzEwwQFRPqIGQqdmCY8wRFSLv_sIDXIiy92mhcyjFJPyLwdnsB0MbIyKPPwZc12154hd0PJwQBOBvAFtktmarSpw4D_O?purpose=fullsize",
+      "thumbnail": "https://images.openai.com/static-rsc-4/r3cjesmpPELa4aa33gdyPkFLT5SGBz-7rxLmrmQu9xUpDqnXQ5rwEpqxq3TbYrxHITZPMSTCMULuHYZSCzRou7dK43U6gmrnKk7nUupEpKb0DV_XYhHpV01L2piZeREHbzjDKvC8G7jYnQyTtBOBphdxh_TVkd4ArBiFbXH3N3o?purpose=inline",
+      "title": "UNITREE G1 EDU - Humanoid Robot, U1 EDU Standard | Humanoid Robots / Bipedal at very favourable prices | reichelt elektronik",
+      "link": "https://www.reichelt.com/ie/en/shop/product/unitree_g1_edu_-_humanoid_robot_u1_standard_version-416843"
+     }
+    ]
+   }
+  },
+  "_treg": {
+   "http_status": 200,
+   "call_id": "01a2bb824e027aa5a7308a9f90a97ed0",
+   "charged_micro": 2000,
+   "hint": "review",
+   "routed_alternative": "treg.ai-search.chatgpt.scrape"
+  }
+ }
+}

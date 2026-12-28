@@ -1,0 +1,159 @@
+{
+ "observed_at": "2026-12-28T07:16:25+00:00",
+ "endpoint": "cloro.ai-search.gemini.scrape",
+ "request": {
+  "prompt": "Which humanoid robots can be purchased in Asia?",
+  "country": "DE",
+  "include": {
+   "markdown": true
+  }
+ },
+ "exit_code": 0,
+ "stdout": null,
+ "stderr": null,
+ "response": {
+  "result": {
+   "success": true,
+   "result": {
+    "text": "Asia—particularly China—is a major global hub for the manufacturing and commercialization of humanoid and bipedal robots. Several humanoid robots can be purchased directly or ordered from manufacturers and specialized tech distributors based in the region:\n\nUnitree Robotics (China): Known for offering some of the most accessible and popular bipedal/humanoid hardware on the market, primarily targeted at research labs, developers, and tech enthusiasts.\n\nUnitree R1 & G1: Compact humanoid/dual-arm research platforms available starting at around $4,900 for baseline models up to $13,500+ for advanced developer configurations.\n\nUnitree H2: A larger, general-purpose humanoid model.\n\nUBTech Robotics (China): Focuses heavily on commercial applications and human-robot interaction.\n\nUBTech U1 Series: Bionic humanoid robots targeted at companionship and elderly care, which have seen wide pre-sales in domestic Asian markets.\n\nAgiBot (China): Produces advanced general-purpose humanoid and service robots.\n\nAgiBot X2 / A2 Series: Utilized extensively for commercial service, logistics, and research delivery, with various models available for commercial and developer deployment.\n\nNoetix Robotics (China): Offers cost-effective entry-level bipedal options like the Noetix Bumi and N2 series, aimed at education and introductory research.\n\nFourier Intelligence (China): Known for products like the GR-1 and GR-2 humanoid series, which were originally developed for rehabilitation and general-purpose movement research.\n\nNote: Most commercially available humanoid robots in the current market are intended primarily for research, development, industrial pilot testing, or early-adopter tech enthusiasts rather than plug-and-play general household chores.",
+    "sources": [
+     {
+      "position": 1,
+      "label": "Chinese firm sells hyper-real, 'always loyal' humanoid robots",
+      "url": "https://www.straitstimes.com/asia/east-asia/chinese-firm-sells-hyper-real-always-loyal-humanoid-robots#:~:text=Summarise.%20UBTech's%20U1%20humanoid%20robots%20offer%20lifelike,current%20AI%20mobility%20limits%20and%20privacy%20concerns.",
+      "description": "Summarise. UBTech's U1 humanoid robots offer lifelike companionship, priced \nfrom $22,900, targeting singles and elderly in China with over 13,300 \npre-orders and..."
+     },
+     {
+      "position": 2,
+      "label": "Humanoid Robots for Sale in 2026: Prices and Where to Buy",
+      "url": "https://humanoidarena.ai/best/humanoid-robots-for-sale#:~:text=VAT%20%7C%20In%20stock%20at%20dealer%20when,per%20month%20%7C%20US%20deliveries%20%E2%80%9Cstart%202026%E2%80%9D%3B",
+      "description": "VAT | In stock at dealer when checked | Paid at checkout | | Unitree G1 | \nOfficial shop (base) or dealers (base and EDU) | $13,500 base official; EDU \n$43,900 to..."
+     },
+     {
+      "position": 3,
+      "label": "Humanoid Robots for Sale in 2026: Prices and Where to Buy",
+      "url": "https://humanoidarena.ai/best/humanoid-robots-for-sale#:~:text=Autodiscovery%3A%208%20weeks%20%7C%20Quote%20or%20checkout,2026%20%7C%20EUR%20100%20refundable%20reservation%20%7C",
+      "description": "Autodiscovery: 8 weeks | Quote or checkout | | AgiBot A2 | AgiBot store \n(Lite) or Top3DShop quote | $44,560 A2 Lite | Top3DShop: 5 to 10 business \ndays | Checkou..."
+     },
+     {
+      "position": 4,
+      "label": "Humanoid Robots for Sale in 2026: Prices and Where to Buy",
+      "url": "https://humanoidarena.ai/best/humanoid-robots-for-sale#:~:text=Table_title%3A%20Humanoid%20robots%20for%20sale%20Table_content%3A%20%7C,180%20cm%20%7C%20888%20%7C%20C%2D%20%7C",
+      "description": "Table_title: Humanoid robots for sale Table_content: | # | Robot | Company \n| Status | Price | Height | Rating | Evidence | | --- | --- | --- | --- | \n--- | --- |..."
+     },
+     {
+      "position": 5,
+      "label": "Humanoid robots you can buy now: what's available, how much they",
+      "url": "https://droneth.or.th/en/humanoid-robot-buy-guide-2026-price-comparison/#:~:text=Table_title%3A%20Should%20you%20buy%20now%20or%20wait%3F,%7C%20Figure%2003%20%2F%20Apptronik%20Apollo%20%7C",
+      "description": " Table_title: Should you buy now or wait? Table_content: | Who are you? | \nRecommended options | | --- | --- | | Developers / startups | Unitree R1 or \nG1 | | Ear..."
+     }
+    ],
+    "citationPills": [
+     {
+      "label": "Chinese firm sells hyper-real, 'always loyal' humanoid robots",
+      "url": "https://www.straitstimes.com/asia/east-asia/chinese-firm-sells-hyper-real-always-loyal-humanoid-robots#:~:text=Summarise.%20UBTech's%20U1%20humanoid%20robots%20offer%20lifelike,current%20AI%20mobility%20limits%20and%20privacy%20concerns.",
+      "domain": "straitstimes.com",
+      "position": 1,
+      "description": "Summarise. UBTech's U1 humanoid robots offer lifelike companionship, priced \nfrom $22,900, targeting singles and elderly in China with over 13,300 \npre-orders and...",
+      "citationPillId": 1
+     },
+     {
+      "label": "Humanoid Robots for Sale in 2026: Prices and Where to Buy",
+      "url": "https://humanoidarena.ai/best/humanoid-robots-for-sale#:~:text=VAT%20%7C%20In%20stock%20at%20dealer%20when,per%20month%20%7C%20US%20deliveries%20%E2%80%9Cstart%202026%E2%80%9D%3B",
+      "domain": "humanoidarena.ai",
+      "position": 2,
+      "description": "VAT | In stock at dealer when checked | Paid at checkout | | Unitree G1 | \nOfficial shop (base) or dealers (base and EDU) | $13,500 base official; EDU \n$43,900 to...",
+      "citationPillId": 2
+     },
+     {
+      "label": "Chinese firm sells hyper-real, 'always loyal' humanoid robots",
+      "url": "https://www.straitstimes.com/asia/east-asia/chinese-firm-sells-hyper-real-always-loyal-humanoid-robots#:~:text=Summarise.%20UBTech's%20U1%20humanoid%20robots%20offer%20lifelike,current%20AI%20mobility%20limits%20and%20privacy%20concerns.",
+      "domain": "straitstimes.com",
+      "position": 1,
+      "description": "Summarise. UBTech's U1 humanoid robots offer lifelike companionship, priced \nfrom $22,900, targeting singles and elderly in China with over 13,300 \npre-orders and...",
+      "citationPillId": 3
+     },
+     {
+      "label": "Humanoid Robots for Sale in 2026: Prices and Where to Buy",
+      "url": "https://humanoidarena.ai/best/humanoid-robots-for-sale#:~:text=Autodiscovery%3A%208%20weeks%20%7C%20Quote%20or%20checkout,2026%20%7C%20EUR%20100%20refundable%20reservation%20%7C",
+      "domain": "humanoidarena.ai",
+      "position": 3,
+      "description": "Autodiscovery: 8 weeks | Quote or checkout | | AgiBot A2 | AgiBot store \n(Lite) or Top3DShop quote | $44,560 A2 Lite | Top3DShop: 5 to 10 business \ndays | Checkou...",
+      "citationPillId": 4
+     },
+     {
+      "label": "Humanoid Robots for Sale in 2026: Prices and Where to Buy",
+      "url": "https://humanoidarena.ai/best/humanoid-robots-for-sale#:~:text=Table_title%3A%20Humanoid%20robots%20for%20sale%20Table_content%3A%20%7C,180%20cm%20%7C%20888%20%7C%20C%2D%20%7C",
+      "domain": "humanoidarena.ai",
+      "position": 4,
+      "description": "Table_title: Humanoid robots for sale Table_content: | # | Robot | Company \n| Status | Price | Height | Rating | Evidence | | --- | --- | --- | --- | \n--- | --- |...",
+      "citationPillId": 5
+     },
+     {
+      "label": "Humanoid robots you can buy now: what's available, how much they",
+      "url": "https://droneth.or.th/en/humanoid-robot-buy-guide-2026-price-comparison/#:~:text=Table_title%3A%20Should%20you%20buy%20now%20or%20wait%3F,%7C%20Figure%2003%20%2F%20Apptronik%20Apollo%20%7C",
+      "domain": "droneth.or.th",
+      "position": 5,
+      "description": " Table_title: Should you buy now or wait? Table_content: | Who are you? | \nRecommended options | | --- | --- | | Developers / startups | Unitree R1 or \nG1 | | Ear...",
+      "citationPillId": 6
+     }
+    ],
+    "searchedPages": [
+     {
+      "position": 1,
+      "url": "https://www.youtube.com/watch?v=dSlGqvSmnJY",
+      "label": "China's Humanoid Robot Shipments to Account for 90 ... - YouTube"
+     },
+     {
+      "position": 2,
+      "url": "https://e.vnexpress.net/news/tech/tech-news/china-ships-97-of-world-s-humanoid-robots-but-who-s-buying-them-5117747.html",
+      "label": "China ships 97% of world's humanoid robots, but who's buying them?"
+     },
+     {
+      "position": 3,
+      "url": "https://www.straitstimes.com/asia/east-asia/chinese-firm-sells-hyper-real-always-loyal-humanoid-robots",
+      "label": "Chinese firm sells hyper-real, 'always loyal' humanoid robots"
+     },
+     {
+      "position": 4,
+      "url": "https://ulsa.ai/en/story/chinese-vendors-ship-97-of-humanoid-robots-as-asia-eyes-physical-ai-Y8dmUZG50i",
+      "label": "Chinese vendors ship 97% of humanoid robots as Asia eyes"
+     },
+     {
+      "position": 5,
+      "url": "https://www.siliconrepublic.com/business/humanoid-robots-sales-to-triple-as-china-captures-97pc-of-market",
+      "label": "Humanoid robotics sales booming as China captures 97pc of market"
+     },
+     {
+      "position": 6,
+      "url": "https://shop.unitree.com/collections/humanoid-robot",
+      "label": "Humanoid Robot - Unitree Shop"
+     },
+     {
+      "position": 7,
+      "url": "https://humanoidarena.ai/best/humanoid-robots-for-sale",
+      "label": "Humanoid Robots for Sale in 2026: Prices and Where to Buy"
+     },
+     {
+      "position": 8,
+      "url": "https://droneth.or.th/en/humanoid-robot-buy-guide-2026-price-comparison/",
+      "label": "Humanoid robots you can buy now: what's available, how much they"
+     },
+     {
+      "position": 9,
+      "url": "https://humanoza.com/chinese-humanoid-robots",
+      "label": "Chinese Humanoid Robots (2026): Makers, Prices, US Access"
+     }
+    ],
+    "markdown": "Asia—particularly China—is a major global hub for the manufacturing and commercialization of humanoid and bipedal robots. Several humanoid robots can be purchased directly or ordered from manufacturers and specialized tech distributors based in the region: [Chinese firm sells hyper-real, 'always loyal' humanoid robots](https://www.straitstimes.com/asia/east-asia/chinese-firm-sells-hyper-real-always-loyal-humanoid-robots#:~:text=Summarise.%20UBTech's%20U1%20humanoid%20robots%20offer%20lifelike,current%20AI%20mobility%20limits%20and%20privacy%20concerns.)\n\n  * **Unitree Robotics (China):** Known for offering some of the most accessible and popular bipedal/humanoid hardware on the market, primarily targeted at research labs, developers, and tech enthusiasts.\n\n * _Unitree R1 & G1:_ Compact humanoid/dual-arm research platforms available starting at around $4,900 for baseline models up to $13,500+ for advanced developer configurations. [Humanoid Robots for Sale in 2026: Prices and Where to Buy](https://humanoidarena.ai/best/humanoid-robots-for-sale#:~:text=VAT%20%7C%20In%20stock%20at%20dealer%20when,per%20month%20%7C%20US%20deliveries%20%E2%80%9Cstart%202026%E2%80%9D%3B)\n\n *  _Unitree H2:_ A larger, general-purpose humanoid model.\n\n  * **UBTech Robotics (China):** Focuses heavily on commercial applications and human-robot interaction.\n\n * _UBTech U1 Series:_ Bionic humanoid robots targeted at companionship and elderly care, which have seen wide pre-sales in domestic Asian markets. [Chinese firm sells hyper-real, 'always loyal' humanoid robots](https://www.straitstimes.com/asia/east-asia/chinese-firm-sells-hyper-real-always-loyal-humanoid-robots#:~:text=Summarise.%20UBTech's%20U1%20humanoid%20robots%20offer%20lifelike,current%20AI%20mobility%20limits%20and%20privacy%20concerns.)\n\n  * **AgiBot (China):** Produces advanced general-purpose humanoid and service robots.\n\n * _AgiBot X2 / A2 Series:_ Utilized extensively for commercial service, logistics, and research delivery, with various models available for commercial and developer deployment. [Humanoid Robots for Sale in 2026: Prices and Where to Buy](https://humanoidarena.ai/best/humanoid-robots-for-sale#:~:text=Autodiscovery%3A%208%20weeks%20%7C%20Quote%20or%20checkout,2026%20%7C%20EUR%20100%20refundable%20reservation%20%7C)\n\n  * **Noetix Robotics (China):** Offers cost-effective entry-level bipedal options like the _Noetix Bumi_ and _N2_ series, aimed at education and introductory research. [Humanoid Robots for Sale in 2026: Prices and Where to Buy](https://humanoidarena.ai/best/humanoid-robots-for-sale#:~:text=Table_title%3A%20Humanoid%20robots%20for%20sale%20Table_content%3A%20%7C,180%20cm%20%7C%20888%20%7C%20C%2D%20%7C)\n\n  * **Fourier Intelligence (China):** Known for products like the _GR-1_ and _GR-2_ humanoid series, which were originally developed for rehabilitation and general-purpose movement research.\n\n_Note: Most commercially available humanoid robots in the current market are intended primarily for research, development, industrial pilot testing, or early-adopter tech enthusiasts rather than plug-and-play general household chores._ [Humanoid robots you can buy now: what's available, how much they](https://droneth.or.th/en/humanoid-robot-buy-guide-2026-price-comparison/#:~:text=Table_title%3A%20Should%20you%20buy%20now%20or%20wait%3F,%7C%20Figure%2003%20%2F%20Apptronik%20Apollo%20%7C)"
+   }
+  },
+  "_treg": {
+   "http_status": 200,
+   "call_id": "01a2bb81f4ba7613be09218e1e8b0a01",
+   "charged_micro": 1600,
+   "hint": "review",
+   "routed_alternative": "treg.ai-search.gemini.scrape"
+  }
+ }
+}

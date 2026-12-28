@@ -1,0 +1,206 @@
+{
+ "observed_at": "2026-12-28T07:16:22+00:00",
+ "endpoint": "perplexity.web.answer.fast",
+ "request": {
+  "preset": "fast",
+  "input": "Which humanoid robots can be purchased in North America?",
+  "max_steps": 1,
+  "max_output_tokens": 512
+ },
+ "exit_code": 0,
+ "stdout": null,
+ "stderr": "treg: this answer is 31 KB; to keep it whole send it to a file (> a.json 2> a.err) and read the parts you need with jq (start with jq 'keys' a.json)\n",
+ "response": {
+  "result": {
+   "background": false,
+   "completed_at": 1798442183,
+   "created_at": 1798442183,
+   "effort": "fast@2026-11-11.0",
+   "error": null,
+   "frequency_penalty": 0,
+   "id": "resp_4b612fec-b61d-472b-9182-1cc92fd06f22",
+   "incomplete_details": null,
+   "instructions": null,
+   "max_output_tokens": 512,
+   "max_tool_calls": null,
+   "metadata": {},
+   "model": "openai/gpt-6-luna",
+   "object": "response",
+   "output": [
+    {
+     "queries": [
+      "Which humanoid robots can be purchased in North America?"
+     ],
+     "results": [
+      {
+       "date": "2026-07-24",
+       "id": 1,
+       "last_updated": "2026-12-26",
+       "snippet": "Humanoid robot availability in North America\n# Which humanoid robots are available in North America?\nSnapshot 2026-12-26.\nGenerated from the HumanoidOnline catalogue.\nAn offer stays current until newer evidence replaces it, so each offer shows the date it was last observed.\n## Direct answer\nAs of 2026-12-26, HumanoidOnline lists 5 published humanoid robots with a confirmed offer in North America.\n4 can be purchased: 1 available, 1 waitlist or preorder and 2 on request.\n4 of the 4 purchasable robots have a published purchase price.\nAdditionally, 1 of these robots has a confirmed lease offer.\nAdditionally, 1 of these robots has a confirmed RaaS offer.\n47 other published robots have no confirmed North America offer on file.\nEvidence sources, confidence and observation dates are listed below.\n## Key figures\n**Counts at the snapshot date**\n|Published humanoid robots (population)|52|\n|--|--|\n|With a confirmed North America offer|5|\n|Manufacturers with a confirmed North America offer|5|\n|With no confirmed North America offer on file|47|\n|Purchasable robots (each counted once, best status)|4|\n|Available|1|\n|Preorder|1|\n|On request|2|\n|Purchasable robots with a published purchase price|4|\n|Purchasable robots with price on request|0|\n|Purchasable robots with price not published|0|\n|With a confirmed lease offer|1|\n|With a confirmed RaaS offer|1|\n## Confirmed offers in North America: available or limited\n**One row per robot, seller, region and transaction type**\n|Robot|Manufacturer|Transaction|Status|Seller|Region|Price|Last observed|Confidence|Sources|\n|--|--|--|--|--|--|--|--|--|--|\n|G1 Basic|Unitree Robotics|Purchase|Available|robotshop-us (distributor)|US|17,900 USD|2026-08-17|MEDIUM · no human verification recorded|robotshop.com/products/unitree-g1-humanoid-…|\n## Waitlist, preorder and quote-only offers in North America\nThese offers are confirmed on file but cannot be ordered directly: the buyer joins a waitlist, preorders, or must request a quote or contact the seller.\n**One row per robot, seller, region and transaction type**\n|Robot|Manufacturer|Transaction|Status|Seller|Region|Price|Last observed|Confidence|Sources|\n|--|--|--|--|--|--|--|--|--|--|\n|NEO|1X Technologies|Purchase|Preorder|1x-store (oem)|US|20,000 USD|2026-07-24|VERIFIED|1x.tech/discover/neo-home-robot|\n|Digit|Agility Robotics|RaaS|On request|agility-raas (raas_provider)|US|Not published|2026-10-23|HIGH · no human verification recorded|agilityrobotics.com/content/gxo-signs-indus…agilityrobotics.com/sales|\n|K1 Educational|Booster Robotics|Purchase|On request|robotshop-us (distributor)|US|15,699 USD|2026-10-23|MEDIUM · no human verification recorded|robotshop.com/products/booster-robotics-k1-…|\n|NAO|SoftBank Robotics|Lease|On request|robotlab (integrator)|US|Not published|2026-10-23|MEDIUM · no human verification recorded|robotlab.com/store/nao/|\n|NAO|SoftBank Robotics|Purchase|On request|robotlab (integrator)|US|From 16,990 USDPrice basisNAO V6 Standard Edition purchase price as stated by RobotLAB ('Starting at'); taxes, shipping and services not stated|2026-10-23|MEDIUM · no human verification recorded|robotlab.com/store/nao/|\n## Global availability, region unconfirmed\nThese robots have only a global (or region-unspecific) offer on file.\nThat is not evidence of availability in North America, so they are not counted above.\n- Ameca (Engineered Arts)\n- H1 (Unitree Robotics)\n- H2 (Unitree Robotics)\n- R1 (Unitree Robotics)\n## No confirmed North America offer on file\nThis lists robots for which HumanoidOnline holds no qualifying North America evidence.\nIt does not mean they are unavailable in North America.\n### Offer on file whose region is not resolved (1)\n- 4NE1 Mini (Neura Robotics)\n### Offers on file for other regions only (14)\n- A2 Ultra (AgiBot)\n- K1 GEEK (Booster Robotics)\n- K1 Professional (Booster Robotics)\n- T2 Education (Booster Robotics)\n- T2 Professional (Booster Robotics)\n- Pepper (SoftBank Robotics)\n- G1 EDU Plus (U2) (Unitree Robotics)\n- H2 EDU (Unitree Robotics)\n- R1 EDU U1 (Unitree Robotics)\n- R1 EDU U2 (Unitree Robotics)\n- R1 EDU U3 (Unitree Robotics)\n- R1 EDU U4 (Unitree Robotics)\n- R1 EDU U5 (Unitree Robotics)\n- R1 EDU U6 (Unitree Robotics)\n### No offer on file (28)\n- EVE (1X Technologies)\n- Digit 5 (Agility Robotics)\n- Apollo (Apptronik)\n- Apollo 2 (Apptronik)\n- T1 (Booster Robotics)\n- Atlas (Electric) (Boston Dynamics)\n- Figure 02 (Figure)\n- Figure 03 (Figure)\n- GR-2 (Fourier Intelligence)\n- G1 (Galbot)\n- Sophia (Hanson Robotics)\n- ASIMO (Honda)\n- K2 Forerunner (Kepler Robotics)\n- Luna (LimX Dynamics)\n- Oli (LimX Dynamics)\n- REEM-C (PAL Robotics)\n- TALOS (PAL Robotics)\n- HUBO (Rainbow Robotics)\n- Phoenix (Sanctuary AI)\n- Optimus (Tesla)\n- Walker (UBTECH Robotics)\n- Walker C (UBTECH Robotics)\n- Walker C1 (UBTECH Robotics)\n- Walker S (UBTECH Robotics)\n- Walker S1 (UBTECH Robotics)\n- Walker S2 (UBTECH Robotics)\n- Walker X (UBTECH Robotics)\n- IRON (XPeng Robotics)\n## Deployments in North America\nDeployment evidence shows that a robot has been used in North America.\nIt does not show that the robot can be purchased there.\n**Evidenced deployments, shown regardless of age**\n|Robot|Manufacturer|Customer|Region|Status|Units|Started|Evidence date|Confidence|Sources|\n|--|--|--|--|--|--|--|--|--|--|\n|Digit|Agility Robotics|GXO Logistics|US|production|Not stated|2024-06-27|2026-07-24|VERIFIED|agilityrobotics.com/content/gxo-signs-indus…|\n|Figure 02|Figure|BMW Group|US|completed|Not stated|2024-01-01|2026-07-24|VERIFIED|figure.ai/news/production-at-bmw|\n## Methodology\n- **population**\nPublished humanoid robots in the HumanoidOnline catalogue.\n- **region membership**\nNorth America = the NORTH_AMERICA region and every region beneath it in the catalogue hierarchy (42 regions).\nGlobal offers are not counted as regional availability.\n- **qualifying offer**\nA region-specific availability offer that is current, linked to evidence and has an obtainable status (available, limited, preorder, waitlist or on request).\nA price on its own is not an availability offer.\n- **evidence age**\nAn offer and its price stay current until newer evidence replaces them: an offer recorded as withdrawn or not obtainable stops counting, but age alone never removes one.\nEach offer shows the date it was last observed.\n- **unknown treatment**\nUnknown values stay unknown: a missing price is shown as not published, quote-only as price on request, and estimates are never shown as published prices.\n- **confidence**\nConfidence is shown per offer exactly as recorded and is not upgraded by publication.\nHuman verification is not required for inclusion.\n- **deployments**\nDeployments are evidence that a robot has been used in the region.\nThey are listed separately and never make a robot purchasable; an evidenced deployment is shown regardless of age, with its evidence date.\n- **calculation**\nDeterministic and reproducible from the declared snapshot.\n## Frequently asked questions\n### Can I buy a humanoid robot in North America?\nAs of 2026-12-26, 4 published humanoid robots have a confirmed purchase offer on file in North America: NEO, K1 Educational, NAO and G1 Basic.\nOf these, 1 is listed as available, 1 as preorder and 2 as on request.\nSee the offers table for each status, seller and evidence.\n### Which humanoid robots in North America have a published price?\nAs of 2026-12-26, published purchase prices are on file for: NEO, K1 Educational, NAO and G1 Basic.\n...\n### Which humanoid robots can be ordered directly in North America, and which need a quote, preorder or sales contact?\nAs of 2026-12-26, offers that can be ordered directly (available or limited) are on file for: G1 Basic.\nOffers that need a preorder, a waitlist place, a quote or a sales contact are on file for: NEO, Digit, K1 Educational and NAO.\n...\nAs of 2026-12-26, confirmed North America offers on file come from the manufacturer: NEO; and from the third-party seller: Digit, G1 Basic, K1 Educational and NAO.\n...\nAs of 2026-12-26, confirmed offers on file name: United States.\nHumanoidOnline holds no confirmed offer for any other North America country or territory; that is a gap in the evidence, not proof that robots cannot be obtained there.",
+       "source": "web",
+       "title": "Which humanoid robots are available in North America?",
+       "url": "https://humanoidonline.com/research/humanoid-availability/north-america"
+      },
+      {
+       "date": "2026-12-10",
+       "id": 2,
+       "last_updated": "2026-12-27",
+       "snippet": "Humanoid Robots You Can Buy in 2026: $4,900 to $20,000 | The Benchmarque\n...\n# Humanoid Robots You Can Buy in 2026: $4,900 to $20,000\nFive humanoids take orders in the US this month, from Unitree's $4,900 R1 Air to 1X's $20,000 NEO.\n...\n## What You Can Order This Month\nFive humanoids take US orders in December 2026: Unitree’s R1 and G1, Booster’s K1 and quote-only T1, and 1X’s NEO.\nPrices run from $4,900 to $20,000 before shipping and duty.\nFigure 03 and Tesla Optimus are not on the list, because neither maker sells to consumers or takes deposits.\n|Robot|US price|Height / weight|DOF|Runtime|Open SDK|\n|--|--|--|--|--|--|\n|**Unitree R1 Air**|$4,900|1.23m / 27kg|20|~1 h|No|\n|**Unitree R1**|$5,900|1.23m / 29kg|26|~1 h|EDU only|\n|**Booster K1 Geek**|$11,998 (dealer)|0.95m / 19.5kg|22|20 min|Yes|\n|**Unitree G1**|$13,500|1.32m / 35kg|23|~2 h|EDU only|\n|**1X NEO**|$20,000 or $499/mo|1.68m / 30kg|Not published|4 h|No|\n|**Unitree Go2 Air** (quadruped)|$1,600|0.40m / 15kg|12 motors|1 to 2 h|EDU only|\n...\nNeither Figure 03 nor Tesla Optimus can be bought by a consumer in December 2026.",
+       "source": "web",
+       "title": "Humanoid Robots You Can Buy in 2026: $4,900 to $20,000",
+       "url": "https://thebenchmarque.com/articles/2026-12-11-humanoid-robots-you-can-actually-buy-december-2026-unitree-r1-g1-1x-neo-booster-audit"
+      },
+      {
+       "date": "2026-12-06",
+       "id": 3,
+       "last_updated": "2026-12-22",
+       "snippet": "# Can I buy a humanoid robot today?\nYes, you can order a humanoid robot in the US today, but not one made for homes that’s ready to ship.\nThe ones you can buy outright are sold to developers and schools.\nThe home humanoids take pre-orders and deposits, and as of Dec 21, 2026 **none of their makers has announced a delivery to a customer**.\n...\n## The quick answer (US, Dec 21, 2026)\n- **Buy now**\n6 humanoids, all sold as developer or education hardware, from $4,900 (Unitree R1 Air).\nWhich ones\n- **For homes**\n4 humanoids take pre-orders or reservations, from $3,555 (Flourish 1) to $20,000 (1X NEO).\n...\n## Which humanoid robots can I buy right now?\nSix humanoid robots can be ordered on their maker’s own store today, and all six are sold as developer, research or education hardware, not as robots that do chores.\nThe cheapest is the Unitree R1 Air at $4,900, followed by the Unitree R1 at $5,900 and the R1 EDU at $10,500 (Unitree’s store, Nov 16, 2026; the R1 Air was backordered that day).\n...\nFaraday Future sells the FF Master Mini from $8,990 and the larger FF Master from $29,990 on its own store.\n...\nOne more is sold without a checkout: Fauna sells the Sprout Creator Edition to developers through a request form, with no price shown.\n...\n## Which humanoid robot can I buy for my home?\nNo humanoid made for homes is ready to ship in the US yet.\nFour home humanoids take a deposit or reservation today.\nHere’s where each stands, in its maker’s words:\n- **1X NEO:** 1X NEO costs $20,000 to own (Early Access) or $499 a month, with a $200 deposit that 1X calls “Fully Refundable” (1X order page, read Dec 21, 2026).\n...\n- **Weave Isaac 1:** Weave Isaac 1 costs “$7,999 up-front” or “$449/month”, with a $250 deposit that’s “refundable any time until your Isaac 1 ships”.\n...\n- **Flourish 1:** Flourish 1 costs $3,555, with “Only 50 units”.",
+       "source": "web",
+       "title": "Can I buy a humanoid robot? What’s on sale in the US | RoboHousehold",
+       "url": "https://www.robohousehold.com/can-i-buy-a-humanoid-robot"
+      },
+      {
+       "date": "2026-12-01",
+       "id": 4,
+       "last_updated": "2026-12-27",
+       "snippet": "**The short answer** To buy humanoid robot hardware that actually ships in October 2026, your realistic options are Unitree's R1 (from $4,900), G1 (from $13,500) and H2 ($29,900).\nThese are research and hobby platforms, not chore robots.\nThe only home helper on sale, 1X NEO ($20,000), is a pre-order with no independently confirmed deliveries yet.\n...\nThe reality in October 2026 is narrower: a handful of Chinese-made humanoids ship to anyone who pays, one American home robot takes refundable deposits, and the best-known names (Tesla Optimus, Figure 03) cannot be bought at any price.\n...\n**Humanoid robot availability at a glance (checked October 2026)**\n|Robot|Status|Price|Who can buy|Source date|\n|--|--|--|--|--|\n|Unitree R1|Shipping|From $4,900|Anyone|Unitree store, Oct 2026|\n|Unitree G1|Shipping|From $13,500|Anyone|Unitree store, Oct 2026|\n|Unitree H2|Listed for sale|$29,900|Anyone|Unitree store, Oct 2026|\n|1X NEO|Pre-order (US)|$20,000 or $499/month|US consumers|1X order page, Oct 2026|\n|Agility Digit|Deployed with business customers|Lease; $8,500/month assumed in a June 2026 investor deck|Businesses|SEC filing, June 2026|\n|Boston Dynamics Atlas|Production, 2026 sold out|Not public|Businesses from 2027|Boston Dynamics, Jan 2026|\n|Figure 03|Partners only|Not public|Not on sale|RoboZaps check, Jul 2026|\n|Apptronik Apollo|Pilots with partners|Not public|Not on sale|The Robot Report, Feb 2026|\n|Tesla Optimus|Not for sale|Musk target $20,000 to $30,000|Not on sale|Teslarati, Oct 2026|\n|Walden Robotics (Toyota-backed)|Factory deployments since Feb 2026|Not public|Businesses only|The Next Web, Jul 2026|\n...\n- **Status**\nPre-order, US only.\n...\n**Tesla Optimus:** no pre-orders.\n...\nCan you buy a humanoid robot right now?\nYes, but mainly for research and hobby use.\nUnitree's R1, G1 and H2 are listed for sale and the R1 and G1 are shipping to customers.\nThe only consumer home humanoid, 1X NEO, is a US pre-order as of October 2026.",
+       "source": "web",
+       "title": "Buy Humanoid Robot Guide: What You Can Actually Order in 2027",
+       "url": "https://bestrobotscompared.com/humanoid-robots/buy-and-prices/"
+      },
+      {
+       "date": "2026-12-01",
+       "id": 5,
+       "last_updated": "2026-12-25",
+       "snippet": "# Which humanoid robots can you buy right now?\n...\nEleven of the 98 humanoid robots we track are on sale: the maker takes orders and says when it delivers, or says it is already shipping.\n...\nThe cheapest with a US-dollar price from its maker is the Unitree R1-D, at US$4,290.\nTesla Optimus, Figure 03 and Atlas can't be bought.\n...\n## On sale 11\n|Robot|Price|How to order|Delivery|Source|\n|--|--|--|--|--|\n|Unitree R1-DUnitree Robotics|**from US$4,290** Official store (global)|Online checkout in Unitree's store|Store says it ships within 7 days (30 for the R1-A-D series), then 7–15 days in transit|shop.unitree.com 1 Dec 2026|\n|Unitree R1Unitree Robotics|**US$4,900** R1 Air, US/global store**US$5,900** R1, US/global store|Online checkout in Unitree's store|Store says ready to ship, 7–15 days in transit. The white R1 Air is backordered|shop.unitree.com 1 Dec 2026|\n|Kepler Forerunner K2Kepler Robotics|**from ¥248,000** Bipedal Basic, China|Direct from Kepler|Maker said in September 2025 that it had begun shipping to customers|prnewswire.com 1 Dec 2026|\n|AgiBot X2AgiBot|Not published|Through AgiBot's sales team|100 are going into ASD shops in China|agibot.com 1 Dec 2026|\n|Agility DigitAgility Robotics|Not published|Business contract, charged as a service|Used by GXO and other companies|agilityrobotics.com 1 Dec 2026|\n|Aldebaran NAOAldebaran|Not published|Quote from Maxtronics, which now makes NAO|Maker says more than 20,000 NAO robots have been delivered|maxtronics.com 1 Dec 2026|\n|Dexmate VegaDexmate|“$75,000.00” (currency not named)|Online checkout in Dexmate's store|Four-week lead time. Grippers and hands cost extra|shop.dexmate.com 1 Dec 2026|\n|Dexmate Vega 1 UDexmate|“$42,000.00” (currency not named)|Online checkout in Dexmate's store|About four weeks from order confirmation|shop.dexmate.com 1 Dec 2026|\n|Galbot G1Galbot|Not published|Buy link to JD.com, China|Maker says it works at more than 170 places in over 40 Chinese cities|galbot.com 10 Oct 2026|\n|Pollen Robotics Reachy 2Pollen Robotics|“$70,000” (currency not named)|By email to the maker's sales team|Its owner, Hugging Face, says Cornell and Carnegie Mellon already use it|huggingface.co 1 Dec 2026|\n|UBTECH Walker S2UBTECH Robotics|Not published|Business contract|Maker said in November 2025 that it had begun delivering several hundred|prnewswire.com 1 Dec 2026|\n...\n## On pre-order 5\n...\n|Robot|Price|How to order|Delivery|Source|\n|--|--|--|--|--|\n|Weave Isaac 1Weave Robotics|**US$7,999** Isaac 1 (buy up-front), US (California first)|US$250 refundable deposit online|California from autumn 2026, the wider US in 2027|weaverobotics.com 1 Dec 2026|\n|Astribot T1Astribot|**from US$18,000** US|Order from the maker, US customers|Maker says immediate delivery is available. No delivery confirmed yet|einnews.com 4 Oct 2026|\n|NEURA 4NE1NEURA Robotics|**€98,000** maker’s estimate|€100 refundable reservation online|Maker expected the first units by the end of 2026|neura-robotics.com 1 Dec 2026|\n|1X NEO1X Technologies|“$20,000” or “$499/month” (currency not named)|Order online with a $200 deposit|First homes in 2026, mainly in the US. Other countries from 2027|1x.tech 1 Dec 2026|\n|Tuesday Labs Voxel Series-1Tuesday Labs|Not published|$200 refundable reservation online|Shipping from 2028, US addresses only|tuesdaylabs.com 1 Dec 2026|\n...\nNo public sale.\n...\nAgiBot, Agility Robotics, Aldebaran, Dexmate, Galbot, Kepler Robotics, Pollen Robotics, UBTECH Robotics and Unitree Robotics have at least one humanoid on sale.",
+       "source": "web",
+       "title": "Humanoid robots for sale: what you can buy now | RankedRobot",
+       "url": "https://rankedrobot.com/trackers/humanoid-robots-for-sale/"
+      },
+      {
+       "id": 6,
+       "last_updated": "2026-12-15",
+       "snippet": "Humanoid robots for sale in the US (2026), with prices\n...\n# For sale in the US\nOnly robots you can order today: with a public price, an open pre-order, or from a dealer who quotes on request (shown as “On request” instead of a price).\n...\nAll Europe 17 United States 19 China 11\nStatus\n...\n1. Unitree Robotics (Yushu Technology)\n### Unitree R1\n123 cm entry-level humanoid priced from USD 4,900, sold in Germany from EUR 9,996.\n...\n2. Realbotix Corp.\n### Realbotix Series 1\nHuman-like companion and reception robots with public pre-order prices from USD 11,950; delivery in 2027.\n...\n3. Booster Robotics\n### Booster K1\n...\n4. Unitree Robotics (Yushu Technology)\n### Unitree G1\nCompact 130 cm humanoid, the most widely sold small research biped, with dealers in Germany and the US.\n...\n6. 1X Technologies\n### 1X NEO\nThe only home humanoid with open pre-orders in the US; teleoperation by 1X staff is part of the product.\n...\n7. Clone Robotics\n### Clone Alpha\n...\n9. Booster Robotics\n### Booster T2\n140 cm developer humanoid with Jetson Thor option, sold in the EU from EUR 27,060; US dealer listings are quote-based.\n...\n12. Pollen Robotics (Hugging Face)\n### Reachy 2\nOpen-source, human-sized dual-arm research humanoid on an omnidirectional base, sold for about $70,000.\n...\n13. LimX Dynamics\n### LimX Oli\nA 165 cm developer biped with public dealer prices in Germany and the US; no named user yet.\n...\n### Dexmate Vega 1 Pro\n...\n### Ameca\nExpressive social humanoid for museums, events and HRI research, sold or rented on quote.",
+       "source": "web",
+       "title": "Humanoid robots for sale in the US (2026), with prices",
+       "url": "https://www.thehumanoid.report/buy/usa/"
+      },
+      {
+       "date": "2026-12-21",
+       "id": 7,
+       "last_updated": "2026-12-22",
+       "snippet": "Humanoid Robots You Can Actually Buy in 2026\n...\n# Humanoid robots for sale: what you can actually buy.\n...\nThis page tracks the only thing that matters to a buyer: which humanoids you can genuinely acquire, at what price, through what process - updated as availability changes.\n### G1\nUNITREE\nBUY TODAY\nHeight4′3″ / 130 cm\n...\n### NEO Gamma\n1X TECHNOLOGIES\nORDER NOW, US\nHeight5′6″ / 168 cm\nWeight~30 kg\nPayload15 kg WhichBot score8.4 / 10\n$20,000est.\nJUL 2026\n...\n### Home pilot program\nNot open retail yet - 1X admits households through its expanding home pilot.\nJoining the program and the mailing list is currently the path to ownership.\n...\n### Optimus Gen 3\nTESLA\nWAITLIST\n...\n### R1\nUNITREE\nFOR SALE\n...\n### H2\nUNITREE\nFOR SALE\n...\n### Yuanzheng A2\nAGIBOT (ZHIYUAN)\nENTERPRISE\n...\n### Through retailers\nStocked by some Western robotics retailers rather than sold direct.\n...\nFigure 03, Apptronik Apollo, and Agility Digit are arguably the three most capable humanoids in the world - and none is sold to consumers at any price.\n...\nCan I buy a humanoid robot right now?\nYes.\nThe Unitree G1 is orderable today at a $13,500 list price.\nThe 1X NEO is accessible through a home pilot program.\nMost other humanoids - including Figure 03 and Apptronik Apollo - are commercial-only and not sold to consumers.",
+       "source": "web",
+       "title": "Humanoid robots for sale: what you can actually buy.",
+       "url": "https://whichbot.net/guides/humanoid-robots-for-sale"
+      },
+      {
+       "date": "2026-08-11",
+       "id": 8,
+       "last_updated": "2026-11-15",
+       "snippet": "(October 2026)\n# Which Humanoid Robots Can You Legally Buy in the US?\n...\nYou can buy a humanoid in the US if that model held FCC authorization before July 28, 2026.\nOn October 5, 2026 three humanoids had a pre-cutoff FCC ID and a US dealer listing: the **Unitree R1** (from $8,990), the **Unitree G1** (from $17,990) and the **Unitree H2** (from $39,900).\n...\n## Humanoids with a pre-cutoff FCC ID and a US dealer listing (checked October 5, 2026)\n|Model|US dealer price, October 5, 2026|FCC record|\n|--|--|--|\n|**Unitree R1**|R1 Basic $8,990 (no SDK); R1 EDU Standard $15,950, the cheapest programmable build (cart checks)|FCC ID 2A5PE-YUSHU010, “R1 Humanoid Robot”, June 22, 2026|\n|**Unitree G1**|G1 Basic $17,990 and G1 Pro $28,950 (dealer listings); G1 EDU $41,705 to $79,705 depending on the hands (dealer cart November 4, 2026)|FCC ID 2A5PE-YUSHU008, “Humanoid robot”, granted March 3, 2025; the filing's user manual names the G1|\n|**Unitree H2**|H2 Basic $39,900; H2 EDU Smart $66,800 (dealer listings)|FCC ID 2A5PE-YUSHU012, “H2 Humanoid Robot”, June 30, 2026|\n...\n### Which humanoid robots can I legally buy in the US right now?\nModels that held FCC authorization before July 28, 2026.\nOn October 5, 2026 that meant the Unitree R1, G1 and H2: each has a pre-cutoff FCC ID and a US dealer listing.",
+       "source": "web",
+       "title": "Which Humanoid Robots Can You Legally Buy in the US?",
+       "url": "https://botinfo.ai/articles/which-humanoid-robots-can-you-legally-buy-us"
+      },
+      {
+       "date": "2026-07-05",
+       "id": 9,
+       "last_updated": "2026-12-24",
+       "snippet": "What you can actually buy in mid-2026 is a narrower set: **Unitree** (R1, G1, H2, the superseded H1 while dealer stock lasts, and their EDU variants), **Booster** (K1, T1), a handful of Chinese bipeds (**EngineAI**, **Noetix**), education platforms (**NAO 6**, **ROBOTIS OP3**), and the one Western consumer home robot on preorder, **1X NEO** (UBTech's China-only UWORLD U1 is a companionship counterpart, not a chore robot).\nEverything in this guide is about that purchasable set, because a guide about robots you cannot buy is a guide about press releases.\n...\nNEO is a $20,000 home robot (or $499 per month, US-only, deliveries from late 2026), and its headline feature is not autonomy but the opposite: a human employee at 1X can remotely drive it.\n...\nit can be imported, marketed, or sold in the US, so a NEW foreign-made humanoid is effectively shut out of the US market while an already-authorized model like the current Unitree G1 (FCC ID 2A5PE-YUSHU008) is grandfathered and stays legal to import, sell, and operate, and none of the duty numbers above change - FCC.",
+       "source": "web",
+       "title": "Humanoid Robots: What You Actually Get",
+       "url": "https://humanoidstore.co/blog/what-you-actually-get-humanoid-robot"
+      },
+      {
+       "date": "2026-11-06",
+       "id": 10,
+       "last_updated": "2026-12-16",
+       "snippet": "# Humanoid robots for sale\nThese robots have a public way to buy or pre-order.\n...\n|#|Robot|Company|Status|Price|Height|Rating|Evidence|\n|--|--|--|--|--|--|--|--|\n|01|Reachy Mini France · Research|Pollen Robotics (Hugging Face)|Purchasable|$399|28 cm|771|C|\n|02|Noetix Bumi China · Home|Noetix Robotics|Purchasable|CN¥9,998|94 cm|921|C|\n|03|Unitree R1 China · Research|Unitree Robotics|Purchasable|$4,900|123 cm|886|C|\n|04|Booster K1 China · Research|Booster Robotics|Purchasable|From $4,999|95 cm|1,000|B-|\n|05|Noetix N2 China · Research|Noetix Robotics|Purchasable|From CN¥39,000|118 cm|885|C|\n|06|EngineAI PM01 China · Research|EngineAI|Purchasable|CN¥88,000|138 cm|775|C-|\n|07|Unitree G1 China · Research|Unitree Robotics|Purchasable|$13,500|132 cm|1,268|B+|\n|08|NAO France · Research|Aldebaran|Purchasable|$16,990|58 cm|973|B-|\n|09|1X NEO Norway / United States · Service|1X Technologies|Purchasable|$20,000|168 cm|1,243|C|\n|10|LimX Oli China · Research|LimX Dynamics|Purchasable|From CN¥158,000|165 cm|1,008|C|\n|11|AgiBot X2 China · Service|AgiBot|Purchasable|$24,240|131 cm|946|B-|\n|12|Booster T2 China · Research|Booster Robotics|Purchasable|From €22,500|140 cm|978|C|\n|13|Unitree H2 China · General purpose|Unitree Robotics|Purchasable|$29,900|182 cm|923|C|\n|14|Pepper France · Service|Aldebaran|Purchasable|From $32,000|120 cm|866|B-|\n|15|DOBOT ATOM China · Industrial|DOBOT|Commercial deployment|€29,999|165 cm|876|B-|\n|16|AgiBot A2 China · Service|AgiBot|Commercial deployment|$44,560|169 cm|1,116|B+|\n|17|Leju Kuavo China · General purpose|Leju Robotics|Commercial deployment|$50,000|140 cm|1,204|B+|\n|18|Dexmate Vega United States · Research|Dexmate|Purchasable|$89,999|220 cm|976|B-|\n|19|NEURA 4NE1 Germany · Industrial|NEURA Robotics|Purchasable|€98,000|180 cm|888|C-|\n...\n|Robot|How you buy it|Price on that channel|Lead time or stock|Deposit / payment|\n|--|--|--|--|--|\n|Reachy Mini|Official Hugging Face store|$399 Lite, $499 Wireless|About 90 days stated|Paid at checkout|\n|Unitree R1|Official shop or US/EU dealers|$4,900 to $10,500 official; $8,990 to $32,900 at US dealers|White R1 Air backordered at check time|Paid at checkout|\n|Booster K1|Dealers (Generation Robots in the EU)|From EUR 7,500 excl. VAT|In stock at dealer when checked|Paid at checkout|\n|Unitree G1|Official shop (base) or dealers (base and EDU)|$13,500 base official; EDU $43,900 to $73,900 at RoboStore|Official base backordered; Top3DShop lists 3 to 6 weeks|Checkout, or “buy or lease” at Top3DShop|\n|1X NEO|Official preorder page|$20,000 ownership or $499 per month|US deliveries “start 2026”; no verified delivery found|$200 refundable deposit|\n|AgiBot X2|AgiBot international store|$24,240 standard X2|Shipping and duties extra|Paid at checkout|\n|Booster T2|Generation Robots|From EUR 22,500 excl. VAT|4 to 6 weeks|Paid at checkout|\n|Unitree H2|Dealers (official shop listing not orderable)|$40,500 at US Robot Store; EUR 45,000 excl. VAT in EU|RobotShop: on-demand, phased deliveries from Q3 2026|Paid at checkout|\n|DOBOT Atom|Quote from Dobot; checkout at some dealers|EUR 29,999 (Atom D) to EUR 85,999 (Atom Max) at Dobot.nu|Dobot.nu: backorder, about 2 weeks; Autodiscovery: 8 weeks|Quote or checkout|\n|AgiBot A2|AgiBot store (Lite) or Top3DShop quote|$44,560 A2 Lite|Top3DShop: 5 to 10 business days|Checkout or quote|\n|Dexmate Vega|Direct from Dexmate|$89,999 (press-reported)|Not published|$999 non-refundable deposit|\n|NEURA 4NE1|Official reservation|EUR 98,000 for 1 to 19 units; EUR 60,000 each for 20+|Availability stated as end of 2026|EUR 100 refundable reservation|\n...\n### Can people buy humanoid robots?\nYes.\nAs of November 2026 we track 19 humanoids with a public way to buy or preorder, including the Unitree R1, G1 and H2, Booster K1 and T2, AgiBot X2 and A2, NAO and the 1X NEO.",
+       "source": "web",
+       "title": "Humanoid Robots for Sale in 2026: Prices and Where to Buy | Humanoid Arena",
+       "url": "https://humanoidarena.ai/best/humanoid-robots-for-sale"
+      }
+     ],
+     "type": "search_results"
+    },
+    {
+     "content": [
+      {
+       "annotations": [],
+       "text": "As of December 28, 2026, the clearest confirmed North American purchase options are **Unitree G1 Basic, 1X NEO, Booster K1 Educational, and NAO**. The confirmed offers are all in the **United States**; availability in Canada or Mexico isn’t established by the available listings.[1]\n\n- **Unitree G1 Basic** — listed as available through a U.S. distributor for **US$17,900**.[1]\n- **1X NEO** — **US$20,000** preorder through 1X; it is not listed as ready to ship.[1]\n- **Booster K1 Educational** — **US$15,699**, available by contacting the distributor rather than direct checkout.[1]\n- **NAO** — purchase by request through a U.S. seller, starting at **US$16,990**.[1]\n\n**Bottom line:** G1 Basic is the only one of these four listed as currently available to order; the others require a preorder or sales contact.[1] Other sources list Unitree R1 and additional models for sale, but the North America availability tracker does not have confirmed regional purchase offers for them, so treat those listings as less certain for your location.[1][2]",
+       "type": "output_text"
+      }
+     ],
+     "id": "msg_fbcf2a1f-bde2-4e7d-95c0-50af22e86f83",
+     "role": "assistant",
+     "status": "completed",
+     "type": "message"
+    }
+   ],
+   "parallel_tool_calls": true,
+   "presence_penalty": 0,
+   "preset": "fast@2026-11-11.0",
+   "previous_response_id": null,
+   "prompt_cache_key": null,
+   "reasoning": null,
+   "safety_identifier": null,
+   "service_tier": "priority",
+   "status": "completed",
+   "store": true,
+   "temperature": 1,
+   "text": {
+    "format": {
+     "type": "text"
+    }
+   },
+   "tool_choice": "auto",
+   "tools": [
+    {
+     "type": "web_search"
+    }
+   ],
+   "top_logprobs": 0,
+   "top_p": 1,
+   "truncation": "",
+   "usage": {
+    "cost": {
+     "cache_creation_cost": 0.00203,
+     "cache_read_cost": 4e-05,
+     "currency": "USD",
+     "input_cost": 0,
+     "output_cost": 0.00027,
+     "tool_calls_cost": 0.001,
+     "tool_calls_cost_details": {
+      "search_web": 0.001
+     },
+     "total_cost": 0.00334
+    },
+    "input_tokens": 9902,
+    "input_tokens_details": {
+     "cache_creation_input_tokens": 8119,
+     "cache_read_input_tokens": 1780,
+     "cached_tokens": 1780
+    },
+    "output_tokens": 266,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "tool_calls_details": {
+     "search_web": {
+      "cost_usd": 0.001,
+      "invocation": 1
+     }
+    },
+    "total_tokens": 10168
+   },
+   "user": null
+  },
+  "_treg": {
+   "http_status": 200,
+   "call_id": "01a2bb81e96b743aa1a03ec1a7607d43",
+   "charged_micro": 3340,
+   "hint": "review"
+  }
+ }
+}

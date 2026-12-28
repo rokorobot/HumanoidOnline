@@ -1,0 +1,159 @@
+{
+ "observed_at": "2026-12-28T07:17:02+00:00",
+ "endpoint": "cloro.ai-search.gemini.scrape",
+ "request": {
+  "prompt": "Which humanoid robots have SDK access?",
+  "country": "DE",
+  "include": {
+   "markdown": true
+  }
+ },
+ "exit_code": 0,
+ "stdout": null,
+ "stderr": null,
+ "response": {
+  "result": {
+   "success": true,
+   "result": {
+    "text": "Several humanoid and bipedal robotic platforms offer software development kits (SDKs), application programming interfaces (APIs), or open-source developer environments for research, simulation, and secondary software development.\n\nDepending on the manufacturer and model variant, SDK access usually spans from high-level behavior controls (like navigation and speech) down to low-level torque and joint-level access. Key platforms offering developer access include:\n\n1. Unitree Robotics (G1 EDU / H1 Series)\n\nAccess Level: While consumer or standard variants (like the baseline Unitree G1) are often restricted to preset actions, Unitree's EDU variants are specifically built for research and secondary development.\n\nTools: They provide low-level and high-level control APIs, often integrating heavily with ROS 2 (Robot Operating System) and custom simulation environments so developers can program whole-body locomotion, manipulation, and reinforcement learning models.\n\n2. AgiBot (A3 Ultra, G2, and X2 EDU)\n\nAccess Level: AgiBot offers distinct developer configurations across its humanoid lineup.\n\nTools:\n\nThe X2 EDU features a ROS 2 SDK with joint-level control options running on modular hardware.\n\nThe industrial and research lines utilize proprietary developer kits like AimDK (supporting ROS 2 Jazzy topics and HTTP JSON-RPC) and GDK (providing Python, C++, and ROS 2 interfaces). They also open-source parts of their runtime framework (AimRT) and simulation tools on GitHub.\n\n3. PAL Robotics (TALOS and ARI)\n\nAccess Level: PAL Robotics builds research-focused humanoids designed entirely for open architecture development.\n\nTools:\n\nTALOS (a full-size humanoid) provides torque feedback at every joint and full whole-body control integration primarily built on ROS and ROS 2.\n\nTheir social and service humanoids, like ARI, feature dedicated SDKs that package ROS integration with offline speech recognition (ASR), text-to-speech (TTS), and modular chatbot frameworks.\n\n4. Booster Robotics (T1 Series)\n\nAccess Level: The Booster T1 is built explicitly for academic and industrial software prototyping.\n\nTools: It features open-source frameworks and API interfaces that grant developers direct access to joint configurations and manipulation modules for research.\n\nWhat to Check Before Choosing a Platform:\n\nIf you are looking to acquire or program a humanoid robot, manufacturers generally split their hardware into consumer/commercial models (which lock down code execution for safety) and EDU/Developer editions. Always verify:\n\nThe Software Stack: Whether it natively supports standard robotics middleware like ROS 2.\n\nSimulation Support: Access to accurate digital twins (such as Gazebo, Isaac Sim, or proprietary packages) to test walking and AI models safely before deploying them to expensive hardware.\n\nControl Layer Depth: Whether the SDK limits you to high-level waypoint commands or permits direct joint-torque and sensor stream manipulation.",
+    "sources": [
+     {
+      "position": 1,
+      "label": "Humanoid Robots for Research & Teaching: SDK Access Checks",
+      "url": "https://www.joybuy.de/blog/humanoid-robots-research-buying-guide/rBrKXjsO#:~:text=What%20matters%20is%20whether%20the%20model%20variant,feedback%20at%20every%20joint%20on%20the%20TALOS.",
+      "description": "What matters is whether the model variant you order provides the \ndevelopment access and documentation required for your teaching module. \nUnitree Robotics docume..."
+     },
+     {
+      "position": 2,
+      "label": "AgiBot SDK and Developer Guide: A3 Ultra, G2 and X2 (2026)",
+      "url": "https://globaldronehq.com/blogs/guides/agibot-sdk-developer-guide#:~:text=Table_title%3A%20Developer%20access%20at%20a%20glance%20Table_content%3A,computer%20%7C%20From%20%245%2C499%20per%20hand%20%7C",
+      "description": "Table_title: Developer access at a glance Table_content: | Robot | \nDeveloper kit | Interfaces | Onboard compute | Price | | --- | --- | --- | \n--- | --- | | A3 U..."
+     },
+     {
+      "position": 3,
+      "label": "Humanoid Robots for Research & Teaching: SDK Access Checks",
+      "url": "https://www.joybuy.de/blog/humanoid-robots-research-buying-guide/rBrKXjsO#:~:text=The%20TALOS%20is%20designed%20for%20whole%2Dbody%20and,and%20service%20around%20your%20project's%20specific%20needs.",
+      "description": " The TALOS is designed for whole-body and force-control research, rather \nthan as a straightforward replacement for a compact teaching platform. * \nPAL Robotics l..."
+     },
+     {
+      "position": 4,
+      "label": "Humanoid Robots for Research & Teaching: SDK Access Checks",
+      "url": "https://www.joybuy.de/blog/humanoid-robots-research-buying-guide/rBrKXjsO#:~:text=The%20T1%20is%20designed%20for%20development%20projects,and%20support%20arrangements%20for%20their%20specific%20offer.",
+      "description": " The T1 is designed for development projects that need software access, \nwith different configurations for movement or manipulation tasks. * Booster \nRobotics des..."
+     }
+    ],
+    "citationPills": [
+     {
+      "label": "Humanoid Robots for Research & Teaching: SDK Access Checks",
+      "url": "https://www.joybuy.de/blog/humanoid-robots-research-buying-guide/rBrKXjsO#:~:text=What%20matters%20is%20whether%20the%20model%20variant,feedback%20at%20every%20joint%20on%20the%20TALOS.",
+      "domain": "joybuy.de",
+      "position": 1,
+      "description": "What matters is whether the model variant you order provides the \ndevelopment access and documentation required for your teaching module. \nUnitree Robotics docume...",
+      "citationPillId": 1
+     },
+     {
+      "label": "Humanoid Robots for Research & Teaching: SDK Access Checks",
+      "url": "https://www.joybuy.de/blog/humanoid-robots-research-buying-guide/rBrKXjsO#:~:text=What%20matters%20is%20whether%20the%20model%20variant,feedback%20at%20every%20joint%20on%20the%20TALOS.",
+      "domain": "joybuy.de",
+      "position": 1,
+      "description": "What matters is whether the model variant you order provides the \ndevelopment access and documentation required for your teaching module. \nUnitree Robotics docume...",
+      "citationPillId": 2
+     },
+     {
+      "label": "Humanoid Robots for Research & Teaching: SDK Access Checks",
+      "url": "https://www.joybuy.de/blog/humanoid-robots-research-buying-guide/rBrKXjsO#:~:text=What%20matters%20is%20whether%20the%20model%20variant,feedback%20at%20every%20joint%20on%20the%20TALOS.",
+      "domain": "joybuy.de",
+      "position": 1,
+      "description": "What matters is whether the model variant you order provides the \ndevelopment access and documentation required for your teaching module. \nUnitree Robotics docume...",
+      "citationPillId": 3
+     },
+     {
+      "label": "AgiBot SDK and Developer Guide: A3 Ultra, G2 and X2 (2026)",
+      "url": "https://globaldronehq.com/blogs/guides/agibot-sdk-developer-guide#:~:text=Table_title%3A%20Developer%20access%20at%20a%20glance%20Table_content%3A,computer%20%7C%20From%20%245%2C499%20per%20hand%20%7C",
+      "domain": "globaldronehq.com",
+      "position": 2,
+      "description": "Table_title: Developer access at a glance Table_content: | Robot | \nDeveloper kit | Interfaces | Onboard compute | Price | | --- | --- | --- | \n--- | --- | | A3 U...",
+      "citationPillId": 4
+     },
+     {
+      "label": "AgiBot SDK and Developer Guide: A3 Ultra, G2 and X2 (2026)",
+      "url": "https://globaldronehq.com/blogs/guides/agibot-sdk-developer-guide#:~:text=Table_title%3A%20Developer%20access%20at%20a%20glance%20Table_content%3A,computer%20%7C%20From%20%245%2C499%20per%20hand%20%7C",
+      "domain": "globaldronehq.com",
+      "position": 2,
+      "description": "Table_title: Developer access at a glance Table_content: | Robot | \nDeveloper kit | Interfaces | Onboard compute | Price | | --- | --- | --- | \n--- | --- | | A3 U...",
+      "citationPillId": 5
+     },
+     {
+      "label": "AgiBot SDK and Developer Guide: A3 Ultra, G2 and X2 (2026)",
+      "url": "https://globaldronehq.com/blogs/guides/agibot-sdk-developer-guide#:~:text=Table_title%3A%20Developer%20access%20at%20a%20glance%20Table_content%3A,computer%20%7C%20From%20%245%2C499%20per%20hand%20%7C",
+      "domain": "globaldronehq.com",
+      "position": 2,
+      "description": "Table_title: Developer access at a glance Table_content: | Robot | \nDeveloper kit | Interfaces | Onboard compute | Price | | --- | --- | --- | \n--- | --- | | A3 U...",
+      "citationPillId": 6
+     },
+     {
+      "label": "Humanoid Robots for Research & Teaching: SDK Access Checks",
+      "url": "https://www.joybuy.de/blog/humanoid-robots-research-buying-guide/rBrKXjsO#:~:text=The%20TALOS%20is%20designed%20for%20whole%2Dbody%20and,and%20service%20around%20your%20project's%20specific%20needs.",
+      "domain": "joybuy.de",
+      "position": 3,
+      "description": " The TALOS is designed for whole-body and force-control research, rather \nthan as a straightforward replacement for a compact teaching platform. * \nPAL Robotics l...",
+      "citationPillId": 7
+     },
+     {
+      "label": "Humanoid Robots for Research & Teaching: SDK Access Checks",
+      "url": "https://www.joybuy.de/blog/humanoid-robots-research-buying-guide/rBrKXjsO#:~:text=The%20T1%20is%20designed%20for%20development%20projects,and%20support%20arrangements%20for%20their%20specific%20offer.",
+      "domain": "joybuy.de",
+      "position": 4,
+      "description": " The T1 is designed for development projects that need software access, \nwith different configurations for movement or manipulation tasks. * Booster \nRobotics des...",
+      "citationPillId": 8
+     }
+    ],
+    "searchedPages": [
+     {
+      "position": 1,
+      "url": "https://www.joybuy.de/blog/humanoid-robots-research-buying-guide/rBrKXjsO",
+      "label": "Humanoid Robots for Research & Teaching: SDK Access Checks"
+     },
+     {
+      "position": 2,
+      "url": "https://globaldronehq.com/blogs/guides/agibot-sdk-developer-guide",
+      "label": "AgiBot SDK and Developer Guide: A3 Ultra, G2 and X2 (2026)"
+     },
+     {
+      "position": 3,
+      "url": "https://www.furhatrobotics.com/furhat-sdk",
+      "label": "Furhat SDK"
+     },
+     {
+      "position": 4,
+      "url": "https://standardbots.com/articles/robot-sdk",
+      "label": "Your complete guide to robot SDKs and robotics development tools"
+     },
+     {
+      "position": 5,
+      "url": "https://m.bluefrogrobotics.com/our-sdk/",
+      "label": "Robotics SDK | Develop Applications for Social Robots"
+     },
+     {
+      "position": 6,
+      "url": "https://pal-robotics.com/blog/first-sdk-ai-ari-robot/",
+      "label": "First Software Development Kit for the Social Robot ARI launched!"
+     },
+     {
+      "position": 7,
+      "url": "https://shopahumanoid.com/humanoid-sdks-and-software",
+      "label": "Humanoid SDKs and Software"
+     }
+    ],
+    "markdown": "Several humanoid and bipedal robotic platforms offer software development kits (SDKs), application programming interfaces (APIs), or open-source developer environments for research, simulation, and secondary software development. [Humanoid Robots for Research & Teaching: SDK Access Checks](https://www.joybuy.de/blog/humanoid-robots-research-buying-guide/rBrKXjsO#:~:text=What%20matters%20is%20whether%20the%20model%20variant,feedback%20at%20every%20joint%20on%20the%20TALOS.)\n\nDepending on the manufacturer and model variant, SDK access usually spans from high-level behavior controls (like navigation and speech) down to low-level torque and joint-level access. Key platforms offering developer access include: [Humanoid Robots for Research & Teaching: SDK Access Checks](https://www.joybuy.de/blog/humanoid-robots-research-buying-guide/rBrKXjsO#:~:text=What%20matters%20is%20whether%20the%20model%20variant,feedback%20at%20every%20joint%20on%20the%20TALOS.)\n\n### 1\\. Unitree Robotics (G1 EDU / H1 Series)\n\n  * **Access Level:** While consumer or standard variants (like the baseline Unitree G1) are often restricted to preset actions, Unitree's **EDU variants** are specifically built for research and secondary development. [Humanoid Robots for Research & Teaching: SDK Access Checks](https://www.joybuy.de/blog/humanoid-robots-research-buying-guide/rBrKXjsO#:~:text=What%20matters%20is%20whether%20the%20model%20variant,feedback%20at%20every%20joint%20on%20the%20TALOS.)\n\n  * **Tools:** They provide low-level and high-level control APIs, often integrating heavily with **ROS 2** (Robot Operating System) and custom simulation environments so developers can program whole-body locomotion, manipulation, and reinforcement learning models.\n\n### 2\\. AgiBot (A3 Ultra, G2, and X2 EDU)\n\n  * **Access Level:** AgiBot offers distinct developer configurations across its humanoid lineup. [AgiBot SDK and Developer Guide: A3 Ultra, G2 and X2 (2026)](https://globaldronehq.com/blogs/guides/agibot-sdk-developer-guide#:~:text=Table_title%3A%20Developer%20access%20at%20a%20glance%20Table_content%3A,computer%20%7C%20From%20%245%2C499%20per%20hand%20%7C)\n\n  * **Tools:**\n\n * The **X2 EDU** features a ROS 2 SDK with joint-level control options running on modular hardware. [AgiBot SDK and Developer Guide: A3 Ultra, G2 and X2 (2026)](https://globaldronehq.com/blogs/guides/agibot-sdk-developer-guide#:~:text=Table_title%3A%20Developer%20access%20at%20a%20glance%20Table_content%3A,computer%20%7C%20From%20%245%2C499%20per%20hand%20%7C)\n\n * The industrial and research lines utilize proprietary developer kits like **AimDK** (supporting ROS 2 Jazzy topics and HTTP JSON-RPC) and **GDK** (providing Python, C++, and ROS 2 interfaces). They also open-source parts of their runtime framework (AimRT) and simulation tools on GitHub. [AgiBot SDK and Developer Guide: A3 Ultra, G2 and X2 (2026)](https://globaldronehq.com/blogs/guides/agibot-sdk-developer-guide#:~:text=Table_title%3A%20Developer%20access%20at%20a%20glance%20Table_content%3A,computer%20%7C%20From%20%245%2C499%20per%20hand%20%7C)\n\n### 3\\. PAL Robotics (TALOS and ARI)\n\n  * **Access Level:** PAL Robotics builds research-focused humanoids designed entirely for open architecture development.\n\n  * **Tools:**\n\n * **TALOS** (a full-size humanoid) provides torque feedback at every joint and full whole-body control integration primarily built on ROS and ROS 2. [Humanoid Robots for Research & Teaching: SDK Access Checks](https://www.joybuy.de/blog/humanoid-robots-research-buying-guide/rBrKXjsO#:~:text=The%20TALOS%20is%20designed%20for%20whole%2Dbody%20and,and%20service%20around%20your%20project's%20specific%20needs.)\n\n * Their social and service humanoids, like **ARI**, feature dedicated SDKs that package ROS integration with offline speech recognition (ASR), text-to-speech (TTS), and modular chatbot frameworks.\n\n### 4\\. Booster Robotics (T1 Series)\n\n  * **Access Level:** The Booster T1 is built explicitly for academic and industrial software prototyping. [Humanoid Robots for Research & Teaching: SDK Access Checks](https://www.joybuy.de/blog/humanoid-robots-research-buying-guide/rBrKXjsO#:~:text=The%20T1%20is%20designed%20for%20development%20projects,and%20support%20arrangements%20for%20their%20specific%20offer.)\n\n  * **Tools:** It features open-source frameworks and API interfaces that grant developers direct access to joint configurations and manipulation modules for research.\n\n### What to Check Before Choosing a Platform:\n\nIf you are looking to acquire or program a humanoid robot, manufacturers generally split their hardware into **consumer/commercial** models (which lock down code execution for safety) and **EDU/Developer** editions. Always verify:\n\n  * **The Software Stack:** Whether it natively supports standard robotics middleware like **ROS 2**.\n\n  * **Simulation Support:** Access to accurate digital twins (such as Gazebo, Isaac Sim, or proprietary packages) to test walking and AI models safely before deploying them to expensive hardware.\n\n  * **Control Layer Depth:** Whether the SDK limits you to high-level waypoint commands or permits direct joint-torque and sensor stream manipulation."
+   }
+  },
+  "_treg": {
+   "http_status": 200,
+   "call_id": "01a2bb8284dd7cab95e75392af350cee",
+   "charged_micro": 1600,
+   "hint": "review",
+   "routed_alternative": "treg.ai-search.gemini.scrape"
+  }
+ }
+}

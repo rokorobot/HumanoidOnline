@@ -1,0 +1,251 @@
+{
+ "observed_at": "2026-12-28T07:15:55+00:00",
+ "endpoint": "cloro.ai-search.chatgpt.scrape",
+ "request": {
+  "prompt": "Which humanoid robots can be purchased in Europe?",
+  "country": "DE",
+  "include": {
+   "markdown": true
+  }
+ },
+ "exit_code": 0,
+ "stdout": null,
+ "stderr": null,
+ "response": {
+  "result": {
+   "success": true,
+   "result": {
+    "model": null,
+    "text": "As of December 2026, several full-size and smaller humanoid robots can be purchased through European distributors, particularly in Germany, the Netherlands and France.\n\nThe market is now quite substantial, with prices ranging from approximately €6,000 to over €100,000.\n\nMost are intended for robotics research, AI development, education and industrial testing rather than functioning as autonomous household assistants.\n\n1. Humanoid robots available in Europe\n\nHere are the most interesting models, grouped by size and capability.\n\nFull-size and advanced humanoids\n\nUnitree G1\n\n€16,000–37,500+\n\nApproximately 132 cm · 35 kg\n\nOne of the most accessible serious humanoid development platforms. Walking, running, dancing, manipulation and AI research.\n\nEDU versions support software development and robotics research.\n\nBasic versions can have significant software limitations.\n\nEuropean distributor – Umotion · German price comparison\n\nUnitree H1\n\n€105,000+\n\nApproximately 180 cm\n\nFull-size research humanoid designed for advanced locomotion and AI development.\n\nMore substantial than the G1.\n\nPrimarily an institutional and research purchase.\n\nEuropean dealer information\n\nUnitree H2\n\n€49,800–65,000+\n\n182 cm · approximately 70 kg\n\nA newer, larger humanoid with 31 degrees of freedom.\n\nMore advanced physical platform.\n\nSuitable for research into human-like movement and manipulation.\n\nEuropean availability\n\nUBTECH Walker S2\n\n€190,000+\n\nApproximately 176 cm\n\nIndustrial humanoid designed for factory environments.\n\nFocus on industrial handling and logistics.\n\nPrimarily business-to-business procurement.\n\nEuropean dealer pricing\n\nSmaller humanoids and development platforms\n\nUnitree R1\n\n€6,900–15,700\n\n123 cm\n\nA relatively affordable entry into bipedal humanoid robotics.\n\nEducational and development applications.\n\nCheck the exact software and SDK configuration before purchasing.\n\nGerman retailers and pricing\n\nBooster K1\n\n€12,000–18,000\n\nApproximately 95 cm\n\nCompact humanoid for education, research and robotics competitions.\n\nSmaller and easier to transport.\n\nA good development and demonstration platform.\n\nGerman retailer\n\nBooster T1\n\n€35,000–50,000+\n\n118 cm · approximately 30 kg\n\nAdvanced research and competition robot.\n\nROS2 and SDK support.\n\nNVIDIA Jetson Orin computing platform.\n\nReichelt Germany\n\nAgiBot X2\n\n€22,400+\n\nApproximately 131 cm\n\nA relatively compact humanoid aimed at AI, interaction and manipulation research.\n\nGerman dealer listing\n\n2. Other interesting European options\n\nThese are worth considering, particularly for education, interaction and experimentation.\n\nNAO V6\nApproximately €10,000+\n\n58 cm tall.\n\nSpeech, gestures, walking and human interaction.\n\nEstablished educational and research platform.\n\nEuropean dealer information\n\nNoetix Bumi\nFrom approximately €6,340\n\n98 cm tall.\n\n17 kg.\n\nCompact platform for experimentation and education.\n\nEuropean distributor\n\nEngineAI PM01\nFrom approximately €27,490\n\n140 cm tall.\n\n24 degrees of freedom.\n\nDevelopment and research platform.\n\nEuropean distributor\n\n3. Where can you buy them?\n\nFor someone purchasing in Europe, I would start with these distributors:\n\nDistributor\n\nCountry\n\nFocus\n\nUmotion\n\nNetherlands\n\nUnitree\n\nReichelt\n\nGermany\n\nUnitree, Booster\n\nTarandis\n\nGermany\n\nHumanoid robot catalogue\n\nRobot Distribution\n\nEurope\n\nMultiple manufacturers\n\nRobots Europa\n\nEurope\n\nMultiple manufacturers\n\nHumanoidStore\n\nEurope\n\nUnitree dealers\n\nPrices are indicative, not guaranteed quotes. Some listings are preorders or special orders, and prices may be quoted with or without VAT.\n\n4. Which would I shortlist?\n\nBest entry point\n\nUnitree R1\n\nRelatively inexpensive, compact and suitable for experimenting with humanoid robotics.\n\nBest overall development platform\n\nUnitree G1 EDU\n\nA strong candidate for AI, computer vision, movement, manipulation and robotics development.\n\nBest industrial direction\n\nUBTECH Walker S2\n\nMore appropriate if the objective is industrial automation rather than hobby robotics.\n\nInteresting compact alternative\n\nBooster K1\n\nWorth considering for a smaller development or demonstration robot.\n\n5. One important question: What do you want the robot to do?\n\nThere is a substantial difference between buying a humanoid that can walk and buying one that can autonomously perform useful tasks.\n\nFor example:\n\nWalk around a house or office.\n\nRecognise people and have conversations.\n\nPick up objects and manipulate them.\n\nPerform household tasks.\n\nWork in a factory or warehouse.\n\nRun custom AI models and experiment with robotics software.\n\nAre you looking for a humanoid robot primarily for personal use at home, or for AI/robotics development?\n\nThat distinction will help narrow the options considerably, especially if you want a robot that can actually manipulate objects and interact autonomously rather than simply walk and perform demonstrations.",
+    "sources": [],
+    "entities": [
+     {
+      "type": "product",
+      "name": "Unitree G1"
+     },
+     {
+      "type": "product",
+      "name": "Unitree H1"
+     },
+     {
+      "type": "product",
+      "name": "Unitree H2"
+     },
+     {
+      "type": "product",
+      "name": "UBTECH Walker S2"
+     },
+     {
+      "type": "product",
+      "name": "Unitree R1"
+     },
+     {
+      "type": "product",
+      "name": "Booster K1"
+     },
+     {
+      "type": "product",
+      "name": "Booster T1"
+     },
+     {
+      "type": "product",
+      "name": "AgiBot X2"
+     },
+     {
+      "type": "product",
+      "name": "NAO V6"
+     },
+     {
+      "type": "product",
+      "name": "Noetix Bumi"
+     },
+     {
+      "type": "product",
+      "name": "EngineAI PM01"
+     }
+    ],
+    "map": [],
+    "followUpForm": null,
+    "markdown": "As of December 2026, several full-size and smaller humanoid robots can be purchased through European distributors, particularly in Germany, the Netherlands and France.\n\nThe market is now quite substantial, with prices ranging from approximately €6,000 to over €100,000.\n\nMost are intended for robotics research, AI development, education and industrial testing rather than functioning as autonomous household assistants.\n\n## 1. Humanoid robots available in Europe\n\nHere are the most interesting models, grouped by size and capability.\n\n### Full-size and advanced humanoids\n\nUnitree G1\n\n# €16,000–37,500+\n\nApproximately 132 cm · 35 kg\n\nOne of the most accessible serious humanoid development platforms. Walking, running, dancing, manipulation and AI research.\n\n- EDU versions support software development and robotics research.\n- Basic versions can have significant software limitations.\n\n  [European distributor – Umotion](https://umotion.ai/en/products/g1?utm_source=chatgpt.com) · [German price comparison](https://www.drohnen.de/97662/humanoide-roboter-kaufen/?utm_source=chatgpt.com)\n\nUnitree H1\n\n# €105,000+\n\nApproximately 180 cm\n\nFull-size research humanoid designed for advanced locomotion and AI development.\n\n- More substantial than the G1.\n- Primarily an institutional and research purchase.\n\n  [European dealer information](https://humanoidstore.co/distributors/unitree?utm_source=chatgpt.com)\n\nUnitree H2\n\n# €49,800–65,000+\n\n182 cm · approximately 70 kg\n\nA newer, larger humanoid with 31 degrees of freedom.\n\n- More advanced physical platform.\n- Suitable for research into human-like movement and manipulation.\n\n  [European availability](https://humanoidstore.co/distributors/unitree?utm_source=chatgpt.com)\n\nUBTECH Walker S2\n\n# €190,000+\n\nApproximately 176 cm\n\nIndustrial humanoid designed for factory environments.\n\n- Focus on industrial handling and logistics.\n- Primarily business-to-business procurement.\n\n  [European dealer pricing](https://humanoidkompass.de/kaufen/?utm_source=chatgpt.com)\n\n### Smaller humanoids and development platforms\n\nUnitree R1\n\n# €6,900–15,700\n\n123 cm\n\nA relatively affordable entry into bipedal humanoid robotics.\n\n- Educational and development applications.\n- Check the exact software and SDK configuration before purchasing.\n\n  [German retailers and pricing](https://www.drohnen.de/97662/humanoide-roboter-kaufen/?utm_source=chatgpt.com)\n\nBooster K1\n\n# €12,000–18,000\n\nApproximately 95 cm\n\nCompact humanoid for education, research and robotics competitions.\n\n- Smaller and easier to transport.\n- A good development and demonstration platform.\n\n  [German retailer](https://www.reichelt.de/de/de/shop/produkt/booster_robotics_t1-g_-_humanoider_roboter_inkl_greifer_200_t-412200?utm_source=chatgpt.com)\n\nBooster T1\n\n# €35,000–50,000+\n\n118 cm · approximately 30 kg\n\nAdvanced research and competition robot.\n\n- ROS2 and SDK support.\n- NVIDIA Jetson Orin computing platform.\n\n  [Reichelt Germany](https://www.reichelt.de/de/de/shop/produkt/booster_robotics_t1-g_-_humanoider_roboter_inkl_greifer_200_t-412200?utm_source=chatgpt.com)\n\nAgiBot X2\n\n# €22,400+\n\nApproximately 131 cm\n\nA relatively compact humanoid aimed at AI, interaction and manipulation research.\n\n[German dealer listing](https://humanoidkompass.de/kaufen/?utm_source=chatgpt.com)\n\n## 2. Other interesting European options\n\nThese are worth considering, particularly for education, interaction and experimentation.\n\nNAO V6\nApproximately €10,000+\n\n- 58 cm tall.\n- Speech, gestures, walking and human interaction.\n- Established educational and research platform.\n\n  [European dealer information](https://humanoidkompass.de/kaufen/?utm_source=chatgpt.com)\n\nNoetix Bumi\nFrom approximately €6,340\n\n- 98 cm tall.\n- 17 kg.\n- Compact platform for experimentation and education.\n\n  [European distributor](https://robot-distribution.com/en/robots/humanoids?utm_source=chatgpt.com)\n\nEngineAI PM01\nFrom approximately €27,490\n\n- 140 cm tall.\n- 24 degrees of freedom.\n- Development and research platform.\n\n  [European distributor](https://robot-distribution.com/en/robots/humanoids?utm_source=chatgpt.com)\n\n## 3. Where can you buy them?\n\nFor someone purchasing in Europe, I would start with these distributors:\n\n| Distributor | Country | Focus |\n| --- | --- | --- |\n| [Umotion](https://umotion.ai/en/products/g1?utm_source=chatgpt.com) | Netherlands | Unitree |\n| [Reichelt](https://www.reichelt.de/de/de/shop/produkt/booster_robotics_t1-g_-_humanoider_roboter_inkl_greifer_200_t-412200?utm_source=chatgpt.com) | Germany | Unitree, Booster |\n| [Tarandis](https://tarandis.de/roboter?kategorie=humanoid&utm_source=chatgpt.com) | Germany | Humanoid robot catalogue |\n| [Robot Distribution](https://robot-distribution.com/en/robots/humanoids?utm_source=chatgpt.com) | Europe | Multiple manufacturers |\n| [Robots Europa](https://www.robotseuropa.com/?utm_source=chatgpt.com) | Europe | Multiple manufacturers |\n| [HumanoidStore](https://humanoidstore.co/distributors/unitree?utm_source=chatgpt.com) | Europe | Unitree dealers |\n\nPrices are indicative, not guaranteed quotes. Some listings are preorders or special orders, and prices may be quoted with or without VAT.\n\n## 4. Which would I shortlist?\n\nBest entry point\n\nUnitree R1\n\nRelatively inexpensive, compact and suitable for experimenting with humanoid robotics.\n\nBest overall development platform\n\nUnitree G1 EDU\n\nA strong candidate for AI, computer vision, movement, manipulation and robotics development.\n\nBest industrial direction\n\nUBTECH Walker S2\n\nMore appropriate if the objective is industrial automation rather than hobby robotics.\n\nInteresting compact alternative\n\nBooster K1\n\nWorth considering for a smaller development or demonstration robot.\n\n## 5. One important question: What do you want the robot to do?\n\nThere is a substantial difference between buying a humanoid that can walk and buying one that can autonomously perform useful tasks.\n\nFor example:\n\n- Walk around a house or office.\n- Recognise people and have conversations.\n- Pick up objects and manipulate them.\n- Perform household tasks.\n- Work in a factory or warehouse.\n- Run custom AI models and experiment with robotics software.\n\nAre you looking for a humanoid robot primarily for personal use at home, or for AI/robotics development?\n\nThat distinction will help narrow the options considerably, especially if you want a robot that can actually manipulate objects and interact autonomously rather than simply walk and perform demonstrations.",
+    "citationPills": [],
+    "searchedPages": [
+     {
+      "position": 1,
+      "url": "https://www.drohnen.de/97662/humanoide-roboter-kaufen/",
+      "label": "German price comparison"
+     },
+     {
+      "position": 2,
+      "url": "https://umotion.ai/en/products/g1",
+      "label": "European distributor – Umotion"
+     },
+     {
+      "position": 3,
+      "url": "https://unitree.ru/products/g1/",
+      "label": "Робот Unitree G1: гуманоид basic, edu, обзор что умеет"
+     },
+     {
+      "position": 4,
+      "url": "https://humanoidstore.co/distributors/unitree",
+      "label": "European dealer information"
+     },
+     {
+      "position": 5,
+      "url": "https://robostore.com/products/unitree-h1-robotic-humanoid",
+      "label": "Unitree H1 Robotic Humanoid – RoboStore"
+     },
+     {
+      "position": 6,
+      "url": "https://www.mybotshop.de/Unitree-H2-Humanoid-Robot",
+      "label": "Unitree H2 (Humanoid Robot) | MYBOTSHOP.DE"
+     },
+     {
+      "position": 7,
+      "url": "https://humanoidkompass.de/kaufen/",
+      "label": "European dealer pricing"
+     },
+     {
+      "position": 8,
+      "url": "https://rbtx.com/en-US/partners/ubtech-robotics?srsltid=AfmBOopv0FMMVRpCQ4x3k-yi-CODw76-vl8sHqa85FeufhbVPDd2hAIA",
+      "label": "UBTECH ROBOTICS"
+     },
+     {
+      "position": 9,
+      "url": "https://eozzie.com.au/products/unitree-r1-edu-robotic-humanoid",
+      "label": "Unitree R1 EDU Robotic Humanoid"
+     },
+     {
+      "position": 10,
+      "url": "https://www.reichelt.de/de/de/shop/produkt/booster_robotics_t1-g_-_humanoider_roboter_inkl_greifer_200_t-412200",
+      "label": "German retailer"
+     },
+     {
+      "position": 11,
+      "url": "https://www.europasatellite.com/hr-eu/Booster-K1-Humanoid-Robot.htm",
+      "label": "Booster K1 - Advanced Robotic System for Industry and Automation - Europa Satellite"
+     },
+     {
+      "position": 12,
+      "url": "https://sonnyrobotics.com/products/booster-robotics-t1",
+      "label": "Booster T1 Open-Source Humanoid Robot"
+     },
+     {
+      "position": 13,
+      "url": "https://rbtx.de/de-DE/components/humanoid/agibot-agibot-x2-humanoid-robot-humanoid",
+      "label": "AGIBOT X2 | Humanoider Roboter | 25 DOF"
+     },
+     {
+      "position": 14,
+      "url": "https://www.ready2stem.com/products/softbank-robotics-nao-v6-standard-edition",
+      "label": "SoftBank Robotics NAO V6 Standard Edition – Ready2STEM"
+     },
+     {
+      "position": 15,
+      "url": "https://robot-distribution.com/en/robots/humanoids",
+      "label": "European distributor"
+     },
+     {
+      "position": 16,
+      "url": "https://www.yankodesign.com/2025/10/27/bumi-is-an-inexpensive-humanoid-robot-thatll-entertain-and-educate-you/",
+      "label": "Bumi is an inexpensive humanoid robot that’ll entertain and educate you - Yanko Design"
+     },
+     {
+      "position": 17,
+      "url": "https://en.engineai.com.cn/product-pm01.html",
+      "label": "PM01_ 全开放通用具身智能体-ENGINEAI众擎机器人"
+     },
+     {
+      "position": 18,
+      "url": "https://tarandis.de/roboter?kategorie=humanoid",
+      "label": "Tarandis"
+     },
+     {
+      "position": 19,
+      "url": "https://www.robotseuropa.com/",
+      "label": "Robots Europa"
+     },
+     {
+      "position": 20,
+      "url": "https://roboteratlas.com/humanoide-roboter/kaufen/",
+      "label": "Humanoide Roboter kaufen 2026: Was Sie in Deutschland bestellen können"
+     }
+    ],
+    "images": [
+     {
+      "url": "https://images.openai.com/static-rsc-4/QHUmQgrAVMOBg19H90YlSeJnC-n_vx0JRgf06YNxSwLvUl8fQT90ZOL-JSoiDfnGhx_KwPyUvnhxlOk1MHAhiD4iyRhJJzwwoRadCNZ6EvF2pNwuzWQ6pJYkBKyEoWafEyDjIxx91NPOo2hD_QFSVHlv6OlbdJh3UqleRTGhPT3g3eDedusL1rila9v05suY?purpose=fullsize",
+      "thumbnail": "https://images.openai.com/static-rsc-4/qrPAqx8EGFvtyJaupZcFuBieUWjnymBeSd26J7Ia2sQGx3FWFcgeHUwvfnF0QIUi2Ifq0cqu_DiE5OF6IDe2gxNT8t1oWyJOqTykwDtvDLFBlYDp3wbxOa9JY02-HYRHkw1_B7CsQfC41L_IWYoVXZWVLjHZtY8NXlIHVZji4Mc?purpose=inline",
+      "title": "Робот Unitree G1: гуманоид basic, edu, обзор что умеет",
+      "link": "https://unitree.ru/products/g1/"
+     },
+     {
+      "url": "https://images.openai.com/static-rsc-4/Lk_1oM00MR888Rl2BR97iVTY7uDEyVMpG2CMojxT0wmDSGtkNp5MM8AdDbM-MY8P6FJyx07pxtXy4qnmp4DTHZwvgNK9f76gdrHjKpn_NGUcNUMuFcXuf4ParDjhtPODufVgMXe66oWPK5zdvfhE_7TlJ78JhBZF1WcyvnbIBfpMv1IpC_jcsncKarxxNePk?purpose=fullsize",
+      "thumbnail": "https://images.openai.com/static-rsc-4/tFOozD39GS5JUuHU1QiJAjBG2hEQRaDr9fUYaaVtza_5kzQNe8VGUbtBZbdGtxo3CqjrP-xO-OV3nsMzV_jTRT_PWxlAnJ58rXnKWDeIhB_glqtSs_e6NzkeamR0UqwM4AqzM6FnDIpEUkp0CxBUmRAgY_hVGzd_Q19DtftUhQI?purpose=inline",
+      "title": "Unitree H1 Robotic Humanoid – RoboStore",
+      "link": "https://robostore.com/products/unitree-h1-robotic-humanoid"
+     },
+     {
+      "url": "https://images.openai.com/static-rsc-4/JvoA5t_vD2p3b57VIj3bQLxp6KoLbAFU3JvItYF7JN_LPMSdWcddPElhLvlwiA7gzbecbm9ozXNIJIOlr0ng5aPJ2Os70yrEjLU0-wDKqfsrKRXdCjXLNkCDaxPv8auIUYTkjZ5D_iWT9621qRqcaPNv3k6bzKFUxomV6mg4vz4KGpif9zlZXUpizlghr8qX?purpose=fullsize",
+      "thumbnail": "https://images.openai.com/static-rsc-4/yNbVbtKp_I9zJ7x0HgUDEY_Rvtcm7NjJP36XcRM5b6aaSVBFgTm4SMtuxys1FpY779Tjv4AdhteL43AXET_g8swk6-KwYLhRHaRAPSjsB_9kWVwijt2xdi0x1LwFbDJXsbKMaUfBzJ6HVFoE1opLv4wnJHqqSb1sYL4_O10Dibs?purpose=inline",
+      "title": "Unitree H2 (Humanoid Robot) | MYBOTSHOP.DE",
+      "link": "https://www.mybotshop.de/Unitree-H2-Humanoid-Robot"
+     },
+     {
+      "url": "https://images.openai.com/static-rsc-4/ZIBwaD9OT7nVk-4D6XTypMKc2sKKObp5Fj-WrwhJaleyqINftU9KkmuQ0Fnjat5ukqVR_Poe0nqtjFHmE8z8zIEDK8tNaNbwTc98h-XWY_aogzm1B96UOILSyNh1ZHmoc9hMG62le9CvYptIRGLXyyNYCtHE3TzToMYIm4RQn4oZC4zGugq4KmoGz_9ha3zK?purpose=fullsize",
+      "thumbnail": "https://images.openai.com/static-rsc-4/lkcS-Qo0ndGqhWoyfww5ExnbffJQ0KHWDAmTD14z59lqy3DG4q4vkio1_STHqvDX99WPS0p-yFLn5YCWby-8TRrHrVJ26e2tP6sSGQ6NP3R1ZC8WMOAPmV342lW6Jv8yKwxUtCWRv9tlaQtL3lK0UPopLFK-soxid854eUWhQCY?purpose=inline",
+      "title": "UBTECH ROBOTICS",
+      "link": "https://rbtx.com/en-US/partners/ubtech-robotics?srsltid=AfmBOopv0FMMVRpCQ4x3k-yi-CODw76-vl8sHqa85FeufhbVPDd2hAIA"
+     },
+     {
+      "url": "https://images.openai.com/static-rsc-4/54pcQjfvmvjA0q5HPmdN5kwRICM3Z36hJhjgKrrJ5MHmeK2CD7aTmltwu-_Rq5C_dtSrdgFkme-kkTdhzIFgUqxGXmlZVUo0LagANOqi4nKbJq0CxyhuDjPz5U3o0EN_my6PTfGmax9EIBx82VqvKZr10WymRr7Gd8oW08s5h74WfhmoqGF7DP1YRamb1oVH?purpose=fullsize",
+      "thumbnail": "https://images.openai.com/static-rsc-4/ZguecluFiDtsI8lirC9b2OQ3rYHsFZNz5L3m0VAVeA1T5MOo9aAGLcljF169KcioqNV9AVtRwMPyLSh2mq2rg7OGFtx_rraPp_5kgU26nfxiIO7uTn0UGumJ-GFouGmsvDm9vcEqYDHPLkwTEA9cITWd6CMVWgUDTCwfQueKV5c?purpose=inline",
+      "title": "Unitree R1 EDU Robotic Humanoid",
+      "link": "https://eozzie.com.au/products/unitree-r1-edu-robotic-humanoid"
+     },
+     {
+      "url": "https://images.openai.com/static-rsc-4/q-kZHFtQE0BDdWyd33a4EKxEvhuTm2F4C68y4jWzy5_FzGc7x7K6AWiKJHoDjRwrfvjxQecGtCFA5dVmq-K7Zvim2b78PVPOxcjmau9HO4YXsx4gCqkW4bOloao4DAfJCwuYP2nvPucZfVFm5dGC1OCno-MlHPuGyzaVRsoA2oLXJiCK2s8mQnfqdSAzkulp?purpose=fullsize",
+      "thumbnail": "https://images.openai.com/static-rsc-4/BN7zqCKKIkqGFjSWy3Qmby-NvEuqZZ8NWvYDDQ4LMXij7jWXk-W36KJOKXgVx0rhZNsBCMU6vIg0tn16iyP-JXPRUbs6ERYLrvqEWKkCF07Q3YzxkM-4lgYcjTQfearrFQ1BEAYFTJQvAur15UCkCNfBXNREMrQudGOh-HCKT-8?purpose=inline",
+      "title": "Booster K1 - Advanced Robotic System for Industry and Automation - Europa Satellite",
+      "link": "https://www.europasatellite.com/hr-eu/Booster-K1-Humanoid-Robot.htm"
+     },
+     {
+      "url": "https://images.openai.com/static-rsc-4/eaRwmZvo7SwReUN71-hqMMIs7N_cPLKdMaIr7U7-lPjYy252IvSnAOjF0LyFOXcDK5aPYWR5l_qhLukhm-UZ2Q0rY6djdexslm7a6dlOPkBvtobt9DEsCUamAXGMUh9u_l79rdgDglPkZrxC9Euu-B1XKmvOFMz2oOpEj7mRZ1JdJWPmptVqt2Z6dqD8asCa?purpose=fullsize",
+      "thumbnail": "https://images.openai.com/static-rsc-4/W4XqcSbfIR-bpsMQGYEH9lR3F0YVQFnnfKzc1lHt72FDIgQN9Do92_TCg04jYPmOZzQ04iLU49kcDpMu48qTecRAfYXpS7EmsLkx7yjClsjTWjj8yPXoTyY4Ia7pCvNC___4GPTH4ex6j7KX19RIURT5QhLtXq6wtse15lfyI1g?purpose=inline",
+      "title": "Booster T1 Open-Source Humanoid Robot",
+      "link": "https://sonnyrobotics.com/products/booster-robotics-t1"
+     },
+     {
+      "url": "https://images.openai.com/static-rsc-4/nChwAsYaRhcD2ozBqzo-TkUoII_moOIxuzd87GjVWOzTS_gpmY2E_QZcXG91bQM0914v_aPfx_wCXWaqm7tvhHeRjDV5txaUmlEiuR97Z-cEVFq5GD8t01P4sb6N28G_n1YZvNNpJlOAk_K7uWWB2goRFoIBuFS-QM1hFbMfGR8lXcM-AFw9BAYAp3xw1Pe_?purpose=fullsize",
+      "thumbnail": "https://images.openai.com/static-rsc-4/7LtC69Alo5V8b-SDHVjjZboe3_tvTo6yDYQid-_HqCfutadBs_CicxTE9IiENDVzFrHeAh47TQFWtEQEd9dewf7YhywEEPHLpypN6iU7Rb7WriGwcDlO5oj4TFvUMENVDSvmZBC_pxwBqYHZeR2Md1F_w0TxLkBBVTIeB5JQgnY?purpose=inline",
+      "title": "AGIBOT X2 | Humanoider Roboter | 25 DOF",
+      "link": "https://rbtx.de/de-DE/components/humanoid/agibot-agibot-x2-humanoid-robot-humanoid"
+     },
+     {
+      "url": "https://images.openai.com/static-rsc-4/x9vVFvwSd2DpPX39VOmRJHfNbe-jgR6cxkn_JIu_p2TSh5k8gaVjI0LkdfeeouXvuxBOeKwOepItWAVOgApHt8SL6_1CqPkhw1X291KDbG91-_-s_avwfIZiMeZxjRVPAjkzrTW9jF3UUdS3pgsJEMr4QNa8QSo6q9hnS1PxtNsdMKHniQ11ZbZyyfJKZAPG?purpose=fullsize",
+      "thumbnail": "https://images.openai.com/static-rsc-4/WyzK4bJPhOuKo-bwe5za8f7Kuj0RUdMtIiaUxAFX1p8tpVF3CLvpA8DRIGnAioMYnrsv67CkNq0qyai80jNXH83f4zvxvgZBXhP0TZ8Q7LEQj4BRR83zI7fyYAehYhAVy4jn2pOjNGSE_b1Ekyozvg6CBAEYEXcr3f47cLic4qE?purpose=inline",
+      "title": "SoftBank Robotics NAO V6 Standard Edition\n – Ready2STEM",
+      "link": "https://www.ready2stem.com/products/softbank-robotics-nao-v6-standard-edition"
+     },
+     {
+      "url": "https://images.openai.com/static-rsc-4/eF0Zo_BfreGSIDecFvzOenc_upQtF6pawPI9TUC0L4Mq4hJJLhemvNoxFkhchk1S2QdKp9Wd29C57ALY91HtVf_ZHaj9UYRGyV0yAdZUkl1Nu8wwrk7p7XUCmYVfoiUdxKjuvQK5Ak47H58019OQxx8K7g6CsYk2gjolPMYX-T7FZNURSPIVxosZ40aBOEVH?purpose=fullsize",
+      "thumbnail": "https://images.openai.com/static-rsc-4/GWLABKWjeSndTItREijj3qknSE-zxSNtIvmNvndWLgOHz7EIVTqeiMsNRVWc0hgCAytL9oEvVFJjgBl3116xPSVeku20hSKAokiIxyNL5vBWZy9-valtrZDF9L-57h6FQJcRTM_6UqjvI79MHbBCcJuDMN_CmxSG12NdiUd6bHg?purpose=inline",
+      "title": "Bumi is an inexpensive humanoid robot that’ll entertain and educate you - Yanko Design",
+      "link": "https://www.yankodesign.com/2025/10/27/bumi-is-an-inexpensive-humanoid-robot-thatll-entertain-and-educate-you/"
+     },
+     {
+      "url": "https://images.openai.com/static-rsc-4/zblZ12qg1yDl8L_MRdKCQDodMepCLXcR0UfdQWQWSwq31Q0dCvQ8suUqvRrTzsUNE95EoaEm1UiBxUds43uPzLa9qT6uqeXW4q_Dztt2laQ3XRyeSyYG3A8FsmU7P6jRdw8dRpCcH-3CUKk-vJ-ysgDrVuBvsIIo6rqD-SujaBdCrkoDpTJFafCM15F5_RK5?purpose=fullsize",
+      "thumbnail": "https://images.openai.com/static-rsc-4/BSa9yJ3_iFwwqhuvB6qMQMcZuhkB_0syFyKkE4dPPmmB7y9gEhktV2R06dgjMh-sCl2LvyiqvP2o4yajNyXv1aMtv-NzTtAufWEK6yKE8ouYdEREM7c1CH2ZOeAhfS7AYYKP0l557PgsDVi4hk7ZUgtbEWSpdk3XahZm2foOHNc?purpose=inline",
+      "title": "PM01_ 全开放通用具身智能体-ENGINEAI众擎机器人",
+      "link": "https://en.engineai.com.cn/product-pm01.html"
+     }
+    ]
+   }
+  },
+  "_treg": {
+   "http_status": 200,
+   "call_id": "01a2bb8186e470f5a0744f76fb1a61c9",
+   "charged_micro": 2000,
+   "hint": "review",
+   "routed_alternative": "treg.ai-search.chatgpt.scrape"
+  }
+ }
+}

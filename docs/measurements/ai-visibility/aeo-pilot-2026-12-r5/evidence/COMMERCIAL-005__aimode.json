@@ -1,0 +1,340 @@
+{
+ "observed_at": "2026-12-28T07:16:25+00:00",
+ "endpoint": "cloro.google.serp.ai_mode",
+ "request": {
+  "prompt": "Which humanoid robots can be purchased in Asia?",
+  "gl": "DE",
+  "hl": "en",
+  "include": {
+   "markdown": true
+  }
+ },
+ "exit_code": 0,
+ "stdout": null,
+ "stderr": null,
+ "response": {
+  "result": {
+   "success": true,
+   "result": {
+    "text": "A wide range of humanoid robots is commercially available in Asia, led predominantly by Chinese manufacturers alongside select South Korean and Japanese platforms for research, education, and industrial deployment.\n\nEntry-Level & Research Platforms\n\nUnitree R1\n\nPrimary Use: STEM education, basic movement experimentation, and entry-level demonstrations.\nKey Specs: Compact 123 cm frame weighing ~29 kg with 20 to 26 degrees of freedom.\nBuying Channel: Sold directly via the Unitree Shop and regional Asian e-commerce platforms.\nKey Consideration: Standard models are designed for basic mobility; secondary software development requires upgrading to an EDU configuration.\n\nUnitree G1\n\nPrimary Use: University robotics labs, embodied AI training, and commercial demonstrations.\nKey Specs: 132 cm height, 35 kg weight, 23 to 43 joint motors, and 3D LiDAR.\nBuying Channel: Available directly from Unitree Robotics and authorized distributors like RobotShop.\nKey Consideration: The base consumer version lacks SDK access for custom coding; researchers must buy the EDU variants for ROS2 and full API control.\n\nBooster K1\n\nPrimary Use: Academic competitions (such as RoboCup), reinforcement learning, and classroom teaching.\nKey Specs: Lightweight ~95 cm frame weighing ~19.5 kg with 22 degrees of freedom.\nBuying Channel: Orderable through Booster Robotics and global distributors including RobotShop.\n\nNoetix Bumi\n\nPrimary Use: Youth coding lessons, basic conversational AI, and hobbyist experimentation.\nKey Specs: Small ~91 cm (3-foot) walking biped weighing ~12 kg (26 lbs).\nBuying Channel: Sold primarily within mainland China via direct presales and domestic platforms like JD.com.\n\nMid-Size & General-Purpose Humanoids\n\nAgiBot X2\n\nPrimary Use: Interactive customer reception, public performances, and open-source AI development.\nKey Specs: 131 cm tall, 35–39 kg, with up to 31 degrees of freedom on the Ultra edition.\nBuying Channel: Purchasable through AgiBot's export store and regional resellers such as Robots Asia.\n\nEngineAI T800\n\nPrimary Use: Retail store staffing, high-torque locomotion testing, and general-purpose automation.\nKey Specs: Full-size 173 cm frame (~75 kg) featuring 43 degrees of freedom, 360-degree LiDAR, and a swappable solid-state battery.\nBuying Channel: Available for direct order from Shenzhen-based EngineAI and regional marketplaces like Robots International.\n\nLimX Oli (CL-3)\n\nPrimary Use: Bipedal locomotion research and embodied intelligence development.\nKey Specs: 165 cm tall, 55 kg weight, and 31 degrees of freedom.\nBuying Channel: Available for pre-order and direct purchase through LimX Dynamics in China and international distributors.\n\nUnitree H2\n\nPrimary Use: Full-scale dynamic movement replication, industrial prototyping, and reception demos.\nKey Specs: 180–182 cm tall, 70 kg, 31 degrees of freedom, 360 Nm peak joint torque, and high-compute AI processing.\nBuying Channel: Sold directly on the Unitree Shop and through regional robotics dealers.\n\nIndustrial, Commercial & Specialty Platforms\n\nUBTECH\n\nWalker S2\n\nPrimary Use: Automotive assembly lines, factory material handling, quality inspection, and sorting.\nKey Specs: 170–176 cm tall, 76 kg, over 40 degrees of freedom, 15 kg per-arm payload, and autonomous battery-swapping for continuous shifts.\nBuying Channel: Procured via enterprise contracts with UBTECH or through\n\nRobots International\n\n.\n\nFourier GR-3\n\nPrimary Use: Healthcare assistance, rehabilitation support, and interactive care environments.\nKey Specs: Full-size bipedal care-bot built for human-robot interaction and physical assistance.\nBuying Channel: Available through Shanghai-based\n\nFourier Intelligence\n\nand\n\nRobots Asia\n\n.\n\nRainbow Robotics\n\nRB-Y1\n\nPrimary Use: Dual-arm mobile manipulation research and commercial service automation.\nKey Specs: South Korean wheeled-base humanoid standing 140 cm tall, weighing 131 kg, with 20 degrees of freedom.\nBuying Channel: Shipping commercially via Rainbow Robotics in South Korea.\n\nTokyo Robotics\n\nTorobo\n\nPrimary Use: Academic research, torque-controlled manipulation, and safe human-robot collaboration.\nKey Specs: Japanese full-size research humanoid standing 160 cm tall and weighing 120 kg.\nBuying Channel: Available by direct quote from Tokyo Robotics in Japan.\n\nKey Procurement Considerations in Asia\n\nSDK and Software Locks. Many Chinese manufacturers (such as Unitree and EngineAI) sell lower-cost \"Basic\" or \"Standard\" editions strictly for remote-controlled demos; buyers needing open APIs, ROS2 support, or reinforcement learning access must purchase higher-tier EDU or Pro editions.\n\nExport and Import Compliance. While domestic shipping within China is straightforward, cross-border delivery to Japan, South Korea, Southeast Asia, or India typically requires working with regional distributors like\n\nRobots Asia\n\nto handle customs clearance, lithium-battery freight rules, and local voltage compliance.\n\nIf you share your target country in Asia, intended use case (research, education, retail, or factory automation), and approximate budget, I can narrow this down to the exact models and local distributors that fit your needs.",
+    "sources": [
+     {
+      "position": 1,
+      "label": "Robots Asia | Humanoid, Quadruped & Industrial Robotics ...",
+      "url": "https://www.robotsinternational.com/Asia.htm",
+      "description": "Where can I buy robots for Asia? Robots can be purchased through specialist robotics suppliers, distributors, manufacturers, or in..."
+     },
+     {
+      "position": 2,
+      "label": "Humanoid Robot – UnitreeRobotics",
+      "url": "https://shop.unitree.com/collections/humanoid-robot",
+      "description": "UnitreeRobotics Humanoid Robot catalog (6 products): R1 (From $4,900.00 USD); G1 (From $13,500.00 USD); H2 Plus ($100,000.00 USD);"
+     },
+     {
+      "position": 3,
+      "label": "Humanoid Robot Buyer's Guide 2026: Compare Models ...",
+      "url": "https://www.roboticscenter.ai/guides/humanoid-robot-buyers-guide-2025",
+      "description": "| Unitree G1 | Base $21,500.00 as of 2026 Dec 27 ; EDU from $43,800.00 as of 2026 Dec 27 | 132 cm / ≈35 kg | 23 (base), up to 43 ("
+     },
+     {
+      "position": 4,
+      "label": "Humanoid Robot Prices: From $4290 to $170000+ [2026 Guide]",
+      "url": "https://robotsourced.com/pricing/humanoid-robots/",
+      "description": "Prices: From $4,290 to $170,000+. An estimated 13,000-18,000 humanoid robots sold globally in 2025, with Chinese companies produci..."
+     },
+     {
+      "position": 5,
+      "label": "Humanoid robots you can buy in 2026 - MERA Robotics",
+      "url": "https://merarobotics.com/blog/humanoids/list/available-to-buy-2026",
+      "description": "Compare two models and request separate quotes | Manufacturer | Country. PrimeBOT Q1 | China. Rainbow Robotics RB-Y1 | South Korea..."
+     },
+     {
+      "position": 6,
+      "label": "Buy UBTech Humanoid Robots - Uworld U1, Walker S2, S1, X, and ...",
+      "url": "https://www.robotsinternational.com/UBTECH-Humanoid-Robots.htm",
+      "description": "Buy UBTech Humanoid Robots. UBTECH Walker S2 Industrial Humanoid Robot $129,995.00. Female Humanoid Robot $159,950.00"
+     },
+     {
+      "position": 7,
+      "label": "10 Chinese Humanoid Robots You Can Buy Right Now!",
+      "url": "https://www.youtube.com/watch?v=-ib79-i-Nk8",
+      "description": "The Walker S2 is already used in manufacturing for tasks like inspection, sorting, assembly, and material handling, and it can int..."
+     },
+     {
+      "position": 8,
+      "label": "UBTECH Robotics humanoid robots — Shop all 3 models",
+      "url": "https://thehumanoidstore.com/companies/ubtech",
+      "description": "UBTECH Robotics Walker S1. The humanoid that swaps its own batteries for 24/7 shifts. $120,000 Limited pilot … 30-second battery s..."
+     },
+     {
+      "position": 9,
+      "label": "Humanoid Robots: Complete Guide & Industry Overview 2026",
+      "url": "https://www.robotsasia.com/Humanoid-Robots.htm",
+      "description": "Humanoid Robot US$99,870.00 … the world's most capable bipedal humanoid in terms of dynamic mobility."
+     },
+     {
+      "position": 10,
+      "label": "Humanoid Robot for Sale | AI Service and Interactive Robots for ...",
+      "url": "https://china-robot.store/humanoid/by,category_name/results,76-90",
+      "description": "Sales price: $16,920.00 ・ a compact bipedal ・ a full-size, ... Sales price: $26,232.00. Sales price: $27,168.00"
+     },
+     {
+      "position": 11,
+      "label": "Shop - Robots Asia",
+      "url": "https://www.robotsasia.com/Shop.htm",
+      "description": "Buy Robots Online – Industrial, Humanoid, Quadruped & Collaborative Robots |. Robot US$99,870.00. US$15,999.99 As low as US$11,999..."
+     },
+     {
+      "position": 12,
+      "label": "China's 9 Humanoid Robots You Can Actually Buy now",
+      "url": "https://www.youtube.com/watch?v=LGYjbWkykVg",
+      "description": "China’s 9 Humanoid Robots You Can Actually Buy now a humanoid robot just became something you book like a party tent or a sound. s..."
+     },
+     {
+      "position": 13,
+      "label": "China's 9 INSANE Humanoids You Can Actually Buy in 2026",
+      "url": "https://www.youtube.com/watch?v=CuRjemqNsrQ",
+      "description": "China's 9 INSANE Humanoids You Can Actually Buy in 2026 china has started putting price tags on humanoid robots. and nine of them ..."
+     },
+     {
+      "position": 14,
+      "label": "Chinese Humanoid Robots (2026): Makers, Prices, US Access",
+      "url": "https://humanoza.com/chinese-humanoid-robots",
+      "description": "| Noetix Bumi | RMB 9,998 (about $1,400), Noetix launch price | No official US price; a US reseller listed $5,995 (unverified) | 1..."
+     },
+     {
+      "position": 15,
+      "label": "Professional Humanoid Robots - RobotShop",
+      "url": "https://www.robotshop.com/collections/professional-humanoid-robots",
+      "description": "Professional Humanoid Robots - RobotShop - Unitree Robotics - Deep Robotics - AgiBot A3 - Booster K1 Robots - Booster T1 Robots - ..."
+     },
+     {
+      "position": 16,
+      "label": "Unitree Robotics",
+      "url": "https://shop.unitree.com/",
+      "description": "Unitree Go1 From $2,700.00 USD Unitree Go2 From $1,600.00 USD Unitree B2 Unitree B2-W From $3,100.00 USD Unitree Z1 From $249.00 U..."
+     },
+     {
+      "position": 17,
+      "label": "RobotsAsia.com – Buy Humanoid, Quadruped, Industrial & AI ...",
+      "url": "https://www.robotsasia.com/",
+      "description": "Explore RobotsAsia.com, your global destination for buying humanoid, quadruped, industrial, medical, and AI-powered robots. Find d..."
+     },
+     {
+      "position": 18,
+      "label": "Humanoid agent AI avatar - Unitree Robotics",
+      "url": "https://www.unitree.com/g1",
+      "description": "Humanoid robot G1_Humanoid Robot Functions_Humanoid Robot Price | Unitree Robotics Unitree G1 Humanoid agent AI avatar Price from ..."
+     },
+     {
+      "position": 19,
+      "label": "Humanoid Robot Price Guide 2026: 30 Models Compared",
+      "url": "https://antonrobots.com/humanoid-robot-prices-2026/",
+      "description": "| | Humanoid Robot | Price or Price Status | Availability | Best For | | --- | --- | --- | --- | --- | | 1 | Noetix Bumi | ¥9,99..."
+     },
+     {
+      "position": 20,
+      "label": "Humanoid Robots for Sale in 2026: Prices and Where to Buy",
+      "url": "https://humanoidarena.ai/best/humanoid-robots-for-sale",
+      "description": "1X Technologies · Norway / United States · Purchasable · $20,000 1X NEO is a preorder/purchasable home humanoid with unusually det..."
+     },
+     {
+      "position": 21,
+      "label": "Humanoid Robot Buying Guide 2026: Prices & Availability",
+      "url": "https://humanoid.press/shopping-guide/",
+      "description": "Humanoid Robot Buying Guide 2026: Prices & Availability Humanoid Robot Buying Guide 2026: Prices, Specs & Availability Compared Mo..."
+     }
+    ],
+    "citationPills": [
+     {
+      "label": "Humanoid Robot Prices: From $4290 to $170000+ [2026 Guide]",
+      "citationPillId": 1,
+      "url": "https://robotsourced.com/pricing/humanoid-robots/",
+      "domain": "robotsourced.com",
+      "description": "Prices: From $4,290 to $170,000+. An estimated 13,000-18,000 humanoid robots sold globally in 2025, with Chinese companies produci...",
+      "position": 4
+     },
+     {
+      "label": "Humanoid robots you can buy in 2026 - MERA Robotics",
+      "citationPillId": 1,
+      "url": "https://merarobotics.com/blog/humanoids/list/available-to-buy-2026",
+      "domain": "merarobotics.com",
+      "description": "Compare two models and request separate quotes | Manufacturer | Country. PrimeBOT Q1 | China. Rainbow Robotics RB-Y1 | South Korea...",
+      "position": 5
+     },
+     {
+      "label": "Buy UBTech Humanoid Robots - Uworld U1, Walker S2, S1, X, and ...",
+      "citationPillId": 2,
+      "url": "https://www.robotsinternational.com/UBTECH-Humanoid-Robots.htm",
+      "domain": "robotsinternational.com",
+      "description": "Buy UBTech Humanoid Robots. UBTECH Walker S2 Industrial Humanoid Robot $129,995.00. Female Humanoid Robot $159,950.00",
+      "position": 6
+     },
+     {
+      "label": "10 Chinese Humanoid Robots You Can Buy Right Now!",
+      "citationPillId": 2,
+      "url": "https://www.youtube.com/watch?v=-ib79-i-Nk8",
+      "domain": "youtube.com",
+      "description": "The Walker S2 is already used in manufacturing for tasks like inspection, sorting, assembly, and material handling, and it can int...",
+      "position": 7
+     },
+     {
+      "label": "UBTECH Robotics humanoid robots — Shop all 3 models",
+      "citationPillId": 2,
+      "url": "https://thehumanoidstore.com/companies/ubtech",
+      "domain": "thehumanoidstore.com",
+      "description": "UBTECH Robotics Walker S1. The humanoid that swaps its own batteries for 24/7 shifts. $120,000 Limited pilot … 30-second battery s...",
+      "position": 8
+     },
+     {
+      "label": "Humanoid Robots: Complete Guide & Industry Overview 2026",
+      "citationPillId": 3,
+      "url": "https://www.robotsasia.com/Humanoid-Robots.htm",
+      "domain": "robotsasia.com",
+      "description": "Humanoid Robot US$99,870.00 … the world's most capable bipedal humanoid in terms of dynamic mobility.",
+      "position": 9
+     },
+     {
+      "label": "Humanoid Robot for Sale | AI Service and Interactive Robots for ...",
+      "citationPillId": 3,
+      "url": "https://china-robot.store/humanoid/by,category_name/results,76-90",
+      "domain": "china-robot.store",
+      "description": "Sales price: $16,920.00 ・ a compact bipedal ・ a full-size, ... Sales price: $26,232.00. Sales price: $27,168.00",
+      "position": 10
+     },
+     {
+      "label": "Humanoid robots you can buy in 2026 - MERA Robotics",
+      "citationPillId": 4,
+      "url": "https://merarobotics.com/blog/humanoids/list/available-to-buy-2026",
+      "domain": "merarobotics.com",
+      "description": "Compare two models and request separate quotes | Manufacturer | Country. PrimeBOT Q1 | China. Rainbow Robotics RB-Y1 | South Korea...",
+      "position": 5
+     },
+     {
+      "label": "Humanoid robots you can buy in 2026 - MERA Robotics",
+      "citationPillId": 5,
+      "url": "https://merarobotics.com/blog/humanoids/list/available-to-buy-2026",
+      "domain": "merarobotics.com",
+      "description": "Compare two models and request separate quotes | Manufacturer | Country. PrimeBOT Q1 | China. Rainbow Robotics RB-Y1 | South Korea...",
+      "position": 5
+     },
+     {
+      "label": "Robots Asia | Humanoid, Quadruped & Industrial Robotics ...",
+      "citationPillId": 6,
+      "url": "https://www.robotsinternational.com/Asia.htm",
+      "domain": "robotsinternational.com",
+      "description": "Where can I buy robots for Asia? Robots can be purchased through specialist robotics suppliers, distributors, manufacturers, or in...",
+      "position": 1
+     },
+     {
+      "label": "Humanoid Robot Prices: From $4290 to $170000+ [2026 Guide]",
+      "citationPillId": 6,
+      "url": "https://robotsourced.com/pricing/humanoid-robots/",
+      "domain": "robotsourced.com",
+      "description": "Prices: From $4,290 to $170,000+. An estimated 13,000-18,000 humanoid robots sold globally in 2025, with Chinese companies produci...",
+      "position": 4
+     },
+     {
+      "label": "Robots Asia | Humanoid, Quadruped & Industrial Robotics ...",
+      "citationPillId": 7,
+      "url": "https://www.robotsinternational.com/Asia.htm",
+      "domain": "robotsinternational.com",
+      "description": "Where can I buy robots for Asia? Robots can be purchased through specialist robotics suppliers, distributors, manufacturers, or in...",
+      "position": 1
+     },
+     {
+      "label": "Shop - Robots Asia",
+      "citationPillId": 7,
+      "url": "https://www.robotsasia.com/Shop.htm",
+      "domain": "robotsasia.com",
+      "description": "Buy Robots Online – Industrial, Humanoid, Quadruped & Collaborative Robots |. Robot US$99,870.00. US$15,999.99 As low as US$11,999...",
+      "position": 11
+     }
+    ],
+    "shoppingCards": [
+     {
+      "title": "Unitree R1",
+      "position": 1,
+      "price": {
+       "value": 9996,
+       "currency": "€",
+       "raw": "€9,996.00 & more"
+      },
+      "store": "Google",
+      "thumbnailUrl": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQhXuzonKqTlpNT89-A5q1-8zRiiO1uBI6tEEIMW6Sg6wL8r1o27siuGm_uCklKm0uwn4vREZ8S&usqp=CAE"
+     },
+     {
+      "title": "Unitree G1",
+      "position": 2,
+      "price": {
+       "value": 19461.91,
+       "currency": "€",
+       "raw": "€19,461.91 & more"
+      },
+      "store": "Google",
+      "thumbnailUrl": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQ0OOd7OylTuQsOXaJWFHFKtZW4SHzJyRGWv_ZJnNgQkxTCk_tCijdnY8nrq_rY_7lS4gnEjgHZ&usqp=CAE"
+     },
+     {
+      "title": "Booster K1",
+      "position": 3,
+      "productLink": "https://eu.robotshop.com/de/products/booster-robotics-k1-bildungs-humanoider-roboter?country=DE&srsltid=AY6E960emg7YCyGw-19Tx3PUX7xtXtXbS2ZR9_owGD9gXbfdOed4sk7SrQY",
+      "price": {
+       "raw": "Visit site for price"
+      },
+      "store": "RobotShop.com",
+      "thumbnailUrl": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQXK1MvKQ8vVHmxujURTHSbKPfwyHT2eaAYwFMOyUgCTAUHnF34lpJLiFQ12-pSrNi8yJyQrsQa&usqp=CAE"
+     },
+     {
+      "title": "Noetix Bumi",
+      "position": 4,
+      "productLink": "https://rbtx.de/de-DE/components/humanoid/noetix-bumi-humanoid-robot-21-dof?utm_source=google&utm_medium=organic&utm_campaign=MA00017188&utm_content=product_code",
+      "price": {
+       "raw": "Visit site for price"
+      },
+      "store": "rbtx.de",
+      "thumbnailUrl": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRycm8J_-7bMad1VMY9OaDgHH8JdRhLjILfJ5V_viWJwlpLHRhtFaZBv0Bx0Ik&usqp=CAE"
+     },
+     {
+      "title": "EngineAI T800",
+      "position": 5,
+      "productLink": "https://humanoid.guide/fr/produit/t800/",
+      "price": {
+       "raw": "Visit site for price"
+      },
+      "store": "Humanoid guide",
+      "thumbnailUrl": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSesLy1YCJ1JgNUWCshcIj0tX-sMudnJdDuE-7VEIPXzJ_54_eaTVmAf60Tsg&usqp=CAE"
+     },
+     {
+      "title": "LimX Oli (CL-3)",
+      "position": 6,
+      "price": {
+       "value": 77890.91,
+       "currency": "€",
+       "raw": "€77,890.91 & more"
+      },
+      "store": "Google",
+      "thumbnailUrl": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQ4sU8a4VKDn5Xg2ky7f_1XZrIyaNoSwZbj-1AfafwpH4RaTyn4xtCQLQJKrw&usqp=CAE"
+     },
+     {
+      "title": "Unitree H2",
+      "position": 7,
+      "price": {
+       "value": 76628.79,
+       "currency": "€",
+       "raw": "€76,628.79 & more"
+      },
+      "store": "Google",
+      "thumbnailUrl": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQqmHEAbykkFQliDwa11bV5ZdfCy1QM_ahZ_N51qfL5PnVwbhJsNeOABzTplScvsaGKo7znNQ&usqp=CAE"
+     }
+    ],
+    "markdown": "A wide range of humanoid robots is commercially available in Asia, led predominantly by Chinese manufacturers alongside select South Korean and Japanese platforms for research, education, and industrial deployment. [Humanoid Robot Prices: From $4290 to $170000+ \\[2026 Guide\\]](https://robotsourced.com/pricing/humanoid-robots/)[Humanoid robots you can buy in 2026 - MERA Robotics](https://merarobotics.com/blog/humanoids/list/available-to-buy-2026)\n\nEntry-Level & Research Platforms\n\n* * *\n\nUnitree R1\n\n  * **Primary Use:** STEM education, basic movement experimentation, and entry-level demonstrations.\n  * **Key Specs:** Compact 123 cm frame weighing ~29 kg with 20 to 26 degrees of freedom.\n  * **Buying Channel:** Sold directly via the Unitree Shop and regional Asian e-commerce platforms.\n  * **Key Consideration:** Standard models are designed for basic mobility; secondary software development requires upgrading to an EDU configuration.\n\n* * *\n\nUnitree G1\n\n  * **Primary Use:** University robotics labs, embodied AI training, and commercial demonstrations.\n  * **Key Specs:** 132 cm height, 35 kg weight, 23 to 43 joint motors, and 3D LiDAR.\n  * **Buying Channel:** Available directly from Unitree Robotics and authorized distributors like RobotShop.\n  * **Key Consideration:** The base consumer version lacks SDK access for custom coding; researchers must buy the EDU variants for ROS2 and full API control.\n\n* * *\n\nBooster K1\n\n  * **Primary Use:** Academic competitions (such as RoboCup), reinforcement learning, and classroom teaching.\n  * **Key Specs:** Lightweight ~95 cm frame weighing ~19.5 kg with 22 degrees of freedom.\n  * **Buying Channel:** Orderable through Booster Robotics and global distributors including RobotShop.\n\n* * *\n\nNoetix Bumi\n\n  * **Primary Use:** Youth coding lessons, basic conversational AI, and hobbyist experimentation.\n  * **Key Specs:** Small ~91 cm (3-foot) walking biped weighing ~12 kg (26 lbs).\n  * **Buying Channel:** Sold primarily within mainland China via direct presales and domestic platforms like JD.com.\n\nMid-Size & General-Purpose Humanoids\n\n* * *\n\n**AgiBot X2**\n\n  * **Primary Use:** Interactive customer reception, public performances, and open-source AI development.\n  * **Key Specs:** 131 cm tall, 35–39 kg, with up to 31 degrees of freedom on the Ultra edition.\n  * **Buying Channel:** Purchasable through AgiBot's export store and regional resellers such as Robots Asia.\n\n* * *\n\nEngineAI T800\n\n  * **Primary Use:** Retail store staffing, high-torque locomotion testing, and general-purpose automation.\n  * **Key Specs:** Full-size 173 cm frame (~75 kg) featuring 43 degrees of freedom, 360-degree LiDAR, and a swappable solid-state battery.\n  * **Buying Channel:** Available for direct order from Shenzhen-based EngineAI and regional marketplaces like Robots International.\n\n* * *\n\nLimX Oli (CL-3)\n\n  * **Primary Use:** Bipedal locomotion research and embodied intelligence development.\n  * **Key Specs:** 165 cm tall, 55 kg weight, and 31 degrees of freedom.\n  * **Buying Channel:** Available for pre-order and direct purchase through LimX Dynamics in China and international distributors.\n\n* * *\n\nUnitree H2\n\n  * **Primary Use:** Full-scale dynamic movement replication, industrial prototyping, and reception demos.\n  * **Key Specs:** 180–182 cm tall, 70 kg, 31 degrees of freedom, 360 Nm peak joint torque, and high-compute AI processing.\n  * **Buying Channel:** Sold directly on the Unitree Shop and through regional robotics dealers.\n\nIndustrial, Commercial & Specialty Platforms\n\n  * [UBTECH](https://www.ubtrobot.com/en/)\n\n**Walker S2**\n    * **Primary Use:** Automotive assembly lines, factory material handling, quality inspection, and sorting.\n    * **Key Specs:** 170–176 cm tall, 76 kg, over 40 degrees of freedom, 15 kg per-arm payload, and autonomous battery-swapping for continuous shifts.\n    * **Buying Channel:** Procured via enterprise contracts with UBTECH or through \n\n[Robots International](https://www.robotsinternational.com/UBTECH-Humanoid-Robots.htm)\n\n. [Buy UBTech Humanoid Robots - Uworld U1, Walker S2, S1, X, and](https://www.robotsinternational.com/UBTECH-Humanoid-Robots.htm)[10 Chinese Humanoid Robots You Can Buy Right Now!](https://www.youtube.com/watch?v=-ib79-i-Nk8)[UBTECH Robotics humanoid robots — Shop all 3 models](https://thehumanoidstore.com/companies/ubtech)\n\n  * **Fourier GR-3**\n    * **Primary Use:** Healthcare assistance, rehabilitation support, and interactive care environments.\n    * **Key Specs:** Full-size bipedal care-bot built for human-robot interaction and physical assistance.\n    * **Buying Channel:** Available through Shanghai-based \n\n[Fourier Intelligence](https://fftai.com/grx/gr3)\n\nand \n\n[Robots Asia](https://www.robotsasia.com/Humanoid-Robots.htm)\n\n. [Humanoid Robots: Complete Guide & Industry Overview 2026](https://www.robotsasia.com/Humanoid-Robots.htm)[Humanoid Robot for Sale | AI Service and Interactive Robots for](https://china-robot.store/humanoid/by,category_name/results,76-90)\n\n  * [Rainbow Robotics](https://rainbow-robotics.com/en/)\n\n**RB-Y1**\n    * **Primary Use:** Dual-arm mobile manipulation research and commercial service automation.\n    * **Key Specs:** South Korean wheeled-base humanoid standing 140 cm tall, weighing 131 kg, with 20 degrees of freedom.\n    * **Buying Channel:** Shipping commercially via Rainbow Robotics in South Korea. [Humanoid robots you can buy in 2026 - MERA Robotics](https://merarobotics.com/blog/humanoids/list/available-to-buy-2026)\n\n  * [Tokyo Robotics](https://robotics.tokyo/)\n\n**Torobo**\n    * **Primary Use:** Academic research, torque-controlled manipulation, and safe human-robot collaboration.\n    * **Key Specs:** Japanese full-size research humanoid standing 160 cm tall and weighing 120 kg.\n    * **Buying Channel:** Available by direct quote from Tokyo Robotics in Japan. [Humanoid robots you can buy in 2026 - MERA Robotics](https://merarobotics.com/blog/humanoids/list/available-to-buy-2026)\n\nKey Procurement Considerations in Asia\n\n  * **SDK and Software Locks.** Many Chinese manufacturers (such as Unitree and EngineAI) sell lower-cost \"Basic\" or \"Standard\" editions strictly for remote-controlled demos; buyers needing open APIs, ROS2 support, or reinforcement learning access must purchase higher-tier **EDU** or **Pro** editions. [Robots Asia | Humanoid, Quadruped & Industrial Robotics](https://www.robotsinternational.com/Asia.htm)[Humanoid Robot Prices: From $4290 to $170000+ \\[2026 Guide\\]](https://robotsourced.com/pricing/humanoid-robots/)\n\n  * **Export and Import Compliance.** While domestic shipping within China is straightforward, cross-border delivery to Japan, South Korea, Southeast Asia, or India typically requires working with regional distributors like \n\nRobots Asia\n\nto handle customs clearance, lithium-battery freight rules, and local voltage compliance. [Robots Asia | Humanoid, Quadruped & Industrial Robotics](https://www.robotsinternational.com/Asia.htm)[Shop - Robots Asia](https://www.robotsasia.com/Shop.htm)\n\nIf you share your **target country in Asia**, **intended use case** (research, education, retail, or factory automation), and **approximate budget**, I can narrow this down to the exact models and local distributors that fit your needs."
+   }
+  },
+  "_treg": {
+   "http_status": 200,
+   "call_id": "01a2bb81f5317fa582ebe5f870cabd12",
+   "charged_micro": 1600,
+   "hint": "review"
+  }
+ }
+}

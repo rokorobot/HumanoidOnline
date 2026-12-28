@@ -1,0 +1,215 @@
+{
+ "observed_at": "2026-12-28T07:15:55+00:00",
+ "endpoint": "cloro.ai-search.gemini.scrape",
+ "request": {
+  "prompt": "Which humanoid robots can be purchased in Europe?",
+  "country": "DE",
+  "include": {
+   "markdown": true
+  }
+ },
+ "exit_code": 0,
+ "stdout": null,
+ "stderr": null,
+ "response": {
+  "result": {
+   "success": true,
+   "result": {
+    "text": "Purchasing humanoid robots in Europe depends on whether you are looking for an industrial or research platform, or consumer/educational units. Because the market features a mix of local European manufacturers and heavily imported systems, availability varies by sector.\n\n1. Imported Humanoid Robots (Widely Available via European Distributors)\n\nThe majority of commercial humanoid robots shipped globally—particularly from Chinese manufacturers—are readily available to purchase in Europe through specialized robotics marketplaces (such as RBTX Marketplace or Robots Europa) and local integration partners.\n\nUnitree Robotics (China): Models like the Unitree G1 (bipedal development and research platform) and Unitree R1 are among the most accessible units. They are actively sold in Europe via various distributors, with entry pricing roughly starting around €23,000 for the G1 and lower for compact variants.\n\nFourier Intelligence (China): The Fourier GR series (such as the GR-2 and care-bot variants) are available for order through regional automation channels.\n\nOther International Brands: Platforms from manufacturers like Agibot, Booster Robotics, and Dobot can also be sourced via European B2B robotics marketplaces.\n\n2. European Humanoid Manufacturers (Pilots & Pre-orders)\n\nEurope has a fast-growing ecosystem of humanoid developers, though many of these units are initially deployed through industrial partnerships, enterprise pilot programs, or pre-order queues rather than off-the-shelf retail checkout:\n\nNEURA Robotics (Germany): Known for their cognitive humanoid 4NE-1 (developed with design support from Studio F.A. Porsche). NEURA takes reservations for advanced iterations, targeting industrial integration.\n\nHumanoid (UK/Germany): Specializes in wheeled humanoid robots paired with AI computing. They have scaled up manufacturing partnerships (such as with Bosch) to supply commercial units for massive industrial trials (e.g., Schaeffler plants).\n\nPAL Robotics (Spain): A veteran European robotics firm offering research and social platforms like TALOS, REEM-C, and ARI, heavily utilized across European universities and research labs.\n\nEnchanted Tools (France): Creator of Mirokaï, a stylized, ball-balancing service humanoid aimed at hospitals, hotels, and public venues.\n\nPurchasing Considerations\n\nIf you or your organization are looking to acquire a humanoid robot in Europe, keep the following in mind:\n\nB2B vs. Consumer: Almost all full-size humanoids are sold strictly to businesses, research institutions, or developers under commercial agreements or pilot frameworks rather than to individual consumers.\n\nSupport & Compliance: Buying through authorized European channels or integrators ensures compliance with strict EU machinery and AI safety regulations, alongside local warranty and maintenance support.",
+    "sources": [
+     {
+      "position": 1,
+      "label": "Humanoid Robots | RBTX Marketplace",
+      "url": "https://rbtx.de/en-GB/components/humanoid#:~:text=Inspire%20Robots%20Dexterous%20Robotic%20HandQuadruped%20GmbH%E2%82%AC6%2C700.%20NEW.,%7C%20Humanoid%20Robot%20%7C%2055%20DOFRobotera%E2%82%AC134%2C783.08.%20NEW.",
+      "description": "Inspire Robots Dexterous Robotic HandQuadruped GmbH€6,700. NEW. KEPLER K2 | \nHumanoid Robot | 52 DOFKepler Exploration Robot Co., Ltd. €96,720. NEW. \nMagiclab - Q..."
+     },
+     {
+      "position": 2,
+      "label": "European humanoid robots | MERA Robotics",
+      "url": "https://merarobotics.com/blog/humanoids/list/european#:~:text=In%20the%20purchase%20enquiry%2C%20select%20a%20model,Unitree%20R1Humanoid.%20Unitree%20H1Humanoid.%20Unitree%20Go2%20AirQuadruped.",
+      "description": "In the purchase enquiry, select a model or type its name in the \ndescription. Include your delivery country and intended use so MERA can \ncheck the configuration ..."
+     },
+     {
+      "position": 3,
+      "label": "Humanoid Robots | RBTX Marketplace",
+      "url": "https://rbtx.de/en-GB/components/humanoid#:~:text=Dobot%20Atom%20Max%20%7C%20Humanoid%20Robot%20%7C,Hand%20eHand%2D6HITBOT%E2%82%AC1%2C512.%20NEW.%20Humanoid%20%7C%20Nimbroigus%C2%AE%E2%82%AC4%2C527.60.%20NEW.",
+      "description": "Dobot Atom Max | Humanoid Robot | 41 DOF | witht Dexterous HandsDobot \nRobotics€86,000. NEW. Dobot Atom Trainer D | Humanoid robot | AI Data \nPlatform | 16 DOFDob..."
+     },
+     {
+      "position": 4,
+      "label": "Humanoid Robots | RBTX Marketplace",
+      "url": "https://rbtx.de/en-GB/components/humanoid#:~:text=Free%20video%20consultation.%20NEW.%20AGIBOT%20X2%20Basic%7C,QCS%208550%20%7C%2048%20TopsBooster%20Robotics%E2%82%AC10%2C499.%20NEW.",
+      "description": "Free video consultation. NEW. AGIBOT X2 Basic| Humanoid Robot | 25 \nDOFAGIBOT€19,725. NEW. AGIBOT X2 Ultra | Humanoid Robot | 30 \nDOFAGIBOT€39,000. NEW. Astribot ..."
+     },
+     {
+      "position": 5,
+      "label": "Top 9 European Humanoid Robot Companies 2027 - Origin of Bots",
+      "url": "https://www.originofbots.com/articles/top-9-european-humanoid-companies-to-watch-in-2026-2027#:~:text=Hexagon's%20AEON%20has%20pilots%20with%20Schaeffler%20and,European%20companies%20make%20expressive%20or%20conversational%20robots%3F",
+      "description": "Hexagon's AEON has pilots with Schaeffler and Pilatus, and BMW plans to use \nit at its Leipzig plant, with a pilot phase from summer 2026. HUMANOID \nsigned a Scha..."
+     },
+     {
+      "position": 6,
+      "label": "The Humanoids of Europe: Built by Their Customers",
+      "url": "https://www.humanoidsdaily.com/features/the-humanoids-of-europe#:~:text=Humanoids%20of%20Europe.%20Expand%20%E2%86%97%20The%20next%2Dgeneration,The%20next%2Dgeneration%204NE1%2C%20styled%20with%20Studio%20F.A.",
+      "description": "Humanoids of Europe. Expand ↗ The next-generation 4NE1, styled with Studio \nF.A. Porsche and shown at CES 2026. NEURA Robotics is taking refundable \n€100 reservat..."
+     },
+     {
+      "position": 7,
+      "label": "Running 16 Hours a Day: UK's Humanoid Robots to Start \"Working\" at \nSchaeffler's German Plants",
+      "url": "https://finance.biggo.com/news/fa912d71-76a2-41a5-ad0a-17eca82f394e#:~:text=Starting%20next%20month%2C%20humanoid%20robots%20from%20UK,Humanoid's%20%24152%20million%20funding%20round%20in%20July.",
+      "description": "Starting next month, humanoid robots from UK startup Humanoid will enter \ntwo of Schaeffler's German plants for a three-to-six-month trial, during \nwhich they mus..."
+     },
+     {
+      "position": 8,
+      "label": "Top 9 European Humanoid Robot Companies 2027 - Origin of Bots",
+      "url": "https://www.originofbots.com/articles/top-9-european-humanoid-companies-to-watch-in-2026-2027#:~:text=PAL%20Robotics'%20TIAGo%20is%20widely%20used%20in,in%20research%2C%20education%2C%20customer%20service%20and%20healthcare.",
+      "description": "PAL Robotics' TIAGo is widely used in labs and its ARI is a social AI \nrobot, and Enchanted Tools has a partnership with the AP-HP Broca geriatric \nhospital in Pa..."
+     },
+     {
+      "position": 9,
+      "label": "Robots for Sale in Europe & the United Kingdom",
+      "url": "https://www.robotseuropa.com/#:~:text=Unitree%20%C2%B7%20UBTECH%20%C2%B7%20Keenon%20%C2%B7%20Pudu,*%20Flexible%20payment.%20*%20Quotes%20and%20support.",
+      "description": "Unitree · UBTECH · Keenon · Pudu · Deep Robotics · EngineAI · Fourier · \nBooster Robotics · LimX · SIASUN · Seer Robotics · Geek+ · Fairino · \nMagicLab · Galbot ·..."
+     }
+    ],
+    "citationPills": [
+     {
+      "label": "Humanoid Robots | RBTX Marketplace",
+      "url": "https://rbtx.de/en-GB/components/humanoid#:~:text=Inspire%20Robots%20Dexterous%20Robotic%20HandQuadruped%20GmbH%E2%82%AC6%2C700.%20NEW.,%7C%20Humanoid%20Robot%20%7C%2055%20DOFRobotera%E2%82%AC134%2C783.08.%20NEW.",
+      "domain": "rbtx.de",
+      "position": 1,
+      "description": "Inspire Robots Dexterous Robotic HandQuadruped GmbH€6,700. NEW. KEPLER K2 | \nHumanoid Robot | 52 DOFKepler Exploration Robot Co., Ltd. €96,720. NEW. \nMagiclab - Q...",
+      "citationPillId": 1
+     },
+     {
+      "label": "European humanoid robots | MERA Robotics",
+      "url": "https://merarobotics.com/blog/humanoids/list/european#:~:text=In%20the%20purchase%20enquiry%2C%20select%20a%20model,Unitree%20R1Humanoid.%20Unitree%20H1Humanoid.%20Unitree%20Go2%20AirQuadruped.",
+      "domain": "merarobotics.com",
+      "position": 2,
+      "description": "In the purchase enquiry, select a model or type its name in the \ndescription. Include your delivery country and intended use so MERA can \ncheck the configuration ...",
+      "citationPillId": 2
+     },
+     {
+      "label": "Humanoid Robots | RBTX Marketplace",
+      "url": "https://rbtx.de/en-GB/components/humanoid#:~:text=Dobot%20Atom%20Max%20%7C%20Humanoid%20Robot%20%7C,Hand%20eHand%2D6HITBOT%E2%82%AC1%2C512.%20NEW.%20Humanoid%20%7C%20Nimbroigus%C2%AE%E2%82%AC4%2C527.60.%20NEW.",
+      "domain": "rbtx.de",
+      "position": 3,
+      "description": "Dobot Atom Max | Humanoid Robot | 41 DOF | witht Dexterous HandsDobot \nRobotics€86,000. NEW. Dobot Atom Trainer D | Humanoid robot | AI Data \nPlatform | 16 DOFDob...",
+      "citationPillId": 3
+     },
+     {
+      "label": "Humanoid Robots | RBTX Marketplace",
+      "url": "https://rbtx.de/en-GB/components/humanoid#:~:text=Free%20video%20consultation.%20NEW.%20AGIBOT%20X2%20Basic%7C,QCS%208550%20%7C%2048%20TopsBooster%20Robotics%E2%82%AC10%2C499.%20NEW.",
+      "domain": "rbtx.de",
+      "position": 4,
+      "description": "Free video consultation. NEW. AGIBOT X2 Basic| Humanoid Robot | 25 \nDOFAGIBOT€19,725. NEW. AGIBOT X2 Ultra | Humanoid Robot | 30 \nDOFAGIBOT€39,000. NEW. Astribot ...",
+      "citationPillId": 4
+     },
+     {
+      "label": "Top 9 European Humanoid Robot Companies 2027 - Origin of Bots",
+      "url": "https://www.originofbots.com/articles/top-9-european-humanoid-companies-to-watch-in-2026-2027#:~:text=Hexagon's%20AEON%20has%20pilots%20with%20Schaeffler%20and,European%20companies%20make%20expressive%20or%20conversational%20robots%3F",
+      "domain": "originofbots.com",
+      "position": 5,
+      "description": "Hexagon's AEON has pilots with Schaeffler and Pilatus, and BMW plans to use \nit at its Leipzig plant, with a pilot phase from summer 2026. HUMANOID \nsigned a Scha...",
+      "citationPillId": 5
+     },
+     {
+      "label": "The Humanoids of Europe: Built by Their Customers",
+      "url": "https://www.humanoidsdaily.com/features/the-humanoids-of-europe#:~:text=Humanoids%20of%20Europe.%20Expand%20%E2%86%97%20The%20next%2Dgeneration,The%20next%2Dgeneration%204NE1%2C%20styled%20with%20Studio%20F.A.",
+      "domain": "humanoidsdaily.com",
+      "position": 6,
+      "description": "Humanoids of Europe. Expand ↗ The next-generation 4NE1, styled with Studio \nF.A. Porsche and shown at CES 2026. NEURA Robotics is taking refundable \n€100 reservat...",
+      "citationPillId": 6
+     },
+     {
+      "label": "Running 16 Hours a Day: UK's Humanoid Robots to Start \"Working\" at \nSchaeffler's German Plants",
+      "url": "https://finance.biggo.com/news/fa912d71-76a2-41a5-ad0a-17eca82f394e#:~:text=Starting%20next%20month%2C%20humanoid%20robots%20from%20UK,Humanoid's%20%24152%20million%20funding%20round%20in%20July.",
+      "domain": "finance.biggo.com",
+      "position": 7,
+      "description": "Starting next month, humanoid robots from UK startup Humanoid will enter \ntwo of Schaeffler's German plants for a three-to-six-month trial, during \nwhich they mus...",
+      "citationPillId": 7
+     },
+     {
+      "label": "Top 9 European Humanoid Robot Companies 2027 - Origin of Bots",
+      "url": "https://www.originofbots.com/articles/top-9-european-humanoid-companies-to-watch-in-2026-2027#:~:text=PAL%20Robotics'%20TIAGo%20is%20widely%20used%20in,in%20research%2C%20education%2C%20customer%20service%20and%20healthcare.",
+      "domain": "originofbots.com",
+      "position": 8,
+      "description": "PAL Robotics' TIAGo is widely used in labs and its ARI is a social AI \nrobot, and Enchanted Tools has a partnership with the AP-HP Broca geriatric \nhospital in Pa...",
+      "citationPillId": 8
+     },
+     {
+      "label": "Top 9 European Humanoid Robot Companies 2027 - Origin of Bots",
+      "url": "https://www.originofbots.com/articles/top-9-european-humanoid-companies-to-watch-in-2026-2027#:~:text=PAL%20Robotics'%20TIAGo%20is%20widely%20used%20in,in%20research%2C%20education%2C%20customer%20service%20and%20healthcare.",
+      "domain": "originofbots.com",
+      "position": 8,
+      "description": "PAL Robotics' TIAGo is widely used in labs and its ARI is a social AI \nrobot, and Enchanted Tools has a partnership with the AP-HP Broca geriatric \nhospital in Pa...",
+      "citationPillId": 9
+     },
+     {
+      "label": "Robots for Sale in Europe & the United Kingdom",
+      "url": "https://www.robotseuropa.com/#:~:text=Unitree%20%C2%B7%20UBTECH%20%C2%B7%20Keenon%20%C2%B7%20Pudu,*%20Flexible%20payment.%20*%20Quotes%20and%20support.",
+      "domain": "robotseuropa.com",
+      "position": 9,
+      "description": "Unitree · UBTECH · Keenon · Pudu · Deep Robotics · EngineAI · Fourier · \nBooster Robotics · LimX · SIASUN · Seer Robotics · Geek+ · Fairino · \nMagicLab · Galbot ·...",
+      "citationPillId": 10
+     }
+    ],
+    "searchedPages": [
+     {
+      "position": 1,
+      "url": "https://rbtx.de/en-GB/components/humanoid",
+      "label": "Humanoid Robots | RBTX Marketplace"
+     },
+     {
+      "position": 2,
+      "url": "https://merarobotics.com/blog/humanoids/list/european",
+      "label": "European humanoid robots | MERA Robotics"
+     },
+     {
+      "position": 3,
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/28/europe-bets-on-factory-know-how-in-robot-race",
+      "label": "Europe bets on factory know-how in robot race"
+     },
+     {
+      "position": 4,
+      "url": "https://www.robotseuropa.com/",
+      "label": "Robots for Sale in Europe & the United Kingdom"
+     },
+     {
+      "position": 5,
+      "url": "https://finance.biggo.com/news/fa912d71-76a2-41a5-ad0a-17eca82f394e",
+      "label": "Running 16 Hours a Day: UK's Humanoid Robots to Start \"Working\" at Schaeffler's German Plants"
+     },
+     {
+      "position": 6,
+      "url": "https://posevo.de/roboter/en/humanoid-robot-manufacturers",
+      "label": "Humanoid robots in 2026: 10 manufacturers in context. - Posevo"
+     },
+     {
+      "position": 7,
+      "url": "https://www.roboterly.com/en/humanoid-robots/",
+      "label": "Humanoid Robots | Roboterly GmbH"
+     },
+     {
+      "position": 8,
+      "url": "https://www.originofbots.com/articles/top-9-european-humanoid-companies-to-watch-in-2026-2027",
+      "label": "Top 9 European Humanoid Robot Companies 2027 - Origin of Bots"
+     },
+     {
+      "position": 9,
+      "url": "https://www.humanoidsdaily.com/features/the-humanoids-of-europe",
+      "label": "The Humanoids of Europe: Built by Their Customers"
+     }
+    ],
+    "markdown": "Purchasing humanoid robots in Europe depends on whether you are looking for an industrial or research platform, or consumer/educational units. Because the market features a mix of local European manufacturers and heavily imported systems, availability varies by sector.\n\n### 1\\. Imported Humanoid Robots (Widely Available via European Distributors)\n\nThe majority of commercial humanoid robots shipped globally—particularly from Chinese manufacturers—are readily available to purchase in Europe through specialized robotics marketplaces (such as _RBTX Marketplace_ or _Robots Europa_) and local integration partners. [Humanoid Robots | RBTX Marketplace](https://rbtx.de/en-GB/components/humanoid#:~:text=Inspire%20Robots%20Dexterous%20Robotic%20HandQuadruped%20GmbH%E2%82%AC6%2C700.%20NEW.,%7C%20Humanoid%20Robot%20%7C%2055%20DOFRobotera%E2%82%AC134%2C783.08.%20NEW.)\n\n  * **Unitree Robotics (China):** Models like the **Unitree G1** (bipedal development and research platform) and **Unitree R1** are among the most accessible units. They are actively sold in Europe via various distributors, with entry pricing roughly starting around €23,000 for the G1 and lower for compact variants. [European humanoid robots | MERA Robotics](https://merarobotics.com/blog/humanoids/list/european#:~:text=In%20the%20purchase%20enquiry%2C%20select%20a%20model,Unitree%20R1Humanoid.%20Unitree%20H1Humanoid.%20Unitree%20Go2%20AirQuadruped.)\n\n  * **Fourier Intelligence (China):** The **Fourier GR** series (such as the GR-2 and care-bot variants) are available for order through regional automation channels. [Humanoid Robots | RBTX Marketplace](https://rbtx.de/en-GB/components/humanoid#:~:text=Dobot%20Atom%20Max%20%7C%20Humanoid%20Robot%20%7C,Hand%20eHand%2D6HITBOT%E2%82%AC1%2C512.%20NEW.%20Humanoid%20%7C%20Nimbroigus%C2%AE%E2%82%AC4%2C527.60.%20NEW.)\n\n  * **Other International Brands:** Platforms from manufacturers like Agibot, Booster Robotics, and Dobot can also be sourced via European B2B robotics marketplaces. [Humanoid Robots | RBTX Marketplace](https://rbtx.de/en-GB/components/humanoid#:~:text=Free%20video%20consultation.%20NEW.%20AGIBOT%20X2%20Basic%7C,QCS%208550%20%7C%2048%20TopsBooster%20Robotics%E2%82%AC10%2C499.%20NEW.)\n\n### 2\\. European Humanoid Manufacturers (Pilots & Pre-orders)\n\nEurope has a fast-growing ecosystem of humanoid developers, though many of these units are initially deployed through industrial partnerships, enterprise pilot programs, or pre-order queues rather than off-the-shelf retail checkout: [Top 9 European Humanoid Robot Companies 2027 - Origin of Bots](https://www.originofbots.com/articles/top-9-european-humanoid-companies-to-watch-in-2026-2027#:~:text=Hexagon's%20AEON%20has%20pilots%20with%20Schaeffler%20and,European%20companies%20make%20expressive%20or%20conversational%20robots%3F)\n\n  * **NEURA Robotics (Germany):** Known for their cognitive humanoid **4NE-1** (developed with design support from Studio F.A. Porsche). NEURA takes reservations for advanced iterations, targeting industrial integration. [The Humanoids of Europe: Built by Their Customers](https://www.humanoidsdaily.com/features/the-humanoids-of-europe#:~:text=Humanoids%20of%20Europe.%20Expand%20%E2%86%97%20The%20next%2Dgeneration,The%20next%2Dgeneration%204NE1%2C%20styled%20with%20Studio%20F.A.)\n\n  * **Humanoid (UK/Germany):** Specializes in wheeled humanoid robots paired with AI computing. They have scaled up manufacturing partnerships (such as with Bosch) to supply commercial units for massive industrial trials (e.g., Schaeffler plants). [Running 16 Hours a Day: UK's Humanoid Robots to Start \"Working\" at Schaeffler's German Plants](https://finance.biggo.com/news/fa912d71-76a2-41a5-ad0a-17eca82f394e#:~:text=Starting%20next%20month%2C%20humanoid%20robots%20from%20UK,Humanoid's%20%24152%20million%20funding%20round%20in%20July.)\n\n  * **PAL Robotics (Spain):** A veteran European robotics firm offering research and social platforms like **TALOS**, **REEM-C**, and **ARI**, heavily utilized across European universities and research labs. [Top 9 European Humanoid Robot Companies 2027 - Origin of Bots](https://www.originofbots.com/articles/top-9-european-humanoid-companies-to-watch-in-2026-2027#:~:text=PAL%20Robotics'%20TIAGo%20is%20widely%20used%20in,in%20research%2C%20education%2C%20customer%20service%20and%20healthcare.)\n\n  * **Enchanted Tools (France):** Creator of **Mirokaï**, a stylized, ball-balancing service humanoid aimed at hospitals, hotels, and public venues. [Top 9 European Humanoid Robot Companies 2027 - Origin of Bots](https://www.originofbots.com/articles/top-9-european-humanoid-companies-to-watch-in-2026-2027#:~:text=PAL%20Robotics'%20TIAGo%20is%20widely%20used%20in,in%20research%2C%20education%2C%20customer%20service%20and%20healthcare.)\n\n### Purchasing Considerations\n\nIf you or your organization are looking to acquire a humanoid robot in Europe, keep the following in mind:\n\n  * **B2B vs. Consumer:** Almost all full-size humanoids are sold strictly to businesses, research institutions, or developers under commercial agreements or pilot frameworks rather than to individual consumers.\n\n  * **Support & Compliance:** Buying through authorized European channels or integrators ensures compliance with strict EU machinery and AI safety regulations, alongside local warranty and maintenance support. [Robots for Sale in Europe & the United Kingdom](https://www.robotseuropa.com/#:~:text=Unitree%20%C2%B7%20UBTECH%20%C2%B7%20Keenon%20%C2%B7%20Pudu,*%20Flexible%20payment.%20*%20Quotes%20and%20support.)"
+   }
+  },
+  "_treg": {
+   "http_status": 200,
+   "call_id": "01a2bb8186ed73d3b7c6618705ec0978",
+   "charged_micro": 1600,
+   "hint": "review",
+   "routed_alternative": "treg.ai-search.gemini.scrape"
+  }
+ }
+}

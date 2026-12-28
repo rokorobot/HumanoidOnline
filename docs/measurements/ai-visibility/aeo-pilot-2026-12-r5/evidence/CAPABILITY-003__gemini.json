@@ -1,0 +1,162 @@
+{
+ "observed_at": "2026-12-28T07:17:14+00:00",
+ "endpoint": "cloro.ai-search.gemini.scrape",
+ "request": {
+  "prompt": "Which humanoid robots are suitable for research?",
+  "country": "DE",
+  "include": {
+   "markdown": true
+  }
+ },
+ "exit_code": 0,
+ "stdout": null,
+ "stderr": null,
+ "response": {
+  "result": {
+   "success": true,
+   "result": {
+    "text": "Choosing a humanoid robot for academic or industrial research depends heavily on your specific domain—whether you are focusing on bipedal locomotion, Reinforcement Learning (RL) for control, mobile manipulation, or human-robot interaction (HRI).\n\nThe most prominent humanoid robots suitable for research are categorized below by their strengths and target applications:\n\n1. The Laboratory Standards (Compact & Agile)\n\nUnitree G1 (and G1 Edu variants)\n\nBest For: University labs, general Embodied AI research, and reinforcement learning policy deployment.\n\nWhy it’s popular: It has become a dominant platform in university robotics labs due to its relatively accessible price point, compact size, and robust open architecture. It typically features an NVIDIA Jetson compute board (ideal for on-board neural networks), 3D LiDAR, and depth cameras, making it simple to integrate into ROS (Robot Operating System) environments.\n\nUnitree H1 / H2\n\nBest For: Full-size dynamic locomotion and heavy-duty bipedal research.\n\nWhy it’s popular: For labs looking to study high-speed walking, balance recovery, and structural stability under full-scale human dimensions, the H-series provides high torque and power.\n\n2. Manipulation and Dual-Arm Research\n\nGalaxea R1 Pro\n\nBest For: Mobile manipulation research, precise bin-picking, and dexterous end-effector tests.\n\nWhy it’s popular: Offers fine repeatability (±0.5 mm) and dedicated arm APIs that let researchers focus on grasping algorithms and vision-guided manipulation without fighting unstable low-level hardware constraints.\n\nAgiBot G1 / A2 Ultra (Zhiyuan Robot)\n\nBest For: Embodied data collection, high-DoF (Degrees of Freedom) control, and full-scale interaction.\n\nWhy it’s popular: Equipped with high-end compute (such as NVIDIA Jetson Orin 64GB) and advanced multi-fingered dexterous hands, making them ideal for data-driven imitation learning and complex task execution.\n\n3. Advanced Platforms & Industrial Testbeds\n\nBoston Dynamics Atlas (Electric)\n\nBest For: Cutting-edge hydraulic or electric dynamic control, acrobatics, and whole-body model predictive control (MPC).\n\nNote: Primarily deployed in strategic partnership programs rather than standard open-market purchase, but remains a benchmark for motion capability.\n\nPAL Robotics TALOS\n\nBest For: European research grants, torque-controlled bipedal locomotion, and whole-body interaction.\n\nWhy it’s popular: Built natively for ROS/ROS2 with open software layers, allowing deep access to torque feedback loops and multi-sensor fusion.\n\nKey Evaluation Criteria Before Choosing:\n\nSoftware Stack & API Openness: Ensure the platform gives you low-level joint access (torque/velocity control) if you are researching control theory, or high-level ROS2 support if your focus is perception and AI navigation.\n\nSimulation Support: Check if the manufacturer provides an official MuJoCo, Isaac Sim, or Gazebo digital twin. Training neural policies in simulation before transferring them to physical hardware saves hardware repair costs.\n\nPayload and Safety: Consider whether students will be working close to the robot. Smaller platforms (like the Unitree G1) carry lower kinetic risk in crowded university hallways than full-sized industrial humanoids.",
+    "sources": [
+     {
+      "position": 1,
+      "label": "Top 10 Humanoid Robots For University Embodied AI Research ...",
+      "url": "https://www.galileotimes.com/top-10-humanoid-robots-for-university-embodied-ai-research-development/#:~:text=The%20top%20humanoid%20robot%20platforms%20serve%20as,(SLAM)%20algorithms%2C%20and%20high%2Ddegree%2Dof%2Dfreedom%20(DoF)%20motion%20control.",
+      "description": " The top humanoid robot platforms serve as living testbeds where students \nand principal investigators can test reinforcement learning policies, \nsimultaneous loc..."
+     },
+     {
+      "position": 2,
+      "label": "Best Humanoid Robots for STEM Programs & Schools (2026 Guide)",
+      "url": "https://globaldronehq.com/blogs/guides/best-humanoid-robots-for-stem-education#:~:text=*%20Best%20for%20university%20research%20labs%3A%20Unitree,size%20at%201.82%20m%20with%20development%20access.",
+      "description": "* Best for university research labs: Unitree G1 Edu Standard, $43,900. \nNVIDIA Jetson Orin compute, ROS support and the largest open-source \ncommunity of any hu..."
+     },
+     {
+      "position": 3,
+      "label": "Best Humanoid Robots for STEM Programs & Schools (2026 Guide)",
+      "url": "https://globaldronehq.com/blogs/guides/best-humanoid-robots-for-stem-education#:~:text=*%20Best%20for%20greeting%20visitors%2C%20assemblies%20and,demos%20and%20exposure%3A%20Unitree%20R1%20Air%2C%20%246%2C870.",
+      "description": "* Best for greeting visitors, assemblies and school events: AgiBot X2 \nUltra, $53,999. It navigates a building on its own and teachers customize \nit with no cod..."
+     },
+     {
+      "position": 4,
+      "label": "Humanoid Robots in Universities & Research - Ednex Automation",
+      "url": "https://www.ednexautomation.ai/blog/humanoid-robots-in-universities-transforming-academic-research-and-education/#:~:text=The%20Unitree%20H1%20is%20trusted%20by%20researchers,and%20expand%20their%20reputation%20in%20robotics%20innovation.",
+      "description": " The Unitree H1 is trusted by researchers for high-demand applications. \nThis robot is ideal for developing complex navigation systems, especially \nfor tasks like..."
+     },
+     {
+      "position": 5,
+      "label": "Best Humanoid Robot for Research: 2026 Pilot Guide",
+      "url": "https://robots.shop/blog/pilot-design-for-humanoid-robots-in-research-and-education#:~:text=Main%20item%20to%20verify.%20Mobile%20manipulation.%20Galaxea,deployment%20workflow%20and%20recording%20rights.%20Full%2Dsize%20interaction.",
+      "description": "Main item to verify. Mobile manipulation. Galaxea R1 Pro. 26 DoF, ±0.5 mm \nrepeatability, 3.5 kg rated payload per arm, Jetson AGX Orin 32 GB with 200 \nTOPS..."
+     },
+     {
+      "position": 6,
+      "label": "Best Humanoid Robot for Research: 2026 Pilot Guide",
+      "url": "https://robots.shop/blog/pilot-design-for-humanoid-robots-in-research-and-education#:~:text=Stop%20condition%3A%20unsafe%20motion%2C%20unrecoverable%20localization%20failure%2C,frequency%2C%20end%2Deffector%20support%20and%20repeatability%20test%20conditions.",
+      "description": "Stop condition: unsafe motion, unrecoverable localization failure, \nexcessive operator intervention or inability to export the required data. \nPilot objective. ..."
+     },
+     {
+      "position": 7,
+      "label": "Best Humanoid Robot for Research: 2026 Pilot Guide",
+      "url": "https://robots.shop/blog/pilot-design-for-humanoid-robots-in-research-and-education#:~:text=Embodied%20data%20and%20model%20research.%20AgiBot%20G1.,licensing.%20Payload%2Dfocused%20manipulation.%20Pudu%20D9%20Humanoid%20Robot.",
+      "description": "Embodied data and model research. AgiBot G1. Jetson AGX Orin 64 GB, 20 DoF \nexcluding replaceable end effectors, more than four hours of stated \nruntime. Da..."
+     },
+     {
+      "position": 8,
+      "label": "Robot for Research | Advanced Humanoid & Mobile Solutions",
+      "url": "https://pal-robotics.com/areas/research/#:~:text=We%20all%20speak%20the%20same%20language%3A%20ROS.,for%20simulation%2C%20control%20and%20perception.%20*%20Locomotion.",
+      "description": " We all speak the same language: ROS. Install your own packages, drives and \ncontrollers and speed up your developments with open-source libraries for \nsimulatio..."
+     }
+    ],
+    "citationPills": [
+     {
+      "label": "Top 10 Humanoid Robots For University Embodied AI Research ...",
+      "url": "https://www.galileotimes.com/top-10-humanoid-robots-for-university-embodied-ai-research-development/#:~:text=The%20top%20humanoid%20robot%20platforms%20serve%20as,(SLAM)%20algorithms%2C%20and%20high%2Ddegree%2Dof%2Dfreedom%20(DoF)%20motion%20control.",
+      "domain": "galileotimes.com",
+      "position": 1,
+      "description": " The top humanoid robot platforms serve as living testbeds where students \nand principal investigators can test reinforcement learning policies, \nsimultaneous loc...",
+      "citationPillId": 1
+     },
+     {
+      "label": "Best Humanoid Robots for STEM Programs & Schools (2026 Guide)",
+      "url": "https://globaldronehq.com/blogs/guides/best-humanoid-robots-for-stem-education#:~:text=*%20Best%20for%20university%20research%20labs%3A%20Unitree,size%20at%201.82%20m%20with%20development%20access.",
+      "domain": "globaldronehq.com",
+      "position": 2,
+      "description": "* Best for university research labs: Unitree G1 Edu Standard, $43,900. \nNVIDIA Jetson Orin compute, ROS support and the largest open-source \ncommunity of any hu...",
+      "citationPillId": 2
+     },
+     {
+      "label": "Best Humanoid Robots for STEM Programs & Schools (2026 Guide)",
+      "url": "https://globaldronehq.com/blogs/guides/best-humanoid-robots-for-stem-education#:~:text=*%20Best%20for%20greeting%20visitors%2C%20assemblies%20and,demos%20and%20exposure%3A%20Unitree%20R1%20Air%2C%20%246%2C870.",
+      "domain": "globaldronehq.com",
+      "position": 3,
+      "description": "* Best for greeting visitors, assemblies and school events: AgiBot X2 \nUltra, $53,999. It navigates a building on its own and teachers customize \nit with no cod...",
+      "citationPillId": 2
+     },
+     {
+      "label": "Humanoid Robots in Universities & Research - Ednex Automation",
+      "url": "https://www.ednexautomation.ai/blog/humanoid-robots-in-universities-transforming-academic-research-and-education/#:~:text=The%20Unitree%20H1%20is%20trusted%20by%20researchers,and%20expand%20their%20reputation%20in%20robotics%20innovation.",
+      "domain": "ednexautomation.ai",
+      "position": 4,
+      "description": " The Unitree H1 is trusted by researchers for high-demand applications. \nThis robot is ideal for developing complex navigation systems, especially \nfor tasks like...",
+      "citationPillId": 3
+     },
+     {
+      "label": "Humanoid Robots in Universities & Research - Ednex Automation",
+      "url": "https://www.ednexautomation.ai/blog/humanoid-robots-in-universities-transforming-academic-research-and-education/#:~:text=The%20Unitree%20H1%20is%20trusted%20by%20researchers,and%20expand%20their%20reputation%20in%20robotics%20innovation.",
+      "domain": "ednexautomation.ai",
+      "position": 4,
+      "description": " The Unitree H1 is trusted by researchers for high-demand applications. \nThis robot is ideal for developing complex navigation systems, especially \nfor tasks like...",
+      "citationPillId": 4
+     },
+     {
+      "label": "Best Humanoid Robot for Research: 2026 Pilot Guide",
+      "url": "https://robots.shop/blog/pilot-design-for-humanoid-robots-in-research-and-education#:~:text=Main%20item%20to%20verify.%20Mobile%20manipulation.%20Galaxea,deployment%20workflow%20and%20recording%20rights.%20Full%2Dsize%20interaction.",
+      "domain": "robots.shop",
+      "position": 5,
+      "description": "Main item to verify. Mobile manipulation. Galaxea R1 Pro. 26 DoF, ±0.5 mm \nrepeatability, 3.5 kg rated payload per arm, Jetson AGX Orin 32 GB with 200 \nTOPS...",
+      "citationPillId": 5
+     },
+     {
+      "label": "Best Humanoid Robot for Research: 2026 Pilot Guide",
+      "url": "https://robots.shop/blog/pilot-design-for-humanoid-robots-in-research-and-education#:~:text=Stop%20condition%3A%20unsafe%20motion%2C%20unrecoverable%20localization%20failure%2C,frequency%2C%20end%2Deffector%20support%20and%20repeatability%20test%20conditions.",
+      "domain": "robots.shop",
+      "position": 6,
+      "description": "Stop condition: unsafe motion, unrecoverable localization failure, \nexcessive operator intervention or inability to export the required data. \nPilot objective. ...",
+      "citationPillId": 6
+     },
+     {
+      "label": "Best Humanoid Robot for Research: 2026 Pilot Guide",
+      "url": "https://robots.shop/blog/pilot-design-for-humanoid-robots-in-research-and-education#:~:text=Embodied%20data%20and%20model%20research.%20AgiBot%20G1.,licensing.%20Payload%2Dfocused%20manipulation.%20Pudu%20D9%20Humanoid%20Robot.",
+      "domain": "robots.shop",
+      "position": 7,
+      "description": "Embodied data and model research. AgiBot G1. Jetson AGX Orin 64 GB, 20 DoF \nexcluding replaceable end effectors, more than four hours of stated \nruntime. Da...",
+      "citationPillId": 7
+     },
+     {
+      "label": "Best Humanoid Robot for Research: 2026 Pilot Guide",
+      "url": "https://robots.shop/blog/pilot-design-for-humanoid-robots-in-research-and-education#:~:text=Embodied%20data%20and%20model%20research.%20AgiBot%20G1.,licensing.%20Payload%2Dfocused%20manipulation.%20Pudu%20D9%20Humanoid%20Robot.",
+      "domain": "robots.shop",
+      "position": 7,
+      "description": "Embodied data and model research. AgiBot G1. Jetson AGX Orin 64 GB, 20 DoF \nexcluding replaceable end effectors, more than four hours of stated \nruntime. Da...",
+      "citationPillId": 8
+     },
+     {
+      "label": "Robot for Research | Advanced Humanoid & Mobile Solutions",
+      "url": "https://pal-robotics.com/areas/research/#:~:text=We%20all%20speak%20the%20same%20language%3A%20ROS.,for%20simulation%2C%20control%20and%20perception.%20*%20Locomotion.",
+      "domain": "pal-robotics.com",
+      "position": 8,
+      "description": " We all speak the same language: ROS. Install your own packages, drives and \ncontrollers and speed up your developments with open-source libraries for \nsimulatio...",
+      "citationPillId": 9
+     }
+    ],
+    "markdown": "Choosing a humanoid robot for academic or industrial research depends heavily on your specific domain—whether you are focusing on **bipedal locomotion, Reinforcement Learning (RL) for control, mobile manipulation, or human-robot interaction (HRI)**.\n\nThe most prominent humanoid robots suitable for research are categorized below by their strengths and target applications:\n\n### 1\\. The Laboratory Standards (Compact & Agile)\n\n  * **Unitree G1 (and G1 Edu variants)**\n\n * **Best For:** University labs, general Embodied AI research, and reinforcement learning policy deployment. [Top 10 Humanoid Robots For University Embodied AI Research ...](https://www.galileotimes.com/top-10-humanoid-robots-for-university-embodied-ai-research-development/#:~:text=The%20top%20humanoid%20robot%20platforms%20serve%20as,\\(SLAM\\)%20algorithms%2C%20and%20high%2Ddegree%2Dof%2Dfreedom%20\\(DoF\\)%20motion%20control.)\n\n * **Why it’s popular:** It has become a dominant platform in university robotics labs due to its relatively accessible price point, compact size, and robust open architecture. It typically features an NVIDIA Jetson compute board (ideal for on-board neural networks), 3D LiDAR, and depth cameras, making it simple to integrate into ROS (Robot Operating System) environments. [Best Humanoid Robots for STEM Programs & Schools (2026 Guide)](https://globaldronehq.com/blogs/guides/best-humanoid-robots-for-stem-education#:~:text=*%20Best%20for%20university%20research%20labs%3A%20Unitree,size%20at%201.82%20m%20with%20development%20access.)[Best Humanoid Robots for STEM Programs & Schools (2026 Guide)](https://globaldronehq.com/blogs/guides/best-humanoid-robots-for-stem-education#:~:text=*%20Best%20for%20greeting%20visitors%2C%20assemblies%20and,demos%20and%20exposure%3A%20Unitree%20R1%20Air%2C%20%246%2C870.)\n\n  * **Unitree H1 / H2**\n\n * **Best For:** Full-size dynamic locomotion and heavy-duty bipedal research. [Humanoid Robots in Universities & Research - Ednex Automation](https://www.ednexautomation.ai/blog/humanoid-robots-in-universities-transforming-academic-research-and-education/#:~:text=The%20Unitree%20H1%20is%20trusted%20by%20researchers,and%20expand%20their%20reputation%20in%20robotics%20innovation.)\n\n * **Why it’s popular:** For labs looking to study high-speed walking, balance recovery, and structural stability under full-scale human dimensions, the H-series provides high torque and power. [Humanoid Robots in Universities & Research - Ednex Automation](https://www.ednexautomation.ai/blog/humanoid-robots-in-universities-transforming-academic-research-and-education/#:~:text=The%20Unitree%20H1%20is%20trusted%20by%20researchers,and%20expand%20their%20reputation%20in%20robotics%20innovation.)\n\n### 2\\. Manipulation and Dual-Arm Research\n\n  * **Galaxea R1 Pro**\n\n * **Best For:** Mobile manipulation research, precise bin-picking, and dexterous end-effector tests. [Best Humanoid Robot for Research: 2026 Pilot Guide](https://robots.shop/blog/pilot-design-for-humanoid-robots-in-research-and-education#:~:text=Main%20item%20to%20verify.%20Mobile%20manipulation.%20Galaxea,deployment%20workflow%20and%20recording%20rights.%20Full%2Dsize%20interaction.)\n\n * **Why it’s popular:** Offers fine repeatability (±0.5 mm) and dedicated arm APIs that let researchers focus on grasping algorithms and vision-guided manipulation without fighting unstable low-level hardware constraints. [Best Humanoid Robot for Research: 2026 Pilot Guide](https://robots.shop/blog/pilot-design-for-humanoid-robots-in-research-and-education#:~:text=Stop%20condition%3A%20unsafe%20motion%2C%20unrecoverable%20localization%20failure%2C,frequency%2C%20end%2Deffector%20support%20and%20repeatability%20test%20conditions.)\n\n  * **AgiBot G1 / A2 Ultra (Zhiyuan Robot)**\n\n * **Best For:** Embodied data collection, high-DoF (Degrees of Freedom) control, and full-scale interaction. [Best Humanoid Robot for Research: 2026 Pilot Guide](https://robots.shop/blog/pilot-design-for-humanoid-robots-in-research-and-education#:~:text=Embodied%20data%20and%20model%20research.%20AgiBot%20G1.,licensing.%20Payload%2Dfocused%20manipulation.%20Pudu%20D9%20Humanoid%20Robot.)\n\n * **Why it’s popular:** Equipped with high-end compute (such as NVIDIA Jetson Orin 64GB) and advanced multi-fingered dexterous hands, making them ideal for data-driven imitation learning and complex task execution. [Best Humanoid Robot for Research: 2026 Pilot Guide](https://robots.shop/blog/pilot-design-for-humanoid-robots-in-research-and-education#:~:text=Embodied%20data%20and%20model%20research.%20AgiBot%20G1.,licensing.%20Payload%2Dfocused%20manipulation.%20Pudu%20D9%20Humanoid%20Robot.)\n\n### 3\\. Advanced Platforms & Industrial Testbeds\n\n  * **Boston Dynamics Atlas (Electric)**\n\n * **Best For:** Cutting-edge hydraulic or electric dynamic control, acrobatics, and whole-body model predictive control (MPC).\n\n * **Note:** Primarily deployed in strategic partnership programs rather than standard open-market purchase, but remains a benchmark for motion capability.\n\n  * **PAL Robotics TALOS**\n\n * **Best For:** European research grants, torque-controlled bipedal locomotion, and whole-body interaction.\n\n * **Why it’s popular:** Built natively for ROS/ROS2 with open software layers, allowing deep access to torque feedback loops and multi-sensor fusion. [Robot for Research | Advanced Humanoid & Mobile Solutions](https://pal-robotics.com/areas/research/#:~:text=We%20all%20speak%20the%20same%20language%3A%20ROS.,for%20simulation%2C%20control%20and%20perception.%20*%20Locomotion.)\n\n### Key Evaluation Criteria Before Choosing:\n\n  1. **Software Stack & API Openness:** Ensure the platform gives you low-level joint access (torque/velocity control) if you are researching control theory, or high-level ROS2 support if your focus is perception and AI navigation.\n\n  2. **Simulation Support:** Check if the manufacturer provides an official **MuJoCo**, Isaac Sim, or Gazebo digital twin. Training neural policies in simulation before transferring them to physical hardware saves hardware repair costs.\n\n  3. **Payload and Safety:** Consider whether students will be working close to the robot. Smaller platforms (like the Unitree G1) carry lower kinetic risk in crowded university hallways than full-sized industrial humanoids."
+   }
+  },
+  "_treg": {
+   "http_status": 200,
+   "call_id": "01a2bb82b2e37206acdff5a3522642d8",
+   "charged_micro": 1600,
+   "hint": "review",
+   "routed_alternative": "treg.ai-search.gemini.scrape"
+  }
+ }
+}

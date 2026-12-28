@@ -1,0 +1,164 @@
+{
+ "observed_at": "2026-12-28T07:17:57+00:00",
+ "endpoint": "cloro.ai-search.gemini.scrape",
+ "request": {
+  "prompt": "How many commercial humanoid robots exist?",
+  "country": "DE",
+  "include": {
+   "markdown": true
+  }
+ },
+ "exit_code": 0,
+ "stdout": null,
+ "stderr": null,
+ "response": {
+  "result": {
+   "success": true,
+   "result": {
+    "text": "When looking at how many commercial humanoid robots exist, the answer depends on whether you mean distinct commercial models available on the market, total manufacturing shipments/production, or the number of companies building them.\n\n1. Distinct Commercial Models Available\n\nThere are roughly 12 to 14 commercially available or pre-orderable humanoid robot platforms globally (with companies offering purchase options or structured commercial leases). However, more than 140 companies worldwide are actively developing or prototyping humanoid platforms.\n\n2. Total Cumulative Shipments and Fleet Size\n\nThe global humanoid robot market has scaled significantly, transitioning from research labs to commercial deployment:\n\nGlobal Shipments: Cumulative shipments have accelerated rapidly, crossing tens of thousands of units (with global shipments scaling heavily into tens of thousands annually, driven largely by manufacturing and service pilots in Asia and North America).\n\nMarket Leaders by Volume: The vast majority of commercially shipped units come from a small handful of companies—primarily in China. Companies like Unitree Robotics and AgiBot have led global volume by shipping thousands of units (primarily lower-cost research and light-industrial bipedal units like the Unitree G1 and H1).\n\nIndustrial Fleets: Western companies like Agility Robotics (Digit), Figure AI (Figure 02/03 working with partners like BMW), Apptronik (Apollo), and Tesla (Optimus, mostly deployed internally in pilot factories) operate commercial fleets numbering in the dozens to low thousands for logistics and automotive manufacturing testing.\n\nBreakdown by Region\n\nAsia-Pacific (Led by China): Accounts for the highest volume of physical robot shipments and production capability, driven by aggressive government targets and lower-cost consumer/industrial models starting around $5,000 to $15,000.\n\nNorth America: Dominates in total valuation, venture capital investment, and advanced AI integration (e.g., foundation models for general-purpose manipulation), though initial unit deployments are heavily concentrated in controlled automotive and warehouse pilot programs.",
+    "sources": [
+     {
+      "position": 1,
+      "label": "State of Robotics 2026 Report: Key Numbers and Trends",
+      "url": "https://www.roboticscenter.ai/state-of-robotics-2026",
+      "description": "How many commercial humanoid robots are available in 2026? Twelve \ncommercial humanoid platforms are now available for purchase or structured \nlease, up from"
+     },
+     {
+      "position": 2,
+      "label": "Global Humanoid Robot Shipments Top 16,000 Units in Q3 2026 as Service \nScenarios Become the Main Growth Driver",
+      "url": "https://counterpointresearch.com/en/insights/global-humanoid-robot-shipments-top-16000-units-in-q3-2026-as-service#:~:text=Seoul%2C%20Beijing%2C%20Buenos%20Aires%2C%20Hong%20Kong%2C%20London%2C,lifting%20cumulative%202026%20shipments%20past%2038%2C000%20units.",
+      "description": "Seoul, Beijing, Buenos Aires, Hong Kong, London, New Delhi, San Diego, \nTaipei, Tokyo – December 3, 2026. The global humanoid robot market extended \nits expansion..."
+     },
+     {
+      "position": 3,
+      "label": "Humanoid Robot Companies 2026: Specs, Prices, Deployments",
+      "url": "https://theresarobotforthat.com/blog/humanoid-robot-companies-2026-complete-guide/#:~:text=How%20many%20humanoid%20robots%20were%20sold%20in,produced%20roughly%201%2C000%20units%20the%20same%20year.",
+      "description": "How many humanoid robots were sold in 2025? Approximately 16,000 units were \ninstalled globally in 2025, according to Counterpoint Research. Unitree led \nwith 5,5..."
+     },
+     {
+      "position": 4,
+      "label": "Humanoid Robot Market Tracker 2026 - Presenc AI",
+      "url": "https://presenc.ai/research/humanoid-robot-market-tracker-2026#:~:text=Table_title%3A%20Humanoid%20Robot%20Manufacturers%20(May%202026)%20Table_content%3A,Neo%20(Gamma)%20%7C%20~120%20in%20pilots%20%7C",
+      "description": " Table_title: Humanoid Robot Manufacturers (May 2026) Table_content: | \nCompany | Flagship Model | Deployed Units | | --- | --- | --- | | Tesla | \nOptimus Gen 3 |..."
+     },
+     {
+      "position": 5,
+      "label": "Humanoid Robot Industry Report 2026: Prices, Funding & Market Data",
+      "url": "https://blog.robozaps.com/b/humanoid-robot-industry-report-2026#:~:text=Average%20robot%20price%3A%20%2494%2C359%20across%20all%20categories,%7C%20Industrial%20%7C%20Pre%2Dorder%20%7C%20USA%20%7C",
+      "description": "Average robot price: $94,359 across all categories (skewed by industrial \nunits) China leads production with 10 robots (38%), USA follows with 9 \n(35%) Table_titl..."
+     },
+     {
+      "position": 6,
+      "label": "Humanoid Robot Industry Report 2026: Prices, Funding & Market Data",
+      "url": "https://blog.robozaps.com/b/humanoid-robot-industry-report-2026#:~:text=26%20humanoid%20robots%20currently%20tracked%20in%20our,to%20%2425%2C000%20%E2%80%94%20humanoids%20are%20becoming%20affordable.",
+      "description": "26 humanoid robots currently tracked in our database. $4 billion+ in \nventure capital raised by humanoid-focused startups since 2020. $5 billion+ \ntotal industry ..."
+     }
+    ],
+    "citationPills": [
+     {
+      "label": "State of Robotics 2026 Report: Key Numbers and Trends",
+      "url": "https://www.roboticscenter.ai/state-of-robotics-2026",
+      "domain": "roboticscenter.ai",
+      "position": 1,
+      "description": "How many commercial humanoid robots are available in 2026? Twelve \ncommercial humanoid platforms are now available for purchase or structured \nlease, up from",
+      "citationPillId": 1
+     },
+     {
+      "label": "Global Humanoid Robot Shipments Top 16,000 Units in Q3 2026 as Service \nScenarios Become the Main Growth Driver",
+      "url": "https://counterpointresearch.com/en/insights/global-humanoid-robot-shipments-top-16000-units-in-q3-2026-as-service#:~:text=Seoul%2C%20Beijing%2C%20Buenos%20Aires%2C%20Hong%20Kong%2C%20London%2C,lifting%20cumulative%202026%20shipments%20past%2038%2C000%20units.",
+      "domain": "counterpointresearch.com",
+      "position": 2,
+      "description": "Seoul, Beijing, Buenos Aires, Hong Kong, London, New Delhi, San Diego, \nTaipei, Tokyo – December 3, 2026. The global humanoid robot market extended \nits expansion...",
+      "citationPillId": 2
+     },
+     {
+      "label": "Humanoid Robot Companies 2026: Specs, Prices, Deployments",
+      "url": "https://theresarobotforthat.com/blog/humanoid-robot-companies-2026-complete-guide/#:~:text=How%20many%20humanoid%20robots%20were%20sold%20in,produced%20roughly%201%2C000%20units%20the%20same%20year.",
+      "domain": "theresarobotforthat.com",
+      "position": 3,
+      "description": "How many humanoid robots were sold in 2025? Approximately 16,000 units were \ninstalled globally in 2025, according to Counterpoint Research. Unitree led \nwith 5,5...",
+      "citationPillId": 3
+     },
+     {
+      "label": "Humanoid Robot Market Tracker 2026 - Presenc AI",
+      "url": "https://presenc.ai/research/humanoid-robot-market-tracker-2026#:~:text=Table_title%3A%20Humanoid%20Robot%20Manufacturers%20(May%202026)%20Table_content%3A,Neo%20(Gamma)%20%7C%20~120%20in%20pilots%20%7C",
+      "domain": "presenc.ai",
+      "position": 4,
+      "description": " Table_title: Humanoid Robot Manufacturers (May 2026) Table_content: | \nCompany | Flagship Model | Deployed Units | | --- | --- | --- | | Tesla | \nOptimus Gen 3 |...",
+      "citationPillId": 4
+     },
+     {
+      "label": "Humanoid Robot Industry Report 2026: Prices, Funding & Market Data",
+      "url": "https://blog.robozaps.com/b/humanoid-robot-industry-report-2026#:~:text=Average%20robot%20price%3A%20%2494%2C359%20across%20all%20categories,%7C%20Industrial%20%7C%20Pre%2Dorder%20%7C%20USA%20%7C",
+      "domain": "blog.robozaps.com",
+      "position": 5,
+      "description": "Average robot price: $94,359 across all categories (skewed by industrial \nunits) China leads production with 10 robots (38%), USA follows with 9 \n(35%) Table_titl...",
+      "citationPillId": 5
+     },
+     {
+      "label": "Humanoid Robot Industry Report 2026: Prices, Funding & Market Data",
+      "url": "https://blog.robozaps.com/b/humanoid-robot-industry-report-2026#:~:text=26%20humanoid%20robots%20currently%20tracked%20in%20our,to%20%2425%2C000%20%E2%80%94%20humanoids%20are%20becoming%20affordable.",
+      "domain": "blog.robozaps.com",
+      "position": 6,
+      "description": "26 humanoid robots currently tracked in our database. $4 billion+ in \nventure capital raised by humanoid-focused startups since 2020. $5 billion+ \ntotal industry ...",
+      "citationPillId": 6
+     }
+    ],
+    "searchedPages": [
+     {
+      "position": 1,
+      "url": "https://counterpointresearch.com/en/insights/global-humanoid-robot-shipments-top-16000-units-in-q3-2026-as-service",
+      "label": "Global Humanoid Robot Shipments Top 16,000 Units in Q3 2026 as Service Scenarios Become the Main Growth Driver"
+     },
+     {
+      "position": 2,
+      "url": "https://www.roboticscenter.ai/state-of-robotics-2026",
+      "label": "State of Robotics 2026 Report: Key Numbers and Trends"
+     },
+     {
+      "position": 3,
+      "url": "https://www.fortunebusinessinsights.com/humanoid-robots-market-110188",
+      "label": "Humanoid Robots Market Size, Share, Growth Forecast 2034"
+     },
+     {
+      "position": 4,
+      "url": "https://presenc.ai/research/humanoid-robot-market-tracker-2026",
+      "label": "Humanoid Robot Market Tracker 2026 - Presenc AI"
+     },
+     {
+      "position": 5,
+      "url": "https://ifr.org/ifr-press-releases/news/five-million-robots-now-operate-in-factories-globally",
+      "label": "Five Million Robots now Operate in Factories Globally"
+     },
+     {
+      "position": 6,
+      "url": "https://www.mordorintelligence.com/industry-reports/commercial-humanoid-robot-market",
+      "label": "Commercial Humanoid Robot Market Size, Share & 2032 Growth"
+     },
+     {
+      "position": 7,
+      "url": "https://blog.robozaps.com/b/humanoid-robot-industry-report-2026",
+      "label": "Humanoid Robot Industry Report 2026: Prices, Funding & Market Data"
+     },
+     {
+      "position": 8,
+      "url": "https://theresarobotforthat.com/blog/humanoid-robot-companies-2026-complete-guide/",
+      "label": "Humanoid Robot Companies 2026: Specs, Prices, Deployments"
+     },
+     {
+      "position": 9,
+      "url": "https://www.visualcapitalist.com/ranked-the-companies-shipping-the-worlds-humanoid-robots/",
+      "label": "Ranked: The Companies Shipping the Most Humanoid Robots"
+     }
+    ],
+    "markdown": "When looking at how many commercial humanoid robots exist, the answer depends on whether you mean **distinct commercial models available on the market**, **total manufacturing shipments/production**, or the **number of companies building them**.\n\n### 1\\. Distinct Commercial Models Available\n\nThere are roughly **12 to 14 commercially available or pre-orderable humanoid robot platforms** globally (with companies offering purchase options or structured commercial leases). However, more than **140 companies** worldwide are actively developing or prototyping humanoid platforms. [State of Robotics 2026 Report: Key Numbers and Trends](https://www.roboticscenter.ai/state-of-robotics-2026)\n\n### 2\\. Total Cumulative Shipments and Fleet Size\n\nThe global humanoid robot market has scaled significantly, transitioning from research labs to commercial deployment:\n\n  * **Global Shipments:** Cumulative shipments have accelerated rapidly, crossing tens of thousands of units (with global shipments scaling heavily into tens of thousands annually, driven largely by manufacturing and service pilots in Asia and North America). [Global Humanoid Robot Shipments Top 16,000 Units in Q3 2026 as Service Scenarios Become the Main Growth Driver](https://counterpointresearch.com/en/insights/global-humanoid-robot-shipments-top-16000-units-in-q3-2026-as-service#:~:text=Seoul%2C%20Beijing%2C%20Buenos%20Aires%2C%20Hong%20Kong%2C%20London%2C,lifting%20cumulative%202026%20shipments%20past%2038%2C000%20units.)\n\n  * **Market Leaders by Volume:** The vast majority of commercially shipped units come from a small handful of companies—primarily in China. Companies like **Unitree Robotics** and **AgiBot** have led global volume by shipping thousands of units (primarily lower-cost research and light-industrial bipedal units like the Unitree G1 and H1). [Humanoid Robot Companies 2026: Specs, Prices, Deployments](https://theresarobotforthat.com/blog/humanoid-robot-companies-2026-complete-guide/#:~:text=How%20many%20humanoid%20robots%20were%20sold%20in,produced%20roughly%201%2C000%20units%20the%20same%20year.)\n\n  * **Industrial Fleets:** Western companies like **Agility Robotics** (Digit), **Figure AI** (Figure 02/03 working with partners like BMW), **Apptronik** (Apollo), and **Tesla** (Optimus, mostly deployed internally in pilot factories) operate commercial fleets numbering in the dozens to low thousands for logistics and automotive manufacturing testing. [Humanoid Robot Market Tracker 2026 - Presenc AI](https://presenc.ai/research/humanoid-robot-market-tracker-2026#:~:text=Table_title%3A%20Humanoid%20Robot%20Manufacturers%20\\(May%202026\\)%20Table_content%3A,Neo%20\\(Gamma\\)%20%7C%20~120%20in%20pilots%20%7C)\n\n### Breakdown by Region\n\n  * **Asia-Pacific (Led by China):** Accounts for the highest volume of physical robot shipments and production capability, driven by aggressive government targets and lower-cost consumer/industrial models starting around $5,000 to $15,000. [Humanoid Robot Industry Report 2026: Prices, Funding & Market Data](https://blog.robozaps.com/b/humanoid-robot-industry-report-2026#:~:text=Average%20robot%20price%3A%20%2494%2C359%20across%20all%20categories,%7C%20Industrial%20%7C%20Pre%2Dorder%20%7C%20USA%20%7C)\n\n  * **North America:** Dominates in total valuation, venture capital investment, and advanced AI integration (e.g., foundation models for general-purpose manipulation), though initial unit deployments are heavily concentrated in controlled automotive and warehouse pilot programs. [Humanoid Robot Industry Report 2026: Prices, Funding & Market Data](https://blog.robozaps.com/b/humanoid-robot-industry-report-2026#:~:text=26%20humanoid%20robots%20currently%20tracked%20in%20our,to%20%2425%2C000%20%E2%80%94%20humanoids%20are%20becoming%20affordable.)"
+   }
+  },
+  "_treg": {
+   "http_status": 200,
+   "call_id": "01a2bb835da174d9b7a12cb2996056a0",
+   "charged_micro": 1600,
+   "routed_alternative": "treg.ai-search.gemini.scrape"
+  }
+ }
+}

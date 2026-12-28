@@ -1,0 +1,86 @@
+{
+ "observed_at": "2026-12-28T07:16:51+00:00",
+ "endpoint": "cloro.google.serp.ai_mode",
+ "request": {
+  "prompt": "How much does the Unitree G1 cost?",
+  "gl": "DE",
+  "hl": "en",
+  "include": {
+   "markdown": true
+  }
+ },
+ "exit_code": 0,
+ "stdout": null,
+ "stderr": null,
+ "response": {
+  "result": {
+   "success": true,
+   "result": {
+    "text": "The\n\nUnitree G1\n\nstarts at $13,500 USD on\n\nUnitree's official store\n\n, and around €23,000 EUR (excluding 19% VAT and shipping) for base/configured listings at German distributor\n\nQUADRUPED.DE\n\n.\n\nFinal pricing depends heavily on the trim and add-ons:\n\nBase / Standard listings: Start from $13,500 USD on the\n\nUnitree Humanoid Robot Store\n\n(availability and exact tiers vary by SKU).\n\nUpgraded / EDU configurations (Germany): Listings on\n\nQUADRUPED.DE\n\nshow add-on jumps ranging from roughly +€1,100 (e.g., G1 Pro) up to tens of thousands of euros for higher-tier EDU/competition packages, before 19% MwSt. and freight.\n\nExpect additional landed costs in Germany for VAT, customs/import handling (if buying direct), shipping, and optional hardware like dexterous hands.\n\nTo narrow down a more accurate quote for Germany, tell me:\n\nIntended use (research/EDU, development, events/demos)\nRequired hardware (dexterous hands, compute upgrades, comp/EDU packages)\nBuying channel (direct import vs. local EU distributor with VAT invoicing)",
+    "sources": [
+     {
+      "position": 1,
+      "label": "Humanoid Robot",
+      "url": "https://shop.unitree.com/collections/humanoid-robot",
+      "description": "From $4,900.00 USD. Unitree R1-A/R1-A-D Dual-Arm Humanoid Robot From $4,290.00 USD * $100,000.00 USD * $29,900.00 USD"
+     },
+     {
+      "position": 2,
+      "label": "Unitree G1 | QUADRUPED.DE, 23.000,00 €",
+      "url": "https://www.quadruped.de/Unitree-G1_1",
+      "description": "EDU-U13 Ultimate G"
+     }
+    ],
+    "citationPills": [
+     {
+      "label": "Unitree G1 | QUADRUPED.DE, 23.000,00 €",
+      "citationPillId": 1,
+      "url": "https://www.quadruped.de/Unitree-G1_1",
+      "domain": "quadruped.de",
+      "description": "EDU-U13 Ultimate G",
+      "position": 2
+     },
+     {
+      "label": "Humanoid Robot",
+      "citationPillId": 2,
+      "url": "https://shop.unitree.com/collections/humanoid-robot",
+      "domain": "shop.unitree.com",
+      "description": "From $4,900.00 USD. Unitree R1-A/R1-A-D Dual-Arm Humanoid Robot From $4,290.00 USD * $100,000.00 USD * $29,900.00 USD",
+      "position": 1
+     },
+     {
+      "label": "Unitree G1 | QUADRUPED.DE, 23.000,00 €",
+      "citationPillId": 2,
+      "url": "https://www.quadruped.de/Unitree-G1_1",
+      "domain": "quadruped.de",
+      "description": "EDU-U13 Ultimate G",
+      "position": 2
+     },
+     {
+      "label": "Humanoid Robot",
+      "citationPillId": 3,
+      "url": "https://shop.unitree.com/collections/humanoid-robot",
+      "domain": "shop.unitree.com",
+      "description": "From $4,900.00 USD. Unitree R1-A/R1-A-D Dual-Arm Humanoid Robot From $4,290.00 USD * $100,000.00 USD * $29,900.00 USD",
+      "position": 1
+     },
+     {
+      "label": "Unitree G1 | QUADRUPED.DE, 23.000,00 €",
+      "citationPillId": 3,
+      "url": "https://www.quadruped.de/Unitree-G1_1",
+      "domain": "quadruped.de",
+      "description": "EDU-U13 Ultimate G",
+      "position": 2
+     }
+    ],
+    "markdown": "The \n\nUnitree G1\n\nstarts at **$13,500 USD** on \n\n[Unitree's official store](https://shop.unitree.com/products/unitree-g1)\n\n, and around **€23,000 EUR** (excluding 19% VAT and shipping) for base/configured listings at German distributor \n\n[QUADRUPED.DE](https://www.quadruped.de/Unitree-G1_1)\n\n. [Unitree G1 | QUADRUPED.DE, 23.000,00 €](https://www.quadruped.de/Unitree-G1_1)\n\nFinal pricing depends heavily on the trim and add-ons:\n\n  * **Base / Standard listings**: Start from $13,500 USD on the \n\n[Unitree Humanoid Robot Store](https://shop.unitree.com/collections/humanoid-robot)\n\n(availability and exact tiers vary by SKU).\n\n  * **Upgraded / EDU configurations (Germany)**: Listings on \n\n[QUADRUPED.DE](https://www.quadruped.de/Unitree-G1_1)\n\nshow add-on jumps ranging from roughly +€1,100 (e.g., G1 Pro) up to tens of thousands of euros for higher-tier EDU/competition packages, before 19% MwSt. and freight. [Humanoid Robot](https://shop.unitree.com/collections/humanoid-robot)[Unitree G1 | QUADRUPED.DE, 23.000,00 €](https://www.quadruped.de/Unitree-G1_1)\n\nExpect additional landed costs in Germany for VAT, customs/import handling (if buying direct), shipping, and optional hardware like dexterous hands. [Humanoid Robot](https://shop.unitree.com/collections/humanoid-robot)[Unitree G1 | QUADRUPED.DE, 23.000,00 €](https://www.quadruped.de/Unitree-G1_1)\n\nTo narrow down a more accurate quote for Germany, tell me:\n\n  * **Intended use** (research/EDU, development, events/demos)\n  * **Required hardware** (dexterous hands, compute upgrades, comp/EDU packages)\n  * **Buying channel** (direct import vs. local EU distributor with VAT invoicing)"
+   }
+  },
+  "_treg": {
+   "http_status": 200,
+   "call_id": "01a2bb825a5b7185beac5056f5bf8a9c",
+   "charged_micro": 1600,
+   "hint": "review"
+  }
+ }
+}

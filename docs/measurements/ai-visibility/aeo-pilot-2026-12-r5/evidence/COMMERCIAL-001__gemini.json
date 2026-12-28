@@ -1,0 +1,167 @@
+{
+ "observed_at": "2026-12-28T07:16:50+00:00",
+ "endpoint": "cloro.ai-search.gemini.scrape",
+ "request": {
+  "prompt": "How much does the Unitree G1 cost?",
+  "country": "DE",
+  "include": {
+   "markdown": true
+  }
+ },
+ "exit_code": 0,
+ "stdout": null,
+ "stderr": null,
+ "response": {
+  "result": {
+   "success": true,
+   "result": {
+    "text": "The cost of the Unitree G1 humanoid robot varies significantly depending on the model version, configuration, and where you buy it from:\n\nBase Model (Consumer/Demonstration): Direct from Unitree's official store, the base G1 starts at $13,500 USD (excluding taxes and shipping). Through authorized regional dealers or resellers, base consumer and pro models generally range from $17,990 to $23,700 USD. Note: The base version is intended for demonstration or general content creation and does not support secondary software development.\n\nDeveloper Versions (G1 EDU): For research, programming, and advanced AI development, you will need an EDU configuration. These versions unlock the software development kits (SDKs) and feature options like advanced computing modules or dexterous hands. US resellers and distributors list EDU configurations anywhere from roughly $41,000 to over $80,000 USD depending on the specific tier, end-effectors, and bundled accessories.",
+    "sources": [
+     {
+      "position": 1,
+      "label": "Unitree G1 Price 2026: From $13,500, EDU Cost & Full Specs",
+      "url": "https://blog.robozaps.com/b/unitree-g1-review#:~:text=Frequently%20asked%20questions.%20How%20much%20does%20the,%2470%2C205.%20The%20upgraded%20G1%2B%20lists%20at%20%2415%2C000.",
+      "description": " Frequently asked questions. How much does the Unitree G1 cost in 2026? \n$13,500 direct from Unitree's store (backordered, excluding tax and \nshipping) or $17,990..."
+     },
+     {
+      "position": 2,
+      "label": "Unitree G1 Price 2026: From $13,500, EDU Cost & Full Specs",
+      "url": "https://blog.robozaps.com/b/unitree-g1-review#:~:text=*%20The%20Unitree%20G1%20costs%20%2413%2C500%20direct,support%2C%20though%20availability%20fluctuates%20week%20to%20week.",
+      "description": "* The Unitree G1 costs $13,500 direct from Unitree's own store, and yes, \nanyone can order one — but that base model cannot be programmed, and as of \nNovember 25,..."
+     },
+     {
+      "position": 3,
+      "label": "Unitree G1 Price 2026: From $13,500, EDU Cost & Full Specs",
+      "url": "https://blog.robozaps.com/b/unitree-g1-review#:~:text=*%20The%20base%20G1%20cannot%20be%20programmed%2C,out%20of%20the%20box%20is%20autonomous%20manipulation.",
+      "description": "* The base G1 cannot be programmed, with no advertised upgrade path to EDU. \nReal development needs the G1 EDU: quote-only from Unitree, with US \nresellers listin..."
+     },
+     {
+      "position": 4,
+      "label": "Unitree G1 Price 2026: From $13,500, EDU Cost & Full Specs",
+      "url": "https://blog.robozaps.com/b/unitree-g1-review#:~:text=same%20no%2Dprogramming%20limit%20%7C%20%7C%20G1%20EDU,additions%3A%20data%2Dacquisition%2C%20sports%2Dcompetition%20and%20combat%2Dentertainment%20variants%20%7C",
+      "description": "same no-programming limit | | G1 EDU (the developer version) | Quote-only \nfrom Unitree; $41,705–$70,205 at US resellers | SDK access, optional Jetson \ncompute an..."
+     },
+     {
+      "position": 5,
+      "label": "Unitree Price List 2026 (US): G1, R1, H2, Go2 and B2 With Live Prices",
+      "url": "https://www.roboticscenter.ai/blog/unitree-price-list-2026#:~:text=EDU%20robot%20with%20teleoperation%20kit.%20G1%20Edu,B%2451%2C700.00.%20G1%2DD%20Standard%20C%2453%2C700.00.%20G1%2DD%20Standard%20E%2453%2C700.00.",
+      "description": "EDU robot with teleoperation kit. G1 Edu Ultimate F Teleop \nBundle$82,800.00. EDU robot with teleoperation kit. G1-Comp$48,800.00. \nCompetition configuration. Int..."
+     }
+    ],
+    "citationPills": [
+     {
+      "label": "Unitree G1 Price 2026: From $13,500, EDU Cost & Full Specs",
+      "url": "https://blog.robozaps.com/b/unitree-g1-review#:~:text=Frequently%20asked%20questions.%20How%20much%20does%20the,%2470%2C205.%20The%20upgraded%20G1%2B%20lists%20at%20%2415%2C000.",
+      "domain": "blog.robozaps.com",
+      "position": 1,
+      "description": " Frequently asked questions. How much does the Unitree G1 cost in 2026? \n$13,500 direct from Unitree's store (backordered, excluding tax and \nshipping) or $17,990...",
+      "citationPillId": 1
+     },
+     {
+      "label": "Unitree G1 Price 2026: From $13,500, EDU Cost & Full Specs",
+      "url": "https://blog.robozaps.com/b/unitree-g1-review#:~:text=Frequently%20asked%20questions.%20How%20much%20does%20the,%2470%2C205.%20The%20upgraded%20G1%2B%20lists%20at%20%2415%2C000.",
+      "domain": "blog.robozaps.com",
+      "position": 1,
+      "description": " Frequently asked questions. How much does the Unitree G1 cost in 2026? \n$13,500 direct from Unitree's store (backordered, excluding tax and \nshipping) or $17,990...",
+      "citationPillId": 2
+     },
+     {
+      "label": "Unitree G1 Price 2026: From $13,500, EDU Cost & Full Specs",
+      "url": "https://blog.robozaps.com/b/unitree-g1-review#:~:text=*%20The%20Unitree%20G1%20costs%20%2413%2C500%20direct,support%2C%20though%20availability%20fluctuates%20week%20to%20week.",
+      "domain": "blog.robozaps.com",
+      "position": 2,
+      "description": "* The Unitree G1 costs $13,500 direct from Unitree's own store, and yes, \nanyone can order one — but that base model cannot be programmed, and as of \nNovember 25,...",
+      "citationPillId": 2
+     },
+     {
+      "label": "Unitree G1 Price 2026: From $13,500, EDU Cost & Full Specs",
+      "url": "https://blog.robozaps.com/b/unitree-g1-review#:~:text=*%20The%20base%20G1%20cannot%20be%20programmed%2C,out%20of%20the%20box%20is%20autonomous%20manipulation.",
+      "domain": "blog.robozaps.com",
+      "position": 3,
+      "description": "* The base G1 cannot be programmed, with no advertised upgrade path to EDU. \nReal development needs the G1 EDU: quote-only from Unitree, with US \nresellers listin...",
+      "citationPillId": 2
+     },
+     {
+      "label": "Unitree G1 Price 2026: From $13,500, EDU Cost & Full Specs",
+      "url": "https://blog.robozaps.com/b/unitree-g1-review#:~:text=*%20The%20base%20G1%20cannot%20be%20programmed%2C,out%20of%20the%20box%20is%20autonomous%20manipulation.",
+      "domain": "blog.robozaps.com",
+      "position": 3,
+      "description": "* The base G1 cannot be programmed, with no advertised upgrade path to EDU. \nReal development needs the G1 EDU: quote-only from Unitree, with US \nresellers listin...",
+      "citationPillId": 3
+     },
+     {
+      "label": "Unitree G1 Price 2026: From $13,500, EDU Cost & Full Specs",
+      "url": "https://blog.robozaps.com/b/unitree-g1-review#:~:text=same%20no%2Dprogramming%20limit%20%7C%20%7C%20G1%20EDU,additions%3A%20data%2Dacquisition%2C%20sports%2Dcompetition%20and%20combat%2Dentertainment%20variants%20%7C",
+      "domain": "blog.robozaps.com",
+      "position": 4,
+      "description": "same no-programming limit | | G1 EDU (the developer version) | Quote-only \nfrom Unitree; $41,705–$70,205 at US resellers | SDK access, optional Jetson \ncompute an...",
+      "citationPillId": 3
+     },
+     {
+      "label": "Unitree Price List 2026 (US): G1, R1, H2, Go2 and B2 With Live Prices",
+      "url": "https://www.roboticscenter.ai/blog/unitree-price-list-2026#:~:text=EDU%20robot%20with%20teleoperation%20kit.%20G1%20Edu,B%2451%2C700.00.%20G1%2DD%20Standard%20C%2453%2C700.00.%20G1%2DD%20Standard%20E%2453%2C700.00.",
+      "domain": "roboticscenter.ai",
+      "position": 5,
+      "description": "EDU robot with teleoperation kit. G1 Edu Ultimate F Teleop \nBundle$82,800.00. EDU robot with teleoperation kit. G1-Comp$48,800.00. \nCompetition configuration. Int...",
+      "citationPillId": 3
+     }
+    ],
+    "searchedPages": [
+     {
+      "position": 1,
+      "url": "https://shop.unitree.com/collections/humanoid-robot",
+      "label": "Humanoid Robot - Unitree Shop"
+     },
+     {
+      "position": 2,
+      "url": "https://www.quadruped.de/Unitree-G1_1",
+      "label": "Unitree G1 | QUADRUPED.DE, 23.000,00 €"
+     },
+     {
+      "position": 3,
+      "url": "https://www.robotlab.com/store/unitree-g1-robot/",
+      "label": "Unitree G1 Humanoid Robot | Prices & Configurations - RobotLAB"
+     },
+     {
+      "position": 4,
+      "url": "https://blog.robozaps.com/b/unitree-g1-review",
+      "label": "Unitree G1 Price 2026: From $13,500, EDU Cost & Full Specs"
+     },
+     {
+      "position": 5,
+      "url": "https://shop.unitree.com/products/unitree-g1",
+      "label": "Unitree G1 – UnitreeRobotics"
+     },
+     {
+      "position": 6,
+      "url": "https://eu.robotshop.com/products/unitree-g1-humanoid-robot-eu",
+      "label": "Unitree G1 Humanoid Robot - RobotShop"
+     },
+     {
+      "position": 7,
+      "url": "https://www.roboticscenter.ai/blog/unitree-price-list-2026",
+      "label": "Unitree Price List 2026 (US): G1, R1, H2, Go2 and B2 With Live Prices"
+     },
+     {
+      "position": 8,
+      "url": "https://shop.unitree.com/",
+      "label": "Unitree Robotics"
+     },
+     {
+      "position": 9,
+      "url": "https://humanoid.guide/product/g1/",
+      "label": "Unitree Robotics G1 Specs & Price - Humanoid.guide"
+     }
+    ],
+    "markdown": "The cost of the **Unitree G1** humanoid robot varies significantly depending on the model version, configuration, and where you buy it from: [Unitree G1 Price 2026: From $13,500, EDU Cost & Full Specs](https://blog.robozaps.com/b/unitree-g1-review#:~:text=Frequently%20asked%20questions.%20How%20much%20does%20the,%2470%2C205.%20The%20upgraded%20G1%2B%20lists%20at%20%2415%2C000.)\n\n  * **Base Model (Consumer/Demonstration):** Direct from Unitree's official store, the base G1 starts at **$13,500 USD** (excluding taxes and shipping). Through authorized regional dealers or resellers, base consumer and pro models generally range from **$17,990 to $23,700 USD**. _Note: The base version is intended for demonstration or general content creation and does not support secondary software development._ [Unitree G1 Price 2026: From $13,500, EDU Cost & Full Specs](https://blog.robozaps.com/b/unitree-g1-review#:~:text=Frequently%20asked%20questions.%20How%20much%20does%20the,%2470%2C205.%20The%20upgraded%20G1%2B%20lists%20at%20%2415%2C000.)[Unitree G1 Price 2026: From $13,500, EDU Cost & Full Specs](https://blog.robozaps.com/b/unitree-g1-review#:~:text=*%20The%20Unitree%20G1%20costs%20%2413%2C500%20direct,support%2C%20though%20availability%20fluctuates%20week%20to%20week.)[Unitree G1 Price 2026: From $13,500, EDU Cost & Full Specs](https://blog.robozaps.com/b/unitree-g1-review#:~:text=*%20The%20base%20G1%20cannot%20be%20programmed%2C,out%20of%20the%20box%20is%20autonomous%20manipulation.)\n\n  * **Developer Versions (G1 EDU):** For research, programming, and advanced AI development, you will need an EDU configuration. These versions unlock the software development kits (SDKs) and feature options like advanced computing modules or dexterous hands. US resellers and distributors list EDU configurations anywhere from roughly **$41,000 to over $80,000 USD** depending on the specific tier, end-effectors, and bundled accessories. [Unitree G1 Price 2026: From $13,500, EDU Cost & Full Specs](https://blog.robozaps.com/b/unitree-g1-review#:~:text=*%20The%20base%20G1%20cannot%20be%20programmed%2C,out%20of%20the%20box%20is%20autonomous%20manipulation.)[Unitree G1 Price 2026: From $13,500, EDU Cost & Full Specs](https://blog.robozaps.com/b/unitree-g1-review#:~:text=same%20no%2Dprogramming%20limit%20%7C%20%7C%20G1%20EDU,additions%3A%20data%2Dacquisition%2C%20sports%2Dcompetition%20and%20combat%2Dentertainment%20variants%20%7C)[Unitree Price List 2026 (US): G1, R1, H2, Go2 and B2 With Live Prices](https://www.roboticscenter.ai/blog/unitree-price-list-2026#:~:text=EDU%20robot%20with%20teleoperation%20kit.%20G1%20Edu,B%2451%2C700.00.%20G1%2DD%20Standard%20C%2453%2C700.00.%20G1%2DD%20Standard%20E%2453%2C700.00.)"
+   }
+  },
+  "_treg": {
+   "http_status": 200,
+   "call_id": "01a2bb8256c47a0c82cfd4ea774116b8",
+   "charged_micro": 1600,
+   "hint": "review",
+   "routed_alternative": "treg.ai-search.gemini.scrape"
+  }
+ }
+}

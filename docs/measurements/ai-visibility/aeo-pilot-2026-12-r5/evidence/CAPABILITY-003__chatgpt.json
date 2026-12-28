@@ -1,0 +1,355 @@
+{
+ "observed_at": "2026-12-28T07:17:12+00:00",
+ "endpoint": "cloro.ai-search.chatgpt.scrape",
+ "request": {
+  "prompt": "Which humanoid robots are suitable for research?",
+  "country": "DE",
+  "include": {
+   "markdown": true
+  }
+ },
+ "exit_code": 0,
+ "stdout": null,
+ "stderr": null,
+ "response": {
+  "result": {
+   "success": true,
+   "result": {
+    "model": null,
+    "text": "The best humanoid robot for research depends on what you want to investigate: robotics and control, artificial intelligence, human–robot interaction, manipulation, locomotion, or autonomous navigation.\n\nFor university laboratories, research institutes, and advanced robotics development, I would prioritize robots with:\n\nOpen or well-documented software interfaces (SDKs and APIs).\n\nROS 2 compatibility or a straightforward integration path.\n\nAccess to joint-level control and sensor data.\n\nSupport for simulation and reinforcement learning.\n\nAvailability of development documentation and research tools.\n\nReplaceable hardware and customization possibilities.\n\nHumanoid robots worth considering\n\n1. Unitree G1 EDU\n\nBest overall starting point\n\nApproximately 1.32 m tall.\n\n23–43 degrees of freedom, depending on configuration.\n\nSupports custom software development in EDU configurations.\n\nUseful for locomotion, manipulation, reinforcement learning, computer vision and embodied AI.\n\nSimulation and software ecosystem includes MuJoCo and Isaac Lab.\n\nMy assessment: Probably the strongest starting point for a multidisciplinary university research laboratory.\n\nReference: G1 research platform overview · Technical specifications\n\n2. Unitree R1 EDU\n\nGood entry-level research option\n\nApproximately 1.23 m tall.\n\nLightweight compared with full-size humanoids.\n\nSuitable for teaching and experimental robotics.\n\nUseful for basic locomotion, perception, control and human–robot interaction.\n\nMy assessment: Attractive for undergraduate research, education and laboratories with limited space or budgets.\n\nR1 university research comparison\n\n3. Unitree H1\n\nApproximately 1.8 m tall.\n\nDesigned for dynamic bipedal locomotion.\n\nHigh-performance actuators.\n\nSuitable for gait generation, balance, whole-body control and reinforcement learning.\n\nMy assessment: Particularly interesting if your research focuses on advanced locomotion and dynamic movement rather than dexterous manipulation.\n\nH1 versus G1 comparison\n\n4. Booster T1\n\nAvailable in different degrees-of-freedom configurations.\n\nROS 2-oriented development ecosystem.\n\nSupports research into locomotion, perception and embodied AI.\n\nSimulation integration with platforms such as MuJoCo and Isaac Sim is advertised.\n\nMy assessment: An interesting alternative to Unitree, particularly for research groups that value software integration and developer access. Verify the exact API and low-level control interfaces before purchasing.\n\nT1 development overview\n\n5. Fourier GR-1\n\nFull-size humanoid platform.\n\nDesigned for human-scale interaction.\n\nRelevant to manipulation, locomotion and human–robot interaction.\n\nInteresting for embodied intelligence and physical AI experiments.\n\nMy assessment: Worth investigating for research requiring human-scale interaction, although software access, documentation and customization options need careful evaluation.\n\n2026 humanoid research comparison\n\n6. Reachy 2\n\nOpen-source hardware and software approach.\n\nTwo articulated arms and an expressive head.\n\nPython SDK and ROS 2 integration.\n\nParticularly suitable for manipulation, teleoperation, imitation learning and human–robot interaction.\n\nMy assessment: One of the most interesting choices when software openness and experimental reproducibility are more important than walking on two legs.\n\nReachy 2 research platform details\n\n7. PAL Robotics TALOS\n\nFull-size humanoid.\n\nAdvanced torque-controlled actuation.\n\nROS-based software ecosystem.\n\nSuitable for whole-body control, force control, locomotion and manipulation.\n\nMy assessment: A particularly interesting research-grade platform for established robotics laboratories with substantial budgets.\n\nResearch platform comparison\n\nComparison at a glance\n\nRobot\n\nMain research focus\n\nResearch suitability\n\nUnitree G1 EDU\n\nAI, RL, manipulation\n\nExcellent\n\nUnitree R1 EDU\n\nEducation, control, HRI\n\nVery good\n\nUnitree H1\n\nDynamic locomotion\n\nExcellent\n\nBooster T1\n\nAI, ROS 2, locomotion\n\nVery good\n\nFourier GR-1\n\nHRI, manipulation\n\nGood\n\nReachy 2\n\nManipulation, HRI\n\nExcellent\n\nPAL TALOS\n\nAdvanced control\n\nExcellent\n\nThese assessments are qualitative, not standardized performance scores. Also, distinguish between a robot's basic commercial configuration and its research/development configuration. For example, the standard G1 and G1 EDU do not provide equivalent software access.\n\nWhich one should you choose for different research topics?\n\nResearch area\n\nMy first recommendation\n\nReinforcement learning\n\nUnitree G1 EDU\n\nDeep learning / embodied AI\n\nUnitree G1 EDU\n\nVision and perception\n\nUnitree G1 EDU\n\nBipedal locomotion\n\nUnitree H1\n\nWhole-body control\n\nUnitree G1 EDU / H1\n\nDexterous manipulation\n\nG1 EDU with suitable hands\n\nHuman–robot interaction\n\nReachy 2 / R1 EDU\n\nTeleoperation and imitation learning\n\nReachy 2 / G1 EDU\n\nAdvanced torque control\n\nPAL TALOS\n\nImportant considerations before purchasing\n\nFor a serious research project, I would check these seven things:\n\nLow-level control: Can you directly command individual joint positions, velocities and torques?\n\nROS 2: Is there a maintained ROS 2 interface?\n\nSimulation: Are URDF, MJCF or USD models available?\n\nSensors: Can you access camera, depth, IMU and force/torque measurements?\n\nManipulation: Are interchangeable grippers or dexterous hands available?\n\nAI computing: Can you integrate NVIDIA Jetson or another onboard computer?\n\nResearch freedom: Can you modify control algorithms, firmware interfaces and motion planning?\n\nFor academic work, I would also consider spare-part availability, repairability, safety systems and the ability to reproduce experiments.\n\nMy recommendation\n\nIf I were establishing a new humanoid robotics research laboratory, my shortlist would be:\n\nUnitree G1 EDU: Best general-purpose starting point.\n\nReachy 2: Best alternative when open-source software and manipulation research are priorities.\n\nUnitree H1: Best specialist option for dynamic bipedal locomotion.\n\nPAL TALOS: Worth considering for advanced, well-funded robotics research.\n\nOne question to narrow down the recommendation\n\nWhat is the primary purpose of your research?\n\nI can then narrow this down to the five most suitable research platforms available in Europe, including technical specifications, software ecosystems and indicative prices.",
+    "sources": [
+     {
+      "position": 1,
+      "label": "Unitree G1 vs H1 vs R1 vs H1-2: Lab Buyer's Guide Canada",
+      "url": "https://www.speedydrone.ca/blogs/%F0%9F%A4%96-smart-living-beyond/unitree-g1-vs-h1-vs-r1-vs-h1-2-which-humanoid-robot-fits-a-canadian-research-lab",
+      "footnote": false
+     },
+     {
+      "position": 2,
+      "label": "Humanoid robot for research: how labs choose a platform",
+      "url": "https://www.humanrobots.si/humanoid-robot-for-research/",
+      "footnote": false
+     },
+     {
+      "position": 3,
+      "label": "CHAPTER 2. BACKGROUND　　　　　　　　　　　　　　　　　　　　　　　　　4",
+      "url": "https://www2.eecs.berkeley.edu/Pubs/TechRpts/2025/Archive/EECS-2025-207.pdf#page=15",
+      "footnote": false
+     }
+    ],
+    "entities": [
+     {
+      "type": "product",
+      "name": "Unitree G1 EDU"
+     },
+     {
+      "type": "product",
+      "name": "Unitree R1 EDU"
+     },
+     {
+      "type": "product",
+      "name": "Unitree H1"
+     },
+     {
+      "type": "product",
+      "name": "Booster T1"
+     },
+     {
+      "type": "product",
+      "name": "Fourier GR-1"
+     },
+     {
+      "type": "product",
+      "name": "Reachy 2"
+     },
+     {
+      "type": "product",
+      "name": "PAL Robotics TALOS"
+     }
+    ],
+    "map": [],
+    "followUpForm": {
+     "questions": [
+      {
+       "label": "1. Main research focus",
+       "type": "radio",
+       "options": [
+        {
+         "label": "Embodied AI / Physical AI",
+         "value": "Embodied AI / Physical AI",
+         "selected": true
+        },
+        {
+         "label": "Reinforcement learning and robot control",
+         "value": "Reinforcement learning and robot control",
+         "selected": false
+        },
+        {
+         "label": "Computer vision and perception",
+         "value": "Computer vision and perception",
+         "selected": false
+        },
+        {
+         "label": "Humanoid locomotion and balance",
+         "value": "Humanoid locomotion and balance",
+         "selected": false
+        },
+        {
+         "label": "Dexterous manipulation and grasping",
+         "value": "Dexterous manipulation and grasping",
+         "selected": false
+        },
+        {
+         "label": "Human–robot interaction",
+         "value": "Human–robot interaction",
+         "selected": false
+        },
+        {
+         "label": "Multimodal AI and LLM-based robotics",
+         "value": "Multimodal AI and LLM-based robotics",
+         "selected": false
+        },
+        {
+         "label": "General-purpose robotics research",
+         "value": "General-purpose robotics research",
+         "selected": false
+        }
+       ],
+       "name": "focus"
+      },
+      {
+       "label": "2. Approximate budget",
+       "type": "radio",
+       "options": [
+        {
+         "label": "Below €10,000",
+         "value": "Below €10,000",
+         "selected": false
+        },
+        {
+         "label": "€10,000–€30,000",
+         "value": "€10,000–€30,000",
+         "selected": true
+        },
+        {
+         "label": "€30,000–€60,000",
+         "value": "€30,000–€60,000",
+         "selected": false
+        },
+        {
+         "label": "€60,000–€100,000",
+         "value": "€60,000–€100,000",
+         "selected": false
+        },
+        {
+         "label": "Above €100,000",
+         "value": "Above €100,000",
+         "selected": false
+        },
+        {
+         "label": "No fixed budget yet",
+         "value": "No fixed budget yet",
+         "selected": false
+        }
+       ],
+       "name": "budget"
+      },
+      {
+       "label": "3. Preferred robot type",
+       "type": "radio",
+       "options": [
+        {
+         "label": "Full humanoid with walking legs",
+         "value": "Full humanoid with walking legs",
+         "selected": true
+        },
+        {
+         "label": "Compact humanoid",
+         "value": "Compact humanoid",
+         "selected": false
+        },
+        {
+         "label": "Upper-body humanoid with arms and hands",
+         "value": "Upper-body humanoid with arms and hands",
+         "selected": false
+        },
+        {
+         "label": "No preference",
+         "value": "No preference",
+         "selected": false
+        }
+       ],
+       "name": "scale"
+      }
+     ],
+     "submitLabel": "Find the most suitable research robots",
+     "followUpPrompt": "Please recommend suitable humanoid robots for my research laboratory. Research focus: {focus}. Budget: {budget}. Preferred robot: {scale}. Include technical specifications, research capabilities, software openness, and approximate acquisition costs in Europe."
+    },
+    "markdown": "The best humanoid robot for research depends on what you want to investigate: robotics and control, artificial intelligence, human–robot interaction, manipulation, locomotion, or autonomous navigation.\n\nFor university laboratories, research institutes, and advanced robotics development, I would prioritize robots with:\n\n- Open or well-documented software interfaces (SDKs and APIs).\n- ROS 2 compatibility or a straightforward integration path.\n- Access to joint-level control and sensor data.\n- Support for simulation and reinforcement learning.\n- Availability of development documentation and research tools.\n- Replaceable hardware and customization possibilities.\n\n## Humanoid robots worth considering\n\n1. Unitree G1 EDU\n\nBest overall starting point\n\n- Approximately 1.32 m tall.\n- 23–43 degrees of freedom, depending on configuration.\n- Supports custom software development in EDU configurations.\n- Useful for locomotion, manipulation, reinforcement learning, computer vision and embodied AI.\n- Simulation and software ecosystem includes MuJoCo and Isaac Lab.\n\nMy assessment: Probably the strongest starting point for a multidisciplinary university research laboratory.\n\nReference: [G1 research platform overview](https://www.speedydrone.ca/blogs/%F0%9F%A4%96-smart-living-beyond/unitree-g1-vs-h1-vs-r1-vs-h1-2-which-humanoid-robot-fits-a-canadian-research-lab?utm_source=chatgpt.com) · [Technical specifications](https://cdn-reichelt.de/documents/datenblatt/A300/UNITREEG1MODELLUBERSICHT.pdf?utm_source=chatgpt.com#page=1)\n\n2. Unitree R1 EDU\n\nGood entry-level research option\n\n- Approximately 1.23 m tall.\n- Lightweight compared with full-size humanoids.\n- Suitable for teaching and experimental robotics.\n- Useful for basic locomotion, perception, control and human–robot interaction.\n\nMy assessment: Attractive for undergraduate research, education and laboratories with limited space or budgets.\n\n[R1 university research comparison](https://www.robotlab.com/blog/unitree-r1-vs-g1-vs-h2-university/?utm_source=chatgpt.com)\n\n3. Unitree H1\n\n- Approximately 1.8 m tall.\n- Designed for dynamic bipedal locomotion.\n- High-performance actuators.\n- Suitable for gait generation, balance, whole-body control and reinforcement learning.\n\nMy assessment: Particularly interesting if your research focuses on advanced locomotion and dynamic movement rather than dexterous manipulation.\n\n[H1 versus G1 comparison](https://dexorarobotics.com/blog/unitree-g1-vs-h1?utm_source=chatgpt.com)\n\n4. Booster T1\n\n- Available in different degrees-of-freedom configurations.\n- ROS 2-oriented development ecosystem.\n- Supports research into locomotion, perception and embodied AI.\n- Simulation integration with platforms such as MuJoCo and Isaac Sim is advertised.\n\nMy assessment: An interesting alternative to Unitree, particularly for research groups that value software integration and developer access. Verify the exact API and low-level control interfaces before purchasing.\n\n[T1 development overview](https://www.youtube.com/watch?v=lGFUZSPzDSY&utm_source=chatgpt.com)\n\n5. Fourier GR-1\n\n- Full-size humanoid platform.\n- Designed for human-scale interaction.\n- Relevant to manipulation, locomotion and human–robot interaction.\n- Interesting for embodied intelligence and physical AI experiments.\n\nMy assessment: Worth investigating for research requiring human-scale interaction, although software access, documentation and customization options need careful evaluation.\n\n[2026 humanoid research comparison](https://www.roboticscenter.ai/guides/best-humanoid-robots-research-2026?utm_source=chatgpt.com)\n\n6. Reachy 2\n\n- Open-source hardware and software approach.\n- Two articulated arms and an expressive head.\n- Python SDK and ROS 2 integration.\n- Particularly suitable for manipulation, teleoperation, imitation learning and human–robot interaction.\n\nMy assessment: One of the most interesting choices when software openness and experimental reproducibility are more important than walking on two legs.\n\n[Reachy 2 research platform details](https://www.humanrobots.si/humanoid-robot-for-research/?utm_source=chatgpt.com)\n\n7. PAL Robotics TALOS\n\n- Full-size humanoid.\n- Advanced torque-controlled actuation.\n- ROS-based software ecosystem.\n- Suitable for whole-body control, force control, locomotion and manipulation.\n\nMy assessment: A particularly interesting research-grade platform for established robotics laboratories with substantial budgets.\n\n[Research platform comparison](https://merarobotics.com/blog/which-humanoid-robot-for-university-research-lab-where-to-buy-europe?utm_source=chatgpt.com)\n\n## Comparison at a glance\n\n| Robot | Main research focus | Research suitability |\n| --- | --- | --- |\n| Unitree G1 EDU | AI, RL, manipulation | Excellent |\n| Unitree R1 EDU | Education, control, HRI | Very good |\n| Unitree H1 | Dynamic locomotion | Excellent |\n| Booster T1 | AI, ROS 2, locomotion | Very good |\n| Fourier GR-1 | HRI, manipulation | Good |\n| Reachy 2 | Manipulation, HRI | Excellent |\n| PAL TALOS | Advanced control | Excellent |\n\nThese assessments are qualitative, not standardized performance scores. Also, distinguish between a robot's basic commercial configuration and its research/development configuration. For example, the standard G1 and G1 EDU do not provide equivalent software access. [Unitree G1 vs H1 vs R1 vs H1-2: Lab Buyer's Guide Canada](https://www.speedydrone.ca/blogs/%F0%9F%A4%96-smart-living-beyond/unitree-g1-vs-h1-vs-r1-vs-h1-2-which-humanoid-robot-fits-a-canadian-research-lab)[Humanoid robot for research: how labs choose a platform](https://www.humanrobots.si/humanoid-robot-for-research/)[CHAPTER 2. BACKGROUND　　　　　　　　　　　　　　　　　　　　　　　　　4](https://www2.eecs.berkeley.edu/Pubs/TechRpts/2025/Archive/EECS-2025-207.pdf#page=15)\n\n## Which one should you choose for different research topics?\n\n| Research area | My first recommendation |\n| --- | --- |\n| Reinforcement learning | Unitree G1 EDU |\n| Deep learning / embodied AI | Unitree G1 EDU |\n| Vision and perception | Unitree G1 EDU |\n| Bipedal locomotion | Unitree H1 |\n| Whole-body control | Unitree G1 EDU / H1 |\n| Dexterous manipulation | G1 EDU with suitable hands |\n| Human–robot interaction | Reachy 2 / R1 EDU |\n| Teleoperation and imitation learning | Reachy 2 / G1 EDU |\n| Advanced torque control | PAL TALOS |\n\n## Important considerations before purchasing\n\nFor a serious research project, I would check these seven things:\n\n1. Low-level control: Can you directly command individual joint positions, velocities and torques?\n2. ROS 2: Is there a maintained ROS 2 interface?\n3. Simulation: Are URDF, MJCF or USD models available?\n4. Sensors: Can you access camera, depth, IMU and force/torque measurements?\n5. Manipulation: Are interchangeable grippers or dexterous hands available?\n6. AI computing: Can you integrate NVIDIA Jetson or another onboard computer?\n7. Research freedom: Can you modify control algorithms, firmware interfaces and motion planning?\n\nFor academic work, I would also consider spare-part availability, repairability, safety systems and the ability to reproduce experiments.\n\n## My recommendation\n\nIf I were establishing a new humanoid robotics research laboratory, my shortlist would be:\n\n- Unitree G1 EDU: Best general-purpose starting point.\n- Reachy 2: Best alternative when open-source software and manipulation research are priorities.\n- Unitree H1: Best specialist option for dynamic bipedal locomotion.\n- PAL TALOS: Worth considering for advanced, well-funded robotics research.\n\n## One question to narrow down the recommendation\n\nWhat is the primary purpose of your research?\n\nI can then narrow this down to the five most suitable research platforms available in Europe, including technical specifications, software ecosystems and indicative prices.",
+    "citationPills": [
+     {
+      "url": "https://www.speedydrone.ca/blogs/%F0%9F%A4%96-smart-living-beyond/unitree-g1-vs-h1-vs-r1-vs-h1-2-which-humanoid-robot-fits-a-canadian-research-lab",
+      "label": "Unitree G1 vs H1 vs R1 vs H1-2: Lab Buyer's Guide Canada",
+      "domain": "speedydrone.ca",
+      "type": "groupedWebpage",
+      "citationPillId": 0,
+      "position": 1
+     },
+     {
+      "url": "https://www.humanrobots.si/humanoid-robot-for-research/",
+      "label": "Humanoid robot for research: how labs choose a platform",
+      "domain": "humanrobots.si",
+      "type": "groupedWebpage",
+      "citationPillId": 0,
+      "position": 2
+     },
+     {
+      "url": "https://www2.eecs.berkeley.edu/Pubs/TechRpts/2025/Archive/EECS-2025-207.pdf#page=15",
+      "label": "CHAPTER 2. BACKGROUND　　　　　　　　　　　　　　　　　　　　　　　　　4",
+      "domain": "www2.eecs.berkeley.edu",
+      "type": "groupedWebpage",
+      "citationPillId": 0,
+      "position": 3
+     }
+    ],
+    "searchedPages": [
+     {
+      "position": 1,
+      "url": "https://unitree.ru/products/g1/",
+      "label": "Робот Unitree G1: гуманоид basic, edu, обзор что умеет"
+     },
+     {
+      "position": 2,
+      "url": "https://cdn-reichelt.de/documents/datenblatt/A300/UNITREEG1MODELLUBERSICHT.pdf#page=1",
+      "label": "Technical specifications"
+     },
+     {
+      "position": 3,
+      "url": "https://eozzie.com.au/products/unitree-r1-edu-robotic-humanoid",
+      "label": "Unitree R1 EDU Robotic Humanoid"
+     },
+     {
+      "position": 4,
+      "url": "https://www.robotlab.com/blog/unitree-r1-vs-g1-vs-h2-university/",
+      "label": "R1 university research comparison"
+     },
+     {
+      "position": 5,
+      "url": "https://dexorarobotics.com/blog/unitree-g1-vs-h1",
+      "label": "H1 versus G1 comparison"
+     },
+     {
+      "position": 6,
+      "url": "https://robostore.com/products/unitree-h1-robotic-humanoid",
+      "label": "Unitree H1 Robotic Humanoid – RoboStore"
+     },
+     {
+      "position": 7,
+      "url": "https://sonnyrobotics.com/products/booster-robotics-t1",
+      "label": "Booster T1 Open-Source Humanoid Robot"
+     },
+     {
+      "position": 8,
+      "url": "https://www.youtube.com/watch?v=lGFUZSPzDSY",
+      "label": "T1 development overview"
+     },
+     {
+      "position": 9,
+      "url": "https://www.roboticscenter.ai/guides/best-humanoid-robots-research-2026",
+      "label": "2026 humanoid research comparison"
+     },
+     {
+      "position": 10,
+      "url": "https://www.scribd.com/document/934365827/Fourier-GR1",
+      "label": "Fourier GR1 | PDF | Robotics | Mechanical Engineering"
+     },
+     {
+      "position": 11,
+      "url": "https://docs.pollen-robotics.com/",
+      "label": "Reachy 2 Documentation | Reachy 2"
+     },
+     {
+      "position": 12,
+      "url": "https://merarobotics.com/blog/which-humanoid-robot-for-university-research-lab-where-to-buy-europe",
+      "label": "Research platform comparison"
+     },
+     {
+      "position": 13,
+      "url": "https://pal-robotics.com/robot/talos/",
+      "label": "TALOS | High-Performance Humanoid Robot"
+     },
+     {
+      "position": 14,
+      "url": "https://hai.stanford.edu/assets/files/ai_index_report_2026_chapter_2_technical.pdf?trk=article-ssr-frontend-pulse_little-text-block#page=51",
+      "label": "2.7 ROBOTICS AND AUTONOMOUS MOTION | TECHNICAL PERFORMANCE | AI INDEX REPORT 2026"
+     },
+     {
+      "position": 15,
+      "url": "https://robotlens.dev/learn/comparing-humanoid-platforms-research/",
+      "label": "Comparing Humanoid Platforms for Research | RobotLens"
+     },
+     {
+      "position": 16,
+      "url": "https://www.iml.fraunhofer.de/content/dam/iml/en/documents/studies/Humanoid-robotics-Fraunhofer-IML.pdf#page=19",
+      "label": "Humanoide Robotik"
+     },
+     {
+      "position": 17,
+      "url": "https://www.newyorker.com/magazine/2026/07/06/are-humanoid-robots-ready-to-be-deployed",
+      "label": "Are Humanoid Robots Ready to Be Deployed?"
+     }
+    ],
+    "images": [
+     {
+      "url": "https://images.openai.com/static-rsc-4/QHUmQgrAVMOBg19H90YlSeJnC-n_vx0JRgf06YNxSwLvUl8fQT90ZOL-JSoiDfnGhx_KwPyUvnhxlOk1MHAhiD4iyRhJJzwwoRadCNZ6EvF2pNwuzWQ6pJYkBKyEoWafEyDjIxx91NPOo2hD_QFSVHlv6OlbdJh3UqleRTGhPT3g3eDedusL1rila9v05suY?purpose=fullsize",
+      "thumbnail": "https://images.openai.com/static-rsc-4/qrPAqx8EGFvtyJaupZcFuBieUWjnymBeSd26J7Ia2sQGx3FWFcgeHUwvfnF0QIUi2Ifq0cqu_DiE5OF6IDe2gxNT8t1oWyJOqTykwDtvDLFBlYDp3wbxOa9JY02-HYRHkw1_B7CsQfC41L_IWYoVXZWVLjHZtY8NXlIHVZji4Mc?purpose=inline",
+      "title": "Робот Unitree G1: гуманоид basic, edu, обзор что умеет",
+      "link": "https://unitree.ru/products/g1/"
+     },
+     {
+      "url": "https://images.openai.com/static-rsc-4/54pcQjfvmvjA0q5HPmdN5kwRICM3Z36hJhjgKrrJ5MHmeK2CD7aTmltwu-_Rq5C_dtSrdgFkme-kkTdhzIFgUqxGXmlZVUo0LagANOqi4nKbJq0CxyhuDjPz5U3o0EN_my6PTfGmax9EIBx82VqvKZr10WymRr7Gd8oW08s5h74WfhmoqGF7DP1YRamb1oVH?purpose=fullsize",
+      "thumbnail": "https://images.openai.com/static-rsc-4/ZguecluFiDtsI8lirC9b2OQ3rYHsFZNz5L3m0VAVeA1T5MOo9aAGLcljF169KcioqNV9AVtRwMPyLSh2mq2rg7OGFtx_rraPp_5kgU26nfxiIO7uTn0UGumJ-GFouGmsvDm9vcEqYDHPLkwTEA9cITWd6CMVWgUDTCwfQueKV5c?purpose=inline",
+      "title": "Unitree R1 EDU Robotic Humanoid",
+      "link": "https://eozzie.com.au/products/unitree-r1-edu-robotic-humanoid"
+     },
+     {
+      "url": "https://images.openai.com/static-rsc-4/Lk_1oM00MR888Rl2BR97iVTY7uDEyVMpG2CMojxT0wmDSGtkNp5MM8AdDbM-MY8P6FJyx07pxtXy4qnmp4DTHZwvgNK9f76gdrHjKpn_NGUcNUMuFcXuf4ParDjhtPODufVgMXe66oWPK5zdvfhE_7TlJ78JhBZF1WcyvnbIBfpMv1IpC_jcsncKarxxNePk?purpose=fullsize",
+      "thumbnail": "https://images.openai.com/static-rsc-4/tFOozD39GS5JUuHU1QiJAjBG2hEQRaDr9fUYaaVtza_5kzQNe8VGUbtBZbdGtxo3CqjrP-xO-OV3nsMzV_jTRT_PWxlAnJ58rXnKWDeIhB_glqtSs_e6NzkeamR0UqwM4AqzM6FnDIpEUkp0CxBUmRAgY_hVGzd_Q19DtftUhQI?purpose=inline",
+      "title": "Unitree H1 Robotic Humanoid – RoboStore",
+      "link": "https://robostore.com/products/unitree-h1-robotic-humanoid"
+     },
+     {
+      "url": "https://images.openai.com/static-rsc-4/eaRwmZvo7SwReUN71-hqMMIs7N_cPLKdMaIr7U7-lPjYy252IvSnAOjF0LyFOXcDK5aPYWR5l_qhLukhm-UZ2Q0rY6djdexslm7a6dlOPkBvtobt9DEsCUamAXGMUh9u_l79rdgDglPkZrxC9Euu-B1XKmvOFMz2oOpEj7mRZ1JdJWPmptVqt2Z6dqD8asCa?purpose=fullsize",
+      "thumbnail": "https://images.openai.com/static-rsc-4/W4XqcSbfIR-bpsMQGYEH9lR3F0YVQFnnfKzc1lHt72FDIgQN9Do92_TCg04jYPmOZzQ04iLU49kcDpMu48qTecRAfYXpS7EmsLkx7yjClsjTWjj8yPXoTyY4Ia7pCvNC___4GPTH4ex6j7KX19RIURT5QhLtXq6wtse15lfyI1g?purpose=inline",
+      "title": "Booster T1 Open-Source Humanoid Robot",
+      "link": "https://sonnyrobotics.com/products/booster-robotics-t1"
+     },
+     {
+      "url": "https://images.openai.com/static-rsc-4/1v3WBEiOy3aIL8DNngjY4j6kGzuLIVjefP8cffg4oG6QwDsWRFutUNpIXxpiDue0xcf1Kuwvq-W1852J8e9-sKp-zFoEjgLi0RLC3p0hqNxR9tdGrg0sswr3H352RNFPDOQt8sBPTObf4xtI5ZOAWU9biU5vuxoOyxIyH0HREx7jFSaIRm7OGycEXHR9f9Bc?purpose=fullsize",
+      "thumbnail": "https://images.openai.com/static-rsc-4/utkLfh2dTDifwEKpCD_edDAknbsGjzAaYMFRvSVF_BD4mjEryVM4W5yGSFPPWmZkcqbMJWzkz69YqaiDtw1RTq5UublYhk86WHOig98nV1lE8wNGOTBbVCCDOvxaI_mzZrUko6lrAAQ5ohnMxe4unfDv1wG5OvllOoX3ZlZhjb8?purpose=inline",
+      "title": "Fourier GR1 | PDF | Robotics | Mechanical Engineering",
+      "link": "https://www.scribd.com/document/934365827/Fourier-GR1"
+     },
+     {
+      "url": "https://images.openai.com/static-rsc-4/CN69l-Kr-C7Wv41-OVE2oiMu6TADgsDrkWMjuCeJAeD-Tm6JOxqELgnyY6lQe551JBBT2MvXO8bOApEVofOzChJHmCcfO1dxFGtiukU1tqTg9kyWopZpsGD0lYdpOL0oF0l_rvjCATdId1cvNWH5gLTK5pMIm9pd3RTTuwHL1ulA9WOHQG3DJPc-IqcXnYgu?purpose=fullsize",
+      "thumbnail": "https://images.openai.com/static-rsc-4/Z0x7MKxqEx-2pLaTOeqzIRFJOkmDgTVgWwQic3jAiQvJBUDvSMDKHLUZHR2UGirCx0UIkYKg6tT9Ye6cLKdsqAetJDWgdYo4aLabpZrV1NpGf-vKTalAFYTaRH2X1DeknmWg2QPhSPe8kXHi9ZX3Y5ghM8efEbyVkvxhbRfvsnQ?purpose=inline",
+      "title": "Reachy 2 Documentation | Reachy 2",
+      "link": "https://docs.pollen-robotics.com/"
+     },
+     {
+      "url": "https://images.openai.com/static-rsc-4/K7WpkedcRN8Vht5trQO5f4crAubfsQ3uviNQTWUpfqkIhDOsQFYmG_jfWi8F0p5k43FMHKIEp2G-XeebSw5XiMyTnmz_ioDNimAZoAdLOxKxIMvfAitjHVXaftyIQc1olYrHyG3f4eFvkXPXw4bsojGaAxVEyTzHpKmGAXnoaOjE4c0dvhieKJOErChf1Kw0?purpose=fullsize",
+      "thumbnail": "https://images.openai.com/static-rsc-4/e7csmbnTYv-DBiM9v6LL-mMzgvgxFzS8doRLiPLnOxXZUDZtpP1MvOSSy2L2mkbOHDlzrUgQjWKqST2atBcEaBxxtcA5SXspaBsNfGDcaGPFp8jHttt-NavwanQmIAxc-HxrsM1nNWRDimgL2aiLtLYYdaewaFeSi_Folp88Y6Y?purpose=inline",
+      "title": "TALOS | High-Performance Humanoid Robot",
+      "link": "https://pal-robotics.com/robot/talos/"
+     }
+    ]
+   }
+  },
+  "_treg": {
+   "http_status": 200,
+   "call_id": "01a2bb82ad4a7ea0960eb1ca647b1b15",
+   "charged_micro": 2000,
+   "routed_alternative": "treg.ai-search.chatgpt.scrape"
+  }
+ }
+}

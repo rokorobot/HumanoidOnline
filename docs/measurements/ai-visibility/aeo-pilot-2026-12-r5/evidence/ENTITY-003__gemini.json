@@ -1,0 +1,109 @@
+{
+ "observed_at": "2026-12-28T07:17:49+00:00",
+ "endpoint": "cloro.ai-search.gemini.scrape",
+ "request": {
+  "prompt": "How tall is the Unitree G1?",
+  "country": "DE",
+  "include": {
+   "markdown": true
+  }
+ },
+ "exit_code": 0,
+ "stdout": null,
+ "stderr": null,
+ "response": {
+  "result": {
+   "success": true,
+   "result": {
+    "text": "The Unitree G1 humanoid robot stands approximately 1.27 to 1.32 meters tall (roughly 4 feet 2 inches to 4 feet 4 inches) when in its standard standing position.\n\nFor transport or storage, its structure can also fold down, reducing its height to about 69 centimeters (27 inches).",
+    "sources": [
+     {
+      "position": 1,
+      "label": "Unitree G1: technische Daten, Fähigkeiten und Grenzen",
+      "url": "https://robotics.libella.io/de/blog/unitree-g1-technische-daten#:~:text=H%C3%A4ufige%20Fragen.%20Wie%20gro%C3%9F%20ist%20der%20Unitree,von%20den%20Bewegungen%20und%20der%20Nutzungsintensit%C3%A4t%20ab.",
+      "description": "Häufige Fragen. Wie groß ist der Unitree G1? Der Unitree G1 ist im Stand \netwa 1,32 Meter hoch, etwa 45 cm breit und 20 cm tief. Wie viel wiegt der \nUnitree G1? D..."
+     },
+     {
+      "position": 2,
+      "label": "Unitree G1 Humanoid Robot | Prices & Configurations - RobotLAB",
+      "url": "https://www.robotlab.com/store/unitree-g1-robot/#:~:text=Key%20specs.%20Height%2C%20width%20and%20thickness%20(standing),thickness%20(folded)%20690x450x300mm.%20Weight%20with%20battery.%20approx.",
+      "description": " Key specs. Height, width and thickness (standing) 1270x450x200mm. Height, \nwidth and thickness (folded) 690x450x300mm. Weight with battery. approx. "
+     }
+    ],
+    "citationPills": [
+     {
+      "label": "Unitree G1: technische Daten, Fähigkeiten und Grenzen",
+      "url": "https://robotics.libella.io/de/blog/unitree-g1-technische-daten#:~:text=H%C3%A4ufige%20Fragen.%20Wie%20gro%C3%9F%20ist%20der%20Unitree,von%20den%20Bewegungen%20und%20der%20Nutzungsintensit%C3%A4t%20ab.",
+      "domain": "robotics.libella.io",
+      "position": 1,
+      "description": "Häufige Fragen. Wie groß ist der Unitree G1? Der Unitree G1 ist im Stand \netwa 1,32 Meter hoch, etwa 45 cm breit und 20 cm tief. Wie viel wiegt der \nUnitree G1? D...",
+      "citationPillId": 1
+     },
+     {
+      "label": "Unitree G1 Humanoid Robot | Prices & Configurations - RobotLAB",
+      "url": "https://www.robotlab.com/store/unitree-g1-robot/#:~:text=Key%20specs.%20Height%2C%20width%20and%20thickness%20(standing),thickness%20(folded)%20690x450x300mm.%20Weight%20with%20battery.%20approx.",
+      "domain": "robotlab.com",
+      "position": 2,
+      "description": " Key specs. Height, width and thickness (standing) 1270x450x200mm. Height, \nwidth and thickness (folded) 690x450x300mm. Weight with battery. approx. ",
+      "citationPillId": 2
+     }
+    ],
+    "searchedPages": [
+     {
+      "position": 1,
+      "url": "https://www.unitree.com/G1-D",
+      "label": "Unitree G1 Series Dual-Arm Humanoid Robot"
+     },
+     {
+      "position": 2,
+      "url": "https://www.robotlab.com/store/unitree-g1-robot/",
+      "label": "Unitree G1 Humanoid Robot | Prices & Configurations - RobotLAB"
+     },
+     {
+      "position": 3,
+      "url": "https://unchainedrobotics.de/en/products/humanoid-robots-quadrupedal-robots/unitree-g1",
+      "label": "Unitree G1 - Unchained Robotics"
+     },
+     {
+      "position": 4,
+      "url": "https://www.generationrobots.com/de/404241-humanoider-roboter-g1.html",
+      "label": "Humanoider Roboter G1 | Unitree Robotics"
+     },
+     {
+      "position": 5,
+      "url": "https://humanoid.guide/de/produkt/g1/",
+      "label": "Technische Daten und Preis des Unitree Robotics G1"
+     },
+     {
+      "position": 6,
+      "url": "https://www.quadruped.de/Unitree-G1",
+      "label": "Unitree G1 | QUADRUPED.DE, 23.000,00 €"
+     },
+     {
+      "position": 7,
+      "url": "https://robotics.libella.io/de/blog/unitree-g1-technische-daten",
+      "label": "Unitree G1: technische Daten, Fähigkeiten und Grenzen"
+     },
+     {
+      "position": 8,
+      "url": "https://terra-robotics.de/products/unitree-g1-edu-flagship-version-i-humanoid-roboter",
+      "label": "Unitree G1 EDU Flagship Version I (Inklusive Kran) - Terra-Robotics"
+     },
+     {
+      "position": 9,
+      "url": "https://www.mybotshop.de/Unitree-G1_1",
+      "label": "Unitree G1 | MYBOTSHOP.DE"
+     }
+    ],
+    "markdown": "The **Unitree G1** humanoid robot stands approximately **1.27 to 1.32 meters** tall (roughly 4 feet 2 inches to 4 feet 4 inches) when in its standard standing position. [Unitree G1: technische Daten, Fähigkeiten und Grenzen](https://robotics.libella.io/de/blog/unitree-g1-technische-daten#:~:text=H%C3%A4ufige%20Fragen.%20Wie%20gro%C3%9F%20ist%20der%20Unitree,von%20den%20Bewegungen%20und%20der%20Nutzungsintensit%C3%A4t%20ab.)\n\nFor transport or storage, its structure can also fold down, reducing its height to about 69 centimeters (27 inches). [Unitree G1 Humanoid Robot | Prices & Configurations - RobotLAB](https://www.robotlab.com/store/unitree-g1-robot/#:~:text=Key%20specs.%20Height%2C%20width%20and%20thickness%20\\(standing\\),thickness%20\\(folded\\)%20690x450x300mm.%20Weight%20with%20battery.%20approx.)"
+   }
+  },
+  "_treg": {
+   "http_status": 200,
+   "call_id": "01a2bb833d0777a6aa4d78eb0b280d99",
+   "charged_micro": 1600,
+   "hint": "review",
+   "routed_alternative": "treg.ai-search.gemini.scrape"
+  }
+ }
+}

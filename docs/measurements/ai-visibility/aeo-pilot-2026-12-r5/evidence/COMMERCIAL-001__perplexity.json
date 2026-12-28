@@ -1,0 +1,204 @@
+{
+ "observed_at": "2026-12-28T07:17:00+00:00",
+ "endpoint": "perplexity.web.answer.fast",
+ "request": {
+  "preset": "fast",
+  "input": "How much does the Unitree G1 cost?",
+  "max_steps": 1,
+  "max_output_tokens": 512
+ },
+ "exit_code": 0,
+ "stdout": null,
+ "stderr": null,
+ "response": {
+  "result": {
+   "background": false,
+   "completed_at": 1798442220,
+   "created_at": 1798442220,
+   "effort": "fast@2026-11-11.0",
+   "error": null,
+   "frequency_penalty": 0,
+   "id": "resp_fc4da27b-3894-471b-b721-5f6781184d48",
+   "incomplete_details": null,
+   "instructions": null,
+   "max_output_tokens": 512,
+   "max_tool_calls": null,
+   "metadata": {},
+   "model": "openai/gpt-6-luna",
+   "object": "response",
+   "output": [
+    {
+     "queries": [
+      "How much does the Unitree G1 cost?"
+     ],
+     "results": [
+      {
+       "date": "2024-06-05",
+       "id": 1,
+       "last_updated": "2026-12-01",
+       "snippet": "Unitree G1 – UnitreeRobotics\nUnitree Go1\nFrom $2,700.00 USD\nUnitree Go2\nFrom $1,600.00 USD\nUnitree B2\n$100,000.00 USD\nUnitree B2-W\n$100,000.00 USD\nUnitree A2\n$100,000.00 USD\nUnitree As2\nFrom $3,100.00 USD\nUnitree B1\n$100,000.00 USD\nAliengo\n$50,000.00 USD\nUnitree Z1\n$15,999.00 USD\nUnitree 4D LiDAR L1\nFrom $249.00 USD\nUnitree 4D LiDAR L2\n$419.00 USD\nUnitree R1-7a Bionic 7 Axis Dexterous Robotic Arm\nFrom $450.00 USD\nUnitree G1\nFrom $13,500.00 USD\nUnitree R1\nFrom $4,900.00 USD\nUnitree H2\n$29,900.00 USD\nUnitree H2 Plus\n$100,000.00 USD\nUnitree H1（Contact us for the real price）\n$90,000.00 USD\nUnitree R1-A/R1-A-D Dual-Arm Humanoid Robot\nFrom $4,290.00 USD\nUnitree Dex5-S Dexterous Hand\nFrom $6,350.00 USD\nUnitree Dex1-1 Gripper\nFrom $300.00 USD\nUnitree Dex5-S Dexterous Hand\nFrom $6,350.00 USD\nGo2/G1 Battery\nFrom $500.00 USD\nR1 Battery\n$500.00 USD\nGo2 Controller\n$300.00 USD\nUnitree Go2 Charger\nFrom $100.00 USD\nGO-M8010-6 Motor\nFrom $10.00 USD\nUnitree B1 Motor\n$3,000.00 USD\nUnitree Go1 Battery\nFrom $600.00 USD\nUnitree Brushless Digital Servo\nFrom $12.00 USD\nUnitree IM6014 Motor\nFrom $10.00 USD\nUnitree SV1-25\n$229.00 USD\n1. Unitree G1\n# Unitree G1\n$13,500.00 USD\nReady to ship.\nDelivery: approx. 7–15 days after dispatch.\nFor urgent orders, contact us in advance via the chat box at the bottom right.\nShipping cost shown at checkout by address.\nIf you're unable to place an order,  please provide your address via the chat box and we'll help.\nBuyer is responsible for all applicable customs duties, taxes, and import clearance per local regulations.\nUnable to clear customs?\nPlease consult us via the chat box in advance.\nFor Edu version purchases (requiring secondary development, programming, SDK/API, or industry solutions), please contact our dedicated sales team directly at sales_global@unitree.cc.\nG1 G1 Pro\nChoose an option G1 G1 Pro\nUnitree G1 - G1 is backordered and will ship as soon as it is back in stock.\nContact Sales for G1 EDU: sales_global@unitree.cc\nDescription\nUnlock unlimited sports potential (Extra large joint movement space angle, 23~43 joints)\nForce control of dexterous hands, manipulation of all thingsImitation & reinforcement learning driven\nRobot world model, let’s create it together\nMore introduction: https://www.unitree.com/g1\nIf you'd like to know more product information, please contact us directly.\nImportant: A contactable phone number and an email are required for customs clearance.\nSome countries might also require a tax ID.\nFailure to comply with customs clearance may result in shipment return and additional freight charges.\n### Flexibility Beyond Limits\nEquipped with 23 to 43 high-precision joint motors, G1 redefines movement flexibility—breaking through human limits to deliver extraordinary agility.\n### AI-Powered Evolution\nDriven by imitation & reinforcement learning, AI fuels G1's rapid evolution -- growing smarter with every upgrade.\n### Force-controlled Dexterous Hand, Manipulating Everything with Ease\nEquipped with force-position hybrid control and force-controlled dexterous hands, G1 mimics human-like dexterity to manipulate any object with ease, precision, and reliability.\n### UnifoLM - Let’s Build the Future Together\nUnitree Unified Large Model (UnifoLM) unites collective intelligence to build the future of robotics -- marching towards a new era of embodied intelligent agents.\n###### Professional Service\n###### Custom Robots\nEmail:  sales_global@unitree.cc\nBusiness Name：Unitree Robotics\nAddress：3rd Floor, Building 1, Fengda Creative Park, No. 88 Dongliu Road, Binjiang District, Hangzhou City, Zhejiang Province, China\nPhone: +8617621781139 Wechat Available (Mon–Fri, 10:00–17:00 (UTC+8))",
+       "source": "web",
+       "title": "Unitree G1 – UnitreeRobotics",
+       "url": "https://shop.unitree.com/products/unitree-g1"
+      },
+      {
+       "date": "2026-03-10",
+       "id": 2,
+       "last_updated": "2026-12-28",
+       "snippet": "# Unitree G1 Price 2026: From $13,500, EDU Cost & Full Specs\nUnitree G1 price, verified November 2026: $13,500 direct (backordered) or $17,990 from US dealers, but the base model cannot be programmed.\nThe developer-grade G1 EDU is quote-only; resellers list $41,705-$70,205.\n...\nThe Unitree G1 costs $13,500 direct from Unitree (backordered) or $17,990 from US dealers, but that base model cannot be programmed.\nThe new G1+ is $15,000, also without programming.\nDevelopers need the G1 EDU: quote-only from Unitree, listed at $41,705-$70,205 by US resellers.\n...\n**The Unitree G1 costs $13,500 direct from Unitree's own store, and yes, anyone can order one — but that base model cannot be programmed, and as of November 25, 2026 it ships on backorder.** The $16,000 you'll see across most of the internet is the 2024 launch price; Unitree cut it in late 2025.\nUS dealers list the same base robot at $17,990 with domestic support, though availability fluctuates week to week.\nThe version researchers actually build on, the G1 EDU, has no public price from Unitree at all: it's quote-only, and US resellers list its configurations from $41,705 to $70,205.\n...\nUnitree also launched an upgraded G1+ in September 2026 at $15,000; see below.\n...\n|Channel|Price (checked November 25, 2026)|Notes|\n|--|--|--|\n|Unitree direct (shop.unitree.com)|$13,500|Base G1 only; backordered; excludes tax and shipping ($300–$1,200); no secondary development|\n|G1+ (Unitree, launched September 2026)|$15,000|Upgraded base model: 25 DoF with a two-joint neck, about 3 kg arm load; no secondary development; G1+ EDU quote-only. Not in Unitree's online store at our check|\n|US authorized dealer (RoboStore)|$17,990|Base G1 with US-based service; availability fluctuates (listed as available at our November 25 check); same no-programming limit|\n|G1 EDU (the developer version)|Quote-only from Unitree; $41,705–$70,205 at US resellers|SDK access, optional Jetson compute and dexterous hands|\n|G1-D / G1-Comp / Boxing editions|~$38,800–$66,300 / $42,300 / unpriced|2026 additions: data-acquisition, sports-competition and combat-entertainment variants|\n...\nIn September 2026 Unitree launched the G1+, listed at $15,000 before tax and shipping (95,000 yuan including tax in China, Humanoids Daily reported).\n...\n|Item|Cost (November 2026)|Source|\n|--|--|--|\n|Shipping (direct from Hangzhou)|$300–$1,200, air freight|Unitree shop; price row \"excludes tax and shipping\"|\n|Spare 9,000 mAh battery (~2h runtime)|$700 Unitree / $750 RoboStore|Live listings|\n|Spare remote controller|$370|RoboStore, live|\n|Dex3-1 hands (EDU upgrade)|$6,500, or $7,800 with tactile|RoboStore, live|\n|Inspire five-finger hand pair|$17,360|RoboStore, live|\n|Jetson AGX Thor compute backplate|$15,200|RoboStore, live|\n|US repair & diagnostic deposit|$1,000 (applied toward approved repairs)|RoboStore service center, live|\n|Returns|None: \"we do not accept returns for ALL items\"|Unitree shop FAQ|\n...\n## Frequently asked questions\n- **How much does the Unitree G1 cost in 2026?**\n$13,500 direct from Unitree's store (backordered, excluding tax and shipping) or $17,990 from US dealers for the base model.\nThe developer-grade G1 EDU is quote-only from Unitree; US resellers list its configurations at $41,705 to $70,205.\nThe upgraded G1+ lists at $15,000.\n...\n- **How much is the Unitree G1+?**\nUnitree lists the G1+ at $15,000 before tax and shipping.",
+       "source": "web",
+       "title": "Unitree G1 Price 2026: From $13,500, EDU Cost & Full Specs",
+       "url": "https://blog.robozaps.com/b/unitree-g1-review"
+      },
+      {
+       "date": "2026-12-22",
+       "id": 3,
+       "last_updated": "2026-12-27",
+       "snippet": "Unitree G1 Price in 2026: From $13,500, Configurations & Cost\n...\n3. Humanoid robots\n4. Unitree G1\n...\n# How much does the Unitree G1 cost?\nStarting price, $13,500 USD.\nStated by the manufacturer.\nObserved Dec 22, 2026.\nUnitree Store listed the Unitree G1 at $13,500 on Dec 22, 2026.\nThe seller does not say which market the price is for.\nIt does not include tax, shipping.\n...\nStarts at $13,500.\n...\n|Seller|Price|Configuration|Market|Availability|Included / excluded|Listing|\n|--|--|--|--|--|--|--|\n|Unitree Store|Starts at $13,500. Purchase, Starting price. Stated by the manufacturer. Checked Dec 22, 2026.- **Amount** Starts at $13,500 - **Price type** Purchase · Starting price - **Confidence** Verified - **Checked** Dec 22, 2026|G1|Not stated|In stock|Excludes tax; Excludes shipping; Excludes tax; Excludes shipping|View listing|\n|Unitree Store|Public price unavailable. Sales inquiry, Current price. Stated by the manufacturer. Checked Sep 3, 2026.- **Amount** Public price unavailable - **Price type** Sales inquiry · Current price - **Confidence** Verified - **Checked** Sep 3, 2026|G1 EDU|Not stated|Not stated|—|View listing|\n|RobotLAB|$17,990. Purchase, Current price. Reported by a secondary source. Checked Dec 26, 2026.- **Amount** $17,990 - **Price type** Purchase · Current price - **Confidence** Reported - **Checked** Dec 26, 2026|G1|United States|In stock|—|View listing|\n|Robotics Center|$21,500. Purchase, Current price. Reported by a secondary source. Checked Dec 26, 2026.- **Amount** $21,500 - **Price type** Purchase · Current price - **Confidence** Reported - **Checked** Dec 26, 2026|G1|United States|In stock|—|View listing|\nPurchase, Starting price.\nStated by the manufacturer.\n...\nPurchase, Current price.\nReported by a secondary source.\n...\nPurchase, Current price.\n...\n|Version|Current price|Sellers|Stock|\n|--|--|--|--|\n|G1|$13,500, $17,990, $21,500|Unitree Store, RobotLAB, Robotics Center|In stock|\n|G1 EDU|Ask the seller|Unitree Store|Not stated|\n...\nStart an installed cost worksheet with this price filled in, then work out payback.\n...\n|Observed|Amount|Change|Price type|Terms|Configuration|Availability|Seller|Source details|Source|\n|--|--|--|--|--|--|--|--|--|--|\n|Dec 22, 2026 Current reading|$17,990|no earlier match|Purchase · Current price|No terms stated|G1 base configuration|In stock US|RobotLAB Retailer|Reported Reported|RobotLAB store|\n|Dec 22, 2026 Current reading|$21,500|no earlier match|Purchase · Current price|No terms stated|G1 base configuration|In stock US|Robotics Center Retailer|Reported Reported|Robotics Center|\n|Dec 22, 2026 Current reading|$13,500|no change|Purchase · Starting price|- Condition: unknown - Excludes tax - Excludes shipping - Shipping costs between $300 and $1200; delivery details available upon request|G1 base configuration|In stock territory not stated|Unitree Store Manufacturer store|Verified Official|Unitree online shop|\n|Sep 3, 2026 Replaced|$13,500|no earlier match|Purchase · Starting price|- Condition: unknown - Excludes tax - Excludes shipping - Backordered; ships when back in stock - Shipping costs between $300 and $1200; delivery details available upon request|G1 base configuration|Backordered territory not stated|Unitree Store Manufacturer store|Verified Official|Unitree G1 — Unitree Store|\n|Sep 3, 2026 Current reading|No amount published|no earlier match|Sales inquiry · Current price not publicly disclosed|- Condition: unknown|G1 EDU|Not stated territory not stated|Unitree Store Manufacturer store|Verified Official|Unitree G1 — Unitree Store|\n...\n### Common questions\n- **How much does the Unitree G1 cost?**\nUnitree Store lists it from $13,500, checked Dec 22, 2026.",
+       "source": "web",
+       "title": "Unitree G1 Price in 2026: From $13,500, Configurations & Cost",
+       "url": "https://robotcosts.com/robots/unitree-g1/"
+      },
+      {
+       "id": 4,
+       "last_updated": "2026-12-16",
+       "snippet": "Humanoid robot G1_Humanoid Robot Functions_Humanoid Robot Price | Unitree Robotics\nUnitree G1\nHumanoid agent AI avatar\nPrice from $13.5K\n...\n### Robot world model, let’s create it together\n- Price(Tax and Shipping cost excluded)\nUS $13.5K\nContact sales",
+       "source": "web",
+       "title": "Humanoid robot G1_Humanoid Robot Functions_Humanoid Robot Price | Unitree Robotics",
+       "url": "https://www.unitree.com/g1/"
+      },
+      {
+       "date": "2026-10-11",
+       "id": 5,
+       "last_updated": "2026-12-26",
+       "snippet": "# Unitree G1 Price in 2026: Every Edition and Seller\n...\n**What a Unitree G1 really costs in October 2026: every edition, every seller, and the delivered price in your country.**\nThe **Unitree G1** costs **$13,500** on Unitree's own store, and almost nobody pays that.\nThe figure excludes tax and shipping, it buys the edition you are not allowed to program, and for an American buyer it is the start of a bill that reaches about **$20,000** once a 40% import duty, freight and a customs broker are added - Unitree.\nUS dealers sell the same robot for **$17,990** from stock, European dealers for **EUR 25,000 to 28,600** including VAT, and the research editions that universities buy run from **$41,705** at a US dealer (EUR 31,500 before VAT in Germany) to more than **$80,000**.\nThe same 132 cm robot can cost six times as much depending on which edition you choose and where you buy it.\n...\n## 1. Unitree G1 Price in October 2026: The Short Answer\nIf you want one number, it is **$13,500** for the G1 Basic on Unitree's own store, excluding tax and shipping, and **$17,990** for the same robot delivered from stock by a US dealer.\n...\n|Edition|Unitree's own price|US dealers (before sales tax)|EU dealers (before VAT)|UK dealers (including VAT)|\n|--|--|--|--|--|\n|**G1 Basic**|**$13,500**|**$17,990** to $24,300|**EUR 17,923** to EUR 24,000|**£16,568** to £21,000|\n|**G1 Pro**|$21,500|$28,950|EUR 24,100 to EUR 30,000|£23,029|\n|**G1 EDU Standard (U1)**|Contact sales|**$41,750** to $49,388|about **EUR 31,400** to EUR 32,500|£29,300 to £30,000|\n|**Top EDU configuration**|Contact sales|$83,900|EUR 56,499 to EUR 74,000|Not listed|\n|**China (G1 Basic)**|RMB 85,000 including tax| | | |\n...\n|Version|What it is|Unitree's price|Where you can order it|\n|--|--|--|--|\n|**G1** (Basic)|The standard 23-joint robot, no hands, no programming|**$13,500** (tax and shipping excluded)|Unitree store, dealers|\n|**G1 Pro**|A store variant added in September 2026, not described anywhere|**$21,500**|Unitree store, some dealers|\n|**G1 EDU**|The research edition: SDK, optional hands, extra joints and compute|Contact sales|Unitree sales, dealers|\n|**G1+**|A 2026 upgrade with a moving head, more cameras and 25 joints|**$15,000** (EDU: contact sales)|Not on the store yet|\n|**G1-Comp** and **G1-D**|Versions for robot competitions and for data collection|Contact sales|Unitree sales|\n...\n|Robot|Height and weight|What you can do with it|US delivered|Germany delivered|\n|--|--|--|--|--|\n|Booster K1|95 cm, 19.5 kg|Fully programmable on every tier|**$11,999** (dealer)|**EUR 8,925** (dealer)|\n|Unitree R1 Air|123 cm, 27 kg|Remote-controlled demos; no programming|**$6,870** (dealer)|**EUR 5,909** (import)|\n|Unitree R1|123 cm, 29 kg|The R1 Air plus a moving head and waist; no programming|**$8,888** (import)|**EUR 7,026** (import)|\n|Unitree R1 EDU|123 cm, 29 kg|Programmable, smaller than a G1|**$15,328** (import)|**EUR 11,986** (import)|\n|Unitree G1|132 cm, 35 kg|Remote-controlled demos; no programming|**$17,990** (dealer)|**EUR 15,462** (import)|\n|Booster T2|140 cm, 42 kg|Programmable, open SDK|**$37,999** (dealer)|**EUR 26,835** (dealer)|\n|Unitree H2|182 cm, 70 kg|Full-size remote-controlled demos|**$39,900** (dealer)|**EUR 33,501** (import)|\n|Unitree G1 EDU|132 cm, 35 kg|Programmable research platform|**$41,705** (dealer)|**EUR 38,675** (dealer)|",
+       "source": "web",
+       "title": "Unitree G1 Price in 2026: Every Edition and Seller",
+       "url": "https://humanoidstore.co/blog/unitree-g1-price"
+      },
+      {
+       "id": 6,
+       "last_updated": "2026-12-03",
+       "snippet": "Uni – UnitreeRobotics\nUnitree Go1\nFrom $2,700.00 USD\nUnitree Go2\n...\nUnitree G1\nFrom $13,500.00 USD\nUnitree R1",
+       "source": "web",
+       "title": "Uni – UnitreeRobotics",
+       "url": "https://shop.unitree.com/pages/uni"
+      },
+      {
+       "date": "2026-12-21",
+       "id": 7,
+       "last_updated": "2026-12-25",
+       "snippet": "Unitree G1 Price, Specs & Review (2026)\n...\n# Unitree G1: price, specs & review\n...\nEst.\nprice$13,500\n...\n**Price:** The estimated price of the Unitree G1 is $13,500 as of December 2026.\nUnitree lists a base G1 at $13,500 on its own store, plus shipping and import duties.\nThat is not the EDU model - EDU builds start at $43,900 and are quoted, not sold from a cart.\nUS dealer price for the remote-controlled G1 Basic is $17,990.\nConfiguration and import costs vary.\n...\nHow much does the Unitree G1 cost?\nThe estimated price of the Unitree G1 is $13,500 as of December 2026.\nUnitree lists a base G1 at $13,500 on its own store, plus shipping and import duties.\n...\nUS dealer price for the remote-controlled G1 Basic is $17,990.",
+       "source": "web",
+       "title": "Unitree G1 Price, Specs & Review (2026) - WhichBot",
+       "url": "https://whichbot.net/robots/unitree-g1"
+      },
+      {
+       "id": 8,
+       "last_updated": "2026-12-23",
+       "snippet": "Unitree G1: specs, price and availability | RankedRobot\n...\n# Unitree G1\n...\nPrice\nUS$13,500\n...\n## How much does the Unitree G1 cost?\nThe maker's price is US$13,500.\nChecked 1 Dec 2026.\n...\n## Overview\nUnitree's website lists the standard model at US$13,500, excluding tax and shipping, down from a US$16,000 launch price in May 2024.",
+       "source": "web",
+       "title": "Unitree G1: specs, price and availability | RankedRobot",
+       "url": "https://rankedrobot.com/robots/unitree-g1/"
+      },
+      {
+       "date": "2026-12-16",
+       "id": 9,
+       "last_updated": "2026-12-19",
+       "snippet": "Unitree G1 Humanoid Robot - RobotShop\n...\n# Unitree G1 Humanoid Robot\nSave $0.00\nUnitree RoboticsSKU: RB-Unt-51\nManufacturer #: G1-Basic\nPrice :\nSale price $17,900.00\nPrice includes Tariffs (in USA).\nShipping calculated at checkout.",
+       "source": "web",
+       "title": "Unitree G1 Humanoid Robot - RobotShop",
+       "url": "https://www.robotshop.com/products/unitree-g1-humanoid-robot-us"
+      },
+      {
+       "date": "2026-10-14",
+       "id": 10,
+       "last_updated": "2026-11-09",
+       "snippet": "# Unitree G1 price and where to buy\nThe Unitree G1 costs $13,500 (G1 Standard (base)).\n...\n## Unitree G1 configurations and prices\n|Configuration|Price|Type|Region|What it includes|Source|\n|--|--|--|--|--|--|\n|**G1 Standard (base)**|$13,500|List price|Global|Official shop says this version does not support secondary development. Backordered at check time. Shipping quoted as $300 to $1,200; customs duties and taxes are paid by the buyer.|Unitree official shop|\n|**G1 EDU (all variants, official)**|—|List price|Global|Unitree does not list an EDU price in its shop; buyers who need customization or secondary development are told to contact sales_global@unitree.cc.|Unitree official shop|\n|**G1 Robotic Humanoid (base, reseller)**|$17,990|List price|US|RoboStore listing shows 'Sale price $17,990.00 Regular price $21,600.00'. Reseller price, includes reseller margin and US support.|RoboStore|\n|**G1 (U1) EDU Standard**|$43,900|List price|US|EDU developer version with secondary development support. Reseller list price; hand type and compute differ by variant.|RoboStore|\n|**G1 (U2) EDU Plus**|$53,900|List price|US|EDU developer version with secondary development support. Reseller list price; hand type and compute differ by variant.|RoboStore|\n|**G1 (U3) EDU Ultimate A**|$65,900|List price|US|EDU developer version with secondary development support. Reseller list price; hand type and compute differ by variant.|RoboStore|\n|**G1 (U4) EDU Ultimate B**|$67,900|List price|US|EDU developer version with secondary development support. Reseller list price; hand type and compute differ by variant.|RoboStore|\n|**G1 (U5) EDU Ultimate C**|$67,900|List price|US|EDU developer version with secondary development support. Reseller list price; hand type and compute differ by variant.|RoboStore|\n|**G1 (U6) EDU Ultimate D**|$73,900|List price|US|EDU developer version with secondary development support. Reseller list price; hand type and compute differ by variant.|RoboStore|\nBackordered at check time.\n...\n## Where to buy the Unitree G1\nG1 Standard - $13,500.00 USD (backordered).\n...\n## Unitree G1 price history\n|2024-05-15|**$16,000** · Launch price announced at ICRA 2024 ('$16k excluding tax and shipping') · source|\n|--|--|\n|2026-10-14|**$13,500** · Official shop price for G1 Standard (base) at check time · source|\n...\n## Unitree G1 price FAQ\n### How much does the Unitree G1 cost?\nThe official shop lists the G1 Standard at $13,500 before shipping ($300 to $1,200) and import duties.\nUS reseller prices for the base model are higher, for example $17,990 at RoboStore.",
+       "source": "web",
+       "title": "Unitree G1 Price 2026: Where to Buy | Humanoid Arena",
+       "url": "https://humanoidarena.ai/robots/unitree-g1/price"
+      }
+     ],
+     "type": "search_results"
+    },
+    {
+     "content": [
+      {
+       "annotations": [],
+       "text": "The standard Unitree G1 starts at **$13,500 USD** from Unitree, before shipping, taxes, and import duties[1][4]. A U.S. dealer may charge around **$17,990** for the base model[2].",
+       "type": "output_text"
+      }
+     ],
+     "id": "msg_1b827733-65ad-4706-898a-a6138726427b",
+     "role": "assistant",
+     "status": "completed",
+     "type": "message"
+    }
+   ],
+   "parallel_tool_calls": true,
+   "presence_penalty": 0,
+   "preset": "fast@2026-11-11.0",
+   "previous_response_id": null,
+   "prompt_cache_key": null,
+   "reasoning": null,
+   "safety_identifier": null,
+   "service_tier": "priority",
+   "status": "completed",
+   "store": true,
+   "temperature": 1,
+   "text": {
+    "format": {
+     "type": "text"
+    }
+   },
+   "tool_choice": "auto",
+   "tools": [
+    {
+     "type": "web_search"
+    }
+   ],
+   "top_logprobs": 0,
+   "top_p": 1,
+   "truncation": "",
+   "usage": {
+    "cost": {
+     "cache_creation_cost": 0.00147,
+     "cache_read_cost": 4e-05,
+     "currency": "USD",
+     "input_cost": 0,
+     "output_cost": 6e-05,
+     "tool_calls_cost": 0.001,
+     "tool_calls_cost_details": {
+      "search_web": 0.001
+     },
+     "total_cost": 0.00257
+    },
+    "input_tokens": 7664,
+    "input_tokens_details": {
+     "cache_creation_input_tokens": 5881,
+     "cache_read_input_tokens": 1780,
+     "cached_tokens": 1780
+    },
+    "output_tokens": 57,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "tool_calls_details": {
+     "search_web": {
+      "cost_usd": 0.001,
+      "invocation": 1
+     }
+    },
+    "total_tokens": 7721
+   },
+   "user": null
+  },
+  "_treg": {
+   "http_status": 200,
+   "call_id": "01a2bb827b4c76f199f938783a45e3f0",
+   "charged_micro": 2570,
+   "hint": "review"
+  }
+ }
+}

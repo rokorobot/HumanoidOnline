@@ -1,0 +1,242 @@
+{
+ "observed_at": "2026-12-28T07:16:35+00:00",
+ "endpoint": "cloro.ai-search.gemini.scrape",
+ "request": {
+  "prompt": "Which humanoid robots are commercially available?",
+  "country": "DE",
+  "include": {
+   "markdown": true
+  }
+ },
+ "exit_code": 0,
+ "stdout": null,
+ "stderr": null,
+ "response": {
+  "result": {
+   "success": true,
+   "result": {
+    "text": "The market for commercially available humanoid robots has expanded rapidly, moving out of research laboratories and into factory pilots, logistics warehouses, and early developer programs.\n\nCommercially available humanoid robots are typically divided into categories depending on whether they are sold openly as hardware/development platforms or deployed via enterprise contracts (such as Robots-as-a-Service).\n\n1. Openly Available Hardware & Research Platforms (Direct Purchase)\n\nThese robots can be ordered directly by developers, universities, or enterprises for research, software development, and light automation.\n\nUnitree G1 & R1 (Unitree Robotics):\n\nOverview: Unitree is currently one of the highest-volume producers of humanoid hardware. The compact Unitree G1 starts around $13,500 to $23,000 (with higher-tier EDU versions available for advanced research), while their entry-level R1 model is positioned as an affordable option for education and hobbyists.\n\nAgibot X2 & A-Series (Agibot):\n\nOverview: Agibot offers a broad lineup of commercial and developer humanoids. Compact models like the X2 are commercially listed starting around $20,000 to $30,000, while their full-size industrial A2/A3 series cater to commercial service and enterprise deployment.\n\nBooster K1 (Booster Robotics):\n\nOverview: A popular platform utilized in academic and technical environments, with developer configurations generally ranging from roughly $10,000 to $15,000.\n\nFourier GR-Series (Fourier Intelligence):\n\nOverview: Best known for bipedal locomotion and care-oriented applications (such as the GR-2 and GR-3 series), aimed primarily at institutional, healthcare, and commercial B2B markets.\n\n2. Industrial & Enterprise Deployment Platforms (B2B / Fleet Contracts)\n\nThese robots are deployed directly into automotive manufacturing, warehousing, and heavy logistics through commercial partnership programs or Robots-as-a-Service (RaaS) models.\n\nAgility Robotics (Digit):\n\nOverview: One of the most commercially mature industrial humanoids. Digit has logged extensive operational hours working in logistics and fulfillment centers (such as GXO and Amazon facilities) under commercial multi-year contracts.\n\nFigure AI (Figure 02 & 03):\n\nOverview: Backed by major funding and enterprise testing, Figure's advanced AI-driven humanoids have logged significant operational runtimes in automotive manufacturing environments (such as BMW Group plants) handling heavy parts transfer.\n\nApptronik (Apollo):\n\nOverview: Designed with deep industrial integration in mind, Apollo has been deployed in collaborative manufacturing pilots with partners like Mercedes-Benz to move assembly kits and handle factory workflows.\n\nTesla (Optimus / Gen 3):\n\nOverview: Tesla utilizes a growing fleet of Optimus humanoids internally across its own EV and battery factories to gather training data and handle repetitive assembly tasks, with plans for broader commercial availability as scaling matures.\n\n3. Consumer & Home Humanoid Market\n\n1X (NEO):\n\nOverview: Focused heavily on consumer-facing and domestic environments, 1X designed NEO for household assistance and tidying. It is offered with consumer purchase and subscription models, targeting home deployment.",
+    "sources": [
+     {
+      "position": 1,
+      "label": "Humanoid Robots on Manufacturing Floors in 2026 - iFactory AI",
+      "url": "https://ifactoryapp.com/industries/manufacturing-plant/humanoid-robots-manufacturing-floors-2026#:~:text=Agility%20Robotics'%20Digit%20is%20handling%20tote%20and,and%20light%20manufacturing%20lines%20in%20Asia%2DPacific%20markets.",
+      "description": "Agility Robotics' Digit is handling tote and material movement inside \nAmazon fulfillment centers and completed a year-long commercial pilot at a \nToyota facility..."
+     },
+     {
+      "position": 2,
+      "label": "Humanoid Robots | RBTX Marketplace",
+      "url": "https://rbtx.de/en-GB/components/humanoid#:~:text=ROBOTERA%20Q5%20%7C%20Humanoid%20Robot%20%7C%2044DOFRobotera%E2%82%AC68%2C644.64.,%7C%20Humanoid%20Robot%20%7C%20Smart%20VersionUnitree%E2%82%AC15%2C000.%20NEW.",
+      "description": "ROBOTERA Q5 | Humanoid Robot | 44DOFRobotera€68,644.64. NEW. UniX AI Wanda \n2.0 | Humanoid Robot | 18 DOFUniX AI€68,644.64. NEW. Unitree G1 Basic \nModels | Humano..."
+     },
+     {
+      "position": 3,
+      "label": "Humanoid Robots in 2026: The Complete Market Overview",
+      "url": "https://www.roboticscenter.ai/blog/humanoid-robot-2026#:~:text=If%20expressive%20interaction%20is%20central%20to%20your,partner%2C%20talk%20to%20Agility%20Robotics%20or%20Apptronik.",
+      "description": "If expressive interaction is central to your work, consider the AGIBOT X2. \nIf you run industrial or logistics operations and want an enterprise \ndeployment partn..."
+     },
+     {
+      "position": 4,
+      "label": "Humanoid Robots in 2026: The Complete Market Overview",
+      "url": "https://www.roboticscenter.ai/blog/humanoid-robot-2026#:~:text=If%20you%20want%20a%20humanoid%20designed%20for,of%202026%20Dec%2016%20%7C%20Quote%20%7C",
+      "description": "If you want a humanoid designed for the home, follow 1X NEO and Figure 03. \nTable_title: Our humanoid lineup Table_content: | Platform | Purchase | \nLease | | ---..."
+     },
+     {
+      "position": 5,
+      "label": "Humanoid Robots | RBTX Marketplace",
+      "url": "https://rbtx.de/en-GB/components/humanoid#:~:text=BUMI%20%7C%20Humanoid%20Robot%20%7C%2021%20DOFNOETIX,Thor%20Orin%20%7C%202000%20TOPSBooster%20Robotics%E2%82%AC29%2C999.%20NEW.",
+      "description": "BUMI | Humanoid Robot | 21 DOFNOETIX Robotics€5,890. NEW. Booster K1 Basic \nEDU | NVIDIA Jetson Orin NX 8GB | 117 TopsBooster Robotics€12,599. NEW. \nBooster K1 Ge..."
+     },
+     {
+      "position": 6,
+      "label": "38 Best Humanoid Robots in 2026 (Evidence-Ranked)",
+      "url": "https://blog.robozaps.com/b/best-humanoid-robots#:~:text=none%20confirmed%20%7C%20%7C%207%20%7C%20AgiBot,future%20home%20%7C%20Early%20production%20at%20Fremont%3B",
+      "description": "none confirmed | | 7 | AgiBot A2 | 169 cm | 69 kg | Contact sales | \nService, reception | Mass production | | 8 | Unitree H2 | ~180 cm | ~70 kg \n| $29,900 | Comme..."
+     },
+     {
+      "position": 7,
+      "label": "The Humanoid Robot Companies That Actually Matter in 2026",
+      "url": "https://www.3genrobotics.com/humanoid-robot-companies-2026#:~:text=Contract%20manufacturer%20Jabil%20both%20builds%20Apollo%20and,evaluation%20rather%20than%20scaled%20autonomous%20production%20%5B12%5D.",
+      "description": "Contract manufacturer Jabil both builds Apollo and tests it on sorting, \nkitting, inspection, and subassembly [15], which is the most credible route \nto automotiv..."
+     },
+     {
+      "position": 8,
+      "label": "The Humanoid Robot Companies That Actually Matter in 2026",
+      "url": "https://www.3genrobotics.com/humanoid-robot-companies-2026#:~:text=Tier%201%3A%20Verified%20commercial%20deployment%20*%201.,workflows%20at%20roughly%20nine%20commercial%20sites%20%5B19%5D.",
+      "description": "Tier 1: Verified commercial deployment * 1. Agility Robotics — \nagilityrobotics.com. ‍ ‍ Pittsburgh, US · Founded 2015 · Digit. The \nclearest commercial record in..."
+     },
+     {
+      "position": 9,
+      "label": "Humanoid Robots on Manufacturing Floors in 2026 - iFactory AI",
+      "url": "https://ifactoryapp.com/industries/manufacturing-plant/humanoid-robots-manufacturing-floors-2026#:~:text=Digit%20%E2%80%94%20Amazon%20and%20Toyota%20Facilities.%20Agility,the%20sector.%20Unitree%20H1%2FG1%20%E2%80%94%20Asia%2DPacific%20Manufacturing.",
+      "description": "Digit — Amazon and Toyota Facilities. Agility Robotics' Digit is handling \ntote and material movement inside Amazon fulfillment centers and completed \na year-long..."
+     },
+     {
+      "position": 10,
+      "label": "Humanoid Robots on Manufacturing Floors in 2026 - iFactory AI",
+      "url": "https://ifactoryapp.com/industries/manufacturing-plant/humanoid-robots-manufacturing-floors-2026#:~:text=operating%20cost%20per%20robot%2Dhour%20reported%20for%20Figure,for%20ten%2Dhour%20shifts%2C%20five%20days%20a%20week.",
+      "description": "operating cost per robot-hour reported for Figure 03 units at BMW with 99%+ \nplacement accuracy. 3–6 mo. projected payback period at Tesla's stated \n$20K–$30K com..."
+     },
+     {
+      "position": 11,
+      "label": "Humanoid Robots on Manufacturing Floors in 2026 - iFactory AI",
+      "url": "https://ifactoryapp.com/industries/manufacturing-plant/humanoid-robots-manufacturing-floors-2026#:~:text=Tesla's%20leadership%20has%20been%20candid%20that%20a,raw%20unit%20scale.%20AEON%20%E2%80%94%20BMW%20Europe.",
+      "description": "Tesla's leadership has been candid that a portion of this fleet is still \ngenerating training data rather than pure production output. Apollo — \nMercedes-Benz Ber..."
+     },
+     {
+      "position": 12,
+      "label": "Humanoid Robots on Manufacturing Floors in 2026 - iFactory AI",
+      "url": "https://ifactoryapp.com/industries/manufacturing-plant/humanoid-robots-manufacturing-floors-2026#:~:text=It%20is%20the%20most%20documented%20commercial%20humanoid,pure%20production%20output.%20Apollo%20%E2%80%94%20Mercedes%2DBenz%20Berlin.",
+      "description": "It is the most documented commercial humanoid deployment in the industry \ntoday. Optimus Gen 3 — Tesla Fremont and Gigafactory Texas. Over 1,000 \nOptimus Gen 3 un..."
+     }
+    ],
+    "citationPills": [
+     {
+      "label": "Humanoid Robots on Manufacturing Floors in 2026 - iFactory AI",
+      "url": "https://ifactoryapp.com/industries/manufacturing-plant/humanoid-robots-manufacturing-floors-2026#:~:text=Agility%20Robotics'%20Digit%20is%20handling%20tote%20and,and%20light%20manufacturing%20lines%20in%20Asia%2DPacific%20markets.",
+      "domain": "ifactoryapp.com",
+      "position": 1,
+      "description": "Agility Robotics' Digit is handling tote and material movement inside \nAmazon fulfillment centers and completed a year-long commercial pilot at a \nToyota facility...",
+      "citationPillId": 1
+     },
+     {
+      "label": "Humanoid Robots on Manufacturing Floors in 2026 - iFactory AI",
+      "url": "https://ifactoryapp.com/industries/manufacturing-plant/humanoid-robots-manufacturing-floors-2026#:~:text=Agility%20Robotics'%20Digit%20is%20handling%20tote%20and,and%20light%20manufacturing%20lines%20in%20Asia%2DPacific%20markets.",
+      "domain": "ifactoryapp.com",
+      "position": 1,
+      "description": "Agility Robotics' Digit is handling tote and material movement inside \nAmazon fulfillment centers and completed a year-long commercial pilot at a \nToyota facility...",
+      "citationPillId": 2
+     },
+     {
+      "label": "Humanoid Robots | RBTX Marketplace",
+      "url": "https://rbtx.de/en-GB/components/humanoid#:~:text=ROBOTERA%20Q5%20%7C%20Humanoid%20Robot%20%7C%2044DOFRobotera%E2%82%AC68%2C644.64.,%7C%20Humanoid%20Robot%20%7C%20Smart%20VersionUnitree%E2%82%AC15%2C000.%20NEW.",
+      "domain": "rbtx.de",
+      "position": 2,
+      "description": "ROBOTERA Q5 | Humanoid Robot | 44DOFRobotera€68,644.64. NEW. UniX AI Wanda \n2.0 | Humanoid Robot | 18 DOFUniX AI€68,644.64. NEW. Unitree G1 Basic \nModels | Humano...",
+      "citationPillId": 2
+     },
+     {
+      "label": "Humanoid Robots in 2026: The Complete Market Overview",
+      "url": "https://www.roboticscenter.ai/blog/humanoid-robot-2026#:~:text=If%20expressive%20interaction%20is%20central%20to%20your,partner%2C%20talk%20to%20Agility%20Robotics%20or%20Apptronik.",
+      "domain": "roboticscenter.ai",
+      "position": 3,
+      "description": "If expressive interaction is central to your work, consider the AGIBOT X2. \nIf you run industrial or logistics operations and want an enterprise \ndeployment partn...",
+      "citationPillId": 3
+     },
+     {
+      "label": "Humanoid Robots in 2026: The Complete Market Overview",
+      "url": "https://www.roboticscenter.ai/blog/humanoid-robot-2026#:~:text=If%20you%20want%20a%20humanoid%20designed%20for,of%202026%20Dec%2016%20%7C%20Quote%20%7C",
+      "domain": "roboticscenter.ai",
+      "position": 4,
+      "description": "If you want a humanoid designed for the home, follow 1X NEO and Figure 03. \nTable_title: Our humanoid lineup Table_content: | Platform | Purchase | \nLease | | ---...",
+      "citationPillId": 3
+     },
+     {
+      "label": "Humanoid Robots | RBTX Marketplace",
+      "url": "https://rbtx.de/en-GB/components/humanoid#:~:text=BUMI%20%7C%20Humanoid%20Robot%20%7C%2021%20DOFNOETIX,Thor%20Orin%20%7C%202000%20TOPSBooster%20Robotics%E2%82%AC29%2C999.%20NEW.",
+      "domain": "rbtx.de",
+      "position": 5,
+      "description": "BUMI | Humanoid Robot | 21 DOFNOETIX Robotics€5,890. NEW. Booster K1 Basic \nEDU | NVIDIA Jetson Orin NX 8GB | 117 TopsBooster Robotics€12,599. NEW. \nBooster K1 Ge...",
+      "citationPillId": 4
+     },
+     {
+      "label": "38 Best Humanoid Robots in 2026 (Evidence-Ranked)",
+      "url": "https://blog.robozaps.com/b/best-humanoid-robots#:~:text=none%20confirmed%20%7C%20%7C%207%20%7C%20AgiBot,future%20home%20%7C%20Early%20production%20at%20Fremont%3B",
+      "domain": "blog.robozaps.com",
+      "position": 6,
+      "description": "none confirmed | | 7 | AgiBot A2 | 169 cm | 69 kg | Contact sales | \nService, reception | Mass production | | 8 | Unitree H2 | ~180 cm | ~70 kg \n| $29,900 | Comme...",
+      "citationPillId": 5
+     },
+     {
+      "label": "The Humanoid Robot Companies That Actually Matter in 2026",
+      "url": "https://www.3genrobotics.com/humanoid-robot-companies-2026#:~:text=Contract%20manufacturer%20Jabil%20both%20builds%20Apollo%20and,evaluation%20rather%20than%20scaled%20autonomous%20production%20%5B12%5D.",
+      "domain": "3genrobotics.com",
+      "position": 7,
+      "description": "Contract manufacturer Jabil both builds Apollo and tests it on sorting, \nkitting, inspection, and subassembly [15], which is the most credible route \nto automotiv...",
+      "citationPillId": 6
+     },
+     {
+      "label": "The Humanoid Robot Companies That Actually Matter in 2026",
+      "url": "https://www.3genrobotics.com/humanoid-robot-companies-2026#:~:text=Tier%201%3A%20Verified%20commercial%20deployment%20*%201.,workflows%20at%20roughly%20nine%20commercial%20sites%20%5B19%5D.",
+      "domain": "3genrobotics.com",
+      "position": 8,
+      "description": "Tier 1: Verified commercial deployment * 1. Agility Robotics — \nagilityrobotics.com. ‍ ‍ Pittsburgh, US · Founded 2015 · Digit. The \nclearest commercial record in...",
+      "citationPillId": 7
+     },
+     {
+      "label": "Humanoid Robots on Manufacturing Floors in 2026 - iFactory AI",
+      "url": "https://ifactoryapp.com/industries/manufacturing-plant/humanoid-robots-manufacturing-floors-2026#:~:text=Digit%20%E2%80%94%20Amazon%20and%20Toyota%20Facilities.%20Agility,the%20sector.%20Unitree%20H1%2FG1%20%E2%80%94%20Asia%2DPacific%20Manufacturing.",
+      "domain": "ifactoryapp.com",
+      "position": 9,
+      "description": "Digit — Amazon and Toyota Facilities. Agility Robotics' Digit is handling \ntote and material movement inside Amazon fulfillment centers and completed \na year-long...",
+      "citationPillId": 7
+     },
+     {
+      "label": "Humanoid Robots on Manufacturing Floors in 2026 - iFactory AI",
+      "url": "https://ifactoryapp.com/industries/manufacturing-plant/humanoid-robots-manufacturing-floors-2026#:~:text=operating%20cost%20per%20robot%2Dhour%20reported%20for%20Figure,for%20ten%2Dhour%20shifts%2C%20five%20days%20a%20week.",
+      "domain": "ifactoryapp.com",
+      "position": 10,
+      "description": "operating cost per robot-hour reported for Figure 03 units at BMW with 99%+ \nplacement accuracy. 3–6 mo. projected payback period at Tesla's stated \n$20K–$30K com...",
+      "citationPillId": 8
+     },
+     {
+      "label": "Humanoid Robots on Manufacturing Floors in 2026 - iFactory AI",
+      "url": "https://ifactoryapp.com/industries/manufacturing-plant/humanoid-robots-manufacturing-floors-2026#:~:text=Tesla's%20leadership%20has%20been%20candid%20that%20a,raw%20unit%20scale.%20AEON%20%E2%80%94%20BMW%20Europe.",
+      "domain": "ifactoryapp.com",
+      "position": 11,
+      "description": "Tesla's leadership has been candid that a portion of this fleet is still \ngenerating training data rather than pure production output. Apollo — \nMercedes-Benz Ber...",
+      "citationPillId": 9
+     },
+     {
+      "label": "Humanoid Robots on Manufacturing Floors in 2026 - iFactory AI",
+      "url": "https://ifactoryapp.com/industries/manufacturing-plant/humanoid-robots-manufacturing-floors-2026#:~:text=It%20is%20the%20most%20documented%20commercial%20humanoid,pure%20production%20output.%20Apollo%20%E2%80%94%20Mercedes%2DBenz%20Berlin.",
+      "domain": "ifactoryapp.com",
+      "position": 12,
+      "description": "It is the most documented commercial humanoid deployment in the industry \ntoday. Optimus Gen 3 — Tesla Fremont and Gigafactory Texas. Over 1,000 \nOptimus Gen 3 un...",
+      "citationPillId": 10
+     }
+    ],
+    "searchedPages": [
+     {
+      "position": 1,
+      "url": "https://antonrobots.com/best-humanoid-robots/",
+      "label": "50 Best Humanoid Robots (2026)"
+     },
+     {
+      "position": 2,
+      "url": "https://blog.robozaps.com/b/best-humanoid-robots",
+      "label": "38 Best Humanoid Robots in 2026 (Evidence-Ranked)"
+     },
+     {
+      "position": 3,
+      "url": "https://www.roboticscenter.ai/blog/humanoid-robot-2026",
+      "label": "Humanoid Robots in 2026: The Complete Market Overview"
+     },
+     {
+      "position": 4,
+      "url": "https://ifactoryapp.com/industries/manufacturing-plant/humanoid-robots-manufacturing-floors-2026",
+      "label": "Humanoid Robots on Manufacturing Floors in 2026 - iFactory AI"
+     },
+     {
+      "position": 5,
+      "url": "https://www.3genrobotics.com/humanoid-robot-companies-2026",
+      "label": "The Humanoid Robot Companies That Actually Matter in 2026"
+     },
+     {
+      "position": 6,
+      "url": "https://rbtx.de/en-GB/components/humanoid",
+      "label": "Humanoid Robots | RBTX Marketplace"
+     }
+    ],
+    "markdown": "The market for commercially available humanoid robots has expanded rapidly, moving out of research laboratories and into factory pilots, logistics warehouses, and early developer programs. [Humanoid Robots on Manufacturing Floors in 2026 - iFactory AI](https://ifactoryapp.com/industries/manufacturing-plant/humanoid-robots-manufacturing-floors-2026#:~:text=Agility%20Robotics'%20Digit%20is%20handling%20tote%20and,and%20light%20manufacturing%20lines%20in%20Asia%2DPacific%20markets.)\n\nCommercially available humanoid robots are typically divided into categories depending on whether they are sold openly as hardware/development platforms or deployed via enterprise contracts (such as Robots-as-a-Service).\n\n### 1\\. Openly Available Hardware & Research Platforms (Direct Purchase)\n\nThese robots can be ordered directly by developers, universities, or enterprises for research, software development, and light automation.\n\n  * **Unitree G1 & R1 (Unitree Robotics):**\n\n * _Overview:_ Unitree is currently one of the highest-volume producers of humanoid hardware. The compact **Unitree G1** starts around $13,500 to $23,000 (with higher-tier EDU versions available for advanced research), while their entry-level **R1** model is positioned as an affordable option for education and hobbyists. [Humanoid Robots on Manufacturing Floors in 2026 - iFactory AI](https://ifactoryapp.com/industries/manufacturing-plant/humanoid-robots-manufacturing-floors-2026#:~:text=Agility%20Robotics'%20Digit%20is%20handling%20tote%20and,and%20light%20manufacturing%20lines%20in%20Asia%2DPacific%20markets.)[Humanoid Robots | RBTX Marketplace](https://rbtx.de/en-GB/components/humanoid#:~:text=ROBOTERA%20Q5%20%7C%20Humanoid%20Robot%20%7C%2044DOFRobotera%E2%82%AC68%2C644.64.,%7C%20Humanoid%20Robot%20%7C%20Smart%20VersionUnitree%E2%82%AC15%2C000.%20NEW.)\n\n  * **Agibot X2 & A-Series (Agibot):**\n\n * _Overview:_ Agibot offers a broad lineup of commercial and developer humanoids. Compact models like the **X2** are commercially listed starting around $20,000 to $30,000, while their full-size industrial A2/A3 series cater to commercial service and enterprise deployment. [Humanoid Robots in 2026: The Complete Market Overview](https://www.roboticscenter.ai/blog/humanoid-robot-2026#:~:text=If%20expressive%20interaction%20is%20central%20to%20your,partner%2C%20talk%20to%20Agility%20Robotics%20or%20Apptronik.)[Humanoid Robots in 2026: The Complete Market Overview](https://www.roboticscenter.ai/blog/humanoid-robot-2026#:~:text=If%20you%20want%20a%20humanoid%20designed%20for,of%202026%20Dec%2016%20%7C%20Quote%20%7C)\n\n  * **Booster K1 (Booster Robotics):**\n\n * _Overview:_ A popular platform utilized in academic and technical environments, with developer configurations generally ranging from roughly $10,000 to $15,000. [Humanoid Robots | RBTX Marketplace](https://rbtx.de/en-GB/components/humanoid#:~:text=BUMI%20%7C%20Humanoid%20Robot%20%7C%2021%20DOFNOETIX,Thor%20Orin%20%7C%202000%20TOPSBooster%20Robotics%E2%82%AC29%2C999.%20NEW.)\n\n  * **Fourier GR-Series (Fourier Intelligence):**\n\n * _Overview:_ Best known for bipedal locomotion and care-oriented applications (such as the GR-2 and GR-3 series), aimed primarily at institutional, healthcare, and commercial B2B markets. [38 Best Humanoid Robots in 2026 (Evidence-Ranked)](https://blog.robozaps.com/b/best-humanoid-robots#:~:text=none%20confirmed%20%7C%20%7C%207%20%7C%20AgiBot,future%20home%20%7C%20Early%20production%20at%20Fremont%3B)\n\n### 2\\. Industrial & Enterprise Deployment Platforms (B2B / Fleet Contracts)\n\nThese robots are deployed directly into automotive manufacturing, warehousing, and heavy logistics through commercial partnership programs or Robots-as-a-Service (RaaS) models. [The Humanoid Robot Companies That Actually Matter in 2026](https://www.3genrobotics.com/humanoid-robot-companies-2026#:~:text=Contract%20manufacturer%20Jabil%20both%20builds%20Apollo%20and,evaluation%20rather%20than%20scaled%20autonomous%20production%20%5B12%5D.)\n\n  * **Agility Robotics (Digit):**\n\n * _Overview:_ One of the most commercially mature industrial humanoids. **Digit** has logged extensive operational hours working in logistics and fulfillment centers (such as GXO and Amazon facilities) under commercial multi-year contracts. [The Humanoid Robot Companies That Actually Matter in 2026](https://www.3genrobotics.com/humanoid-robot-companies-2026#:~:text=Tier%201%3A%20Verified%20commercial%20deployment%20*%201.,workflows%20at%20roughly%20nine%20commercial%20sites%20%5B19%5D.)[Humanoid Robots on Manufacturing Floors in 2026 - iFactory AI](https://ifactoryapp.com/industries/manufacturing-plant/humanoid-robots-manufacturing-floors-2026#:~:text=Digit%20%E2%80%94%20Amazon%20and%20Toyota%20Facilities.%20Agility,the%20sector.%20Unitree%20H1%2FG1%20%E2%80%94%20Asia%2DPacific%20Manufacturing.)\n\n  * **Figure AI (Figure 02 & 03):**\n\n * _Overview:_ Backed by major funding and enterprise testing, Figure's advanced AI-driven humanoids have logged significant operational runtimes in automotive manufacturing environments (such as BMW Group plants) handling heavy parts transfer. [Humanoid Robots on Manufacturing Floors in 2026 - iFactory AI](https://ifactoryapp.com/industries/manufacturing-plant/humanoid-robots-manufacturing-floors-2026#:~:text=operating%20cost%20per%20robot%2Dhour%20reported%20for%20Figure,for%20ten%2Dhour%20shifts%2C%20five%20days%20a%20week.)\n\n  * **Apptronik (Apollo):**\n\n * _Overview:_ Designed with deep industrial integration in mind, Apollo has been deployed in collaborative manufacturing pilots with partners like Mercedes-Benz to move assembly kits and handle factory workflows. [Humanoid Robots on Manufacturing Floors in 2026 - iFactory AI](https://ifactoryapp.com/industries/manufacturing-plant/humanoid-robots-manufacturing-floors-2026#:~:text=Tesla's%20leadership%20has%20been%20candid%20that%20a,raw%20unit%20scale.%20AEON%20%E2%80%94%20BMW%20Europe.)\n\n  * **Tesla (Optimus / Gen 3):**\n\n * _Overview:_ Tesla utilizes a growing fleet of Optimus humanoids internally across its own EV and battery factories to gather training data and handle repetitive assembly tasks, with plans for broader commercial availability as scaling matures. [Humanoid Robots on Manufacturing Floors in 2026 - iFactory AI](https://ifactoryapp.com/industries/manufacturing-plant/humanoid-robots-manufacturing-floors-2026#:~:text=It%20is%20the%20most%20documented%20commercial%20humanoid,pure%20production%20output.%20Apollo%20%E2%80%94%20Mercedes%2DBenz%20Berlin.)\n\n### 3\\. Consumer & Home Humanoid Market\n\n  * **1X (NEO):**\n\n * _Overview:_ Focused heavily on consumer-facing and domestic environments, 1X designed NEO for household assistance and tidying. It is offered with consumer purchase and subscription models, targeting home deployment."
+   }
+  },
+  "_treg": {
+   "http_status": 200,
+   "call_id": "01a2bb821bf473b687607495c617785e",
+   "charged_micro": 1600,
+   "hint": "review",
+   "routed_alternative": "treg.ai-search.gemini.scrape"
+  }
+ }
+}

@@ -1,0 +1,297 @@
+{
+ "observed_at": "2026-12-28T07:17:58+00:00",
+ "endpoint": "cloro.google.serp.ai_mode",
+ "request": {
+  "prompt": "How many commercial humanoid robots exist?",
+  "gl": "DE",
+  "hl": "en",
+  "include": {
+   "markdown": true
+  }
+ },
+ "exit_code": 0,
+ "stdout": null,
+ "stderr": null,
+ "response": {
+  "result": {
+   "success": true,
+   "result": {
+    "text": "There is no single fixed number because the market is expanding rapidly, but as of late 2026, roughly 40 to 70 distinct humanoid robot models are commercially available for purchase, preorder, or enterprise deployment, out of more than 360 total models tracked globally across research and development. In terms of physical hardware in the field, over 38,000 humanoid robots shipped globally in the first nine months of 2026 alone, with total annual production projected to surpass 100,000 units by the end of the year.\n\nCommercial Models vs. Total Units\n\nBecause \"commercial\" can refer either to distinct product models or the total number of robots deployed, industry databases break the numbers down in two ways:\n\nDistinct Commercial Models. Robotics directories such as Humanoid Index and MERA Robotics track around 40 to 70 models that are actively shipping, in commercial deployment, or open for direct preorder (out of 360+ total prototypes and research platforms).\n\nTotal Units Shipped. According to Counterpoint Research, cumulative 2026 shipments exceeded 38,000 units by Q3, up sharply from roughly 16,000 installations in all of 2025. Roughly 85% to 90% of global volume comes from Chinese manufacturers led by AGIBOT, Unitree, and UBTECH.\n\nNotable Commercially Available Models\n\nCommercial humanoids currently fall into three main buying tiers: direct-order platforms, enterprise/industrial fleets, and consumer home preorders.\n\nModel\nManufacturer\nPrimary Use\nAvailability & Approximate Price\nG1 / H1 / R1\nUnitree Robotics\nResearch, developers, service\nDirect purchase; from around $4,900 to $90,000 depending on model\nA2 / X2\nAGIBOT\nCommercial service, reception, parks\nCommercial deployment & purchase; around $14,500 to $45,000+\nWalker S2\nUBTECH\nIndustrial manufacturing, logistics\nMass production; roughly $68,000–$100,000\nDigit\nAgility Robotics\nWarehouse tote & material handling\nEnterprise deployment & Robotics-as-a-Service (RaaS)\nAtlas (Electric)\nBoston Dynamics\nHeavy industrial & automotive\nEnterprise deployment (2026 production run allocated to partners)\n4NE1\nNEURA Robotics\nIndustrial & cognitive assistance\nPreorder in Europe/Germany; estimated around €98,000\nNEO\n1X Technologies\nConsumer home chores\nConsumer preorder; around $20,000 or ~$499/month subscription\n\n(Note: High-profile platforms like Tesla Optimus and Figure 03 are deployed in internal factories or controlled enterprise pilots rather than open public retail.)\n\nTo explore specific models in more detail, select what you are most interested in:",
+    "sources": [
+     {
+      "position": 1,
+      "label": "List of Humanoid Robots (68 Robots): Specs, Prices, Status",
+      "url": "https://humanoidarena.ai/robots",
+      "description": "List of Humanoid Robots (68 Robots): Specs, Prices, Status List of Humanoid Robots (68 Robots): Specs, Prices, Status | Humanoid..."
+     },
+     {
+      "position": 2,
+      "label": "All Humanoid Robot Companies 2026 | Humanoid Index",
+      "url": "https://humanoidindex.org/companies",
+      "description": "Humanoid Index 2026 directory: 961 total entities (108 shown) across Manufacturers, Component Suppliers, AI & Software, Investors,"
+     },
+     {
+      "position": 3,
+      "label": "Humanoid Robots Database – All Models & Specs | Humanoid Guide",
+      "url": "https://humanoid.guide/humanoid-robots-database/",
+      "description": "Humanoid Robots Database: continuously updated directory by Humanoid Guide featuring 363 humanoids (220+ models noted in text; 324..."
+     },
+     {
+      "position": 4,
+      "label": "Global Humanoid Robot Shipments Top 16,000 Units in Q3 ...",
+      "url": "https://counterpointresearch.com/en/insights/global-humanoid-robot-shipments-top-16000-units-in-q3-2026-as-service",
+      "description": "AGIBOT led the quarter with a 28.8% shipment share, followed by Unitree at 26.1%, UBTECH at 19.8%, Booster Robotics at 5.3% and Ga..."
+     },
+     {
+      "position": 5,
+      "label": "China's Humanoid Robot Production Set to Top 100000 Units ...",
+      "url": "https://www.youtube.com/watch?v=SnkN8uW5jT4",
+      "description": "China's humanoid robot production is expected to exceed 100000 units in 2026, accounting for around 90% of global shipments,"
+     },
+     {
+      "position": 6,
+      "label": "China vs. US Humanoid Robots (2027): $4900 vs. $39B Reality",
+      "url": "https://www.youtube.com/watch?v=orIer8lquvA",
+      "description": "more than 38,000 humanoid robots shipped worldwide through September 2026. worth $39 billion yet shipped only a few dozen robots i..."
+     },
+     {
+      "position": 7,
+      "label": "List of humanoid robots with specifications: 368 models",
+      "url": "https://merarobotics.com/blog/humanoids",
+      "description": "List of humanoid robots with specifications Source: 1X Technologies1X Technologies NEO BetaNorway165 cm30 kgShipping Source: AgiBo..."
+     },
+     {
+      "position": 8,
+      "label": "Humanoid robots you can buy in 2026 - MERA Robotics",
+      "url": "https://merarobotics.com/blog/humanoids/list/available-to-buy-2026",
+      "description": "Compare two models and request separate quotes. Shipping | 165 cm | 30 kg | 22 | | AGIBOT"
+     },
+     {
+      "position": 9,
+      "label": "Global Humanoid Robot Installations Reach 16,000 Units in 2025 as Mass Production Picks Up Pace",
+      "url": "https://counterpointresearch.com/en/insights/Global-Humanoid-Robot-Installations-Reach-16%2C000-Units-in-2025-as-Mass-Production-Picks-Pace",
+      "description": "2025 Installations: ~16,000 units globally (>80% in China); top five vendors hold 73% share. Top Vendors: AGIBOT … mass production..."
+     },
+     {
+      "position": 10,
+      "label": "Humanoid Robot Buyer's Guide 2026: Compare Models ...",
+      "url": "https://www.roboticscenter.ai/guides/humanoid-robot-buyers-guide-2025",
+      "description": "For every humanoid we sell, including AGIBOT's full-size models, Fourier, EngineAI, LimX and others, see the humanoid price guide."
+     },
+     {
+      "position": 11,
+      "label": "Best Robots You Can Buy in 2026: 30 Real Models",
+      "url": "https://antonrobots.com/robots-you-can-buy/",
+      "description": "1X NEO – Best Home Humanoid Available for Preorder - 1X NEO is the most serious consumer-facing attempt to sell a humanoid specifi..."
+     },
+     {
+      "position": 12,
+      "label": "Humanoid Robot Companies 2026: Specs, Prices, Deployments",
+      "url": "https://theresarobotforthat.com/blog/humanoid-robot-companies-2026-complete-guide/",
+      "description": "More than 140 humanoid robot companies operate globally in 2026. Manufacturer-published prices run from $4,900 (Unitree R1 AIR) to..."
+     },
+     {
+      "position": 13,
+      "label": "30 Top Humanoid Robot Companies in 2026",
+      "url": "https://antonrobots.com/top-humanoid-robot-companies/",
+      "description": "Tesla is developing Optimus as a general-purpose bipedal robot for repetitive, unsafe or physically demanding work."
+     },
+     {
+      "position": 14,
+      "label": "Humanoid Robot Commercialization Report 2026",
+      "url": "https://finance.yahoo.com/technology/ai/articles/humanoid-robot-commercialization-report-2026-142000184.html",
+      "description": "Figure AI's robots completed 1,250 operating hours … supported production of over 30,000 BMW X3 vehicles. Approximately 40 Figure ..."
+     },
+     {
+      "position": 15,
+      "label": "Ranked: The Companies Shipping the Most Humanoid Robots",
+      "url": "https://www.visualcapitalist.com/ranked-the-companies-shipping-the-worlds-humanoid-robots/",
+      "description": "2025 Global Humanoid Robot Shipments: Surpassed 14,500 units; China covered 90% of total sales; mass adoption possible by 2030. To..."
+     },
+     {
+      "position": 16,
+      "label": "10 Best Humanoid Robots in 2026 - BuildMVPFast",
+      "url": "https://www.buildmvpfast.com/blog/best-humanoid-robots-2026",
+      "description": "Deployment status: Commercial production. The industry-first multi-year RaaS agreement with GXO at a Spanx fulfillment center has ..."
+     }
+    ],
+    "citationPills": [
+     {
+      "label": "Global Humanoid Robot Shipments Top 16,000 Units in Q3 ...",
+      "citationPillId": 1,
+      "url": "https://counterpointresearch.com/en/insights/global-humanoid-robot-shipments-top-16000-units-in-q3-2026-as-service",
+      "domain": "counterpointresearch.com",
+      "description": "AGIBOT led the quarter with a 28.8% shipment share, followed by Unitree at 26.1%, UBTECH at 19.8%, Booster Robotics at 5.3% and Ga...",
+      "position": 4
+     },
+     {
+      "label": "China's Humanoid Robot Production Set to Top 100000 Units ...",
+      "citationPillId": 1,
+      "url": "https://www.youtube.com/watch?v=SnkN8uW5jT4",
+      "domain": "youtube.com",
+      "description": "China's humanoid robot production is expected to exceed 100000 units in 2026, accounting for around 90% of global shipments,",
+      "position": 5
+     },
+     {
+      "label": "Humanoid Robots Database – All Models & Specs | Humanoid Guide",
+      "citationPillId": 1,
+      "url": "https://humanoid.guide/humanoid-robots-database/",
+      "domain": "humanoid.guide",
+      "description": "Humanoid Robots Database: continuously updated directory by Humanoid Guide featuring 363 humanoids (220+ models noted in text; 324...",
+      "position": 3
+     },
+     {
+      "label": "China vs. US Humanoid Robots (2027): $4900 vs. $39B Reality",
+      "citationPillId": 1,
+      "url": "https://www.youtube.com/watch?v=orIer8lquvA",
+      "domain": "youtube.com",
+      "description": "more than 38,000 humanoid robots shipped worldwide through September 2026. worth $39 billion yet shipped only a few dozen robots i...",
+      "position": 6
+     },
+     {
+      "label": "All Humanoid Robot Companies 2026 | Humanoid Index",
+      "citationPillId": 1,
+      "url": "https://humanoidindex.org/companies",
+      "domain": "humanoidindex.org",
+      "description": "Humanoid Index 2026 directory: 961 total entities (108 shown) across Manufacturers, Component Suppliers, AI & Software, Investors,",
+      "position": 2
+     },
+     {
+      "label": "List of Humanoid Robots (68 Robots): Specs, Prices, Status",
+      "citationPillId": 1,
+      "url": "https://humanoidarena.ai/robots",
+      "domain": "humanoidarena.ai",
+      "description": "List of Humanoid Robots (68 Robots): Specs, Prices, Status List of Humanoid Robots (68 Robots): Specs, Prices, Status | Humanoid...",
+      "position": 1
+     },
+     {
+      "label": "List of humanoid robots with specifications: 368 models",
+      "citationPillId": 1,
+      "url": "https://merarobotics.com/blog/humanoids",
+      "domain": "merarobotics.com",
+      "description": "List of humanoid robots with specifications Source: 1X Technologies1X Technologies NEO BetaNorway165 cm30 kgShipping Source: AgiBo...",
+      "position": 7
+     },
+     {
+      "label": "All Humanoid Robot Companies 2026 | Humanoid Index",
+      "citationPillId": 2,
+      "url": "https://humanoidindex.org/companies",
+      "domain": "humanoidindex.org",
+      "description": "Humanoid Index 2026 directory: 961 total entities (108 shown) across Manufacturers, Component Suppliers, AI & Software, Investors,",
+      "position": 2
+     },
+     {
+      "label": "List of Humanoid Robots (68 Robots): Specs, Prices, Status",
+      "citationPillId": 2,
+      "url": "https://humanoidarena.ai/robots",
+      "domain": "humanoidarena.ai",
+      "description": "List of Humanoid Robots (68 Robots): Specs, Prices, Status List of Humanoid Robots (68 Robots): Specs, Prices, Status | Humanoid...",
+      "position": 1
+     },
+     {
+      "label": "Humanoid robots you can buy in 2026 - MERA Robotics",
+      "citationPillId": 2,
+      "url": "https://merarobotics.com/blog/humanoids/list/available-to-buy-2026",
+      "domain": "merarobotics.com",
+      "description": "Compare two models and request separate quotes. Shipping | 165 cm | 30 kg | 22 | | AGIBOT",
+      "position": 8
+     },
+     {
+      "label": "List of humanoid robots with specifications: 368 models",
+      "citationPillId": 2,
+      "url": "https://merarobotics.com/blog/humanoids",
+      "domain": "merarobotics.com",
+      "description": "List of humanoid robots with specifications Source: 1X Technologies1X Technologies NEO BetaNorway165 cm30 kgShipping Source: AgiBo...",
+      "position": 7
+     },
+     {
+      "label": "Global Humanoid Robot Installations Reach 16,000 Units in 2025 as Mass Production Picks Up Pace",
+      "citationPillId": 3,
+      "url": "https://counterpointresearch.com/en/insights/Global-Humanoid-Robot-Installations-Reach-16%2C000-Units-in-2025-as-Mass-Production-Picks-Pace",
+      "domain": "counterpointresearch.com",
+      "description": "2025 Installations: ~16,000 units globally (>80% in China); top five vendors hold 73% share. Top Vendors: AGIBOT … mass production...",
+      "position": 9
+     },
+     {
+      "label": "Global Humanoid Robot Shipments Top 16,000 Units in Q3 ...",
+      "citationPillId": 3,
+      "url": "https://counterpointresearch.com/en/insights/global-humanoid-robot-shipments-top-16000-units-in-q3-2026-as-service",
+      "domain": "counterpointresearch.com",
+      "description": "AGIBOT led the quarter with a 28.8% shipment share, followed by Unitree at 26.1%, UBTECH at 19.8%, Booster Robotics at 5.3% and Ga...",
+      "position": 4
+     },
+     {
+      "label": "China's Humanoid Robot Production Set to Top 100000 Units ...",
+      "citationPillId": 3,
+      "url": "https://www.youtube.com/watch?v=SnkN8uW5jT4",
+      "domain": "youtube.com",
+      "description": "China's humanoid robot production is expected to exceed 100000 units in 2026, accounting for around 90% of global shipments,",
+      "position": 5
+     },
+     {
+      "label": "Humanoid Robot Buyer's Guide 2026: Compare Models ...",
+      "citationPillId": 4,
+      "url": "https://www.roboticscenter.ai/guides/humanoid-robot-buyers-guide-2025",
+      "domain": "roboticscenter.ai",
+      "description": "For every humanoid we sell, including AGIBOT's full-size models, Fourier, EngineAI, LimX and others, see the humanoid price guide.",
+      "position": 10
+     },
+     {
+      "label": "Best Robots You Can Buy in 2026: 30 Real Models",
+      "citationPillId": 4,
+      "url": "https://antonrobots.com/robots-you-can-buy/",
+      "domain": "antonrobots.com",
+      "description": "1X NEO – Best Home Humanoid Available for Preorder - 1X NEO is the most serious consumer-facing attempt to sell a humanoid specifi...",
+      "position": 11
+     },
+     {
+      "label": "Humanoid Robot Companies 2026: Specs, Prices, Deployments",
+      "citationPillId": 4,
+      "url": "https://theresarobotforthat.com/blog/humanoid-robot-companies-2026-complete-guide/",
+      "domain": "theresarobotforthat.com",
+      "description": "More than 140 humanoid robot companies operate globally in 2026. Manufacturer-published prices run from $4,900 (Unitree R1 AIR) to...",
+      "position": 12
+     },
+     {
+      "label": "30 Top Humanoid Robot Companies in 2026",
+      "citationPillId": 5,
+      "url": "https://antonrobots.com/top-humanoid-robot-companies/",
+      "domain": "antonrobots.com",
+      "description": "Tesla is developing Optimus as a general-purpose bipedal robot for repetitive, unsafe or physically demanding work.",
+      "position": 13
+     },
+     {
+      "label": "Humanoid Robot Buyer's Guide 2026: Compare Models ...",
+      "citationPillId": 5,
+      "url": "https://www.roboticscenter.ai/guides/humanoid-robot-buyers-guide-2025",
+      "domain": "roboticscenter.ai",
+      "description": "For every humanoid we sell, including AGIBOT's full-size models, Fourier, EngineAI, LimX and others, see the humanoid price guide.",
+      "position": 10
+     },
+     {
+      "label": "Humanoid Robot Commercialization Report 2026",
+      "citationPillId": 5,
+      "url": "https://finance.yahoo.com/technology/ai/articles/humanoid-robot-commercialization-report-2026-142000184.html",
+      "domain": "finance.yahoo.com",
+      "description": "Figure AI's robots completed 1,250 operating hours … supported production of over 30,000 BMW X3 vehicles. Approximately 40 Figure ...",
+      "position": 14
+     },
+     {
+      "label": "China vs. US Humanoid Robots (2027): $4900 vs. $39B Reality",
+      "citationPillId": 5,
+      "url": "https://www.youtube.com/watch?v=orIer8lquvA",
+      "domain": "youtube.com",
+      "description": "more than 38,000 humanoid robots shipped worldwide through September 2026. worth $39 billion yet shipped only a few dozen robots i...",
+      "position": 6
+     }
+    ],
+    "markdown": "There is no single fixed number because the market is expanding rapidly, but as of late 2026, roughly **40 to 70 distinct humanoid robot models** are commercially available for purchase, preorder, or enterprise deployment, out of more than **360 total models** tracked globally across research and development. In terms of physical hardware in the field, **over 38,000 humanoid robots** shipped globally in the first nine months of 2026 alone, with total annual production projected to surpass **100,000 units** by the end of the year. [Global Humanoid Robot Shipments Top 16,000 Units in Q3](https://counterpointresearch.com/en/insights/global-humanoid-robot-shipments-top-16000-units-in-q3-2026-as-service)[China's Humanoid Robot Production Set to Top 100000 Units](https://www.youtube.com/watch?v=SnkN8uW5jT4)[Humanoid Robots Database – All Models & Specs | Humanoid Guide](https://humanoid.guide/humanoid-robots-database/)[China vs. US Humanoid Robots (2027): $4900 vs. $39B Reality](https://www.youtube.com/watch?v=orIer8lquvA)[All Humanoid Robot Companies 2026 | Humanoid Index](https://humanoidindex.org/companies)[List of Humanoid Robots (68 Robots): Specs, Prices, Status](https://humanoidarena.ai/robots)[List of humanoid robots with specifications: 368 models](https://merarobotics.com/blog/humanoids)\n\nCommercial Models vs. Total Units\n\nBecause \"commercial\" can refer either to distinct product models or the total number of robots deployed, industry databases break the numbers down in two ways:\n\n  * **Distinct Commercial Models.** Robotics directories such as [Humanoid Index](https://humanoidindex.org/companies) and [MERA Robotics](https://merarobotics.com/blog/humanoids/list/available-to-buy-2026) track around **40 to 70 models** that are actively shipping, in commercial deployment, or open for direct preorder (out of 360+ total prototypes and research platforms). [All Humanoid Robot Companies 2026 | Humanoid Index](https://humanoidindex.org/companies)[List of Humanoid Robots (68 Robots): Specs, Prices, Status](https://humanoidarena.ai/robots)[Humanoid robots you can buy in 2026 - MERA Robotics](https://merarobotics.com/blog/humanoids/list/available-to-buy-2026)[List of humanoid robots with specifications: 368 models](https://merarobotics.com/blog/humanoids)\n\n  * **Total Units Shipped.** According to [Counterpoint Research](https://counterpointresearch.com/en/insights/global-humanoid-robot-shipments-top-16000-units-in-q3-2026-as-service), cumulative 2026 shipments exceeded **38,000 units** by Q3, up sharply from roughly **16,000 installations** in all of 2025. Roughly 85% to 90% of global volume comes from Chinese manufacturers led by AGIBOT, Unitree, and UBTECH. [Global Humanoid Robot Installations Reach 16,000 Units in 2025 as Mass Production Picks Up Pace](https://counterpointresearch.com/en/insights/Global-Humanoid-Robot-Installations-Reach-16%2C000-Units-in-2025-as-Mass-Production-Picks-Pace)[Global Humanoid Robot Shipments Top 16,000 Units in Q3](https://counterpointresearch.com/en/insights/global-humanoid-robot-shipments-top-16000-units-in-q3-2026-as-service)[China's Humanoid Robot Production Set to Top 100000 Units](https://www.youtube.com/watch?v=SnkN8uW5jT4)\n\nNotable Commercially Available Models\n\nCommercial humanoids currently fall into three main buying tiers: direct-order platforms, enterprise/industrial fleets, and consumer home preorders. [Humanoid Robot Buyer's Guide 2026: Compare Models](https://www.roboticscenter.ai/guides/humanoid-robot-buyers-guide-2025)[Best Robots You Can Buy in 2026: 30 Real Models](https://antonrobots.com/robots-you-can-buy/)[Humanoid Robot Companies 2026: Specs, Prices, Deployments](https://theresarobotforthat.com/blog/humanoid-robot-companies-2026-complete-guide/)\n\n| Model                | Manufacturer                                        | Primary Use                          | Availability & Approximate Price                                  |\n|----------------------|-----------------------------------------------------|--------------------------------------|-------------------------------------------------------------------|\n| **G1 / H1 / R1**     | [Unitree Robotics](https://shop.unitree.com)        | Research, developers, service        | Direct purchase; from around $4,900 to $90,000 depending on model |\n| **A2 / X2**          |  AGIBOT                                             | Commercial service, reception, parks | Commercial deployment & purchase; around $14,500 to $45,000+      |\n| **Walker S2**        |  UBTECH                                             | Industrial manufacturing, logistics  | Mass production; roughly $68,000–$100,000                         |\n| **Digit**            | [Agility Robotics](https://www.agilityrobotics.com) | Warehouse tote & material handling   | Enterprise deployment & Robotics-as-a-Service (RaaS)              |\n| **Atlas (Electric)** |  Boston Dynamics                                    | Heavy industrial & automotive        | Enterprise deployment (2026 production run allocated to partners) |\n| **4NE1**             | [NEURA Robotics](https://neura-robotics.com)        | Industrial & cognitive assistance    | Preorder in Europe/Germany; estimated around €98,000              |\n| **NEO**              | [1X Technologies](https://www.1x.tech)              | Consumer home chores                 | Consumer preorder; around $20,000 or ~$499/month subscription     |\n\n _(Note: High-profile platforms like**Tesla Optimus** and **Figure 03** are deployed in internal factories or controlled enterprise pilots rather than open public retail.)_ [30 Top Humanoid Robot Companies in 2026](https://antonrobots.com/top-humanoid-robot-companies/)[Humanoid Robot Buyer's Guide 2026: Compare Models](https://www.roboticscenter.ai/guides/humanoid-robot-buyers-guide-2025)[Humanoid Robot Commercialization Report 2026](https://finance.yahoo.com/technology/ai/articles/humanoid-robot-commercialization-report-2026-142000184.html)[China vs. US Humanoid Robots (2027): $4900 vs. $39B Reality](https://www.youtube.com/watch?v=orIer8lquvA)\n\nTo explore specific models in more detail, select what you are most interested in:"
+   }
+  },
+  "_treg": {
+   "http_status": 200,
+   "call_id": "01a2bb835ec37cc995227997981d476b",
+   "charged_micro": 1600
+  }
+ }
+}

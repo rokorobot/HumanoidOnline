@@ -1,0 +1,312 @@
+{
+ "observed_at": "2026-12-28T07:17:24+00:00",
+ "endpoint": "cloro.google.serp.ai_mode",
+ "request": {
+  "prompt": "Which humanoid robots are suitable for research?",
+  "gl": "DE",
+  "hl": "en",
+  "include": {
+   "markdown": true
+  }
+ },
+ "exit_code": 0,
+ "stdout": null,
+ "stderr": null,
+ "response": {
+  "result": {
+   "success": true,
+   "result": {
+    "text": "For general robotics and AI research, I would choose the\n\nUnitree G1 EDU\n\nbecause it provides an accessible balance of bipedal locomotion, manipulation capabilities, open SDK access, and strong community support in frameworks like ROS 2 and HuggingFace LeRobot. However, the right platform depends heavily on whether your lab prioritizes dynamic walking, upper-body manipulation, human-robot interaction, or open-source hardware customization.\n\nTurnkey Bipedal & Whole-Body Research Platforms\n\nThese commercial platforms offer robust hardware and software development kits (SDKs) for reinforcement learning, sim-to-real transfer, and loco-manipulation.\n\nUnitree G1 EDU\n\nPrimary Use Case: Bipedal locomotion, teleoperation data collection, and learning-based whole-body control.\nKey Specs: Stands roughly 132 cm tall, weighs about 35 kg, and features up to 43 degrees of freedom (DoF) depending on hand configuration.\nSoftware & Ecosystem: Offers an open Python SDK, community ROS 2 packages, and extensive support within the HuggingFace LeRobot ecosystem.\nTrade-Offs: Base versions lock low-level developer access, requiring the EDU variant and optional dexterous hands for deep research.\n\nUnitree H2\n\nPrimary Use Case: Full-scale dynamic locomotion and embodied AI development.\nKey Specs: Human-proportioned frame standing approximately 182 cm tall and weighing around 70 kg with 31 DoF.\nTrade-Offs: Requires heavier lab safety infrastructure and higher budgets than compact mid-sized humanoids, and requires the EDU version for low-level access.\n\nBooster T2\n\nPrimary Use Case: Agile bipedal locomotion, fall recovery, and RoboCup-style autonomous competitions.\nKey Specs: Measures 1.4 m tall, weighs roughly 42 kg with 31 body DoF, and supports optional high-compute NVIDIA Jetson modules.\nTrade-Offs: Has a relatively modest dual-arm payload capacity and fewer third-party manipulation datasets compared to Unitree platforms.\n\nPAL Robotics REEM-C\n\nPrimary Use Case: European academic research in bipedal walking, navigation, and human-robot interaction.\nKey Specs: Full-size adult-proportioned humanoid natively integrated with ROS.\nTrade-Offs: Significantly higher enterprise pricing and lower dynamic agility compared to newer torque-dense RL platforms.\n\nManipulation & Human-Robot Interaction (HRI)\n\nIf your research focuses on Vision-Language-Action (VLA) models, bimanual dexterity, or social interaction rather than legged balance, wheeled or upper-body platforms remove walking failure risks.\n\nPollen Robotics Reachy 2\n\nPrimary Use Case: Bimanual manipulation, VR teleoperation, and human-robot interaction.\nKey Specs: Wheeled mobile base with adjustable height (136–166 cm), 7-DoF human-like arms, and a native ROS 2 Humble stack.\nSoftware & Ecosystem: Fully open-source software (Apache 2.0) and partially open hardware with out-of-the-box VR teleoperation.\nTrade-Offs: Uses a wheeled base rather than legs, making it unsuitable for bipedal locomotion studies.\n\nAstribot S1\n\nPrimary Use Case: High-speed, fine upper-body manipulation of deformable objects and household or industrial tools.\nKey Specs: Dual-arm humanoid torso mounted on a mobile base built for rapid, precise trajectory execution.\nTrade-Offs: Lacks bipedal mobility and has a smaller open-source community outside commercial partner programs.\n\niCub\n\nPrimary Use Case: Embodied cognition, tactile sensing, and developmental robotics research.\nKey Specs: Child-sized open-source humanoid featuring articulated dexterous hands, expressive facial features, and dense sensor arrays.\nTrade-Offs: Requires specialized maintenance and is generally slower and more delicate than modern electric-actuator platforms.\n\nOpen-Source & DIY Lab Platforms\n\nFor labs studying custom actuator control, hardware design, or low-cost sim-to-real reinforcement learning without vendor lock-in, open-hardware builds allow complete CAD and firmware modification.\n\nBerkeley Humanoid Lite\n\nPrimary Use Case: Low-cost reinforcement learning locomotion and bimanual manipulation.\nKey Specs: 22 DoF built from off-the-shelf brushless motors and 3D-printed cycloidal gearboxes, shipping with URDF/MJCF assets for Isaac Lab and MuJoCo.\nTrade-Offs: Requires in-house 3D printing, assembly, and mechanical maintenance rather than vendor warranty support.\n\nMenlo Research Asimov\n\nPrimary Use Case: Rapid hardware iteration and custom locomotion policy testing.\nKey Specs: Arrives as a self-assembly kit (~20 hours build time) with fully published CAD files and bill of materials so broken parts can be fabricated locally.\nTrade-Offs: Newer platform with a smaller academic publication track record than established university builds.\n\nToddlerBot\n\nPrimary Use Case: Whole-body loco-manipulation policy learning on a compact, bench-safe footprint.\nKey Specs: Small-scale humanoid featuring 30 active DoF (including 7-DoF arms and 6-DoF legs) capable of agile balancing and object lifting.\nTrade-Offs: Limited continuous runtime (~19 minutes before motor thermal limits) and small payload capacity due to its miniature scale.\n\nPlatform Comparison by Research Focus\n\nPlatform\nMobility Type\nHeight / Weight\nOpenness Level\nBest Research Fit\n\nUnitree G1 EDU\n\nBipedal\n~132 cm / ~35 kg\nOpen SDK, closed hardware\nGeneral RL, VLA & loco-manipulation\n\nUnitree H2\n\nBipedal\n~182 cm / ~70 kg\nOpen SDK (EDU), closed hardware\nFull-scale bipedal locomotion\n\nBooster T2\n\nBipedal\n~140 cm / ~42 kg\nOpen SDK / ROS 2\nAgile walking & RoboCup autonomy\n\nReachy 2\n\nWheeled base\n136–166 cm / ~50 kg\nApache 2.0 software, partial hardware\nBimanual manipulation & HRI\n\nBerkeley Humanoid Lite\n\nBipedal\nCompact (~100 cm)\nFully open (CAD, BOM & code)\nBudget RL & hardware modification\n\nIf you'd like to narrow down the best fit for your lab, let me know:\n\nYour primary research domain (bipedal locomotion, dexterous manipulation, VLA/imitation learning, or HRI)\nYour approximate budget tier (under $15k DIY, $20k–$50k mid-range, or $70k+ enterprise)\nWhether you need out-of-the-box hardware or prefer an open-source/3D-printable build",
+    "sources": [
+     {
+      "position": 1,
+      "label": "Humanoid Robots in Laboratories: Unitree G1 and H1",
+      "url": "https://www.generationrobots.com/blog/en/humanoid-robots-in-laboratories-unitree-g1-and-h1/",
+      "description": "Unitree G1 and Unitree H1 humanoid robots to conduct research into locomotion, learning and human-robot interaction."
+     },
+     {
+      "position": 2,
+      "label": "Robot for Research | Advanced Humanoid & Mobile Solutions",
+      "url": "https://pal-robotics.com/areas/research/",
+      "description": "Research robots: Humanoid and mobile robotic platforms, engineering services, and collaborative projects for research. Sectors: He..."
+     },
+     {
+      "position": 3,
+      "label": "50 Best Humanoid Robots (2026)",
+      "url": "https://antonrobots.com/best-humanoid-robots/",
+      "description": "Compare the 50 best humanoid robots of 2026 by price, capabilities, availability and use case, from industrial workers and researc..."
+     },
+     {
+      "position": 4,
+      "label": "Open-Source Humanoid Robots in 2025: A Practical Guide",
+      "url": "https://www.roboticscenter.ai/blog/open-source-humanoid-robots-2025",
+      "description": "walking policies, manipulation pipelines, and teleoperation setups specifically for the G1. it particularly well-suited for resear..."
+     },
+     {
+      "position": 5,
+      "label": "Best Humanoid Robots for Research Labs (2026)",
+      "url": "https://meetprometheus.com/blog/best-humanoid-robots-for-research-labs-2026/",
+      "description": "Imitation-learning / manipulation labs should weight cameras, Locomotion labs care more about legs, dynamics, and whole-body contr..."
+     },
+     {
+      "position": 6,
+      "label": "Humanoid Robot Buyer's Guide 2026: Compare Models, Costs ...",
+      "url": "https://www.roboticscenter.ai/guides/humanoid-robot-buyers-guide-2025",
+      "description": "Base $21,500.00 as of 2026 Dec 27 ; EDU from $43,800.00 as of 2026. Research, teleoperation data, learning-based control. From $11..."
+     },
+     {
+      "position": 7,
+      "label": "Best Open-Source Humanoid Robots in 2026, Ranked",
+      "url": "https://www.originofbots.com/articles/best-open-source-humanoid-robots-in-2026-ranked-by-how-open-they-really-are",
+      "description": "Research and development, Education and training, Research and development, Education and training. Price range: USD 8,890 – 15,29..."
+     },
+     {
+      "position": 8,
+      "label": "Reachy 2: open-source humanoid robot for embodied AI",
+      "url": "https://pollen-robotics.com/reachy-2/",
+      "description": "The first open-source humanoid robot designed for embodied AI and real-world applications. The ideal bimanual mobile manipulator f..."
+     },
+     {
+      "position": 9,
+      "label": "loongOpen/awesome-humanoid-robots",
+      "url": "https://github.com/loongOpen/awesome-humanoid-robots",
+      "description": "iCub: A European-developed open-source humanoid robot focused on embodied cognition research, featuring dexterous hands and full-b..."
+     },
+     {
+      "position": 10,
+      "label": "Asimov, the open-source humanoid robot",
+      "url": "https://asimov.inc/",
+      "description": "This humanoid robot arrives as a box of parts that you assemble yourself. Menlo Research says its $20,000 Asimov kit takes about 2..."
+     },
+     {
+      "position": 11,
+      "label": "Open-Source 3D-Printable Humanoid Robots",
+      "url": "https://orobot.io/robots/humanoid",
+      "description": "built from two modular actuator types. Fully 3D-printed actuators ・ ~$205 per M6C12 actuator, ~$154 per 5010; $4,794 for the whole..."
+     },
+     {
+      "position": 12,
+      "label": "ToddlerBot: Open-Source ML-Compatible Humanoid Platform for Loco-Manipulation",
+      "url": "https://toddlerbot.github.io/",
+      "description": "ToddlerBot is a low-cost, open-source humanoid robot platform designed for research and policy learning in robotics and AI. It has..."
+     },
+     {
+      "position": 13,
+      "label": "Best Humanoid Robots for Research and Education (2026)",
+      "url": "https://humanoidarena.ai/best/humanoid-robots-for-research",
+      "description": "Booster Robotics · China · Purchasable · From €22,500 Booster T2 is a purchasable 1.4 m, ~42 kg bipedal humanoid development platf..."
+     },
+     {
+      "position": 14,
+      "label": "Research Humanoid Robot Category Explained",
+      "url": "https://www.humanoid-robots.io/robot-category/research",
+      "description": "Research. Research robots in universities and labs. Robots designed as platforms for studying new concepts, such as novel locomoti..."
+     }
+    ],
+    "citationPills": [
+     {
+      "label": "Open-Source Humanoid Robots in 2025: A Practical Guide",
+      "citationPillId": 1,
+      "url": "https://www.roboticscenter.ai/blog/open-source-humanoid-robots-2025",
+      "domain": "roboticscenter.ai",
+      "description": "walking policies, manipulation pipelines, and teleoperation setups specifically for the G1. it particularly well-suited for resear...",
+      "position": 4
+     },
+     {
+      "label": "Best Humanoid Robots for Research Labs (2026)",
+      "citationPillId": 1,
+      "url": "https://meetprometheus.com/blog/best-humanoid-robots-for-research-labs-2026/",
+      "domain": "meetprometheus.com",
+      "description": "Imitation-learning / manipulation labs should weight cameras, Locomotion labs care more about legs, dynamics, and whole-body contr...",
+      "position": 5
+     },
+     {
+      "label": "Humanoid Robots in Laboratories: Unitree G1 and H1",
+      "citationPillId": 1,
+      "url": "https://www.generationrobots.com/blog/en/humanoid-robots-in-laboratories-unitree-g1-and-h1/",
+      "domain": "generationrobots.com",
+      "description": "Unitree G1 and Unitree H1 humanoid robots to conduct research into locomotion, learning and human-robot interaction.",
+      "position": 1
+     },
+     {
+      "label": "Humanoid Robot Buyer's Guide 2026: Compare Models, Costs ...",
+      "citationPillId": 2,
+      "url": "https://www.roboticscenter.ai/guides/humanoid-robot-buyers-guide-2025",
+      "domain": "roboticscenter.ai",
+      "description": "Base $21,500.00 as of 2026 Dec 27 ; EDU from $43,800.00 as of 2026. Research, teleoperation data, learning-based control. From $11...",
+      "position": 6
+     },
+     {
+      "label": "Best Humanoid Robots for Research Labs (2026)",
+      "citationPillId": 2,
+      "url": "https://meetprometheus.com/blog/best-humanoid-robots-for-research-labs-2026/",
+      "domain": "meetprometheus.com",
+      "description": "Imitation-learning / manipulation labs should weight cameras, Locomotion labs care more about legs, dynamics, and whole-body contr...",
+      "position": 5
+     },
+     {
+      "label": "Humanoid Robots in Laboratories: Unitree G1 and H1",
+      "citationPillId": 2,
+      "url": "https://www.generationrobots.com/blog/en/humanoid-robots-in-laboratories-unitree-g1-and-h1/",
+      "domain": "generationrobots.com",
+      "description": "Unitree G1 and Unitree H1 humanoid robots to conduct research into locomotion, learning and human-robot interaction.",
+      "position": 1
+     },
+     {
+      "label": "Best Humanoid Robots for Research Labs (2026)",
+      "citationPillId": 3,
+      "url": "https://meetprometheus.com/blog/best-humanoid-robots-for-research-labs-2026/",
+      "domain": "meetprometheus.com",
+      "description": "Imitation-learning / manipulation labs should weight cameras, Locomotion labs care more about legs, dynamics, and whole-body contr...",
+      "position": 5
+     },
+     {
+      "label": "Open-Source Humanoid Robots in 2025: A Practical Guide",
+      "citationPillId": 3,
+      "url": "https://www.roboticscenter.ai/blog/open-source-humanoid-robots-2025",
+      "domain": "roboticscenter.ai",
+      "description": "walking policies, manipulation pipelines, and teleoperation setups specifically for the G1. it particularly well-suited for resear...",
+      "position": 4
+     },
+     {
+      "label": "Best Open-Source Humanoid Robots in 2026, Ranked",
+      "citationPillId": 3,
+      "url": "https://www.originofbots.com/articles/best-open-source-humanoid-robots-in-2026-ranked-by-how-open-they-really-are",
+      "domain": "originofbots.com",
+      "description": "Research and development, Education and training, Research and development, Education and training. Price range: USD 8,890 – 15,29...",
+      "position": 7
+     },
+     {
+      "label": "Reachy 2: open-source humanoid robot for embodied AI",
+      "citationPillId": 4,
+      "url": "https://pollen-robotics.com/reachy-2/",
+      "domain": "pollen-robotics.com",
+      "description": "The first open-source humanoid robot designed for embodied AI and real-world applications. The ideal bimanual mobile manipulator f...",
+      "position": 8
+     },
+     {
+      "label": "Open-Source Humanoid Robots in 2025: A Practical Guide",
+      "citationPillId": 4,
+      "url": "https://www.roboticscenter.ai/blog/open-source-humanoid-robots-2025",
+      "domain": "roboticscenter.ai",
+      "description": "walking policies, manipulation pipelines, and teleoperation setups specifically for the G1. it particularly well-suited for resear...",
+      "position": 4
+     },
+     {
+      "label": "Best Open-Source Humanoid Robots in 2026, Ranked",
+      "citationPillId": 4,
+      "url": "https://www.originofbots.com/articles/best-open-source-humanoid-robots-in-2026-ranked-by-how-open-they-really-are",
+      "domain": "originofbots.com",
+      "description": "Research and development, Education and training, Research and development, Education and training. Price range: USD 8,890 – 15,29...",
+      "position": 7
+     },
+     {
+      "label": "50 Best Humanoid Robots (2026)",
+      "citationPillId": 5,
+      "url": "https://antonrobots.com/best-humanoid-robots/",
+      "domain": "antonrobots.com",
+      "description": "Compare the 50 best humanoid robots of 2026 by price, capabilities, availability and use case, from industrial workers and researc...",
+      "position": 3
+     },
+     {
+      "label": "loongOpen/awesome-humanoid-robots",
+      "citationPillId": 6,
+      "url": "https://github.com/loongOpen/awesome-humanoid-robots",
+      "domain": "github.com",
+      "description": "iCub: A European-developed open-source humanoid robot focused on embodied cognition research, featuring dexterous hands and full-b...",
+      "position": 9
+     },
+     {
+      "label": "Asimov, the open-source humanoid robot",
+      "citationPillId": 7,
+      "url": "https://asimov.inc/",
+      "domain": "asimov.inc",
+      "description": "This humanoid robot arrives as a box of parts that you assemble yourself. Menlo Research says its $20,000 Asimov kit takes about 2...",
+      "position": 10
+     },
+     {
+      "label": "Open-Source Humanoid Robots in 2025: A Practical Guide",
+      "citationPillId": 7,
+      "url": "https://www.roboticscenter.ai/blog/open-source-humanoid-robots-2025",
+      "domain": "roboticscenter.ai",
+      "description": "walking policies, manipulation pipelines, and teleoperation setups specifically for the G1. it particularly well-suited for resear...",
+      "position": 4
+     },
+     {
+      "label": "Open-Source 3D-Printable Humanoid Robots",
+      "citationPillId": 7,
+      "url": "https://orobot.io/robots/humanoid",
+      "domain": "orobot.io",
+      "description": "built from two modular actuator types. Fully 3D-printed actuators ・ ~$205 per M6C12 actuator, ~$154 per 5010; $4,794 for the whole...",
+      "position": 11
+     },
+     {
+      "label": "Open-Source 3D-Printable Humanoid Robots",
+      "citationPillId": 8,
+      "url": "https://orobot.io/robots/humanoid",
+      "domain": "orobot.io",
+      "description": "built from two modular actuator types. Fully 3D-printed actuators ・ ~$205 per M6C12 actuator, ~$154 per 5010; $4,794 for the whole...",
+      "position": 11
+     },
+     {
+      "label": "Asimov, the open-source humanoid robot",
+      "citationPillId": 9,
+      "url": "https://asimov.inc/",
+      "domain": "asimov.inc",
+      "description": "This humanoid robot arrives as a box of parts that you assemble yourself. Menlo Research says its $20,000 Asimov kit takes about 2...",
+      "position": 10
+     },
+     {
+      "label": "ToddlerBot: Open-Source ML-Compatible Humanoid Platform for Loco-Manipulation",
+      "citationPillId": 10,
+      "url": "https://toddlerbot.github.io/",
+      "domain": "toddlerbot.github.io",
+      "description": "ToddlerBot is a low-cost, open-source humanoid robot platform designed for research and policy learning in robotics and AI. It has...",
+      "position": 12
+     }
+    ],
+    "shoppingCards": [
+     {
+      "title": "Unitree G1 EDU",
+      "position": 1,
+      "price": {
+       "value": 31500,
+       "currency": "€",
+       "raw": "€31,500.00 & more"
+      },
+      "store": "Google",
+      "thumbnailUrl": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcSMyy9fDWuCxIZkxQmWemqVnp_ry3YoXekNPmNcq__P89zfvgNqIMXExF-F8dnpMaC3NTUbzn5Y&usqp=CAE"
+     },
+     {
+      "title": "Unitree H2",
+      "position": 2,
+      "price": {
+       "value": 59500,
+       "currency": "€",
+       "raw": "€59,500.00 & more"
+      },
+      "store": "Google",
+      "thumbnailUrl": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRqhBXw4d-BBel9a_Jc76g0NjIjQfA9WQr001T2z3uPHd7h1tllYtypu9QD90mycR08abCq8FI&usqp=CAE"
+     },
+     {
+      "title": "Booster T2",
+      "position": 3,
+      "productLink": "https://funduino.com/en/products/booster-robotics-t2-edu-350-tops?variant=66042880950621&country=DE&currency=EUR&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&srsltid=AY6E963T_M3koY8R36BE8JGP2NjsMXMblG55spe5xp6SiFzrzXifIBmqMC0",
+      "price": {
+       "raw": "Visit site for price"
+      },
+      "store": "Funduino",
+      "thumbnailUrl": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQTpQXbpyVDkGdQ09c38Sp0Pa01pxhD3CRDyeL2tl5rDHaEI1_ijZnQ3vOcZTiDjvKqs5Ue4n7a&usqp=CAE"
+     }
+    ],
+    "markdown": "For general robotics and AI research, I would choose the \n\n[Unitree G1 EDU](https://support.unitree.com/home/en/G1_developer)\n\nbecause it provides an accessible balance of bipedal locomotion, manipulation capabilities, open SDK access, and strong community support in frameworks like ROS 2 and HuggingFace LeRobot. However, the right platform depends heavily on whether your lab prioritizes dynamic walking, upper-body manipulation, human-robot interaction, or open-source hardware customization. [Open-Source Humanoid Robots in 2025: A Practical Guide](https://www.roboticscenter.ai/blog/open-source-humanoid-robots-2025)[Best Humanoid Robots for Research Labs (2026)](https://meetprometheus.com/blog/best-humanoid-robots-for-research-labs-2026/)[Humanoid Robots in Laboratories: Unitree G1 and H1](https://www.generationrobots.com/blog/en/humanoid-robots-in-laboratories-unitree-g1-and-h1/)\n\nTurnkey Bipedal & Whole-Body Research Platforms\n\nThese commercial platforms offer robust hardware and software development kits (SDKs) for reinforcement learning, sim-to-real transfer, and loco-manipulation. [Humanoid Robot Buyer's Guide 2026: Compare Models, Costs](https://www.roboticscenter.ai/guides/humanoid-robot-buyers-guide-2025)[Best Humanoid Robots for Research Labs (2026)](https://meetprometheus.com/blog/best-humanoid-robots-for-research-labs-2026/)[Humanoid Robots in Laboratories: Unitree G1 and H1](https://www.generationrobots.com/blog/en/humanoid-robots-in-laboratories-unitree-g1-and-h1/)\n\n* * *\n\nUnitree G1 EDU\n\n  * **Primary Use Case:** Bipedal locomotion, teleoperation data collection, and learning-based whole-body control.\n  * **Key Specs:** Stands roughly 132 cm tall, weighs about 35 kg, and features up to 43 degrees of freedom (DoF) depending on hand configuration.\n  * **Software & Ecosystem:** Offers an open Python SDK, community ROS 2 packages, and extensive support within the HuggingFace LeRobot ecosystem.\n  * **Trade-Offs:** Base versions lock low-level developer access, requiring the EDU variant and optional dexterous hands for deep research.\n\n* * *\n\nUnitree H2\n\n  * **Primary Use Case:** Full-scale dynamic locomotion and embodied AI development.\n  * **Key Specs:** Human-proportioned frame standing approximately 182 cm tall and weighing around 70 kg with 31 DoF.\n  * **Trade-Offs:** Requires heavier lab safety infrastructure and higher budgets than compact mid-sized humanoids, and requires the EDU version for low-level access.\n\n* * *\n\nBooster T2\n\n  * **Primary Use Case:** Agile bipedal locomotion, fall recovery, and RoboCup-style autonomous competitions.\n  * **Key Specs:** Measures 1.4 m tall, weighs roughly 42 kg with 31 body DoF, and supports optional high-compute NVIDIA Jetson modules.\n  * **Trade-Offs:** Has a relatively modest dual-arm payload capacity and fewer third-party manipulation datasets compared to Unitree platforms.\n\n* * *\n\n**PAL Robotics REEM-C**\n\n  * **Primary Use Case:** European academic research in bipedal walking, navigation, and human-robot interaction.\n  * **Key Specs:** Full-size adult-proportioned humanoid natively integrated with ROS.\n  * **Trade-Offs:** Significantly higher enterprise pricing and lower dynamic agility compared to newer torque-dense RL platforms.\n\nManipulation & Human-Robot Interaction (HRI)\n\nIf your research focuses on Vision-Language-Action (VLA) models, bimanual dexterity, or social interaction rather than legged balance, wheeled or upper-body platforms remove walking failure risks. [Best Humanoid Robots for Research Labs (2026)](https://meetprometheus.com/blog/best-humanoid-robots-for-research-labs-2026/)[Open-Source Humanoid Robots in 2025: A Practical Guide](https://www.roboticscenter.ai/blog/open-source-humanoid-robots-2025)[Best Open-Source Humanoid Robots in 2026, Ranked](https://www.originofbots.com/articles/best-open-source-humanoid-robots-in-2026-ranked-by-how-open-they-really-are)\n\n  * **Pollen Robotics Reachy 2**\n    * **Primary Use Case:** Bimanual manipulation, VR teleoperation, and human-robot interaction.\n    * **Key Specs:** Wheeled mobile base with adjustable height (136–166 cm), 7-DoF human-like arms, and a native ROS 2 Humble stack.\n    * **Software & Ecosystem:** Fully open-source software (Apache 2.0) and partially open hardware with out-of-the-box VR teleoperation.\n    * **Trade-Offs:** Uses a wheeled base rather than legs, making it unsuitable for bipedal locomotion studies. [Reachy 2: open-source humanoid robot for embodied AI](https://pollen-robotics.com/reachy-2/)[Open-Source Humanoid Robots in 2025: A Practical Guide](https://www.roboticscenter.ai/blog/open-source-humanoid-robots-2025)[Best Open-Source Humanoid Robots in 2026, Ranked](https://www.originofbots.com/articles/best-open-source-humanoid-robots-in-2026-ranked-by-how-open-they-really-are)\n\n  * **Astribot S1**\n    * **Primary Use Case:** High-speed, fine upper-body manipulation of deformable objects and household or industrial tools.\n    * **Key Specs:** Dual-arm humanoid torso mounted on a mobile base built for rapid, precise trajectory execution.\n    * **Trade-Offs:** Lacks bipedal mobility and has a smaller open-source community outside commercial partner programs. [50 Best Humanoid Robots (2026)](https://antonrobots.com/best-humanoid-robots/)\n\n  * **iCub**\n    * **Primary Use Case:** Embodied cognition, tactile sensing, and developmental robotics research.\n    * **Key Specs:** Child-sized open-source humanoid featuring articulated dexterous hands, expressive facial features, and dense sensor arrays.\n    * **Trade-Offs:** Requires specialized maintenance and is generally slower and more delicate than modern electric-actuator platforms. [loongOpen/awesome-humanoid-robots](https://github.com/loongOpen/awesome-humanoid-robots)\n\nOpen-Source & DIY Lab Platforms\n\nFor labs studying custom actuator control, hardware design, or low-cost sim-to-real reinforcement learning without vendor lock-in, open-hardware builds allow complete CAD and firmware modification. [Asimov, the open-source humanoid robot](https://asimov.inc/)[Open-Source Humanoid Robots in 2025: A Practical Guide](https://www.roboticscenter.ai/blog/open-source-humanoid-robots-2025)[Open-Source 3D-Printable Humanoid Robots](https://orobot.io/robots/humanoid)\n\n  * **Berkeley Humanoid Lite**\n    * **Primary Use Case:** Low-cost reinforcement learning locomotion and bimanual manipulation.\n    * **Key Specs:** 22 DoF built from off-the-shelf brushless motors and 3D-printed cycloidal gearboxes, shipping with URDF/MJCF assets for Isaac Lab and MuJoCo.\n    * **Trade-Offs:** Requires in-house 3D printing, assembly, and mechanical maintenance rather than vendor warranty support. [Open-Source 3D-Printable Humanoid Robots](https://orobot.io/robots/humanoid)\n\n  * **Menlo Research Asimov**\n    * **Primary Use Case:** Rapid hardware iteration and custom locomotion policy testing.\n    * **Key Specs:** Arrives as a self-assembly kit (~20 hours build time) with fully published CAD files and bill of materials so broken parts can be fabricated locally.\n    * **Trade-Offs:** Newer platform with a smaller academic publication track record than established university builds. [Asimov, the open-source humanoid robot](https://asimov.inc/)\n\n  * **ToddlerBot**\n    * **Primary Use Case:** Whole-body loco-manipulation policy learning on a compact, bench-safe footprint.\n    * **Key Specs:** Small-scale humanoid featuring 30 active DoF (including 7-DoF arms and 6-DoF legs) capable of agile balancing and object lifting.\n    * **Trade-Offs:** Limited continuous runtime (~19 minutes before motor thermal limits) and small payload capacity due to its miniature scale. [ToddlerBot: Open-Source ML-Compatible Humanoid Platform for Loco-Manipulation](https://toddlerbot.github.io/)\n\nPlatform Comparison by Research Focus\n\n| Platform                                                                                           | Mobility Type | Height / Weight     | Openness Level                        | Best Research Fit                   |\n|----------------------------------------------------------------------------------------------------|---------------|---------------------|---------------------------------------|-------------------------------------|\n| [Unitree G1 EDU](https://support.unitree.com/home/en/G1_developer)                                 | Bipedal       | ~132 cm / ~35 kg    | Open SDK, closed hardware             | General RL, VLA & loco-manipulation |\n| [Unitree H2](https://www.unitree.com/H2)                                                           | Bipedal       | ~182 cm / ~70 kg    | Open SDK (EDU), closed hardware       | Full-scale bipedal locomotion       |\n| [Booster T2](https://roboresearch.ai/product/booster-t2-professional-version/)                     | Bipedal       | ~140 cm / ~42 kg    | Open SDK / ROS 2                      | Agile walking & RoboCup autonomy    |\n| [Reachy 2](https://pollen-robotics.com/assets/reachy2/datasheets/reachy2-dual-arm-mobile-base.pdf) | Wheeled base  | 136–166 cm / ~50 kg | Apache 2.0 software, partial hardware | Bimanual manipulation & HRI         |\n| [Berkeley Humanoid Lite](https://berkeley-humanoid.com/)                                           | Bipedal       | Compact (~100 cm)   | Fully open (CAD, BOM & code)          | Budget RL & hardware modification   |\n\nIf you'd like to narrow down the best fit for your lab, let me know:\n\n  * Your primary **research domain** (bipedal locomotion, dexterous manipulation, VLA/imitation learning, or HRI)\n  * Your approximate **budget tier** (under $15k DIY, $20k–$50k mid-range, or $70k+ enterprise)\n  * Whether you need **out-of-the-box hardware** or prefer an **open-source/3D-printable build**"
+   }
+  },
+  "_treg": {
+   "http_status": 200,
+   "call_id": "01a2bb82dc857669890eb45ad6ea7c49",
+   "charged_micro": 1600,
+   "hint": "review"
+  }
+ }
+}

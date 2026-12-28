@@ -1,0 +1,308 @@
+{
+ "observed_at": "2026-12-28T07:17:02+00:00",
+ "endpoint": "cloro.google.serp.ai_mode",
+ "request": {
+  "prompt": "Which humanoid robots have SDK access?",
+  "gl": "DE",
+  "hl": "en",
+  "include": {
+   "markdown": true
+  }
+ },
+ "exit_code": 0,
+ "stdout": null,
+ "stderr": null,
+ "response": {
+  "result": {
+   "success": true,
+   "result": {
+    "text": "Several commercially available humanoid robots offer official SDK access for developers, researchers, and educators—though you must verify that you are buying the specific developer or \"EDU\" hardware tier, as consumer/base editions often restrict low-level control.\n\nAccessible Research & Developer Platforms\n\nUnitree G1 (EDU Version)\n\nSDK & Languages: Full low-level and high-level SDK supporting ROS 2, Python, and C++.\nSimulation & AI: Official support for NVIDIA Isaac Lab and MuJoCo, with a large open-source community.\nImportant Caveat: Only the EDU versions include SDK access; base retail models and event-rental units typically lock out custom control code.\n\nPollen Robotics Reachy 2\n\nSDK & Languages: Fully open-source software stack built on ROS 2 Humble and a Python SDK, with low-level control written in Rust.\nKey Strengths: Excels at bimanual manipulation, Gazebo simulation, and native VR teleoperation for AI data collection.\nForm Factor: Features an expressive humanoid upper body on an omnidirectional wheeled base rather than bipedal legs.\n\nBooster Robotics K1 & T2\n\nSDK & Languages: Open-source developer platform supporting C++, Python, and ROS 2 Humble.\nModels: Available in K1 Geek / K1 EDU (compact, 22 DoF) and T2 (140 cm, 31 DoF) configurations geared toward RoboCup and embodied AI research.\n\nMenlo Research Asimov 1\n\nSDK & Languages: Open-source Python SDK (installable via pip) built over UDP and LiveKit.\nCapabilities: Supports direct joint control, velocity walking commands, VR teleoperation, and raw access to onboard cameras, microphones, and speakers.\n\nAldebaran NAO (NAO6 / V6)\n\nSDK & Languages: Uses the NAOqi SDK with support for Python, C++, and the visual Choregraphe suite.\nBest For: Compact classroom teaching, speech/gesture programming, and human-robot interaction (HRI) labs rather than heavy manipulation.\n\nEnterprise & Academic Full-Size Humanoids\n\nPAL Robotics TALOS, Kangaroo & ARI\n\nSDK & Ecosystem: Built natively around ROS / ROS 2 with ros2_control.\nLineup: Kangaroo targets real-time bipedal locomotion research, TALOS focuses on heavy-duty torque control and manipulation, and ARI offers a dedicated social HRI SDK.\n\nEngineAI PM01 & T800\n\nSDK & Ecosystem: Provides an open-source ROS 2 Workspace, a Native Control SDK, Docker simulation runtimes, and an Isaac Lab reinforcement learning environment.\n\nLimX Dynamics Oli & AgiBot X1\n\nSDK & Ecosystem: Both feature ROS 2 Humble support; Oli provides an Apache-2.0 repository for sim-to-real walking policy training, while AgiBot X1 offers an open-sourced modular hardware and simulation stack.\n\n1X NEO & Boston Dynamics Atlas\n\nRestricted Access: Unlike off-the-shelf developer robots, 1X NEO restricts its SDK and MuJoCo stack to invite-only partner labs, and Boston Dynamics Atlas is limited to enterprise pilot partners via its Orbit fleet platform.\n\nQuick Comparison for Developers\n\nRobot\nLocomotion\nPrimary Stack\nBest Use Case\nUnitree G1 EDU\nBipedal\nPython, C++, ROS 2, Isaac Lab\nWhole-body RL & general R&D\nPollen Reachy 2\nWheeled base\nPython, ROS 2 Humble, Rust\nBimanual manipulation & teleop\nBooster K1 / T2\nBipedal\nPython, C++, ROS 2 Humble\nEmbodied AI & agile locomotion\nAsimov 1\nBipedal\nPython (UDP / LiveKit)\nRapid Python prototyping & VR teleop\nAldebaran NAO6\nBipedal (small)\nPython, C++ (NAOqi)\nEducation & social HRI\n\nBuying Tip (especially in Germany/EU): Distributors such as\n\nReichelt\n\nand\n\nJoybuy\n\noften restrict EDU developer SKUs to business, university, or institutional buyers, and EU Machinery Regulation safety requirements apply to full-size bipedal platforms. Always confirm in writing that the exact SKU firmware unlocks low-level SDK access before purchasing.\n\nIf you tell me your primary goal (locomotion RL, bimanual manipulation, social HRI, or classroom teaching) and approximate budget, I can narrow this down to the best specific model and distributor options.",
+    "sources": [
+     {
+      "position": 1,
+      "label": "Robots for Learning to Code: Arm, Robot Dog or Humanoid ...",
+      "url": "https://merarobotics.com/blog/robot-for-learning-to-program-which-to-choose",
+      "description": "Which robot suits university projects and ROS 2 courses? The DEEP Robotics Lite3 is aimed at research and teaching. On GitHub t..."
+     },
+     {
+      "position": 2,
+      "label": "Humanoid Robot for R&D: SDK Access and Safety Checks",
+      "url": "https://m.joybuy.de/blog/humanoid-robot-rd-guide/xCr6HZfb",
+      "description": "What should you look for when buying? * Rent or lease A good fit if: you only need the robot for a limited period and a written..."
+     },
+     {
+      "position": 3,
+      "label": "Open-Sourcing Asimov 1: SDK to build humanoid apps",
+      "url": "https://www.youtube.com/watch?v=o6_kvB4Y35o",
+      "description": "Open-Sourcing Asimov 1: SDK to build humanoid apps hi guys today we're going to be releasing the SDK for Simoth. 1. the SDK is a c..."
+     },
+     {
+      "position": 4,
+      "label": "Humanoid Research Robots: SDK Access & Data Rights Checks",
+      "url": "https://www.joybuy.de/blog/humanoidresearchrobots/MmWOVN8R",
+      "description": "EDU Consider it: if you want to investigate motion control or perception using a G1 development configuration. every retail G1 var..."
+     },
+     {
+      "position": 5,
+      "label": "Open-Source Humanoid Robots in 2025: A Practical Guide",
+      "url": "https://www.roboticscenter.ai/blog/open-source-humanoid-robots-2025",
+      "description": "Isaac Lab, MuJoCo. MuJoCo model is accurate enough for sim-to-real locomotion transfer. The largest community, most available tuto..."
+     },
+     {
+      "position": 6,
+      "label": "Reachy 2: open-source humanoid robot for embodied AI",
+      "url": "https://pollen-robotics.com/reachy-2/",
+      "description": "Reachy 2's CPU-powered system delivers strong performance and seamless compatibility with modern AI frameworks. ROS 2 Humble + Pyt..."
+     },
+     {
+      "position": 7,
+      "label": "Humanoid robots for development: SDK and setup requirements",
+      "url": "https://m.joybuy.de/blog/humanoidrobotdevelopment/Mpsh06L9",
+      "description": "Pollen Robotics Reachy 2 is a humanoid upper body on a mobile base, not a bipedal walking platform. Pollen Robotics lists Python a..."
+     },
+     {
+      "position": 8,
+      "label": "Humanoid Robots With ROS 2 Support in 2026 - Origin of Bots",
+      "url": "https://www.originofbots.com/articles/humanoid-robots-with-ros-2-support-in-which-ones-really-work-with-it",
+      "description": "Gazebo simulation, It works well for teleoperation, writing autonomous behaviours and collecting data to train AI. Price range: US..."
+     },
+     {
+      "position": 9,
+      "label": "Asimov Releases Open-Source SDK for Its Humanoid Robot",
+      "url": "https://robotico.market/news/asimov-releases-open-source-sdk-for-its-humanoid-robot",
+      "description": "The software supports multiple connection methods, including local UDP communication and remote operation through LiveKit."
+     },
+     {
+      "position": 10,
+      "label": "First Software Development Kit for the Social Robot ARI launched! - PAL Robotics",
+      "url": "https://pal-robotics.com/blog/first-sdk-ai-ari-robot/",
+      "description": "PAL Robotics launched the first Software Development Kit (SDK) providing ROS-based tools, libraries, documentation, and sample cod..."
+     },
+     {
+      "position": 11,
+      "label": "Open Source",
+      "url": "https://en.engineai.com.cn/open/open-source",
+      "description": "The native control SDK for humanoid robot application development and system integration supports task orchestration, feature exte..."
+     },
+     {
+      "position": 12,
+      "label": "Atlas Humanoid Robot | Boston Dynamics",
+      "url": "https://bostondynamics.com/products/atlas/",
+      "description": "Boston Dynamics enterprise-grade industrial humanoid robot for material handling, autonomous battery swapping, barcode scanning, f..."
+     }
+    ],
+    "citationPills": [
+     {
+      "label": "Humanoid Robot for R&D: SDK Access and Safety Checks",
+      "citationPillId": 1,
+      "url": "https://m.joybuy.de/blog/humanoid-robot-rd-guide/xCr6HZfb",
+      "domain": "m.joybuy.de",
+      "description": "What should you look for when buying? * Rent or lease A good fit if: you only need the robot for a limited period and a written...",
+      "position": 2
+     },
+     {
+      "label": "Humanoid Research Robots: SDK Access & Data Rights Checks",
+      "citationPillId": 1,
+      "url": "https://www.joybuy.de/blog/humanoidresearchrobots/MmWOVN8R",
+      "domain": "joybuy.de",
+      "description": "EDU Consider it: if you want to investigate motion control or perception using a G1 development configuration. every retail G1 var...",
+      "position": 4
+     },
+     {
+      "label": "Open-Source Humanoid Robots in 2025: A Practical Guide",
+      "citationPillId": 1,
+      "url": "https://www.roboticscenter.ai/blog/open-source-humanoid-robots-2025",
+      "domain": "roboticscenter.ai",
+      "description": "Isaac Lab, MuJoCo. MuJoCo model is accurate enough for sim-to-real locomotion transfer. The largest community, most available tuto...",
+      "position": 5
+     },
+     {
+      "label": "Robots for Learning to Code: Arm, Robot Dog or Humanoid ...",
+      "citationPillId": 1,
+      "url": "https://merarobotics.com/blog/robot-for-learning-to-program-which-to-choose",
+      "domain": "merarobotics.com",
+      "description": "Which robot suits university projects and ROS 2 courses? The DEEP Robotics Lite3 is aimed at research and teaching. On GitHub t...",
+      "position": 1
+     },
+     {
+      "label": "Reachy 2: open-source humanoid robot for embodied AI",
+      "citationPillId": 2,
+      "url": "https://pollen-robotics.com/reachy-2/",
+      "domain": "pollen-robotics.com",
+      "description": "Reachy 2's CPU-powered system delivers strong performance and seamless compatibility with modern AI frameworks. ROS 2 Humble + Pyt...",
+      "position": 6
+     },
+     {
+      "label": "Humanoid robots for development: SDK and setup requirements",
+      "citationPillId": 2,
+      "url": "https://m.joybuy.de/blog/humanoidrobotdevelopment/Mpsh06L9",
+      "domain": "m.joybuy.de",
+      "description": "Pollen Robotics Reachy 2 is a humanoid upper body on a mobile base, not a bipedal walking platform. Pollen Robotics lists Python a...",
+      "position": 7
+     },
+     {
+      "label": "Open-Source Humanoid Robots in 2025: A Practical Guide",
+      "citationPillId": 2,
+      "url": "https://www.roboticscenter.ai/blog/open-source-humanoid-robots-2025",
+      "domain": "roboticscenter.ai",
+      "description": "Isaac Lab, MuJoCo. MuJoCo model is accurate enough for sim-to-real locomotion transfer. The largest community, most available tuto...",
+      "position": 5
+     },
+     {
+      "label": "Humanoid Robots With ROS 2 Support in 2026 - Origin of Bots",
+      "citationPillId": 2,
+      "url": "https://www.originofbots.com/articles/humanoid-robots-with-ros-2-support-in-which-ones-really-work-with-it",
+      "domain": "originofbots.com",
+      "description": "Gazebo simulation, It works well for teleoperation, writing autonomous behaviours and collecting data to train AI. Price range: US...",
+      "position": 8
+     },
+     {
+      "label": "Humanoid Robot for R&D: SDK Access and Safety Checks",
+      "citationPillId": 3,
+      "url": "https://m.joybuy.de/blog/humanoid-robot-rd-guide/xCr6HZfb",
+      "domain": "m.joybuy.de",
+      "description": "What should you look for when buying? * Rent or lease A good fit if: you only need the robot for a limited period and a written...",
+      "position": 2
+     },
+     {
+      "label": "Humanoid Robots With ROS 2 Support in 2026 - Origin of Bots",
+      "citationPillId": 3,
+      "url": "https://www.originofbots.com/articles/humanoid-robots-with-ros-2-support-in-which-ones-really-work-with-it",
+      "domain": "originofbots.com",
+      "description": "Gazebo simulation, It works well for teleoperation, writing autonomous behaviours and collecting data to train AI. Price range: US...",
+      "position": 8
+     },
+     {
+      "label": "Open-Sourcing Asimov 1: SDK to build humanoid apps",
+      "citationPillId": 4,
+      "url": "https://www.youtube.com/watch?v=o6_kvB4Y35o",
+      "domain": "youtube.com",
+      "description": "Open-Sourcing Asimov 1: SDK to build humanoid apps hi guys today we're going to be releasing the SDK for Simoth. 1. the SDK is a c...",
+      "position": 3
+     },
+     {
+      "label": "Asimov Releases Open-Source SDK for Its Humanoid Robot",
+      "citationPillId": 4,
+      "url": "https://robotico.market/news/asimov-releases-open-source-sdk-for-its-humanoid-robot",
+      "domain": "robotico.market",
+      "description": "The software supports multiple connection methods, including local UDP communication and remote operation through LiveKit.",
+      "position": 9
+     },
+     {
+      "label": "Humanoid Robot for R&D: SDK Access and Safety Checks",
+      "citationPillId": 5,
+      "url": "https://m.joybuy.de/blog/humanoid-robot-rd-guide/xCr6HZfb",
+      "domain": "m.joybuy.de",
+      "description": "What should you look for when buying? * Rent or lease A good fit if: you only need the robot for a limited period and a written...",
+      "position": 2
+     },
+     {
+      "label": "Robots for Learning to Code: Arm, Robot Dog or Humanoid ...",
+      "citationPillId": 5,
+      "url": "https://merarobotics.com/blog/robot-for-learning-to-program-which-to-choose",
+      "domain": "merarobotics.com",
+      "description": "Which robot suits university projects and ROS 2 courses? The DEEP Robotics Lite3 is aimed at research and teaching. On GitHub t...",
+      "position": 1
+     },
+     {
+      "label": "First Software Development Kit for the Social Robot ARI launched! - PAL Robotics",
+      "citationPillId": 6,
+      "url": "https://pal-robotics.com/blog/first-sdk-ai-ari-robot/",
+      "domain": "pal-robotics.com",
+      "description": "PAL Robotics launched the first Software Development Kit (SDK) providing ROS-based tools, libraries, documentation, and sample cod...",
+      "position": 10
+     },
+     {
+      "label": "Humanoid Robot for R&D: SDK Access and Safety Checks",
+      "citationPillId": 6,
+      "url": "https://m.joybuy.de/blog/humanoid-robot-rd-guide/xCr6HZfb",
+      "domain": "m.joybuy.de",
+      "description": "What should you look for when buying? * Rent or lease A good fit if: you only need the robot for a limited period and a written...",
+      "position": 2
+     },
+     {
+      "label": "Humanoid Robots With ROS 2 Support in 2026 - Origin of Bots",
+      "citationPillId": 6,
+      "url": "https://www.originofbots.com/articles/humanoid-robots-with-ros-2-support-in-which-ones-really-work-with-it",
+      "domain": "originofbots.com",
+      "description": "Gazebo simulation, It works well for teleoperation, writing autonomous behaviours and collecting data to train AI. Price range: US...",
+      "position": 8
+     },
+     {
+      "label": "Open Source",
+      "citationPillId": 7,
+      "url": "https://en.engineai.com.cn/open/open-source",
+      "domain": "en.engineai.com.cn",
+      "description": "The native control SDK for humanoid robot application development and system integration supports task orchestration, feature exte...",
+      "position": 11
+     },
+     {
+      "label": "Humanoid Robots With ROS 2 Support in 2026 - Origin of Bots",
+      "citationPillId": 8,
+      "url": "https://www.originofbots.com/articles/humanoid-robots-with-ros-2-support-in-which-ones-really-work-with-it",
+      "domain": "originofbots.com",
+      "description": "Gazebo simulation, It works well for teleoperation, writing autonomous behaviours and collecting data to train AI. Price range: US...",
+      "position": 8
+     },
+     {
+      "label": "Atlas Humanoid Robot | Boston Dynamics",
+      "citationPillId": 9,
+      "url": "https://bostondynamics.com/products/atlas/",
+      "domain": "bostondynamics.com",
+      "description": "Boston Dynamics enterprise-grade industrial humanoid robot for material handling, autonomous battery swapping, barcode scanning, f...",
+      "position": 12
+     },
+     {
+      "label": "Open-Source Humanoid Robots in 2025: A Practical Guide",
+      "citationPillId": 9,
+      "url": "https://www.roboticscenter.ai/blog/open-source-humanoid-robots-2025",
+      "domain": "roboticscenter.ai",
+      "description": "Isaac Lab, MuJoCo. MuJoCo model is accurate enough for sim-to-real locomotion transfer. The largest community, most available tuto...",
+      "position": 5
+     },
+     {
+      "label": "Humanoid robots for development: SDK and setup requirements",
+      "citationPillId": 10,
+      "url": "https://m.joybuy.de/blog/humanoidrobotdevelopment/Mpsh06L9",
+      "domain": "m.joybuy.de",
+      "description": "Pollen Robotics Reachy 2 is a humanoid upper body on a mobile base, not a bipedal walking platform. Pollen Robotics lists Python a...",
+      "position": 7
+     },
+     {
+      "label": "Humanoid Robot for R&D: SDK Access and Safety Checks",
+      "citationPillId": 10,
+      "url": "https://m.joybuy.de/blog/humanoid-robot-rd-guide/xCr6HZfb",
+      "domain": "m.joybuy.de",
+      "description": "What should you look for when buying? * Rent or lease A good fit if: you only need the robot for a limited period and a written...",
+      "position": 2
+     },
+     {
+      "label": "Humanoid Research Robots: SDK Access & Data Rights Checks",
+      "citationPillId": 10,
+      "url": "https://www.joybuy.de/blog/humanoidresearchrobots/MmWOVN8R",
+      "domain": "joybuy.de",
+      "description": "EDU Consider it: if you want to investigate motion control or perception using a G1 development configuration. every retail G1 var...",
+      "position": 4
+     }
+    ],
+    "videos": [
+     {
+      "title": "Open-Sourcing Asimov 1: SDK to build humanoid apps",
+      "link": "https://www.youtube.com/watch?v=o6_kvB4Y35o",
+      "platform": "YouTube",
+      "channel": "Asimov",
+      "duration": "7:41",
+      "thumbnail": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5OjcBCgoKDQwNGg8PGjclHyU3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc1Nzc3NTc3Nzc3LTg3Nzc1NzUzLjcyNf/AABEIACAAIAMBEQACEQEDEQH/xAAZAAADAQEBAAAAAAAAAAAAAAADBAUCAQD/xAApEAACAQMDAgYCAwAAAAAAAAABAgMEBREAEiEGMRMigZGhsRRxFUFR/8QAGwEAAQUBAQAAAAAAAAAAAAAABQABAgMEBwb/xAAnEQABAwMBCAMBAAAAAAAAAAABAAMRAgQhBRIxQWFxocHwE1GBkf/aAAwDAQACEQMRAD8A4BrxJK6GgXS7LYbdJcHo46sKyp4UjYHP95wdEdMapccNVQkbo96ITqz9bbYFBIO+R+DyvWy6rfbbFcUo46QOzJ4UbZHB75wNLU2qW3AaBA3R71S0h6t1sisknfn9HhHK6HAostgagUlG6xlpIrFMtbhlcqVQd2IYcDnv3PodFdNbeDpAxjj7zQnUnrctA1jaBMY95LfST0r2OGOkwqxbty55Ulieef8AMH1GlqTbxdAOccPeSfTnrcNE0DZExn3mqxGhQRZReo7wbQ9KTFLidXCvEwyWXBIIOMDBXnReyty80TRgznwhF9dU27w+QSCMd5TVkvs72CnguUcFc2wviojDYZsk/Z1Y/cO0v1QcKq3s26ramRmEzfbvUr0xJFboqehLoGH46gZZCD8YxpM3LtT9O1un+pn7Num3r2RmFN6cvH8wKmRIXEce1S8j+YMScAAdxwef1qu9tyyyNvJnHlXWN1TcPH4xAAM890eUj11AZktXklbE7r5FzgMFBJ9h86t0io/G4PpZtZpBdanjjuElf5VtBkVk3HefCAOPKcke3b00rUG4gz1W65eFpRun6CL09Ol4RFWPYwfEoJzwOfrjULuk25meie1fpu25iOBCb6GpWpaa4oYpUH5AUGRSNyru2n5Op6tVUW254rDo1NIedjhjuV//2Q=="
+     }
+    ],
+    "markdown": "Several commercially available humanoid robots offer official SDK access for developers, researchers, and educators—though **you must verify that you are buying the specific developer or \"EDU\" hardware tier**, as consumer/base editions often restrict low-level control.\n\nAccessible Research & Developer Platforms\n\n  * **Unitree G1 (EDU Version)**\n    * **SDK & Languages:** Full low-level and high-level SDK supporting **ROS 2**, **Python**, and **C++**.\n    * **Simulation & AI:** Official support for **NVIDIA Isaac Lab** and **MuJoCo**, with a large open-source community.\n    * **Important Caveat:** Only the **EDU** versions include SDK access; base retail models and event-rental units typically lock out custom control code. [Humanoid Robot for R&D: SDK Access and Safety Checks](https://m.joybuy.de/blog/humanoid-robot-rd-guide/xCr6HZfb)[Humanoid Research Robots: SDK Access & Data Rights Checks](https://www.joybuy.de/blog/humanoidresearchrobots/MmWOVN8R)[Open-Source Humanoid Robots in 2025: A Practical Guide](https://www.roboticscenter.ai/blog/open-source-humanoid-robots-2025)[Robots for Learning to Code: Arm, Robot Dog or Humanoid](https://merarobotics.com/blog/robot-for-learning-to-program-which-to-choose)\n\n  * **Pollen Robotics Reachy 2**\n    * **SDK & Languages:** Fully open-source software stack built on **ROS 2 Humble** and a **Python SDK**, with low-level control written in Rust.\n    * **Key Strengths:** Excels at bimanual manipulation, **Gazebo** simulation, and native **VR teleoperation** for AI data collection.\n    * **Form Factor:** Features an expressive humanoid upper body on an omnidirectional wheeled base rather than bipedal legs. [Reachy 2: open-source humanoid robot for embodied AI](https://pollen-robotics.com/reachy-2/)[Humanoid robots for development: SDK and setup requirements](https://m.joybuy.de/blog/humanoidrobotdevelopment/Mpsh06L9)[Open-Source Humanoid Robots in 2025: A Practical Guide](https://www.roboticscenter.ai/blog/open-source-humanoid-robots-2025)[Humanoid Robots With ROS 2 Support in 2026 - Origin of Bots](https://www.originofbots.com/articles/humanoid-robots-with-ros-2-support-in-which-ones-really-work-with-it)\n\n  * **Booster Robotics K1 & T2**\n    * **SDK & Languages:** Open-source developer platform supporting **C++**, **Python**, and **ROS 2 Humble**.\n    * **Models:** Available in **K1 Geek / K1 EDU** (compact, 22 DoF) and **T2** (140 cm, 31 DoF) configurations geared toward RoboCup and embodied AI research. [Humanoid Robot for R&D: SDK Access and Safety Checks](https://m.joybuy.de/blog/humanoid-robot-rd-guide/xCr6HZfb)[Humanoid Robots With ROS 2 Support in 2026 - Origin of Bots](https://www.originofbots.com/articles/humanoid-robots-with-ros-2-support-in-which-ones-really-work-with-it)\n\n  * **Menlo Research Asimov 1**\n    * **SDK & Languages:** Open-source **Python SDK** (installable via `pip`) built over UDP and LiveKit.\n    * **Capabilities:** Supports direct joint control, velocity walking commands, VR teleoperation, and raw access to onboard cameras, microphones, and speakers. [Open-Sourcing Asimov 1: SDK to build humanoid apps](https://www.youtube.com/watch?v=o6_kvB4Y35o)[Asimov Releases Open-Source SDK for Its Humanoid Robot](https://robotico.market/news/asimov-releases-open-source-sdk-for-its-humanoid-robot)\n\n  * **Aldebaran NAO (NAO6 / V6)**\n    * **SDK & Languages:** Uses the **NAOqi SDK** with support for **Python**, **C++**, and the visual **Choregraphe** suite.\n    * **Best For:** Compact classroom teaching, speech/gesture programming, and human-robot interaction (HRI) labs rather than heavy manipulation. [Humanoid Robot for R&D: SDK Access and Safety Checks](https://m.joybuy.de/blog/humanoid-robot-rd-guide/xCr6HZfb)[Robots for Learning to Code: Arm, Robot Dog or Humanoid](https://merarobotics.com/blog/robot-for-learning-to-program-which-to-choose)\n\nEnterprise & Academic Full-Size Humanoids\n\n  * **PAL Robotics TALOS, Kangaroo & ARI**\n    * **SDK & Ecosystem:** Built natively around **ROS / ROS 2** with `ros2_control`.\n    * **Lineup:** **Kangaroo** targets real-time bipedal locomotion research, **TALOS** focuses on heavy-duty torque control and manipulation, and **ARI** offers a dedicated social HRI SDK. [First Software Development Kit for the Social Robot ARI launched! - PAL Robotics](https://pal-robotics.com/blog/first-sdk-ai-ari-robot/)[Humanoid Robot for R&D: SDK Access and Safety Checks](https://m.joybuy.de/blog/humanoid-robot-rd-guide/xCr6HZfb)[Humanoid Robots With ROS 2 Support in 2026 - Origin of Bots](https://www.originofbots.com/articles/humanoid-robots-with-ros-2-support-in-which-ones-really-work-with-it)\n  * **EngineAI PM01 & T800**\n    * **SDK & Ecosystem:** Provides an open-source **ROS 2 Workspace**, a **Native Control SDK**, Docker simulation runtimes, and an **Isaac Lab** reinforcement learning environment. [Open Source](https://en.engineai.com.cn/open/open-source)\n\n  * **LimX Dynamics Oli & AgiBot X1**\n    * **SDK & Ecosystem:** Both feature **ROS 2 Humble** support; **Oli** provides an Apache-2.0 repository for sim-to-real walking policy training, while **AgiBot X1** offers an open-sourced modular hardware and simulation stack. [Humanoid Robots With ROS 2 Support in 2026 - Origin of Bots](https://www.originofbots.com/articles/humanoid-robots-with-ros-2-support-in-which-ones-really-work-with-it)\n\n  * **1X NEO & Boston Dynamics Atlas**\n    * **Restricted Access:** Unlike off-the-shelf developer robots, **1X NEO** restricts its SDK and MuJoCo stack to invite-only partner labs, and **Boston Dynamics Atlas** is limited to enterprise pilot partners via its Orbit fleet platform. [Atlas Humanoid Robot | Boston Dynamics](https://bostondynamics.com/products/atlas/)[Open-Source Humanoid Robots in 2025: A Practical Guide](https://www.roboticscenter.ai/blog/open-source-humanoid-robots-2025)\n\nQuick Comparison for Developers\n\n| Robot               | Locomotion       | Primary Stack                 | Best Use Case                        |\n|---------------------|------------------|-------------------------------|--------------------------------------|\n| **Unitree G1 EDU**  |  Bipedal         | Python, C++, ROS 2, Isaac Lab | Whole-body RL & general R&D          |\n| **Pollen Reachy 2** |  Wheeled base    | Python, ROS 2 Humble, Rust    | Bimanual manipulation & teleop       |\n| **Booster K1 / T2** |  Bipedal         | Python, C++, ROS 2 Humble     | Embodied AI & agile locomotion       |\n| **Asimov 1**        |  Bipedal         | Python (UDP / LiveKit)        | Rapid Python prototyping & VR teleop |\n| **Aldebaran NAO6**  |  Bipedal (small) | Python, C++ (NAOqi)           | Education & social HRI               |\n\n**Buying Tip (especially in Germany/EU):** Distributors such as \n\nReichelt\n\nand \n\nJoybuy\n\noften restrict **EDU** developer SKUs to business, university, or institutional buyers, and EU Machinery Regulation safety requirements apply to full-size bipedal platforms. Always confirm in writing that the exact SKU firmware unlocks low-level SDK access before purchasing. [Humanoid robots for development: SDK and setup requirements](https://m.joybuy.de/blog/humanoidrobotdevelopment/Mpsh06L9)[Humanoid Robot for R&D: SDK Access and Safety Checks](https://m.joybuy.de/blog/humanoid-robot-rd-guide/xCr6HZfb)[Humanoid Research Robots: SDK Access & Data Rights Checks](https://www.joybuy.de/blog/humanoidresearchrobots/MmWOVN8R)\n\nIf you tell me your **primary goal** (locomotion RL, bimanual manipulation, social HRI, or classroom teaching) and **approximate budget**, I can narrow this down to the best specific model and distributor options."
+   }
+  },
+  "_treg": {
+   "http_status": 200,
+   "call_id": "01a2bb8285097e2ca81da16e4c7ac11f",
+   "charged_micro": 1600,
+   "hint": "review"
+  }
+ }
+}

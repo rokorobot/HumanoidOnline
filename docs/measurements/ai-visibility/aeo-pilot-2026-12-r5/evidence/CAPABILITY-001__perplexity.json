@@ -1,0 +1,204 @@
+{
+ "observed_at": "2026-12-28T07:17:11+00:00",
+ "endpoint": "perplexity.web.answer.fast",
+ "request": {
+  "preset": "fast",
+  "input": "Which humanoid robots have SDK access?",
+  "max_steps": 1,
+  "max_output_tokens": 512
+ },
+ "exit_code": 0,
+ "stdout": null,
+ "stderr": null,
+ "response": {
+  "result": {
+   "background": false,
+   "completed_at": 1798442231,
+   "created_at": 1798442231,
+   "effort": "fast@2026-11-11.0",
+   "error": null,
+   "frequency_penalty": 0,
+   "id": "resp_6c29d14f-c09a-4182-9d2b-def8959f0194",
+   "incomplete_details": null,
+   "instructions": null,
+   "max_output_tokens": 512,
+   "max_tool_calls": null,
+   "metadata": {},
+   "model": "openai/gpt-6-luna",
+   "object": "response",
+   "output": [
+    {
+     "queries": [
+      "Which humanoid robots have SDK access?"
+     ],
+     "results": [
+      {
+       "date": "2026-12-23",
+       "id": 1,
+       "last_updated": "2026-12-25",
+       "snippet": "Humanoid robots with an SDK or ROS: what you can program | RankedRobot\n# Which humanoid robots can you program?\nRows checked between 23 September and 23 December 2026 · 46 sourced rows · Edited by Tilanka Dahanayake\n46 of the 98 humanoid robots we track, going by what their makers say.\nOf the robots on sale now, eight can run your own software: Aldebaran NAO, Dexmate Vega, Dexmate Vega 1 U, Galbot G1, Kepler Forerunner K2, Pollen Robotics Reachy 2, Unitree R1 and Unitree R1-D.\nTwelve makers' pages name ROS, the common robot software framework.\nEntry models are often locked: on Unitree's G1 and R1 you need the EDU edition.\n- **can run your own software**\n46 of 98\n- **of them on sale now**\n8\n- **that name ROS**\n12\n- **with open-source code**\n7\n**How we count.** We list a robot when its maker states a software kit, a developer platform, ROS support or open-source code.\nA robot that is missing may still have one: the pages we read don't say.\n## On sale now 8\nThe maker takes orders and says when it delivers, or says it is already shipping.\n|Robot|Software kit|ROS|Open source|Source|\n|--|--|--|--|--|\n|Aldebaran NAOAldebaran|NAOqi OS / SDK|Not stated|Not stated|aldebaran.com 25 Sep 2026|\n|Dexmate VegaDexmate|Python, C++ and Rust APIs; SDK; SimReady URDF/USD models|Not stated|Not stated|dexmate.com 4 Oct 2026|\n|Dexmate Vega 1 UDexmate|Python, C++ and Rust APIs; SimReady (URDF/USD)|Not stated|Not stated|shop.dexmate.com 5 Oct 2026|\n|Galbot G1Galbot|Developer portal at developer.galbot.com|Not stated|Not stated|galbot.com 24 Sep 2026|\n|Kepler Forerunner K2from ¥248,000|Kepler Robotics Developer Platform (arm control interfaces, motor APIs; vision, navigation and voice modules)|Not stated|Not stated|prnewswire.com 20 Oct 2026|\n|Pollen Robotics Reachy 2Pollen Robotics|Python SDK|ROS2 Humble|Yes|docs.pollen-robotics.com 23 Sep 2026|\n|Unitree R1US$4,900|Your own software runs on the R1 EDU only|Not stated|Not stated|unitree.com 23 Dec 2026|\n|Unitree R1-Dfrom US$4,290|You can add your own software through open interfaces|Not stated|Not stated|unitree.com 11 Oct 2026|\n## On pre-order 2\nYou can order or reserve one.\nNo delivery has been confirmed.\n|Robot|Software kit|ROS|Open source|Source|\n|--|--|--|--|--|\n|Astribot T1from US$18,000|SDK and API access: joint control, Cartesian motion, whole-body coordination, sensor data|Not stated|Not stated|einnews.com 5 Oct 2026|\n|NEURA 4NE1€98,000|Python SDK, C++ SDK and ROS 2 interface|Yes, see the kit|Not stated|neura-robotics.com 4 Oct 2026|\n## Not confirmed to be on sale 36\nThe maker states a software kit or ROS support, but its pages do not show that you can get the robot now.\n|Robot|Software kit|ROS|Open source|Source|\n|--|--|--|--|--|\n|AgiBot A3AgiBot|AimDK (AgiBot developer interface, A3 high-level interface development guide)|Not stated|Not stated|open.agibot.com 11 Oct 2026|\n|AgiBot G1AgiBot|GDK (development kit) offered|Not stated|Not stated|agibot.com.cn 20 Oct 2026|\n|AgiBot G2AgiBot|SDK with offline and online development tools|Not stated|Not stated|agibot.com 4 Oct 2026|\n|AgiBot G2 MaxAGIBOT|Genie Studio 2.0 (deployment)|Not stated|Not stated|store.agibot.com 1 Dec 2026|\n|AgiBot X1AgiBot|Yes, no details given|Not stated|Not stated|github.com 5 Oct 2026|\n|AgiBot X2 Ultra New VersionAgiBot|You can add your own software|Not stated|Not stated|store.agibot.com 3 Oct 2026|\n|Agile ONE SAgile Robots|Open software stack (S); SN preconfigured with NVIDIA Isaac GR00T (GR00T 1.7, whole-body control), URDF/USD assets for Isaac Sim and Isaac Lab|Not stated|Not stated|agile-robots.com 1 Dec 2026|\n|Aldebaran PepperAldebaran|NAOqi OS / SDK|Not stated|Not stated|aldebaran.com 25 Sep 2026|\n|Astribot S1Astribot|Comprehensive API|Not stated|Not stated|astribot.com 5 Oct 2026|\n|Booster K1Booster Robotics|Python and C++ SDKs|Not stated|SDK, ROS 2 SDK, RL training/deploy frameworks open-sourced on GitHub. The hardware is not open|booster.tech 1 Dec 2026|\n|Booster T1Booster Robotics|Not stated|ROS 2 SDK repository (booster_robotics_sdk_ros2)|Open source: SDK (Apache-2.0), Booster Gym, Booster Train, Booster Deploy, RoboCup demo, robot assets|booster.tech 3 Oct 2026|\n|EngineAI PM01¥188,000|Open-source training code and deployment code repositories; EngineAI ROS Deployment Framework with Dual-Mode Adaptation|EngineAI ROS Deployment Framework with Dual-Mode Adaptation|Yes|en.engineai.com.cn 23 Sep 2026|\n|EngineAI SA01¥42,000|Yes, no details given|Not stated|Not stated|en.engineai.com.cn 25 Sep 2026|\n|EngineAI T800from ¥180,000|Your own software runs on the Open Source, Pro and Max editions, not on Basic|Not stated|Not stated|en.engineai.com.cn 23 Sep 2026|\n|Engineered Arts AmecaEngineered Arts|Tritium AI software platform|Not stated|Not stated|engineeredarts.com 25 Sep 2026|\n|Flourish 1Flourish Robots|Developer SDK included|Not stated|Not stated|flourish-robots.com 3 Oct 2026|\n|Fourier GR-2Fourier|SDK compatible with mainstream languages including ROS; supports NVIDIA Isaac Lab and MuJoCo|Yes, see the kit|Not stated|prnewswire.com 25 Sep 2026|\n|Fourier N1Fourier|Fourier GRX N1 SDK|Not stated|Not stated|github.com 9 Oct 2026|\n|Galaxea R1Galaxea|R1 SDK (ROS Noetic, Ubuntu 20.04 LTS)|ROS 1 (Noetic)|Not stated|userguide-galaxea.github.io 9 Oct 2026|\n|K-Scale Labs K-BotK-Scale Labs|Open-source hardware and software/ML stack; firmware and CAD published on GitHub (kscalelabs/kbot)|Not stated|Not stated|github.com 25 Sep 2026|\n|Leju Robot Kuavo 5Leju Robot|You can add your own software|Not stated|Not stated|lejurobot.com 25 Sep 2026|\n|LimX Dynamics TRON 2LimX Dynamics|Python and C++ development environments; ROS1/ROS2 supported|ROS1 and ROS2|limxsdk-lowlevel (C++11/Python SDK) public on GitHub under Apache-2.0|limxdynamics.com 3 Oct 2026|\n|LimX OliLimX Dynamics|Modular SDK with open upper- and lower-level APIs|Not stated|Not stated|limxdynamics.com 23 Sep 2026|\n|MagicLab MagicBot Gen1MagicLab|MagicBot-Gen1_SDK|Not stated|Not stated|magiclab.top 1 Nov 2026|\n|MagicLab MagicBot X1MagicLab|Your own software runs on the MagicBot X1 Ultra only, not on the standard X1|Not stated|Not stated|magiclab.top 1 Nov 2026|\n|MagicLab MagicBot Z1MagicLab|MagicBot-Z1_SDK (Development Version only)|Not stated|Not stated|magiclab.top 1 Nov 2026|\n|Noetix BumiNoetix Robotics|DDS-based C/S SDK (CycloneDDS 0.11.0, 500 Hz), C++ and Python; source on GitHub (Noetix-Robotics/noetix_sdk_bumi)|Not stated|Not stated|web.noetixrobotics.com 10 Oct 2026|\n|PlimPlim Robotics|Not stated|ROS 2|Not stated|plim.com 1 Nov 2026|\n|PNDbotics AdamPNDbotics|PND Adam SDK (DDS message middleware)|ROS 2 (Humble recommended, via CycloneDDS)|Not stated|wiki.pndbotics.com 1 Nov 2026|\n|Rainbow Robotics RB-Y1US$120,000|SDK (GitHub repository linked from the official site)|Not stated|Not stated|rainbow-robotics.com 23 Sep 2026|\n|Spirit Moz1Spirit AI|MozRobot SDK (Python 3.10+, built on ROS 2 Humble)|Yes, see the kit|Not stated|docs.spirit-ai.com 3 Oct 2026|\n|UBTECH Walker CUBTECH Robotics|Open interfaces for joint control and communication|Not stated|Not stated|ubtrobot.com 25 Sep 2026|\n|Unitree G1US$13,500|Your own software runs on the G1 EDU only (Unitree SDK2, C++, BSD-3-Clause)|ROS 2 (Foxy on Ubuntu 20.04; Humble on 22.04 recommended) via unitree_ros2; G1 appears in the repo examples|unitree_sdk2 and unitree_ros2 interface libraries are public under BSD-3-Clause|unitree.com 3 Oct 2026|\n|Unitree H1Unitree Robotics|Unitree ROS 2 interface (unitree_ros2, BSD-3-Clause); H1 listed as supported|ROS 2 Foxy (Ubuntu 20.04) and Humble (Ubuntu 22.04, recommended) via unitree_ros2|unitree_ros2 and unitree_sdk2 interface repositories are public under BSD-3-Clause|github.com 3 Oct 2026|\n|Unitree H2 PlusUS$100,000|You can add your own software|Isaac ROS middleware|Not stated|unitree.com 11 Oct 2026|\n|Unitree H2-XUS$25,400|Your own software runs on the H2-X EDU only|Not stated|Not stated|unitree.com 1 Nov 2026|\n## What to check before you order for research\n...\nUnitree's tables allow your own software only on the G1 EDU and the R1 EDU.\nMagicLab allows it on the X1 Ultra but not on the standard X1.\nGet the edition name in your quote.\n2. **The level of control.** A kit may let you send a walking command, or it may give you every joint.\nAsk which one you get.\n...\n## Questions people ask\n### Can you program the Unitree G1?\nOnly the EDU version.\nUnitree's table says yes for the G1 EDU and nothing for the standard G1.\nThe EDU version has no public price.\nUnitree publishes its SDK2 and a ROS 2 interface on GitHub.\n### Can you program the Unitree R1?\nOnly the R1 EDU, which you buy through Unitree's sales team.\nThe R1 Air at US$4,900 and the standard R1 do not offer it.\n### Which humanoid robot is fully open source?\nReachy 2 is the only robot on sale in our table that its maker calls open source.\n...\n### Do I need ROS to use a humanoid robot?\nNo. Several makers offer Python or C++ kits that work without it.\nROS helps if you want to reuse existing tools or swap robots later.\n### Which humanoid robots support ROS or ROS 2?\nTwelve makers' pages name it: Pollen Robotics Reachy 2, NEURA 4NE1, Booster T1, EngineAI PM01, Fourier GR-2, Galaxea R1, LimX Dynamics TRON 2, Plim, PNDbotics Adam, Spirit Moz1, Unitree G1 and Unitree H1.\nCheck which ROS version and which edition of the robot before you order.\n### What is the cheapest humanoid robot you can program?\nWe left out robots whose maker limits software to a dearer edition with no public price, such as the Unitree R1 and G1.\nAsk which edition includes the kit before you pay.",
+       "source": "web",
+       "title": "Humanoid robots with an SDK or ROS: what you can program | RankedRobot",
+       "url": "https://rankedrobot.com/trackers/programmable-humanoid-robots/"
+      },
+      {
+       "date": "2026-12-25",
+       "id": 2,
+       "last_updated": "2026-12-27",
+       "snippet": "Open-Source Humanoid Robots and Platforms (2026)\n...\n# Open-Source Humanoid Robots and Platforms\nA lab can download a robot’s training code and still lack permission to run it on the machine it bought.\n...\nUnitree publishes unitree_sdk2 under BSD-3-Clause.\nIts configuration matrix lists secondary development for G1 EDU and R1 EDU.\n...\nConfirm control access, hardware and delivery terms for the SKU you select.\nOn December 25, NVIDIA’s public Isaac GR00T repository featured N1.7.\n...\nRunway released Praxis-1 code and weights under Apache 2.0 on November 11.\n...\nFigure’s Helix remains proprietary; DeepMind is rolling out Gemini Robotics 2.5 through partners.\nAccess to an SDK, a hosted model and downloadable weights are three different things.\nSome commercial robots are built to be programmed.\nNEURA's 4NE1 reservation page lists a Python SDK, a C++ SDK and a ROS 2 interface.\nEngineAI publishes development documentation for the PM01, and Galbot publishes developer documentation for its G1.\nThese are documented interfaces to closed hardware, which is often what a lab needs.\n...\n## Robots in the database\n- Published height0100200**120 cm** Model photo unavailableAsimov 1Menlo Research · Singapore, Vietnam and United StatesSales inquiry · DemonstratedDIY kit estimated at $20,000Height120 cmMass35 kg\n- Unitree G1Unitree Robotics · ChinaRetail checkout · Customer trialBase $13,500 / Pro $21,500Height132 cmMass≈ 35 kg\n- Unitree R1Unitree Robotics · ChinaRetail checkout · DemonstratedAIR $4,900 / standard $5,900 / EDU SKU $10,500Height123 cmMass27 or 29 kg\n- EngineAI PM01EngineAI · ChinaSales inquiry · AnnouncedCNY 188,000, edition unspecifiedHeight140 cmMass43 to 44.5 kg",
+       "source": "web",
+       "title": "Open-Source Humanoid Robots and Platforms",
+       "url": "https://humanoidrobots.com/blog/open-source-humanoid-robots"
+      },
+      {
+       "date": "2026-12-10",
+       "id": 3,
+       "last_updated": "2026-12-27",
+       "snippet": "Each one hides a cutoff: a locked SDK, a 20-minute battery, or a stranger driving it through your living room.\n...\nBuy a humanoid only as an SDK-unlocked developer kit.\n- **SDK cutoff:** Unitree's $5,900 R1 and $13,500 G1 ship with no secondary development.\n...\n**The bottom line in four numbers:**\n...\n- **$43,800:** a US dealer’s entry G1 EDU, the only G1 tier that runs your code.\n...\nFive humanoids take US orders in December 2026: Unitree’s R1 and G1, Booster’s K1 and quote-only T1, and 1X’s NEO.\n...\n|Robot|US price|Height / weight|DOF|Runtime|Open SDK|\n|--|--|--|--|--|--|\n|**Unitree R1 Air**|$4,900|1.23m / 27kg|20|~1 h|No|\n|**Unitree R1**|$5,900|1.23m / 29kg|26|~1 h|EDU only|\n|**Booster K1 Geek**|$11,998 (dealer)|0.95m / 19.5kg|22|20 min|Yes|\n|**Unitree G1**|$13,500|1.32m / 35kg|23|~2 h|EDU only|\n|**1X NEO**|$20,000 or $499/mo|1.68m / 30kg|Not published|4 h|No|\n|**Unitree Go2 Air** (quadruped)|$1,600|0.40m / 15kg|12 motors|1 to 2 h|EDU only|\n...\nNeither runs your code: secondary development, hands and Orin compute are on the EDU tier only.\n...\n## Booster K1 and T1: Open SDK, 20-Minute Battery\nBooster is the one maker that ships an SDK on its cheapest humanoid.\n...\nEarly Access ownership costs $20,000 with a 3-year warranty and priority delivery in 2026, held by a $200 deposit marked fully refundable; the $499-a-month subscription ships later.",
+       "source": "web",
+       "title": "Humanoid Robots You Can Buy in 2026: $4,900 to $20,000",
+       "url": "https://thebenchmarque.com/articles/2026-12-11-humanoid-robots-you-can-actually-buy-december-2026-unitree-r1-g1-1x-neo-booster-audit"
+      },
+      {
+       "id": 4,
+       "last_updated": "2026-12-28",
+       "snippet": "|robot|maker|software_kit|ros|open_source|availability|price|source|checked|\n|--|--|--|--|--|--|--|--|--|\n...\n|Pollen Robotics Reachy 2|Pollen Robotics|Python SDK|ROS2 Humble|Yes, no details given|On sale||https://docs.pollen-robotics.com/hardware-guide/specifications/general/|2026-09-23|\n...\n|Astribot T1|Astribot|SDK and API access: joint control, Cartesian motion, whole-body coordination, sensor data|||Pre-order|from US$18,000 (US)|https://www.einnews.com/pr_news/946085980/|2026-10-05|\n|NEURA 4NE1|NEURA Robotics|Python SDK, C++ SDK and ROS 2 interface|||Pre-order|€98,000 (maker’s estimate)|https://neura-robotics.com/product/4ne1-reservation/|2026-10-04|\n...\n|Booster K1|Booster Robotics|Python and C++ SDKs||SDK, ROS 2 SDK, RL training/deploy frameworks open-sourced on GitHub. The hardware is not open|Not confirmed||https://www.booster.tech/booster-k1/|2026-12-01|\n...\n|Flourish 1|Flourish Robots|Developer SDK included|||Not confirmed||https://flourish-robots.com|2026-10-03|\n|Fourier GR-2|Fourier|SDK compatible with mainstream languages including ROS; supports NVIDIA Isaac Lab and MuJoCo|||Announced||https://www.prnewswire.com/news-releases/fourier-unveils-the-next-generation-humanoid-robot-gr-2-302262068.html|2026-09-25|",
+       "source": "web",
+       "title": "programmable humanoid robots",
+       "url": "https://rankedrobot.com/trackers/programmable-humanoid-robots.csv"
+      },
+      {
+       "date": "2010-09-16",
+       "id": 5,
+       "last_updated": "2026-12-15",
+       "snippet": "Open-Source Humanoid Robots (2026): 108 With Public SDKs\n...\n# Open-source humanoid robots and public SDKs\n108 robots have a public SDK, grouped by status.\n...\n**Robots with a public SDK**\n|Robot|Status|SDK / documentation|Price|Price kind / evidence|Record updated|\n|--|--|--|--|--|--|\n|AgiBot A3|StatusCommercial|SDK / documentationSDK / documentation link not recorded|PriceUnknown|Price kind / evidenceUnknown|Record updatedOct 17, 2026|\n|AgiBot Lingxi X1|S\ntatusCommercial|SDK / documentation- AGIBOT X1 Development Guide ↗|PriceUnknown|Price kind / evidenceUnknown|Record updatedOct 17, 2026|\n|AI2 Robotics AlphaBot 2|StatusCommercial|SDK / documentation- AlphaBot 2 hardware introduction ↗|PriceUnknown|Price kind / evidenceUnknown|Record updatedOct 15, 2026|\n|Aldebaran NAO 6|StatusCommercial|SDK / documentation- Datasheet ↗|PriceUnknown|Price kind / evidenceUnknown|Record updatedOct 24, 2026|\n...\n…\n...\n**Robots with a public SDK**\n|Robot|Status|SDK / documentation|Price|Price kind / evidence|Record updated|\n...\n**Robots with a public SDK**\n...\n|Robot|Status|SDK / documentation|Price|Price kind / evidence|Record updated|\n|--|--|--|--|--|--|\n|Leju ROBAN 2|StatusPilot|SDK / documentation- LejuLab reinforcement-learning training and real-robot deployment for Roban 2 ↗|PriceUnknown|Price kind / evidenceUnknown|Record updatedOct 15, 2026|\n|Lumos NIX|StatusPilot|SDK / documentationSDK / documentation link not recorded|PriceUnknown|Price kind / evidenceUnknown|Record updatedOct 15, 2026|\n|Spirit AI Moz1|StatusPilot|SDK / documentation- Moz1 mechanical and electrical parameters ↗ - MozRobot SDK quick start ↗|PriceUnknown|Price kind / evidenceUnknown|Record updatedOct 17, 2026|\n|X-Humanoid Tiangong 3.0|StatusPilot|SDK / documentationSDK / documentation link not recorded|PriceUnknown|Price kind / evidenceUnknown|Record updatedOct 19, 2026|\n|Zhejiang Humanoid Navigator 2|StatusPilot|SDK / documentation- Zhejiang Humanoid official GitHub organization ↗|PriceUnknown|Price kind / evidenceUnknown|Record updatedOct 17, 2026|\n...\nSDK access and purchase availability are separate.",
+       "source": "web",
+       "title": "Open-source humanoid robots and public SDKs",
+       "url": "https://humanoidversus.com/lists/open-source-humanoid-robots"
+      },
+      {
+       "id": 6,
+       "last_updated": "2026-12-23",
+       "snippet": "# Humanoid robots for research\nHumanoids whose makers document development access for research (an SDK, ROS support or low-level control) in the configuration listed, and that a lab or university can buy: orderable today, on preorder, or by contract.\n...\nHighTorque Robotics · Compact\nMini Pi Plus\n$6,000\n...\nThe store and maker page document an SDK, ROS and Isaac Lab/MuJoCo workflows with open GitHub code, list university labs and STEM education, and ship dance and football motions.\n...\nNAO 6\n...\nMaxtronics markets NAO6 for education and research and lists a Python and C++ SDK and Choregraphe low-code programming among its tools.\n...\nAstribot's US launch release presents the T1 as a platform for researchers and developers with SDK and API joint control, VR teleoperation and data collection for model training.\n...\nEngineAI lists a 2026 Education Edition of the PM01 with secondary development and offers low-level hardware interfaces plus open-source training and deployment code.\n...\nFauna Robotics · Compact\nFauna Robotics Sprout\n$50,000\nShipping nowEnterprise\nFauna markets Sprout to researchers and developers with full SDK access, for real-world data collection, engineering curriculum and student projects, and guest-facing retail and entertainment roles.\n...\nPAL Robotics lists a ROS 2 API, real-time loop access, RL and imitation-learning pipelines, and arm and end-effector options for Kangaroo.\n...\nMenlo sells Asimov 1 as a humanoid for researchers and developers to run research, collect data and put on live demos, with an SDK and simulation configs.\n...\nAdam",
+       "source": "web",
+       "title": "Humanoid robots for research | HumanoidStore",
+       "url": "https://humanoidstore.co/best/best-humanoid-robots-for-research"
+      },
+      {
+       "date": "2026-07-05",
+       "id": 7,
+       "last_updated": "2026-12-24",
+       "snippet": "…\nWhat EDU actually adds is not cosmetic: the full Python, C++, and ROS2 SDK, an NVIDIA Jetson Orin module (100 TOPS) for onboard compute, the ability to deploy models, optional extra degrees of freedom, and hand compatibility.\n...\nThe same split exists downmarket: the $5,900 R1's standard version has an 8-core CPU and no meaningful developer access, while the R1 EDU starts at **$15,950** and adds an NVIDIA Jetson Orin module, full SDK access, and optional hands - RoboStore.\n...\n**Booster Robotics** ships full development access on every tier of the K1 and T1: Python and C++ APIs, ROS2, the Booster Studio IDE, an open-source RoboCup framework, and simulation support across Isaac, MuJoCo, Webots, and Gazebo, with tiers differing by compute rather than by SDK lock - Booster.\n...\nOn the base (non-EDU) tiers the skill question is moot in the other direction: those units are controllable only via remote or app with no code access at all, so a programmer buying the cheap tier gets nothing extra either.\n...\nAnd if your goal is **real logistics or manufacturing work**, you cannot buy the robots actually deployed for it (Agility Digit, Apptronik Apollo, Figure 03) as an individual or small company; access comes through an enterprise pilot, and the practical path to experiment today is a research-tier platform you develop against yourself.",
+       "source": "web",
+       "title": "Humanoid Robots: What You Actually Get",
+       "url": "https://humanoidstore.co/blog/what-you-actually-get-humanoid-robot"
+      },
+      {
+       "date": "2026-12-19",
+       "id": 8,
+       "last_updated": "2026-12-23",
+       "snippet": "Most others pair closed hardware with a permissive SDK, from a $5,999 official launch price for the Booster K1 Geek Edition.\n...\nROBOTIS states that buyers of the ROBOTIS AI Worker FFW-SG2 can access all source code, hardware designs, simulation tools, and datasets.\n...\nPollen Robotics claims Reachy 2 is fully open source with open hardware and open software under Apache 2.0, and its Python SDK (`reachy2-sdk`) is live on GitHub under that license.\n...\n|Robot|Status in our database|Price (USD, type)|Hardware files|SDK and license|Simulation models|Open source?|\n|--|--|--|--|--|--|--|\n|ROBOTIS AI Worker FFW-SG2|shipping|Quote only (price on request)|Published (PDF, DWG, STEP drawings)|ROS 2 packages (`ai_worker`), Apache-2.0|URDF, MJCF (MuJoCo), USD (Isaac Sim/Lab)|yes|\n|Pollen Robotics Reachy 2|shipping|Quote only ($70,000 announced April 2025, config unstated)|Claimed open; CAD docs page in progress (not published as of Dec 19, 2026)|Python SDK (`reachy2-sdk`), Apache-2.0|URDF and MuJoCo models (reachy2_mujoco, Apache-2.0)|yes (software; CAD pending)|\n|Unitree G1 EDU|shipping|$43,900 (reseller price; official quote only)|Not published (closed)|`unitree_sdk2`, `unitree_ros2`, `unitree_rl_gym` (BSD-3-Clause)|URDF (23/29 DoF) and MJCF (BSD-3-Clause)|SDK only|\n|Unitree G1|shipping|$13,500 (official price, before tax and delivery)|Not published (closed)|Secondary development not available|URDF and MJCF available in Unitree repos (BSD-3-Clause)|sim model only|\n|Booster K1 Geek Edition|shipping|$5,999 (official launch price)|Not published (closed)|`booster_robotics_sdk` (Python/C++), Apache 2.0|22-DoF URDF/XML in `booster_assets` (BSD-3-Clause)|SDK only|\n|Noetix Bumi|shipping (China only)|Price TBA in USD (9,998 yuan China launch price)|Not published (closed)|`noetix_sdk_bumi` (DDS, high/low-level demos), BSD-3-Clause|Not published|SDK only|\n|PAL Robotics TALOS|shipping (business customers only)|Quote only (price on request)|Not published (closed)|ROS-based; Whole Body Control sold as premium software|Open-source simulation model (maker claim)|sim model only|\n...\nAn open SDK exposes high-level commands and, on platforms like the Unitree G1 EDU or Noetix Bumi, low-level joint control interfaces over DDS, while access to embedded actuator firmware is a separate question to raise with the maker before you buy.",
+       "source": "web",
+       "title": "Open source humanoid robots: what you can buy and modify",
+       "url": "https://www.humanrobots.si/open-source-humanoid-robot/"
+      },
+      {
+       "id": 9,
+       "last_updated": "2026-11-21",
+       "snippet": "- **Unitree H1 / H1-2** — full-size humanoid with open development platform\n- **Unitree G1 / G1 EDU** — full SDK access for motion and voice integration\n- **Unitree R1** — lightweight developer-focused humanoid\n- **AgiBot A2** — full-size interactive service humanoid\n- **AgiBot X2 series** (including X2 Ultra) — open development framework\n- **AgiBot G2 / G2 Air** — SDK-supported interactive humanoid\n- **UBTECH Walker S1 / S2** — industrial humanoid with developer interfaces\n...\n- **Fourier GR-1 / GR-2 / GR-3** — research-grade humanoids with open APIs\n...\n- **Kepler Forerunner series** — industrial humanoid with SDK support\n- **EngineAI PM01 / SE01** — open SDK humanoids\n- **Booster T1 / K1** — developer humanoid platforms\n...\n- **Galbot G1** — wheeled dual-arm humanoid with developer API\n...\n- **SoftBank NAO** — the most widely used education humanoid, full SDK\n- **SoftBank Pepper** — service humanoid with open developer tools\n...\nRobots without secondary development access (fully closed systems) are not compatible.",
+       "source": "web",
+       "title": "RoboSuite RoboLingua Universal Language Pack For Robots",
+       "url": "https://www.americansatellite.us/RoboLingua-Robot-Lanuage-Pack.htm"
+      },
+      {
+       "date": "2026-11-01",
+       "id": 10,
+       "last_updated": "2026-12-26",
+       "snippet": "1X NEO vs Figure 03 vs Sunday Memo vs Fauna Sprout (2026)\n...\n# 1X NEO, Figure 03 and Sunday Memo Run Their Makers' Own AI, and Fauna Offers Sprout With Full SDK (Software Development Kit) Access\n...\n- Fauna Sprout (107 cm, 22.7 kg) offers full SDK (Software Development Kit) access via pilot and creator requests and an NVIDIA Jetson AGX Orin (autonomous machine computer), and Physical Intelligence has open sourced pi0 (Physical Intelligence open weights vision language action model).\n...\nFauna Robotics accepts pilot and creator requests from developers, researchers and businesses for Sprout with full SDK (Software Development Kit) access.\n...\n### NEO The Home Robot | Order Today\nFauna Robotics' 107 cm Sprout offers full SDK (Software Development Kit) access through pilot and creator requests for developers writing their own software.\n...\n### Inspect Official Manufacturer (OEM) Portals for Models Featured in This Dispatch\nFauna Robotics accepts Creator Edition access requests at faunarobotics.com/product rather than open retail checkout.\n...\nNEO runs 1X's Redwood AI and a built in language model, Figure calls Helix proprietary, and neither page mentions an SDK or developer access.\n#### Q: What are Sunday Robotics Memo and Fauna Robotics Sprout?\nSprout is a 107 cm, 22.7 kg humanoid from Fauna with a soft exterior, an NVIDIA Jetson AGX Orin (autonomous machine computer), and full SDK (Software Development Kit) access for developers.",
+       "source": "web",
+       "title": "1X NEO, Figure 03 and Sunday Memo Run Their Makers' Own AI, and Fauna Offers Sprout With Full SDK (Software Development Kit) Access",
+       "url": "https://myrobotforlife.com/newsroom/consumer-home-robots-1x-neo-gamma-figure-03-sunday-memo-fauna-sprout"
+      }
+     ],
+     "type": "search_results"
+    },
+    {
+     "content": [
+      {
+       "annotations": [],
+       "text": "“SDK access” varies by model and edition. **Among robots listed as on sale now**, these have documented software or developer access: Aldebaran NAO, Dexmate Vega and Vega 1 U, Galbot G1, Kepler Forerunner K2, Pollen Robotics Reachy 2, and Unitree R1-D. Unitree’s R1 only supports running your own software on the **R1 EDU** edition.[1]\n\nOther notable examples include **Booster K1 and T1**, **Unitree G1 and H1** (G1 software access is EDU-only), **Noetix Bumi**, **LimX TRON 2**, **Fourier GR-2**, **Galaxea R1**, **EngineAI PM01**, **AgiBot models**, and **UBTECH Walker C**; their availability and exact access differ.[1][2][8]\n\nFor preorders, **Astribot T1** and **NEURA 4NE1** list SDK/API access, with NEURA also listing a ROS 2 interface.[1] Check the specific model, edition, control level, and availability with the manufacturer—an SDK listing doesn’t necessarily mean the robot is currently purchasable or that every edition is programmable.[1][2]",
+       "type": "output_text"
+      }
+     ],
+     "id": "msg_abfcc280-f992-45d6-a21b-3b6b50c79a81",
+     "role": "assistant",
+     "status": "completed",
+     "type": "message"
+    }
+   ],
+   "parallel_tool_calls": true,
+   "presence_penalty": 0,
+   "preset": "fast@2026-11-11.0",
+   "previous_response_id": null,
+   "prompt_cache_key": null,
+   "reasoning": null,
+   "safety_identifier": null,
+   "service_tier": "priority",
+   "status": "completed",
+   "store": true,
+   "temperature": 1,
+   "text": {
+    "format": {
+     "type": "text"
+    }
+   },
+   "tool_choice": "auto",
+   "tools": [
+    {
+     "type": "web_search"
+    }
+   ],
+   "top_logprobs": 0,
+   "top_p": 1,
+   "truncation": "",
+   "usage": {
+    "cost": {
+     "cache_creation_cost": 0.00181,
+     "cache_read_cost": 4e-05,
+     "currency": "USD",
+     "input_cost": 0,
+     "output_cost": 0.00027,
+     "tool_calls_cost": 0.001,
+     "tool_calls_cost_details": {
+      "search_web": 0.001
+     },
+     "total_cost": 0.00312
+    },
+    "input_tokens": 9019,
+    "input_tokens_details": {
+     "cache_creation_input_tokens": 7236,
+     "cache_read_input_tokens": 1780,
+     "cached_tokens": 1780
+    },
+    "output_tokens": 268,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "tool_calls_details": {
+     "search_web": {
+      "cost_usd": 0.001,
+      "invocation": 1
+     }
+    },
+    "total_tokens": 9287
+   },
+   "user": null
+  },
+  "_treg": {
+   "http_status": 200,
+   "call_id": "01a2bb82a8097786b379679235a2b5a9",
+   "charged_micro": 3120,
+   "hint": "review"
+  }
+ }
+}
